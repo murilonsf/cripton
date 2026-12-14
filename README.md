@@ -63,4 +63,4 @@ Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns m
 - As notícias pertencem aos respectivos sites (Cointelegraph, CoinDesk, Decrypt, Portal do Bitcoin, Livecoins, BTC-ECHO, Journal du Coin, CoinPost). O cript-on mostra apenas título, um trecho curto do RSS e o link para a matéria completa.
 - Cotações: CoinGecko · Tradução: MyMemory · Bandeiras: flagcdn.com
 
-As informações do site têm caráter informativo e não constituem recomendação de investimento.
+As informações do site têm caráter informativo e não constituem recomendação de investimento.  
