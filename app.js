@@ -79,9 +79,11 @@
   }
 
   /* ---------- estado ---------- */
-  const loadedAt = Date.now();
-  const news = D.news.map(n => ({ ...n, date: new Date(loadedAt - n.minutesAgo * 60000) }))
-    .sort((a, b) => b.date - a.date);
+  const LANGS = D.languages;
+  const NEWS_REFRESH_MS = 5 * 60_000;   // procura notícias novas a cada 5 min
+  let news = [];
+  let newsUpdatedAt = null;
+  let newsLoaded = false;
 
   const state = {
     coins: [],
@@ -121,16 +123,19 @@
   const flag = code => `<img class="flag" src="https://flagcdn.com/w40/${esc(code)}.png" alt="" loading="lazy">`;
   const country = n => D.countries[n.country] || { name: n.country.toUpperCase(), full: n.country, lang: '—' };
 
+  const hasTranslation = n => n.lang !== 'pt' && !!n.title_pt;
   function isTranslated(n) {
-    if (n.lang === 'pt') return false;
+    if (!hasTranslation(n)) return false;
     return state.overrides[n.id] ?? state.translated;
   }
   const nTitle = n => isTranslated(n) ? n.title_pt : n.title_orig;
-  const nSummary = n => isTranslated(n) ? n.summary_pt : n.summary_orig;
+  const nSummary = n => isTranslated(n) ? (n.summary_pt || n.summary_orig) : n.summary_orig;
+  const findNews = id => news.find(x => String(x.id) === String(id));
   function trTag(n) {
     if (n.lang === 'pt') return '';
+    if (!hasTranslation(n)) return `<span class="tag-tr orig" title="Tradução ainda não disponível">${esc(LANGS[n.lang] || 'Original')}</span>`;
     const tr = isTranslated(n);
-    return `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr="${n.id}"
+    return `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr="${esc(n.id)}"
       title="Clique para ver ${tr ? 'o original' : 'a tradução'}">${tr ? 'Traduzido' : 'Original'}</button>`;
   }
 
@@ -383,7 +388,43 @@
   /* ==========================================================================
      NOTÍCIAS
      ========================================================================== */
+  /* No GitHub Pages lemos o news.json direto do repositório (raw), que atualiza
+     assim que o robô salva; no computador usamos o arquivo local. */
+  function newsUrls() {
+    const urls = [];
+    const h = location.hostname;
+    if (h.endsWith('.github.io')) {
+      const owner = h.split('.')[0];
+      const repo = location.pathname.split('/').filter(Boolean)[0] || h;
+      urls.push(`https://raw.githubusercontent.com/${owner}/${repo}/main/news.json`);
+    }
+    urls.push('news.json');
+    return urls;
+  }
+
+  async function loadNews() {
+    for (const url of newsUrls()) {
+      try {
+        const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) continue;
+        const data = await res.json();
+        if (!Array.isArray(data.items)) continue;
+        news = data.items
+          .map(n => ({ ...n, date: new Date(n.published) }))
+          .filter(n => !isNaN(n.date) && n.title_orig && n.url)
+          .sort((a, b) => b.date - a.date);
+        newsUpdatedAt = data.updated_at ? new Date(data.updated_at) : null;
+        break;
+      } catch (err) {
+        console.warn('[cript-on] não consegui ler', url, err);
+      }
+    }
+    newsLoaded = true;
+    renderNews();
+  }
+
   function coinChangeHtml(n) {
+    if (!n.coin) return '<div class="nr-change"></div>';
     const c = bySymbol(n.coin);
     if (!c) return `<div class="nr-change"><small>${esc(n.coin)}</small></div>`;
     const ch = c.price_change_percentage_24h;
@@ -391,21 +432,40 @@
   }
 
   function renderHero() {
-    const n = news.find(x => x.featured) || news[0];
+    // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
+    const n = news.find(x => x.lang !== 'pt' && x.title_pt) || news[0];
+    const read = $('#heroRead');
+    if (!n) {
+      $('#heroTags').innerHTML = '';
+      $('#heroTitle').textContent = newsLoaded ? 'As notícias estão a caminho' : 'Carregando notícias…';
+      $('#heroMeta').textContent = '';
+      $('#heroSummary').textContent = newsLoaded
+        ? 'O robô do cript-on busca notícias do mundo todo a cada 30 minutos. Volte em instantes.'
+        : '';
+      read.hidden = true;
+      return;
+    }
     const ct = country(n);
-    $('#heroTags').innerHTML = `<span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>
-      ${n.lang !== 'pt' ? `<span class="tag-tr ${isTranslated(n) ? '' : 'orig'}">${isTranslated(n) ? 'Traduzido para português' : `Texto original (${esc(ct.lang)})`}</span>` : ''}`;
+    const langName = LANGS[n.lang] || 'idioma original';
+    let tag = '';
+    if (n.lang !== 'pt') {
+      tag = hasTranslation(n)
+        ? `<span class="tag-tr ${isTranslated(n) ? '' : 'orig'}">${isTranslated(n) ? 'Traduzido para português' : `Texto original (${esc(langName)})`}</span>`
+        : `<span class="tag-tr orig">Tradução em breve</span>`;
+    }
+    $('#heroTags').innerHTML = `<span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}`;
     $('#heroTitle').textContent = nTitle(n);
     $('#heroMeta').innerHTML = `Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}`;
     $('#heroSummary').textContent = nSummary(n);
-    $('#heroRead').dataset.news = n.id;
-    $('#langOrigLabel').textContent = `Original (${ct.lang})`;
+    read.hidden = false;
+    read.href = n.url;
+    $('#langOrigLabel').textContent = `Original (${langName})`;
     $$('.lp-opt').forEach(b => {
-      const active = (b.dataset.lang === 'pt') === isTranslated(n);
+      const active = (b.dataset.lang === 'pt') === (n.lang === 'pt' ? state.translated : isTranslated(n));
       b.classList.toggle('active', active);
       b.setAttribute('aria-checked', active);
     });
-    const c = bySymbol(n.coin);
+    const c = n.coin && bySymbol(n.coin);
     $('.hero-bg span').textContent = { BTC: '₿', ETH: 'Ξ' }[n.coin] || (c ? c.symbol[0].toUpperCase() : '₿');
   }
 
@@ -415,17 +475,18 @@
   }
 
   function thumb(n) {
-    const c = bySymbol(n.coin) || { symbol: n.coin.toLowerCase() };
     const col = D.coinColors[String(n.coin).toLowerCase()] || '#3b82f6';
-    return `<div class="thumb" style="background-image:url('https://flagcdn.com/w160/${esc(n.country)}.png'),linear-gradient(135deg,${col}55,#0b1220)">${coinIcon(c, 'sm')}</div>`;
+    const c = n.coin ? (bySymbol(n.coin) || { symbol: n.coin.toLowerCase() }) : null;
+    return `<div class="thumb" style="background-image:url('https://flagcdn.com/w160/${esc(n.country)}.png'),linear-gradient(135deg,${col}55,#0b1220)">${c ? coinIcon(c, 'sm') : ''}</div>`;
   }
 
   function renderLatest() {
     const list = news.filter(n => state.category === 'todas' || n.category === state.category);
     const shown = state.showAllNews ? list : list.slice(0, NEWS_PREVIEW);
+    if (!newsLoaded) { $('#newsList').innerHTML = '<p class="news-empty">Carregando notícias…</p>'; $('#seeAllNews').hidden = true; return; }
     $('#newsList').innerHTML = shown.length ? shown.map(n => {
       const ct = country(n);
-      return `<article class="news-row" data-news="${n.id}" tabindex="0">
+      return `<article class="news-row" data-news="${esc(n.id)}" tabindex="0">
         ${thumb(n)}
         <div>
           <div class="nr-meta">${flag(n.country)} ${esc(ct.name)} ${trTag(n)}</div>
@@ -434,16 +495,18 @@
         </div>
         ${coinChangeHtml(n)}
       </article>`;
-    }).join('') : '<p class="news-empty">Nenhuma notícia nesta categoria por enquanto.</p>';
+    }).join('') : `<p class="news-empty">${news.length ? 'Nenhuma notícia nesta categoria agora.' : 'Ainda não há notícias. Elas são atualizadas automaticamente a cada 30 minutos.'}</p>`;
     const btn = $('#seeAllNews');
     btn.hidden = list.length <= NEWS_PREVIEW;
     btn.firstChild.textContent = state.showAllNews ? 'Mostrar menos ' : 'Ver todas as notícias ';
   }
 
   function renderHot() {
+    $('#newsUpdated').textContent = newsUpdatedAt ? `Atualizado ${timeAgo(newsUpdatedAt).toLowerCase()}` : '';
+    if (!news.length) { $('#hotNews').innerHTML = `<li class="empty-note">${newsLoaded ? 'Sem notícias no momento.' : 'Carregando…'}</li>`; return; }
     $('#hotNews').innerHTML = news.slice(0, 5).map(n => {
       const ct = country(n);
-      return `<li><div class="tn-item" data-news="${n.id}" tabindex="0" role="button">
+      return `<li><div class="tn-item" data-news="${esc(n.id)}" tabindex="0" role="button">
         <div class="nr-meta">${flag(n.country)} ${esc(ct.name)} ${trTag(n)}</div>
         <p>${esc(nTitle(n))}</p>
         <small>${timeAgo(n.date)}</small>
@@ -467,28 +530,33 @@
   }
 
   function openNews(id) {
-    const n = news.find(x => x.id === Number(id));
+    const n = findNews(id);
     if (!n) return;
     const ct = country(n);
     const tr = isTranslated(n);
-    const body = tr ? n.body_pt : n.body_orig;
+    const langName = LANGS[n.lang] || 'idioma original';
+    let tag = '';
+    if (hasTranslation(n)) {
+      tag = `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr-modal="${esc(n.id)}">
+        ${tr ? `Traduzido · ver original (${esc(langName)})` : 'Original · ver em português'}</button>`;
+    } else if (n.lang !== 'pt') {
+      tag = `<span class="tag-tr orig">Em ${esc(langName)} · tradução em breve</span>`;
+    }
     openModal(`
-      <div class="hero-tags">
-        <span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>
-        ${n.lang !== 'pt' ? `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr-modal="${n.id}">
-          ${tr ? `Traduzido · ver original (${esc(ct.lang)})` : 'Original · ver em português'}</button>` : ''}
-      </div>
+      <div class="hero-tags"><span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}</div>
       <h2 id="modalTitle">${esc(nTitle(n))}</h2>
       <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}</p>
-      <p>${esc(nSummary(n))}</p>
-      ${body ? `<p>${esc(body)}</p>` : ''}
-      ${coinBlurb(n)}
-      <p class="note">Esta é uma notícia de exemplo para demonstração do layout. Conecte uma API de notícias para exibir conteúdo real (veja o README).</p>`);
+      ${nSummary(n) ? `<p>${esc(nSummary(n))}</p>` : ''}
+      <div class="modal-actions">
+        <a class="btn-primary link-btn" href="${esc(n.url)}" target="_blank" rel="noopener">Ler a notícia completa no ${esc(n.source)} ${icon('arrow')}</a>
+        ${coinBlurb(n)}
+      </div>
+      <p class="note">Título e resumo vêm do feed RSS público de ${esc(n.source)}.${hasTranslation(n) ? ' A tradução é automática e pode ter imprecisões.' : ''}</p>`);
   }
   function coinBlurb(n) {
-    const c = bySymbol(n.coin);
+    const c = n.coin && bySymbol(n.coin);
     if (!c) return '';
-    return `<button type="button" class="action-btn" data-coin-modal="${esc(c.id)}" style="margin-top:6px">
+    return `<button type="button" class="action-btn" data-coin-modal="${esc(c.id)}">
       ${coinIcon(c, 'sm')}<span>${esc(c.name)} ${fmtPrice(c.current_price)}
       <b class="${cls(c.price_change_percentage_24h)}">${fmtPct(c.price_change_percentage_24h)}</b> · ver gráfico</span></button>`;
   }
@@ -579,7 +647,7 @@
     if (!q) { box.hidden = true; return; }
     const coins = state.coins.filter(c => c.name.toLowerCase().includes(q) || c.symbol.toLowerCase().includes(q)).slice(0, 5);
     const found = news.filter(n => [n.title_pt, n.title_orig, n.source, country(n).full, n.category, n.coin]
-      .join(' ').toLowerCase().includes(q)).slice(0, 5);
+      .filter(Boolean).join(' ').toLowerCase().includes(q)).slice(0, 5);
     let html = '';
     if (coins.length) {
       html += '<div class="sr-label">Criptomoedas</div>' + coins.map(c => `
@@ -590,7 +658,7 @@
     }
     if (found.length) {
       html += '<div class="sr-label">Notícias</div>' + found.map(n => `
-        <button type="button" class="sr-item" data-news-search="${n.id}">${flag(n.country)}
+        <button type="button" class="sr-item" data-news-search="${esc(n.id)}">${flag(n.country)}
           <span class="grow"><span class="t">${esc(nTitle(n))}</span><small>${esc(n.source)} · ${timeAgo(n.date)}</small></span>
         </button>`).join('');
     }
@@ -660,14 +728,16 @@
       const tr = t.closest('[data-tr]');
       if (tr) {
         e.stopPropagation();
-        const n = news.find(x => x.id === Number(tr.dataset.tr));
+        const n = findNews(tr.dataset.tr);
+        if (!n) return;
         state.overrides[n.id] = !isTranslated(n);
         renderNews();
         return;
       }
       const trm = t.closest('[data-tr-modal]');
       if (trm) {
-        const n = news.find(x => x.id === Number(trm.dataset.trModal));
+        const n = findNews(trm.dataset.trModal);
+        if (!n) return;
         state.overrides[n.id] = !isTranslated(n);
         renderNews();
         openNews(n.id);
@@ -689,7 +759,7 @@
       // Notícias
       const newsSearch = t.closest('[data-news-search]');
       if (newsSearch) { openNews(newsSearch.dataset.newsSearch); clearSearch(); return; }
-      const newsEl = t.closest('[data-news]');
+      const newsEl = t.closest('[data-news]:not(a)');
       if (newsEl) { openNews(newsEl.dataset.news); return; }
 
       // Excluir alerta
@@ -818,6 +888,9 @@
     renderNotifications();
     renderAlertsPanel();
     bindEvents();
+    renderNews();
+    loadNews();
+    setInterval(loadNews, NEWS_REFRESH_MS);
     await loadMarkets();
     loadChart();
     setInterval(loadMarkets, REFRESH_MS);

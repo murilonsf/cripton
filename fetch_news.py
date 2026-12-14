@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""
+cript-on — robô de notícias
+----------------------------
+Lê feeds RSS de sites de notícias cripto de vários países, traduz títulos e
+resumos para o português (API gratuita MyMemory) e grava tudo em news.json.
+
+Roda sozinho no GitHub Actions (veja .github/workflows/news.yml), mas também
+pode ser executado no seu computador:
+
+    pip install feedparser requests
+    python fetch_news.py
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import feedparser
+import requests
+
+# --------------------------------------------------------------------------
+# Fontes. Para adicionar outra, copie uma linha e troque os dados.
+# country = código do país (bandeira); lang = idioma original do feed.
+# Se um feed sair do ar, o robô apenas o ignora e segue com os outros.
+# --------------------------------------------------------------------------
+FEEDS = [
+    {"source": "Cointelegraph",        "country": "us", "lang": "en", "url": "https://cointelegraph.com/rss"},
+    {"source": "CoinDesk",             "country": "us", "lang": "en", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"},
+    {"source": "Decrypt",              "country": "us", "lang": "en", "url": "https://decrypt.co/feed"},
+    {"source": "Cointelegraph Brasil", "country": "br", "lang": "pt", "url": "https://br.cointelegraph.com/rss"},
+    {"source": "Livecoins",            "country": "br", "lang": "pt", "url": "https://livecoins.com.br/feed/"},
+    {"source": "BTC-ECHO",             "country": "de", "lang": "de", "url": "https://www.btc-echo.de/feed/"},
+    {"source": "Journal du Coin",      "country": "fr", "lang": "fr", "url": "https://journalducoin.com/feed/"},
+    {"source": "Cointelegraph Japan",  "country": "jp", "lang": "ja", "url": "https://jp.cointelegraph.com/rss"},
+    {"source": "CoinPost",             "country": "jp", "lang": "ja", "url": "https://coinpost.jp/?feed=rss2"},
+]
+
+OUTPUT = Path(__file__).with_name("news.json")
+MAX_ITEMS = 60            # notícias guardadas no news.json
+MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
+MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
+SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
+TRANSLATE_BUDGET = 1400   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
+EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
+UA = "Mozilla/5.0 (compatible; cript-on-news-bot/1.0; +https://github.com/)"
+
+# --------------------------------------------------------------------------
+# Classificação automática (categoria e moeda relacionada)
+# --------------------------------------------------------------------------
+CATEGORY_RULES = [
+    ("regulamentacao", r"\b(sec|cvm|regula\w*|regulat\w*|lei|leis|law|laws|bill|legisla\w*|senado|senate|congress\w*|governo|government|"
+                       r"banco central|central bank|mica|imposto\w*|taxes|taxation|sanç\w*|sanction\w*|tribunal|court|lawsuit|"
+                       r"gesetz\w*|regierung|régulat\w*|loi|gouvernement|autorité)\b|規制|法案|金融庁|当局"),
+    ("defi",           r"\b(defi|staking|stake|liquidity|liquidez|dex|tvl|lending|empréstimo\w*|uniswap|aave|yield|rendimento)\b"),
+    ("ethereum",       r"\b(ethereum|ether|eth|vitalik)\b|イーサリアム"),
+    ("bitcoin",        r"\b(bitcoin|btc|satoshi|halving)\b|ビットコイン"),
+    ("altcoins",       r"\b(solana|xrp|ripple|cardano|dogecoin|doge|bnb|avalanche|tron|chainlink|polkadot|toncoin|sui|altcoin\w*|memecoin\w*|shiba)\b"
+                       r"|ソラナ|リップル"),
+]
+COIN_RULES = [  # (símbolo, regex nos nomes em minúsculas, regex do ticker em MAIÚSCULAS)
+    ("BTC", r"\bbitcoin\b|ビットコイン", r"\bBTC\b"),
+    ("ETH", r"\b(ethereum|ether)\b|イーサリアム", r"\bETH\b"),
+    ("SOL", r"\bsolana\b|ソラナ", r"\bSOL\b"),
+    ("XRP", r"\b(xrp|ripple)\b|リップル", r"\bXRP\b"),
+    ("BNB", r"\bbnb\b", r"\bBNB\b"),
+    ("DOGE", r"\bdogecoin\b", r"\bDOGE\b"),
+    ("ADA", r"\bcardano\b", r"\bADA\b"),
+    ("TRX", r"\btron\b", r"\bTRX\b"),
+    ("AVAX", r"\bavalanche\b", r"\bAVAX\b"),
+    ("LINK", r"\bchainlink\b", r"\bLINK\b"),
+]
+
+
+def classify(text: str) -> str:
+    low = text.lower()
+    for cat, rx in CATEGORY_RULES:
+        if re.search(rx, low):
+            return cat
+    return "mercado"
+
+
+def detect_coin(text: str):
+    low = text.lower()
+    best, best_pos = None, None
+    for sym, name_rx, ticker_rx in COIN_RULES:
+        m = re.search(name_rx, low) or re.search(ticker_rx, text)
+        if m and (best_pos is None or m.start() < best_pos):
+            best, best_pos = sym, m.start()
+    return best
+
+
+# --------------------------------------------------------------------------
+# Texto
+# --------------------------------------------------------------------------
+TAIL_RX = re.compile(r"\s*(The post|O post|Der Beitrag|L[’']article|Continue reading|Leia mais|Read more|Weiterlesen|続きを読む)\b.*$",
+                     re.IGNORECASE | re.DOTALL)
+
+
+def clean(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    text = TAIL_RX.sub("", text).strip()
+    return text
+
+
+def truncate(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    space = cut.rfind(" ")
+    if space > limit - 50:
+        cut = cut[:space]
+    return cut.rstrip(" ,.;:-–") + "…"
+
+
+def fit_bytes(text: str, max_bytes: int = 480) -> str:
+    """A MyMemory aceita no máximo 500 bytes por pedido."""
+    while len(text.encode("utf-8")) > max_bytes:
+        text = truncate(text, int(len(text) * 0.85))
+    return text
+
+
+# --------------------------------------------------------------------------
+# Tradução (MyMemory — gratuita)
+# --------------------------------------------------------------------------
+class Translator:
+    def __init__(self, budget: int):
+        self.budget = budget
+        self.blocked = False
+        self.used = 0
+
+    def __call__(self, text: str, lang: str):
+        if not text or self.blocked:
+            return None
+        text = fit_bytes(text)
+        if self.used + len(text) > self.budget:
+            return None
+        params = {"q": text, "langpair": f"{lang}|pt-BR"}
+        if EMAIL:
+            params["de"] = EMAIL
+        try:
+            r = requests.get("https://api.mymemory.translated.net/get", params=params, timeout=20,
+                             headers={"User-Agent": UA})
+            data = r.json()
+        except Exception as exc:  # rede, JSON inválido…
+            print(f"  ! tradução falhou: {exc}")
+            return None
+        out = (data.get("responseData") or {}).get("translatedText") or ""
+        status = str(data.get("responseStatus"))
+        if status != "200" or "MYMEMORY WARNING" in out.upper() or "QUERY LENGTH LIMIT" in out.upper():
+            print(f"  ! MyMemory recusou ({status}): {out[:120]}")
+            if status in ("403", "429") or "MYMEMORY WARNING" in out.upper():
+                self.blocked = True  # cota do dia acabou; tenta de novo na próxima execução
+            return None
+        self.used += len(text)
+        time.sleep(0.4)  # gentileza com a API
+        return html.unescape(out).strip()
+
+
+# --------------------------------------------------------------------------
+# Coleta
+# --------------------------------------------------------------------------
+def entry_date(entry):
+    for key in ("published_parsed", "updated_parsed"):
+        t = entry.get(key)
+        if t:
+            return datetime(*t[:6], tzinfo=timezone.utc)
+    return None
+
+
+def fetch_feed(feed: dict):
+    try:
+        r = requests.get(feed["url"], timeout=25, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+        r.raise_for_status()
+    except Exception as exc:
+        print(f"✗ {feed['source']}: {exc}")
+        return []
+    parsed = feedparser.parse(r.content)
+    items = []
+    for e in parsed.entries[:30]:
+        title = clean(e.get("title", ""))
+        link = (e.get("link") or "").strip()
+        date = entry_date(e)
+        if not title or not link.startswith("http") or not date:
+            continue
+        summary = truncate(clean(e.get("summary") or e.get("description") or ""), SUMMARY_CHARS)
+        if summary.lower().startswith(title.lower()[:40]):
+            summary = truncate(summary[len(title):].lstrip(" .:-–"), SUMMARY_CHARS)
+        items.append({
+            "id": hashlib.sha1(link.encode()).hexdigest()[:12],
+            "url": link,
+            "source": feed["source"],
+            "country": feed["country"],
+            "lang": feed["lang"],
+            "published": date.isoformat().replace("+00:00", "Z"),
+            "title_orig": title,
+            "summary_orig": summary,
+        })
+    print(f"✓ {feed['source']}: {len(items)} notícias")
+    return items
+
+
+def norm_title(t: str) -> str:
+    return re.sub(r"[^\w]+", " ", t.lower()).strip()
+
+
+def main():
+    previous = {}
+    if OUTPUT.exists():
+        try:
+            for it in json.loads(OUTPUT.read_text(encoding="utf-8")).get("items", []):
+                previous[it["url"]] = it
+        except Exception:
+            pass
+
+    collected = []
+    for feed in FEEDS:
+        collected.extend(fetch_feed(feed))
+
+    # Se todas as fontes falharem, mantém o arquivo antigo
+    if not collected:
+        print("Nenhuma fonte respondeu; news.json mantido.")
+        return 0
+
+    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+    now = datetime.now(timezone.utc) + timedelta(minutes=10)
+    seen_urls, seen_titles, per_source, items = set(), set(), {}, []
+    for it in sorted(collected, key=lambda x: x["published"], reverse=True):
+        d = datetime.fromisoformat(it["published"].replace("Z", "+00:00"))
+        if d < cutoff or d > now:
+            continue
+        nt = norm_title(it["title_orig"])
+        if it["url"] in seen_urls or nt in seen_titles:
+            continue
+        if per_source.get(it["source"], 0) >= MAX_PER_SOURCE:
+            continue
+        seen_urls.add(it["url"]); seen_titles.add(nt)
+        per_source[it["source"]] = per_source.get(it["source"], 0) + 1
+        items.append(it)
+        if len(items) >= MAX_ITEMS:
+            break
+
+    # Reaproveita traduções já feitas
+    for it in items:
+        old = previous.get(it["url"], {})
+        if it["lang"] == "pt":
+            it["title_pt"], it["summary_pt"] = it["title_orig"], it["summary_orig"]
+        else:
+            it["title_pt"] = old.get("title_pt") if old.get("title_orig") == it["title_orig"] else None
+            it["summary_pt"] = old.get("summary_pt") if old.get("summary_orig") == it["summary_orig"] else None
+
+    # Traduz o que falta: primeiro todos os títulos, depois os resumos (mais recentes primeiro)
+    translate = Translator(TRANSLATE_BUDGET)
+    for field in ("title", "summary"):
+        for it in items:
+            if it["lang"] != "pt" and not it.get(f"{field}_pt") and it.get(f"{field}_orig"):
+                it[f"{field}_pt"] = translate(it[f"{field}_orig"], it["lang"])
+    print(f"Traduzidos {translate.used} caracteres nesta execução.")
+
+    # Classificação usando original + tradução
+    for it in items:
+        text = " ".join(filter(None, [it["title_orig"], it.get("title_pt"), it["summary_orig"]]))
+        it["category"] = classify(text)
+        it["coin"] = detect_coin(text)
+
+    old_items = [{k: v for k, v in p.items()} for p in previous.values()]
+    if sorted(old_items, key=lambda x: x["url"]) == sorted(items, key=lambda x: x["url"]):
+        print("Nada mudou desde a última execução; news.json mantido.")
+        return 0
+
+    payload = {
+        "updated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "sources": sorted({f["source"] for f in FEEDS}),
+        "items": items,
+    }
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"news.json salvo com {len(items)} notícias.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

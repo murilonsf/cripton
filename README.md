@@ -2,93 +2,65 @@
 
 > Mais que notícias, o seu radar cripto.
 
-Portal de notícias do mundo cripto global: mostra o país de origem de cada notícia, permite alternar entre o texto original e a tradução em português e traz cotações e gráficos em tempo real.
+Portal de notícias do mundo cripto global, com **notícias reais** de vários países traduzidas para o português e **cotações em tempo real**. Tudo 100% gratuito.
 
-## ✨ Funcionalidades
-
-- **Cotações ao vivo**: Top 10/20/50 criptomoedas pela [API pública da CoinGecko](https://www.coingecko.com/en/api), atualizadas a cada 1 minuto (sem chave de API)
-- **Gráfico interativo** de cada moeda (1D, 1S, 1M, 3M, 1A, TUDO), com valor ao passar o mouse
-- **Notícias por país** com bandeira e botão **Original ⇄ Traduzido** (geral ou notícia por notícia)
-- **Filtro por categoria**: Bitcoin, Ethereum, Altcoins, DeFi, Regulamentação, Mercado
-- **Favoritos** e **alertas de preço** salvos no navegador (localStorage)
-- **Busca** de moedas e notícias (atalho: tecla `/`)
-- Criptomoedas em tendência: mais ativas, maiores altas e maiores baixas
-- Layout responsivo (desktop, tablet e celular)
-- 100% estático: HTML + CSS + JavaScript puro, sem build e sem dependências
-
-## 📁 Estrutura
+## Como funciona
 
 ```
-cripton/
-├── index.html        # estrutura da página
-├── css/style.css     # visual (tema escuro)
-├── js/data.js        # notícias de exemplo, países, categorias, cores
-├── js/app.js         # lógica: API, gráfico, busca, alertas etc.
-└── assets/logo.svg   # logo / favicon
+ Feeds RSS de sites cripto (EUA, Brasil, Alemanha, França, Japão)
+        │  a cada 30 min, o GitHub Actions roda o fetch_news.py
+        ▼
+ Tradução automática para PT-BR (API gratuita MyMemory)
+        ▼
+ news.json salvo no repositório  ──►  o site (GitHub Pages) lê e exibe
 ```
 
-## ▶️ Rodar no seu computador
+- **Notícias**: títulos e resumos curtos dos feeds RSS públicos de cada site, sempre com link para a matéria original.
+- **Cotações e gráficos**: API pública da [CoinGecko](https://www.coingecko.com/), atualizada a cada minuto no navegador.
+- **Custo**: zero. GitHub Pages e GitHub Actions são gratuitos para repositórios públicos.
 
-Abra o `index.html` direto no navegador, **ou** (recomendado) rode um servidor local na pasta do projeto:
+## Arquivos
 
-```bash
-python -m http.server 8000
-```
+| Arquivo | Para que serve |
+|---|---|
+| `index.html` | Estrutura da página |
+| `style.css` | Visual |
+| `app.js` | Lógica do site (cotações, gráfico, notícias, busca, alertas) |
+| `data.js` | Países, idiomas, categorias e cotações reserva |
+| `logo.svg` | Logo |
+| `news.json` | Notícias (gerado automaticamente pelo robô; não edite à mão) |
+| `fetch_news.py` | Robô que busca, traduz e classifica as notícias |
+| `.github/workflows/news.yml` | Agenda o robô para rodar a cada 30 min |
 
-Depois acesse http://localhost:8000
+## Configuração (uma vez só)
 
-## 🚀 Publicar no GitHub Pages
+1. **Envie os arquivos** para a raiz do repositório (Add file → Upload files).
+2. **Crie o workflow**: Add file → *Create new file*. No nome, digite exatamente
+   `.github/workflows/news.yml` (as barras criam as pastas) e cole o conteúdo do arquivo `news.yml`. Clique em *Commit changes*.
+3. **(Recomendado) Cadastre seu e-mail para o tradutor**: Settings → Secrets and variables → Actions → *New repository secret*.
+   - Name: `MYMEMORY_EMAIL`
+   - Secret: seu e-mail
 
-### Opção A — pelo site do GitHub (sem usar terminal)
+   Com isso, o limite gratuito de tradução sobe de 5 mil para 50 mil caracteres por dia. O e-mail fica oculto e não aparece no site.
+4. **Rode pela primeira vez**: aba **Actions** → *Atualizar notícias* → **Run workflow**. Em 1–2 minutos aparece um commit "Atualiza notícias" e o site já mostra as notícias.
 
-1. Entre em https://github.com/new e crie um repositório chamado `cripton` (público).
-2. Na página do repositório vazio, clique em **"uploading an existing file"**.
-3. Arraste **o conteúdo** da pasta `cripton` (o `index.html` e as pastas `css`, `js`, `assets`, além deste README) e clique em **Commit changes**.
-   > O `index.html` precisa ficar na raiz do repositório, não dentro de outra pasta.
-4. Vá em **Settings → Pages**.
-5. Em **Build and deployment → Source**, escolha **Deploy from a branch**; em **Branch**, selecione `main` e a pasta `/ (root)`. Clique em **Save**.
-6. Espere 1–2 minutos e recarregue a página: o link aparece no topo, no formato
-   `https://SEU-USUARIO.github.io/cripton/`
+Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns minutos os horários agendados, e isso é normal.
 
-### Opção B — pelo terminal (Git)
+## Personalizar
 
-```bash
-cd cripton
-git init
-git add .
-git commit -m "Primeira versão do cript-on"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/cripton.git
-git push -u origin main
-```
+- **Adicionar ou remover fontes**: edite a lista `FEEDS` no topo do `fetch_news.py`. Se um feed sair do ar, o robô apenas o ignora.
+- **Frequência**: troque `*/30` no `news.yml` (por exemplo, `0 * * * *` = de hora em hora).
+- **Cores**: variáveis no topo do `style.css`.
 
-Depois siga os passos 4 a 6 da opção A para ativar o GitHub Pages.
+## Problemas comuns
 
-### Atualizar o site depois
+- **A aba Actions mostra erro de permissão ao salvar**: Settings → Actions → General → *Workflow permissions* → marque **Read and write permissions**.
+- **Notícias sem tradução**: a cota diária do tradutor acabou; elas são traduzidas automaticamente nas próximas execuções.
+- **Robô parou depois de muito tempo**: o GitHub pausa agendamentos de repositórios públicos sem atividade por 60 dias. Basta ir na aba Actions e reativar.
 
-Edite os arquivos e envie de novo (upload pelo site ou `git add . && git commit -m "..." && git push`). O GitHub Pages republica sozinho em cerca de 1 minuto.
+## Créditos e direitos
 
-## 📰 Usando notícias reais
-
-As notícias em `js/data.js` são **de exemplo** (fontes fictícias), só para demonstrar o layout. Para notícias reais você pode:
-
-1. Usar uma API de notícias cripto (ex.: CryptoPanic, CryptoCompare News, NewsAPI). A maioria pede uma chave gratuita.
-2. Traduzir os títulos com uma API de tradução (DeepL, Google Translate, LibreTranslate).
-
-⚠️ **Não coloque chaves de API direto no JavaScript de um site público**: qualquer pessoa consegue vê-las. O caminho seguro é um pequeno backend ou função serverless (Cloudflare Workers, Vercel, Netlify Functions) que busca e traduz as notícias e entrega um JSON pronto para o site. Basta que cada notícia siga o mesmo formato dos objetos em `data.js` (`country`, `lang`, `category`, `coin`, `title_pt`, `title_orig`, `summary_pt`, `summary_orig`, `source`, data).
-
-Quando trocar pelos dados reais, remova a etiqueta "Notícias de exemplo" no `index.html`.
-
-## 🔧 Personalizar
-
-- **Cores**: variáveis no topo do `css/style.css` (`--blue`, `--green`, `--bg`…)
-- **Intervalo de atualização**: `REFRESH_MS` em `js/app.js`
-- **Países e categorias**: `countries` e `categories` em `js/data.js`
-
-## Créditos
-
-- Cotações: [CoinGecko](https://www.coingecko.com/)
-- Bandeiras: [flagcdn.com](https://flagcdn.com/)
-- Fonte: [Inter](https://rsms.me/inter/) (Google Fonts)
+- As notícias pertencem aos respectivos sites (Cointelegraph, CoinDesk, Decrypt, Livecoins, BTC-ECHO, Journal du Coin, CoinPost). O cript-on mostra apenas título, um trecho curto do RSS e o link para a matéria completa.
+- Cotações: CoinGecko · Tradução: MyMemory · Bandeiras: flagcdn.com
 
 As informações do site têm caráter informativo e não constituem recomendação de investimento.

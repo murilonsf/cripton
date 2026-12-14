@@ -466,3 +466,10 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   .features li { width: calc(50% - 11px); }
   .toasts { left: 12px; right: 12px; bottom: 12px; }
 }
+
+/* ---- notícias reais ---- */
+.upd-tag { font-size: 11px; color: var(--muted-2); }
+.modal-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 6px; }
+.link-btn { display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; text-decoration: none; }
+.link-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn-outline[hidden] { display: none; }

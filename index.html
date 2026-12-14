@@ -117,7 +117,7 @@
           <h1 id="heroTitle">Carregando…</h1>
           <p class="meta" id="heroMeta"></p>
           <p class="hero-summary" id="heroSummary"></p>
-          <button type="button" class="btn-outline" id="heroRead">Ler notícia completa <i data-icon="arrow"></i></button>
+          <a class="btn-outline" id="heroRead" href="#" target="_blank" rel="noopener" hidden>Ler notícia completa <i data-icon="arrow"></i></a>
         </div>
         <div class="lang-panel" role="radiogroup" aria-label="Idioma das notícias">
           <div class="lp-title"><i data-icon="globe"></i> Idioma</div>
@@ -163,7 +163,7 @@
       <section class="card" id="noticias">
         <div class="card-head">
           <h2 class="title-lg">Últimas notícias</h2>
-          <span class="demo-tag" title="Troque os dados em js/data.js por uma API de notícias">Notícias de exemplo</span>
+          <span class="upd-tag" id="newsUpdated"></span>
         </div>
         <div class="pills" id="categoryTabs"></div>
         <div class="news-list" id="newsList"></div>
