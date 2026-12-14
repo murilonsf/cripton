@@ -31,13 +31,12 @@ import requests
 # --------------------------------------------------------------------------
 FEEDS = [
     {"source": "Cointelegraph",        "country": "us", "lang": "en", "url": "https://cointelegraph.com/rss"},
-    {"source": "CoinDesk",             "country": "us", "lang": "en", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"},
+    {"source": "CoinDesk",             "country": "us", "lang": "en", "url": "https://feeds.feedburner.com/CoinDesk"},
     {"source": "Decrypt",              "country": "us", "lang": "en", "url": "https://decrypt.co/feed"},
-    {"source": "Cointelegraph Brasil", "country": "br", "lang": "pt", "url": "https://br.cointelegraph.com/rss"},
+    {"source": "Portal do Bitcoin",    "country": "br", "lang": "pt", "url": "https://portaldobitcoin.uol.com.br/feed/"},
     {"source": "Livecoins",            "country": "br", "lang": "pt", "url": "https://livecoins.com.br/feed/"},
     {"source": "BTC-ECHO",             "country": "de", "lang": "de", "url": "https://www.btc-echo.de/feed/"},
     {"source": "Journal du Coin",      "country": "fr", "lang": "fr", "url": "https://journalducoin.com/feed/"},
-    {"source": "Cointelegraph Japan",  "country": "jp", "lang": "ja", "url": "https://jp.cointelegraph.com/rss"},
     {"source": "CoinPost",             "country": "jp", "lang": "ja", "url": "https://coinpost.jp/?feed=rss2"},
 ]
 
@@ -46,7 +45,7 @@ MAX_ITEMS = 60            # notícias guardadas no news.json
 MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
 MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
-TRANSLATE_BUDGET = 1400   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
+TRANSLATE_BUDGET = 2000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 UA = "Mozilla/5.0 (compatible; cript-on-news-bot/1.0; +https://github.com/)"
 
