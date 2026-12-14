@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cript-on — Mais que notícias, o seu radar cripto</title>
+  <meta name="description" content="Notícias internacionais do mundo cripto, traduzidas e organizadas, com cotações em tempo real.">
+  <meta name="theme-color" content="#060a13">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ TOPO ============ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#" aria-label="cript-on — início">
+        <img src="assets/logo.svg" alt="" width="30" height="30">
+        <span>cript-on</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+        <a href="#noticias" class="active">Notícias</a>
+        <a href="#mercados">Mercados</a>
+        <a href="#" data-soon="Análises">Análises</a>
+        <a href="#" data-soon="Calendário">Calendário</a>
+        <div class="nav-more">
+          <button type="button" class="nav-more-btn" data-toggle="morePanel">Mais <i data-icon="chevron"></i></button>
+          <div class="dropdown-panel small" id="morePanel" hidden>
+            <button type="button" data-about>Sobre o cript-on</button>
+            <a href="#tendencias">Criptomoedas em tendência</a>
+            <a href="https://www.coingecko.com/pt" target="_blank" rel="noopener">Dados por CoinGecko</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="search" role="search">
+        <i data-icon="search"></i>
+        <input id="searchInput" type="search" placeholder="Buscar criptomoedas, notícias, análises..." autocomplete="off" aria-label="Buscar">
+        <kbd>/</kbd>
+        <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <div class="top-actions">
+        <div class="action-wrap">
+          <button type="button" class="icon-btn" data-toggle="notifPanel" aria-label="Notificações">
+            <i data-icon="bell"></i><span class="badge" id="notifBadge" hidden></span>
+          </button>
+          <div class="dropdown-panel" id="notifPanel" hidden>
+            <div class="dp-head">Notificações</div>
+            <ul class="dp-list" id="notifList"></ul>
+          </div>
+        </div>
+        <div class="action-wrap">
+          <button type="button" class="icon-btn" data-toggle="alertsPanel" aria-label="Alertas de preço">
+            <i data-icon="alarm"></i>
+          </button>
+          <div class="dropdown-panel" id="alertsPanel" hidden>
+            <div class="dp-head">Alertas de preço</div>
+            <ul class="dp-list" id="alertsList"></ul>
+          </div>
+        </div>
+        <div class="action-wrap">
+          <button type="button" class="icon-btn avatar" data-toggle="profilePanel" aria-label="Perfil do usuário">
+            <i data-icon="user"></i>
+          </button>
+          <div class="dropdown-panel small" id="profilePanel" hidden>
+            <div class="dp-head">Olá, visitante 👋</div>
+            <a href="#favoritos">Meus favoritos</a>
+            <button type="button" data-open="alertsPanel">Meus alertas</button>
+            <button type="button" id="profileLang">Idioma das notícias: Português</button>
+            <button type="button" id="clearData" class="danger">Limpar dados salvos</button>
+          </div>
+        </div>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ CONTEÚDO ============ -->
+  <main class="layout">
+
+    <!-- Coluna esquerda -->
+    <aside class="col col-left">
+      <section class="card" id="mercados">
+        <div class="card-head">
+          <h2>Mercados</h2>
+          <select id="marketLimit" class="mini-select" aria-label="Quantidade de moedas">
+            <option value="10">Top 10</option>
+            <option value="20">Top 20</option>
+            <option value="50">Top 50</option>
+          </select>
+        </div>
+        <div class="status" id="status"><span class="dot"></span><span id="statusText">Carregando cotações…</span></div>
+        <ul class="coin-list" id="marketList"></ul>
+        <button type="button" class="link-more" id="seeAllCoins">Ver todas as criptomoedas <i data-icon="arrow"></i></button>
+      </section>
+
+      <section class="card" id="favoritos">
+        <div class="card-head">
+          <h2>Favoritos</h2>
+          <button type="button" class="link-small" id="manageFavs">Gerenciar</button>
+        </div>
+        <ul class="coin-list" id="favList"></ul>
+      </section>
+    </aside>
+
+    <!-- Coluna central -->
+    <div class="col col-center">
+      <article class="card hero" id="hero">
+        <div class="hero-bg" aria-hidden="true"><span>₿</span></div>
+        <div class="hero-content">
+          <div class="hero-tags" id="heroTags"></div>
+          <h1 id="heroTitle">Carregando…</h1>
+          <p class="meta" id="heroMeta"></p>
+          <p class="hero-summary" id="heroSummary"></p>
+          <button type="button" class="btn-outline" id="heroRead">Ler notícia completa <i data-icon="arrow"></i></button>
+        </div>
+        <div class="lang-panel" role="radiogroup" aria-label="Idioma das notícias">
+          <div class="lp-title"><i data-icon="globe"></i> Idioma</div>
+          <button type="button" class="lp-opt" data-lang="orig" role="radio"><span class="radio"></span><span id="langOrigLabel">Original (Inglês)</span></button>
+          <button type="button" class="lp-opt" data-lang="pt" role="radio"><span class="radio"></span>Português (Traduzido)</button>
+        </div>
+      </article>
+
+      <section class="card coin-panel" id="coinPanel">
+        <div class="cp-info">
+          <div class="cp-head"><span id="cpIcon"></span><h2 id="cpName">—</h2></div>
+          <div class="cp-price" id="cpPrice">—</div>
+          <div class="cp-change-wrap"><span class="cp-change" id="cpChange">—</span> <small>(24h)</small></div>
+          <dl class="cp-stats">
+            <div><dt>Máxima (24h)</dt><dd id="cpHigh">—</dd></div>
+            <div><dt>Mínima (24h)</dt><dd id="cpLow">—</dd></div>
+            <div><dt>Volume (24h)</dt><dd id="cpVol">—</dd></div>
+          </dl>
+        </div>
+        <div class="cp-chart">
+          <div class="range-tabs" id="rangeTabs">
+            <button type="button" data-range="1" class="active">1D</button>
+            <button type="button" data-range="7">1S</button>
+            <button type="button" data-range="30">1M</button>
+            <button type="button" data-range="90">3M</button>
+            <button type="button" data-range="365">1A</button>
+            <button type="button" data-range="max">TUDO</button>
+          </div>
+          <div class="chart" id="chart">
+            <svg id="chartSvg" role="img" aria-label="Gráfico de preço"></svg>
+            <div class="chart-tip" id="chartTip" hidden></div>
+            <div class="chart-loading" id="chartLoading">Carregando gráfico…</div>
+          </div>
+        </div>
+        <div class="cp-actions">
+          <a class="action-btn" id="cpFull" href="#" target="_blank" rel="noopener">Ver gráfico completo <i data-icon="arrow"></i></a>
+          <button type="button" class="action-btn" id="cpFav"><i data-icon="star"></i><span>Adicionar aos favoritos</span></button>
+          <button type="button" class="action-btn" id="cpAlert"><i data-icon="bell"></i><span>Criar alerta de preço</span></button>
+          <a class="action-btn" id="cpTV" href="#" target="_blank" rel="noopener"><i data-icon="chart"></i><span>Ver no TradingView</span></a>
+        </div>
+      </section>
+
+      <section class="card" id="noticias">
+        <div class="card-head">
+          <h2 class="title-lg">Últimas notícias</h2>
+          <span class="demo-tag" title="Troque os dados em js/data.js por uma API de notícias">Notícias de exemplo</span>
+        </div>
+        <div class="pills" id="categoryTabs"></div>
+        <div class="news-list" id="newsList"></div>
+        <button type="button" class="link-more" id="seeAllNews">Ver todas as notícias <i data-icon="arrow"></i></button>
+      </section>
+    </div>
+
+    <!-- Coluna direita -->
+    <aside class="col col-right">
+      <section class="card">
+        <div class="card-head">
+          <h2 class="with-icon"><i data-icon="flame" class="hot"></i> Notícias em alta</h2>
+        </div>
+        <ul class="trend-news" id="hotNews"></ul>
+      </section>
+
+      <section class="card" id="tendencias">
+        <div class="card-head">
+          <h2 class="with-icon"><i data-icon="trend" class="gold"></i> Criptomoedas em tendência</h2>
+        </div>
+        <div class="pills small" id="trendTabs">
+          <button type="button" data-trend="active" class="active">Mais ativas</button>
+          <button type="button" data-trend="gainers">Maiores altas</button>
+          <button type="button" data-trend="losers">Maiores baixas</button>
+        </div>
+        <ul class="coin-list compact" id="trendList"></ul>
+      </section>
+
+      <section class="card institutional">
+        <div class="inst-icon"><i data-icon="globe"></i></div>
+        <p class="inst-kicker">Notícias do mundo</p>
+        <h3>Notícias do mundo, <strong>em tempo real.</strong></h3>
+        <p>O cript-on traz as principais notícias internacionais, traduzidas e organizadas para você tomar melhores decisões.</p>
+        <button type="button" class="link-more" data-about>Saiba mais <i data-icon="arrow"></i></button>
+      </section>
+    </aside>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#"><img src="assets/logo.svg" alt="" width="30" height="30"><span>cript-on</span></a>
+        <p>Mais que notícias, o seu radar cripto.</p>
+      </div>
+      <ul class="features">
+        <li><i data-icon="globe"></i><span>Notícias internacionais<br>com tradução</span></li>
+        <li><i data-icon="chart"></i><span>Gráficos em tempo real<br>com dados de mercado</span></li>
+        <li><i data-icon="bell"></i><span>Alertas personalizados<br>de preço e notícias</span></li>
+        <li><i data-icon="shield"></i><span>Conteúdo exclusivo<br>e análises de especialistas</span></li>
+        <li><i data-icon="layout"></i><span>Plataforma moderna<br>e intuitiva</span></li>
+      </ul>
+    </div>
+    <p class="copyright">© <span id="year"></span> cript-on · Cotações fornecidas por <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · Não é recomendação de investimento.</p>
+  </footer>
+
+  <!-- Modal e toasts -->
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar"><i data-icon="x"></i></button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
