@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:36:25.725320Z",
+ "updated_at": "2026-12-15T11:48:35.677027Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,34 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "436dbd3bfe91",
+   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T11:39:06Z",
+   "title_orig": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "summary_orig": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+   "title_pt": "A Euroclear e o Banco Central da França lançam títulos de dívida tokenizados em um mercado de US$ 322 bilhões",
+   "summary_pt": "O banco central da França e a Euroclear lançaram uma infraestrutura para papel comercial tokenizado, com oito emissores que devem participar da primeira onda.",
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "b1e40f521815",
+   "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T11:30:00Z",
+   "title_orig": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+   "summary_orig": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+   "title_pt": "Os contratos perpétuos visam as perdas de trading de contratos perpétuos com contratos de stop loss obrigatórios",
+   "summary_pt": "O lançamento de opções de barreira pela empresa na Europa ocorre em meio a um aumento do escrutínio regulatório sobre o trading de criptomoedas alavancado.",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "e276bdb22bee",
    "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
@@ -371,7 +399,7 @@
    "title_orig": "USDC発行企業サークル、量子対策で最も機密性の高い鍵を2027年3月末までに強化",
    "summary_orig": "USDCを発行するサークルは14日、量子コンピュータ時代に備え、最も機密性の高い鍵を2027年3月31日までに強化する目標を発表した。業界にも同じ期限までの準備を促し、既存口座の所有を事前に記録する仕組みを今週中に始める予定だ。",
    "title_pt": "A Circle, emissora do USDC, reforçará as chaves mais confidenciais com medidas de proteção contra computação quântica até o final de março de 2027",
-   "summary_pt": null,
+   "summary_pt": "No dia 14, a Circle, emissora do USDC, anunciou a meta de fortalecer as chaves mais confidenciais até 31 de março de 2027, em preparação para a era da computação quântica. A empresa também incentivou o setor a se preparar até o mesmo prazo e planeja iniciar, ainda esta semana, um sistema para registrar antecipadamente a titularidade das contas existentes.",
    "category": "mercado",
    "coin": null
   },
@@ -385,7 +413,7 @@
    "title_orig": "東証上場WIZE、ソラナ活用企業向けに量子対策の助言サービスを開始",
    "summary_orig": "東証グロース上場のWIZEが、ソラナを活用する企業向けに耐量子暗号への移行を見据えたサイバーセキュリティ対策の助言を開始した。ソラナ財団は資産の耐量子暗号保護を2027年3月31日までに導入する目標を掲げている。",
    "title_pt": "A WIZE, listada na Bolsa de Valores de Tóquio, lança serviço de consultoria em medidas de proteção contra a computação quântica para empresas que usam a Solana",
-   "summary_pt": null,
+   "summary_pt": "A WIZE, listada na Bolsa de Valores de Tóquio (TSE Growth), começou a oferecer consultoria sobre medidas de cibersegurança para empresas que usam a Solana, com foco na transição para a criptografia pós-quântica. A Fundação Solana tem como meta implementar a proteção de ativos com criptografia resistente a computadores quânticos até 31 de março de 2027.",
    "category": "altcoins",
    "coin": "SOL"
   },
@@ -399,7 +427,7 @@
    "title_orig": "リミックスポイント、5.45ビットコインを4000万円で追加購入",
    "summary_orig": "リミックスポイントは15日、ビットコイン5.45330607BTCを4,000万円で追加購入したと発表した。平均取得単価は733万5,000円。価格下落局面を想定した指値注文の一部が約定し、10日決議の上限5億円枠からの取得は、14日に続き2回目となる。",
    "title_pt": "Remix Point compra mais 5,45 Bitcoins por 40 milhões de ienes",
-   "summary_pt": null,
+   "summary_pt": "No dia 15, a Remix Point anunciou que comprou mais 5,45330607 BTC por 40 milhões de ienes. O preço médio de aquisição por unidade foi de 7.335.000 ienes. Parte das ordens limitadas, que consideravam uma fase de queda nos preços, foi executada, e esta é a segunda aquisição, após a do dia 14, dentro do limite de 500 milhões de ienes aprovado na resolução do dia 10.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -413,7 +441,7 @@
    "title_orig": "US states sue to block CFTC’s new prediction market rule",
    "summary_orig": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
    "title_pt": "Estados dos EUA entram com ação judicial para bloquear a nova regra da CFTC para mercados de previsão",
-   "summary_pt": null,
+   "summary_pt": "Uma coalizão de 24 estados dos EUA alerta que a regra da CFTC pode permitir que as casas de apostas esportivas tradicionais contornem as leis estaduais de apostas, transferindo suas ofertas para os mercados de apostas preditivas.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -427,7 +455,7 @@
    "title_orig": "米OCC、ステーブルコイン発行者ライセンスの早めの申請促す ジーニアス法の施行間近に",
    "summary_orig": "米通貨監督庁は、ジーニアス法に基づく決済用ステーブルコイン発行者の認可申請と適用免除要請の受付を始めた。同法は2027年1月18日に施行される。",
    "title_pt": "A OCC dos EUA incentiva a solicitação antecipada de licenças para emissores de stablecoins, com a iminente implementação da Lei Genius",
-   "summary_pt": null,
+   "summary_pt": "A Agência de Controle Monetário dos Estados Unidos começou a receber pedidos de licença e solicitações de isenção de aplicação para emissores de stablecoins de pagamento com base na Lei Genius. A lei entrará em vigor em 18 de janeiro de 2027.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -441,7 +469,7 @@
    "title_orig": "SBI、韓国Kbankと日韓ステーブルコイン送金で基本合意",
    "summary_orig": "SBIホールディングスは14日、韓国のKbankとステーブルコインを活用した日韓間の送金・決済で協業する基本合意書を締結した。SBI新生銀行とKbankが円建てステーブルコインJPYSCなどを使い、テストネットで概念実証を行う予定。",
    "title_pt": "SBI e Kbank da Coreia do Sul chegam a um acordo básico sobre remessas de stablecoins entre o Japão e a Coreia do Sul",
-   "summary_pt": null,
+   "summary_pt": "No dia 14, a SBI Holdings assinou um acordo básico com o Kbank da Coreia do Sul para colaborar em remessas e pagamentos entre o Japão e a Coreia do Sul usando stablecoins. O SBI Shinsei Bank e o Kbank planejam realizar uma prova de conceito em uma testnet usando a stablecoin JPYSC, denominada em ienes, entre outras.",
    "category": "mercado",
    "coin": null
   },
@@ -455,7 +483,7 @@
    "title_orig": "Trezor says more data leaked from Skladon, affecting 114K customers",
    "summary_orig": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
    "title_pt": "A Trezor afirma que mais dados vazaram da Skladon, afetando 114 mil clientes",
-   "summary_pt": null,
+   "summary_pt": "A Trezor alertou os usuários para tomarem cuidado com o phishing por telefone, mensagem de texto, e-mail e correio, bem como com \"potenciais riscos à segurança física\".",
    "category": "mercado",
    "coin": null
   },
@@ -483,7 +511,7 @@
    "title_orig": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "summary_orig": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
    "title_pt": "O influenciador de looksmaxxing Clavicular estava prestes a \"desmascarar\" Satoshi. Mas, no fim, não foi.",
-   "summary_pt": null,
+   "summary_pt": "Clavicular prometeu identificar o criador do Bitcoin dentro de duas semanas. Agora, o streamer de looksmaxxing diz que manterá os nomes em segredo depois que um \"membro da família\" manifestou preocupações sobre um possível assédio.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -497,7 +525,7 @@
    "title_orig": "Massachusetts top court upholds ban on Kalshi sports contracts",
    "summary_orig": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
    "title_pt": "O principal tribunal de Massachusetts mantém a proibição de contratos esportivos da Kalshi",
-   "summary_pt": null,
+   "summary_pt": "A decisão ocorre em um momento em que os mercados de apostas estão enfrentando um escrutínio cada vez maior em relação à proteção ao consumidor, incluindo sua capacidade de oferecer contratos esportivos a usuários com menos de 21 anos.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -525,7 +553,7 @@
    "title_orig": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "summary_orig": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
    "title_pt": "Os emissores de stablecoins têm cinco semanas para cumprir o prazo da Lei GENIUS, enquanto o OCC abre suas portas",
-   "summary_pt": null,
+   "summary_pt": "A agência do Controlador da Moeda, Jonathan Gould, começou a receber pedidos de licença e isenções para stablecoins na segunda-feira, dando aos emissores cerca de cinco semanas para apresentar os pedidos antes do prazo de conformidade da Lei GENIUS, em 18 de janeiro.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -539,7 +567,7 @@
    "title_orig": "US regulator kicks off stablecoin licensing under new federal rules",
    "summary_orig": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
    "title_pt": "Órgão regulador dos EUA inicia o licenciamento de stablecoins de acordo com as novas regras federais",
-   "summary_pt": null,
+   "summary_pt": "O OCC está oferecendo aos emissores de stablecoins existentes isenções temporárias para continuarem operando à medida que a Lei GENIUS entrar em vigor em 18 de janeiro.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -552,8 +580,8 @@
    "published": "2026-12-14T21:27:06Z",
    "title_orig": "US disrupts Akira ransomware network following $3M USDT seizure",
    "summary_orig": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "EUA desarticulam rede de ransomware Akira após apreensão de US$ 3 milhões em USDT",
+   "summary_pt": "A operação internacional teve como alvo mais de 300 servidores e domínios, com as autoridades dos Estados Unidos apreendendo stablecoins por meio de ordens emitidas à Tether.",
    "category": "mercado",
    "coin": null
   },
@@ -580,8 +608,8 @@
    "published": "2026-12-14T20:36:02Z",
    "title_orig": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
    "summary_orig": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of…",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A OpenAI lança o Skydive, permitindo que o ChatGPT controle seu computador em tempo real",
+   "summary_pt": "A nova interface da OpenAI permite que os usuários operem aplicativos de desktop usando comandos de voz, com velocidades de ação até 26 vezes mais rápidas do que os recursos anteriores de uso de computador do ChatGPT, mantendo níveis semelhantes de…",
    "category": "mercado",
    "coin": null
   },
@@ -594,8 +622,8 @@
    "published": "2026-12-14T20:08:57Z",
    "title_orig": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
    "summary_orig": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Etherscan divulga violação de servidor relacionada a vulnerabilidades da Microsoft",
+   "summary_pt": "O explorador de blockchain da Ethereum está aplicando patches de segurança e alternando credenciais enquanto investiga se os dados dos usuários foram comprometidos.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -608,8 +636,8 @@
    "published": "2026-12-14T19:36:04Z",
    "title_orig": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
    "summary_orig": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Bitmine está a uma compra semanal de encerrar sua sequência de Ethereum",
+   "summary_pt": "A empresa adicionou 7.578 ETH para atingir 4,99% da oferta, ficando a uma semana de compra do limite de 5% em que Tom Lee prometeu parar — mesmo com a queda no preço do ETH reduzindo o valor em dólares de sua reserva.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -650,7 +678,7 @@
    "published": "2026-12-14T19:09:41Z",
    "title_orig": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "summary_orig": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-   "title_pt": null,
+   "title_pt": "Dario Amodei consulta seu cavalo sobre grandes decisões, e a internet está se divertindo muito com isso",
    "summary_pt": null,
    "category": "mercado",
    "coin": null
@@ -740,20 +768,6 @@
    "coin": null
   },
   {
-   "id": "8dbba4d3efac",
-   "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T17:27:42Z",
-   "title_orig": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "summary_orig": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-   "title_pt": null,
-   "summary_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "8301d8a2effa",
    "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
    "source": "Decrypt",
@@ -836,20 +850,6 @@
    "summary_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "bfdc5d7a6e97",
-   "url": "https://www.btc-echo.de/news/bitmine-fast-am-ziel-dem-eth-riesen-fehlen-nur-noch-5-595-ether-242501/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-14T16:31:32Z",
-   "title_orig": "Bitmine fast am Ziel? Dem ETH-Riesen fehlen nur noch 5.595 Ether",
-   "summary_orig": "Bitmine hat erneut Ether gekauft und steht kurz vor seinem großen Ziel. Ein Blick auf die Zahlen zeigt allerdings, dass sich die Prioritäten des ETH-Treasury-Riesen verschoben haben. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": "A Bitmine está quase lá? Faltam apenas 5.595 Ethers para o gigante do ETH",
-   "summary_pt": null,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
