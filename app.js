@@ -142,7 +142,7 @@
   const findNews = id => news.find(x => String(x.id) === String(id));
   function trTag(n) {
     if (n.lang === 'pt') return '';
-    if (!hasTranslation(n)) return `<span class="tag-tr orig" title="Tradução ainda não disponível">${esc(LANGS[n.lang] || 'Original')}</span>`;
+    if (!hasTranslation(n)) return `<button type="button" class="tag-tr orig" data-translate="${esc(n.id)}" title="Traduzir esta notícia para o português">${esc(LANGS[n.lang] || 'Original')} · Traduzir</button>`;
     const tr = isTranslated(n);
     return `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr="${esc(n.id)}"
       title="Clique para ver ${tr ? 'o original' : 'a tradução'}">${tr ? 'Traduzido' : 'Original'}</button>`;
@@ -408,6 +408,78 @@
   /* ==========================================================================
      NOTÍCIAS
      ========================================================================== */
+  /* ---------- Tradução no navegador (quando o robô ainda não traduziu) ---------- */
+  let trCache = store.get('trcache', {});
+  const translating = new Set();
+  const enc = new TextEncoder();
+  function fitBytes(text, max = 480) {
+    let t = text || '';
+    while (enc.encode(t).length > max) t = t.slice(0, Math.floor(t.length * 0.9));
+    return t;
+  }
+  function decodeEntities(str) {
+    const el = document.createElement('textarea');
+    el.innerHTML = str;
+    return el.value;
+  }
+  async function mmTranslate(text, lang) {
+    if (!text) return '';
+    const q = fitBytes(text);
+    const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=${encodeURIComponent(lang)}|pt-BR`);
+    const j = await res.json();
+    const out = j?.responseData?.translatedText || '';
+    if (String(j.responseStatus) !== '200' || /MYMEMORY WARNING|QUERY LENGTH/i.test(out)) throw new Error(out || 'falha');
+    return decodeEntities(out).trim();
+  }
+  function applyTrCache() {
+    news.forEach(n => {
+      const c = trCache[n.id];
+      if (c && n.lang !== 'pt') {
+        if (!n.title_pt && c.t) n.title_pt = c.t;
+        if (!n.summary_pt && c.s) n.summary_pt = c.s;
+      }
+    });
+  }
+  async function translateNow(id, { quiet = false } = {}) {
+    const n = findNews(id);
+    if (!n || n.lang === 'pt' || translating.has(n.id)) return false;
+    if (n.title_pt && (n.summary_pt || !n.summary_orig)) { state.overrides[n.id] = true; renderNews(); return true; }
+    translating.add(n.id);
+    if (!quiet) toast('Traduzindo…');
+    try {
+      const t = n.title_pt || await mmTranslate(n.title_orig, n.lang);
+      const sm = n.summary_pt || await mmTranslate(n.summary_orig, n.lang);
+      n.title_pt = t; n.summary_pt = sm;
+      trCache[n.id] = { t, s: sm };
+      const keys = Object.keys(trCache);
+      if (keys.length > 300) keys.slice(0, keys.length - 300).forEach(k => delete trCache[k]);
+      store.set('trcache', trCache);
+      if (!quiet) state.overrides[n.id] = true;
+      renderNews();
+      if (!$('#modal').hidden && $('#modalBody').dataset.news === String(n.id)) openNews(n.id);
+      return true;
+    } catch (err) {
+      console.warn('[cript-one] tradução indisponível', err);
+      if (!quiet) toast('Não foi possível traduzir agora (limite do tradutor gratuito). Tente mais tarde.', 'warn');
+      return false;
+    } finally {
+      translating.delete(n.id);
+    }
+  }
+  /* traduz em segundo plano as notícias que faltam (as mais recentes primeiro) */
+  let autoTrRunning = false;
+  async function autoTranslate() {
+    if (autoTrRunning || !state.translated) return;
+    autoTrRunning = true;
+    const missing = news.filter(n => n.lang !== 'pt' && (!n.title_pt || (!n.summary_pt && n.summary_orig))).slice(0, 15);
+    for (const n of missing) {
+      const ok = await translateNow(n.id, { quiet: true });
+      if (!ok) break;                       // provavelmente acabou a cota: para
+      await new Promise(r => setTimeout(r, 350));
+    }
+    autoTrRunning = false;
+  }
+
   /* No GitHub Pages lemos o news.json direto do repositório (raw), que atualiza
      assim que o robô salva; no computador usamos o arquivo local. */
   function newsUrls() {
@@ -433,6 +505,7 @@
           .filter(n => !isNaN(n.date) && n.title_orig && n.url)
           .sort((a, b) => b.date - a.date);
         newsUpdatedAt = data.updated_at ? new Date(data.updated_at) : null;
+        applyTrCache();
         break;
       } catch (err) {
         console.warn('[cript-one] não consegui ler', url, err);
@@ -440,6 +513,7 @@
     }
     newsLoaded = true;
     renderNews();
+    autoTranslate();
   }
 
   function coinChangeHtml(n) {
@@ -544,6 +618,7 @@
     state.overrides = {};
     store.set('translated', translated);
     renderNews();
+    if (translated) autoTranslate();
     toast(translated ? 'Notícias exibidas em português' : 'Notícias exibidas no idioma original');
   }
 
@@ -558,18 +633,19 @@
       tag = `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr-modal="${esc(n.id)}">
         ${tr ? `Traduzido · ver original (${esc(langName)})` : 'Original · ver em português'}</button>`;
     } else if (n.lang !== 'pt') {
-      tag = `<span class="tag-tr orig">Em ${esc(langName)} · tradução em breve</span>`;
+      tag = `<button type="button" class="tag-tr" data-translate="${esc(n.id)}">Em ${esc(langName)} · Traduzir para o português</button>`;
     }
     openModal(`
       <div class="hero-tags"><span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}</div>
       <h2 id="modalTitle">${esc(nTitle(n))}</h2>
       <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}</p>
-      ${nSummary(n) ? `<p>${esc(nSummary(n))}</p>` : ''}
+      ${(nSummary(n) || n.summary_orig) ? `<p>${esc(nSummary(n) || n.summary_orig)}</p>` : ''}
       <div class="modal-actions">
         <a class="btn-primary link-btn" href="${esc(n.url)}" target="_blank" rel="noopener">Ler a notícia completa no ${esc(n.source)} ${icon('arrow')}</a>
         ${coinBlurb(n)}
       </div>
       <p class="note">Título e resumo vêm do feed RSS público de ${esc(n.source)}.${hasTranslation(n) ? ' A tradução é automática e pode ter imprecisões.' : ''}</p>`);
+    $('#modalBody').dataset.news = String(n.id);
   }
   function coinBlurb(n) {
     const c = n.coin && bySymbol(n.coin);
@@ -741,6 +817,10 @@
   function bindEvents() {
     document.addEventListener('click', e => {
       const t = e.target;
+
+      // Traduzir agora (notícia ainda sem tradução)
+      const trNow = t.closest('[data-translate]');
+      if (trNow) { e.preventDefault(); e.stopPropagation(); translateNow(trNow.dataset.translate); return; }
 
       // Tradução por notícia (tag "Traduzido")
       const tr = t.closest('[data-tr]');
