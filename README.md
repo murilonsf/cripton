@@ -38,6 +38,8 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 
 ## Configuração (uma vez só)
 
+Site no ar: **https://criptone.com.br**
+
 1. **Envie os arquivos** para a raiz do repositório (Add file → Upload files).
 2. **Crie o workflow**: Add file → *Create new file*. No nome, digite exatamente
    `.github/workflows/news.yml` (as barras criam as pastas) e cole o conteúdo do arquivo `news.yml`. Clique em *Commit changes*.
@@ -58,7 +60,7 @@ Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns m
    - 1 registro **CNAME**, host `www`, valor `murilonsf.github.io`
    - Apague registros A/AAAA/CNAME antigos que já estiverem no `@` e no `www` (por exemplo, os do site padrão da Squarespace).
 3. Espere a verificação (de minutos a algumas horas) e marque **Enforce HTTPS** em Settings → Pages.
-4. Troque `https://murilonsf.github.io/cripton/` pelo novo endereço nas tags `og:image` do `index.html`.
+4. O site usa o domínio **criptone.com.br** (arquivo `CNAME` e tags `og:` do `index.html`).
 
 ## Redes sociais
 
