@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:57:51.837443Z",
+ "updated_at": "2026-12-15T15:11:55.291778Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,48 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "cdea4118c55d",
+   "url": "https://livecoins.com.br/bingx-lanca-o-super-partner-hub-para-capacitar-parceiros-e-impulsionar-o-crescimento-de-longo-prazo/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-15T15:07:08Z",
+   "title_orig": "BingX lança o Super Partner Hub para capacitar parceiros e impulsionar o crescimento de longo prazo",
+   "summary_orig": "CIDADE DO PANAMÁ, 15 de dezembro de 2026 – A BingX, a principal plataforma de trading multi-ativo do mundo, anuncia hoje o lançamento do Super Partner Hub, uma plataforma completa de capacitação para parceiros que reúne…",
+   "title_pt": "BingX lança o Super Partner Hub para capacitar parceiros e impulsionar o crescimento de longo prazo",
+   "summary_pt": "CIDADE DO PANAMÁ, 15 de dezembro de 2026 – A BingX, a principal plataforma de trading multi-ativo do mundo, anuncia hoje o lançamento do Super Partner Hub, uma plataforma completa de capacitação para parceiros que reúne…",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "36473e643663",
+   "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T14:55:50Z",
+   "title_orig": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+   "summary_orig": "",
+   "title_pt": "A estratégia de Saylor reconhece os erros: \"Emitimos STRCs em excesso\"",
+   "summary_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "d75899679ea3",
+   "url": "https://journalducoin.com/actualites/trezor-fuite-skladon-114133-clients-commandes-anciennes/",
+   "source": "Journal du Coin",
+   "country": "fr",
+   "lang": "fr",
+   "published": "2026-12-15T14:30:00Z",
+   "title_orig": "Trezor : la fuite chez Skladon touche désormais 114 133 clients, dont 103 964 commandes anciennes jamais anonymisées",
+   "summary_orig": "La fuite de données chez Skladon, l’un des partenaires de livraison de Trezor, est bien plus large que prévu. Dans une mise à jour datée du 14 décembre, Trezor indique que 114 133 clients sont touchés, répartis dans…",
+   "title_pt": "Trezor: o vazamento de dados na Skladon agora afeta 114.133 clientes, incluindo 103.964 pedidos antigos que nunca foram anonimizados",
+   "summary_pt": "O vazamento de dados na Skladon, uma das parceiras de entrega da Trezor, é muito maior do que se esperava. Em uma atualização de 14 de dezembro, a Trezor informa que 114.133 clientes foram afetados, distribuídos em…",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "676d8b7288fe",
    "url": "https://portaldobitcoin.uol.com.br/circle-define-marco-de-2027-como-prazo-para-proteger-o-usdc-contra-ameaca-quantica/",
@@ -50,6 +92,20 @@
    "summary_orig": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
    "title_pt": "Perdas com ataques a criptomoedas atingem recorde de US$ 9,6 bilhões em 2026, com o roubo da Binance dominando o cenário: CertiK",
    "summary_pt": "Mesmo excluindo a Binance, as perdas aumentaram em um terço, disse a CertiK, já que os invasores atacaram os sistemas de assinatura e os dispositivos relacionados ao código.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "b2a5fe021341",
+   "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T14:00:00Z",
+   "title_orig": "Treasury's financial surveillance dragnet just hit a wall",
+   "summary_orig": "",
+   "title_pt": "A rede de vigilância financeira da Receita Federal acabou de bater em um muro",
+   "summary_pt": null,
    "category": "mercado",
    "coin": null
   },
@@ -149,6 +205,20 @@
    "title_pt": "Deputado cita autocustódia e pede revisão em lei que obriga corretoras a monitorar criptomoedas em 48 horas",
    "summary_pt": "Substitutivo do PL 220/2026 estende interceptação bancária a corretoras cripto e gera pedido de revisão técnica sobre autocustódia Fonte: Deputado cita autocustódia e pede revisão em lei que obriga corretoras a…",
    "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "6386b6e096c6",
+   "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T13:03:45Z",
+   "title_orig": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+   "summary_orig": "",
+   "title_pt": "A Kraken retira o apoio de uma SPAC de US$ 345 milhões que contava com suas conexões no setor de criptomoedas",
+   "summary_pt": null,
+   "category": "mercado",
    "coin": null
   },
   {
@@ -326,9 +396,9 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-15T10:46:49Z",
-   "title_orig": "Live updates: Bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+   "title_orig": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
    "summary_orig": "",
-   "title_pt": "Atualizações em tempo real: Bitcoin se recupera e chega a US$ 45 mil enquanto o dólar mira o oitavo ganho semanal",
+   "title_pt": "Atualizações em tempo real: Bitcoin sendo negociado perto de US$ 45 mil, se recuperando da queda durante a noite",
    "summary_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -780,76 +850,6 @@
    "summary_pt": "O OCC está oferecendo aos emissores de stablecoins existentes isenções temporárias para continuarem operando à medida que a Lei GENIUS entrar em vigor em 18 de janeiro.",
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "9926c28385cf",
-   "url": "https://livecoins.com.br/binance-e-circle-sorteiam-viagem-vip-para-jogo-do-chelsea-em-londres-e-distribuem-usdc/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-14T21:16:55Z",
-   "title_orig": "Binance e Circle sorteiam viagem VIP para jogo do Chelsea em Londres e distribuem USDC",
-   "summary_orig": "Promoção Road to London premia usuário com passagens, hospedagem, ingressos VIP e itens autografados em missões com Pix, trade e cartão Fonte: Binance e Circle sorteiam viagem VIP para jogo do Chelsea em Londres e…",
-   "title_pt": "Binance e Circle sorteiam viagem VIP para jogo do Chelsea em Londres e distribuem USDC",
-   "summary_pt": "Promoção Road to London premia usuário com passagens, hospedagem, ingressos VIP e itens autografados em missões com Pix, trade e cartão Fonte: Binance e Circle sorteiam viagem VIP para jogo do Chelsea em Londres e…",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "cf3ffaadf375",
-   "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T20:36:02Z",
-   "title_orig": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "summary_orig": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of…",
-   "title_pt": "A OpenAI lança o Skydive, permitindo que o ChatGPT controle seu computador em tempo real",
-   "summary_pt": "A nova interface da OpenAI permite que os usuários operem aplicativos de desktop usando comandos de voz, com velocidades de ação até 26 vezes mais rápidas do que os recursos anteriores de uso de computador do ChatGPT, mantendo níveis semelhantes de…",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "6eb40141282f",
-   "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T19:36:04Z",
-   "title_orig": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "summary_orig": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
-   "title_pt": "A Bitmine está a uma compra semanal de encerrar sua sequência de Ethereum",
-   "summary_pt": "A empresa adicionou 7.578 ETH para atingir 4,99% da oferta, ficando a uma semana de compra do limite de 5% em que Tom Lee prometeu parar — mesmo com a queda no preço do ETH reduzindo o valor em dólares de sua reserva.",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
-   "id": "64fdf9a8c5c7",
-   "url": "https://livecoins.com.br/etherscan-sofre-ataque-e-faz-recomendacoes-de-seguranca-aos-seus-usuarios/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-14T19:17:11Z",
-   "title_orig": "Etherscan sofre ataque e faz recomendações de segurança aos seus usuários",
-   "summary_orig": "Agências federais americanas também foram atacadas por conta da mesma vulnerabilidade Fonte: Etherscan sofre ataque e faz recomendações de segurança aos seus usuários Veja mais notícias sobre Bitcoin. Siga o Livecoins…",
-   "title_pt": "Etherscan sofre ataque e faz recomendações de segurança aos seus usuários",
-   "summary_pt": "Agências federais americanas também foram atacadas por conta da mesma vulnerabilidade Fonte: Etherscan sofre ataque e faz recomendações de segurança aos seus usuários Veja mais notícias sobre Bitcoin. Siga o Livecoins…",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "9fcbe7f9f039",
-   "url": "https://portaldobitcoin.uol.com.br/bitcoin-onda-de-vendas-chegou-ao-fim-diz-analista-que-previu-crash-apos-os-us-126-mil/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-14T19:16:00Z",
-   "title_orig": "Bitcoin: onda de vendas chegou ao fim, diz analista que previu crash após os US$ 126 mil",
-   "summary_orig": "Retomada dos ETFs, redução da volatilidade e diminuição da alavancagem sinalizam alívio para o Bitcoin, mas recuperação terá dificuldades",
-   "title_pt": "Bitcoin: onda de vendas chegou ao fim, diz analista que previu crash após os US$ 126 mil",
-   "summary_pt": "Retomada dos ETFs, redução da volatilidade e diminuição da alavancagem sinalizam alívio para o Bitcoin, mas recuperação terá dificuldades",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
