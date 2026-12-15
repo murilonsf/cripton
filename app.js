@@ -28,13 +28,19 @@
   const nfInt = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 0 });
   const nfCompact = new Intl.NumberFormat('pt-BR', { notation: 'compact', maximumFractionDigits: 1 });
 
+  const fmtNum = v => { const a = Math.abs(v); return (a >= 1 ? nf2 : a >= 0.01 ? nf4 : nf8).format(v); };
+  const useBRL = () => state.fiat === 'brl' && state.usdbrl > 0;
+  const fiatFactor = () => useBRL() ? state.usdbrl : 1;
+  const fiatPrefix = () => useBRL() ? 'R$ ' : '$ ';
+  /* preço de cripto na moeda escolhida (dados de origem sempre em US$) */
   function fmtPrice(v) {
     if (v == null || isNaN(v)) return '—';
-    const a = Math.abs(v);
-    return '$ ' + (a >= 1 ? nf2 : a >= 0.01 ? nf4 : nf8).format(v);
+    return fiatPrefix() + fmtNum(v * fiatFactor());
   }
+  /* sempre em dólar (alertas) */
+  const fmtUSD = v => (v == null || isNaN(v)) ? '—' : '$ ' + fmtNum(v);
   const fmtPct = v => (v == null || isNaN(v)) ? '—' : (v >= 0 ? '+' : '') + nf2.format(v) + '%';
-  const fmtCompact = v => (v == null || isNaN(v)) ? '—' : '$ ' + nfCompact.format(v);
+  const fmtCompact = v => (v == null || isNaN(v)) ? '—' : fiatPrefix() + nfCompact.format(v * fiatFactor());
   const cls = v => (v ?? 0) >= 0 ? 'up' : 'down';
   function fmtAxis(v) {
     const a = Math.abs(v);
@@ -102,6 +108,8 @@
       { id: 1, text: 'Bem-vindo ao cript-on! Crie alertas de preço no painel de cada moeda.', at: Date.now(), read: false }
     ]),
     trendTab: 'active',
+    fiat: store.get('fiat', 'usd'),
+    usdbrl: null,
     manageFavs: false,
     chartCache: {},
     chartPoints: [],
@@ -129,7 +137,8 @@
     return state.overrides[n.id] ?? state.translated;
   }
   const nTitle = n => isTranslated(n) ? n.title_pt : n.title_orig;
-  const nSummary = n => isTranslated(n) ? (n.summary_pt || n.summary_orig) : n.summary_orig;
+  // com tradução ligada, não mostra resumo em outro idioma enquanto ele não for traduzido
+  const nSummary = n => isTranslated(n) ? (n.summary_pt || '') : n.summary_orig;
   const findNews = id => news.find(x => String(x.id) === String(id));
   function trTag(n) {
     if (n.lang === 'pt') return '';
@@ -148,7 +157,7 @@
 
   async function loadMarkets() {
     try {
-      const res = await fetch(`${API}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&price_change_percentage=24h`);
+      const res = await fetch(`${API}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=1h,24h,7d`);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       const list = data.filter(c => !isExcluded(c));
@@ -169,6 +178,7 @@
     renderCoinPanel();
     renderNews();          // a variação da moeda aparece nas notícias
     checkAlerts();
+    window.CR?.onMarkets?.();
   }
 
   function renderStatus() {
@@ -221,6 +231,15 @@
 
   function selectCoin(id, { scroll = false } = {}) {
     if (!byId(id)) return;
+    if (currentRoute() !== '') {             // veio de outra página: volta ao início
+      state.selected = id;
+      location.hash = '#/';
+      setTimeout(() => {
+        renderMarkets(); renderCoinPanel(); loadChart();
+        $('#coinPanel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 60);
+      return;
+    }
     state.selected = id;
     $$('.coin-row').forEach(r => r.classList.toggle('active', r.dataset.coin === id));
     renderCoinPanel();
@@ -304,9 +323,10 @@
   }
 
   function drawChart() {
-    const pts = state.chartPoints;
+    const f = fiatFactor();
+    const pts = state.chartPoints.map(p => [p[0], p[1] * f]);
     const box = $('#chart'), svg = $('#chartSvg');
-    if (!pts.length) return;
+    if (!pts.length || !box.clientWidth) return;
     const W = box.clientWidth || 500, H = box.clientHeight || 170;
     const pad = { l: 8, r: 54, t: 8, b: 20 };
     const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
@@ -372,7 +392,7 @@
       $('#hoverLine', svg).setAttribute('x1', cx); $('#hoverLine', svg).setAttribute('x2', cx);
       $('#hoverDot', svg).setAttribute('cx', cx); $('#hoverDot', svg).setAttribute('cy', cy);
       const d = new Date(p[0]);
-      tip.innerHTML = `<b>${fmtPrice(p[1])}</b><small>${fmtDate(d)}</small>`;
+      tip.innerHTML = `<b>${fiatPrefix() + fmtNum(p[1])}</b><small>${fmtDate(d)}</small>`;
       tip.hidden = false;
       const tw = tip.offsetWidth;
       tip.style.left = Math.min(Math.max(cx - tw / 2, 0), W - tw) + 'px';
@@ -496,9 +516,7 @@
         ${coinChangeHtml(n)}
       </article>`;
     }).join('') : `<p class="news-empty">${news.length ? 'Nenhuma notícia nesta categoria agora.' : 'Ainda não há notícias. Elas são atualizadas automaticamente a cada 30 minutos.'}</p>`;
-    const btn = $('#seeAllNews');
-    btn.hidden = list.length <= NEWS_PREVIEW;
-    btn.firstChild.textContent = state.showAllNews ? 'Mostrar menos ' : 'Ver todas as notícias ';
+    $('#seeAllNews').hidden = !news.length;
   }
 
   function renderHot() {
@@ -519,6 +537,7 @@
     renderLatest();
     renderHot();
     $('#profileLang').textContent = `Idioma das notícias: ${state.translated ? 'Português' : 'Original'}`;
+    window.CR?.onNews?.();
   }
 
   function setLanguage(translated) {
@@ -569,7 +588,7 @@
     if (!c) return;
     openModal(`
       <h2 id="modalTitle">Criar alerta de preço</h2>
-      <p>Você será avisado aqui no site quando <b>${esc(c.name)}</b> atingir o valor escolhido. Preço atual: <b>${fmtPrice(c.current_price)}</b>.</p>
+      <p>Você será avisado aqui no site quando <b>${esc(c.name)}</b> atingir o valor escolhido. Preço atual: <b>${fmtUSD(c.current_price)}</b>.</p>
       <form id="alertForm">
         <div class="form-row">
           <label>Condição
@@ -591,7 +610,7 @@
       store.set('alerts', state.alerts);
       renderAlertsPanel();
       closeModal();
-      toast(`Alerta criado: ${c.symbol.toUpperCase()} ${fd.get('dir') === 'above' ? 'acima de' : 'abaixo de'} ${fmtPrice(target)}`, 'success');
+      toast(`Alerta criado: ${c.symbol.toUpperCase()} ${fd.get('dir') === 'above' ? 'acima de' : 'abaixo de'} ${fmtUSD(target)}`, 'success');
     });
   }
 
@@ -605,7 +624,7 @@
       const p = c.current_price;
       if ((a.dir === 'above' && p >= a.target) || (a.dir === 'below' && p <= a.target)) {
         a.triggered = true; changed = true;
-        const msg = `${a.symbol} ${a.dir === 'above' ? 'passou de' : 'caiu abaixo de'} ${fmtPrice(a.target)} — agora em ${fmtPrice(p)}`;
+        const msg = `${a.symbol} ${a.dir === 'above' ? 'passou de' : 'caiu abaixo de'} ${fmtUSD(a.target)} — agora em ${fmtUSD(p)}`;
         addNotification('🔔 ' + msg);
         toast('🔔 ' + msg, 'success');
       }
@@ -632,7 +651,7 @@
 
   function renderAlertsPanel() {
     $('#alertsList').innerHTML = state.alerts.length
-      ? state.alerts.map(a => `<li><div class="grow"><b>${esc(a.symbol)}</b> ${a.dir === 'above' ? 'acima de' : 'abaixo de'} ${fmtPrice(a.target)}
+      ? state.alerts.map(a => `<li><div class="grow"><b>${esc(a.symbol)}</b> ${a.dir === 'above' ? 'acima de' : 'abaixo de'} ${fmtUSD(a.target)}
           <small>${a.triggered ? '✅ Disparado' : '⏳ Aguardando'}</small></div>
           <button type="button" class="remove" data-del-alert="${a.id}" aria-label="Excluir alerta">${icon('trash')}</button></li>`).join('')
       : '<li><span class="empty">Nenhum alerta criado. Abra o painel de uma moeda e clique em “Criar alerta de preço”.</span></li>';
@@ -778,13 +797,13 @@
       if (opn) { togglePanel(opn.dataset.open, true); return; }
 
       if (t.closest('[data-about]')) { closePanels(); about(); return; }
-      const soon = t.closest('[data-soon]');
-      if (soon) { e.preventDefault(); toast(`${soon.dataset.soon}: em breve no cript-on 🚀`); return; }
+      const fiatBtn = t.closest('[data-fiat]');
+      if (fiatBtn) { setFiat(fiatBtn.dataset.fiat); return; }
 
       // Clique fora fecha painéis e busca
       if (!t.closest('.dropdown-panel')) closePanels();
       if (!t.closest('.search')) $('#searchResults').hidden = true;
-      if (t.closest('.main-nav a')) $('#mainNav').classList.remove('open');
+      if (t.closest('.main-nav a, .dropdown-panel a')) { $('#mainNav').classList.remove('open'); closePanels(); }
     });
 
     // Teclado: Enter nas linhas de notícia, Esc, atalho "/"
@@ -810,16 +829,9 @@
       renderCategoryTabs();
       renderLatest();
     });
-    $('#seeAllNews').addEventListener('click', () => { state.showAllNews = !state.showAllNews; renderLatest(); });
 
     // Mercados
     $('#marketLimit').addEventListener('change', e => { state.marketLimit = +e.target.value; renderMarkets(); });
-    $('#seeAllCoins').addEventListener('click', () => {
-      state.marketLimit = state.marketLimit >= 50 ? 10 : 50;
-      $('#marketLimit').value = String(state.marketLimit);
-      $('#seeAllCoins').firstChild.textContent = state.marketLimit >= 50 ? 'Mostrar menos ' : 'Ver todas as criptomoedas ';
-      renderMarkets();
-    });
     $('#manageFavs').addEventListener('click', () => { state.manageFavs = !state.manageFavs; renderFavorites(); });
 
     // Tendência
@@ -873,6 +885,55 @@
     setInterval(renderHot, 60_000);
   }
 
+  /* ==========================================================================
+     NAVEGAÇÃO ENTRE PÁGINAS (#/mercados, #/cambio…)
+     ========================================================================== */
+  const ROUTES = { '': '', noticias: 'Notícias', mercados: 'Mercados', cambio: 'Câmbio',
+    analises: 'Análises', calendario: 'Calendário', glossario: 'Glossário' };
+  function currentRoute() {
+    const h = location.hash;
+    if (!h.startsWith('#/')) return '';
+    const r = h.slice(2).split(/[?/]/)[0];
+    return r in ROUTES ? r : '';
+  }
+  function route() {
+    const r = currentRoute();
+    $$('[data-view]').forEach(v => { v.hidden = v.dataset.view !== r; });
+    $$('.main-nav [data-route]').forEach(a => a.classList.toggle('active', a.dataset.route === r));
+    document.title = (r ? ROUTES[r] + ' · ' : '') + 'cript-on — Mais que notícias, o seu radar cripto';
+    $('#mainNav').classList.remove('open');
+    if (r === '') {
+      requestAnimationFrame(drawChart);
+      const h = location.hash;
+      if (h.length > 1 && !h.startsWith('#/')) document.getElementById(h.slice(1))?.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+    window.CR?.pages?.[r]?.render?.();
+  }
+
+  /* ---------- moeda dos preços: US$ ou R$ ---------- */
+  function renderFiatToggle() {
+    $$('[data-fiat]').forEach(b => b.classList.toggle('active', b.dataset.fiat === (useBRL() ? 'brl' : 'usd')));
+  }
+  function rerenderPrices() {
+    renderFiatToggle();
+    renderMarkets(); renderFavorites(); renderTrendCoins(); renderCoinPanel(); drawChart(); renderLatest();
+    window.CR?.onMarkets?.();
+  }
+  function setFiat(f) {
+    if (f === 'brl' && !(state.usdbrl > 0)) { toast('Cotação do dólar ainda carregando, tente em instantes', 'warn'); return; }
+    state.fiat = f;
+    store.set('fiat', f);
+    rerenderPrices();
+  }
+  function setUsdBrl(v) {
+    const first = !(state.usdbrl > 0);
+    state.usdbrl = v;
+    if (state.fiat === 'brl' && first) rerenderPrices();
+    else renderFiatToggle();
+  }
+
   function clearSearch() {
     $('#searchInput').value = '';
     $('#searchResults').hidden = true;
@@ -888,6 +949,9 @@
     renderNotifications();
     renderAlertsPanel();
     bindEvents();
+    renderFiatToggle();
+    window.addEventListener('hashchange', route);
+    route();
     renderNews();
     loadNews();
     setInterval(loadNews, NEWS_REFRESH_MS);
@@ -895,6 +959,17 @@
     loadChart();
     setInterval(loadMarkets, REFRESH_MS);
   }
+
+  window.CR = Object.assign(window.CR || {}, {
+    $, $$, esc, icon, hydrateIcons, store, state,
+    fmtPrice, fmtUSD, fmtPct, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
+    fiatFactor, fiatPrefix, useBRL,
+    coinIcon, flag, country, byId, bySymbol,
+    getNews: () => news, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,
+    nTitle, nSummary, trTag, isTranslated, hasTranslation, coinChangeHtml, setLanguage,
+    openNews, openModal, closeModal, toast, selectCoin, toggleFavorite,
+    currentRoute, setUsdBrl, LANGS
+  });
 
   document.addEventListener('DOMContentLoaded', init);
 })();

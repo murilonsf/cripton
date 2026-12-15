@@ -45,7 +45,7 @@ MAX_ITEMS = 60            # notícias guardadas no news.json
 MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
 MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
-TRANSLATE_BUDGET = 2000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
+TRANSLATE_BUDGET = 3000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 UA = "Mozilla/5.0 (compatible; cript-on-news-bot/1.0; +https://github.com/)"
 
@@ -255,10 +255,10 @@ def main():
             it["title_pt"] = old.get("title_pt") if old.get("title_orig") == it["title_orig"] else None
             it["summary_pt"] = old.get("summary_pt") if old.get("summary_orig") == it["summary_orig"] else None
 
-    # Traduz o que falta: primeiro todos os títulos, depois os resumos (mais recentes primeiro)
+    # Traduz o que falta, das notícias mais recentes para as mais antigas (título + resumo juntos)
     translate = Translator(TRANSLATE_BUDGET)
-    for field in ("title", "summary"):
-        for it in items:
+    for it in items:
+        for field in ("title", "summary"):
             if it["lang"] != "pt" and not it.get(f"{field}_pt") and it.get(f"{field}_orig"):
                 it[f"{field}_pt"] = translate(it[f"{field}_orig"], it["lang"])
     print(f"Traduzidos {translate.used} caracteres nesta execução.")

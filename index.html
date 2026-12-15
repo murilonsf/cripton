@@ -23,15 +23,17 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Menu principal">
-        <a href="#noticias" class="active">Notícias</a>
-        <a href="#mercados">Mercados</a>
-        <a href="#" data-soon="Análises">Análises</a>
-        <a href="#" data-soon="Calendário">Calendário</a>
+        <a href="#/" data-route="" class="active">Início</a>
+        <a href="#/noticias" data-route="noticias">Notícias</a>
+        <a href="#/mercados" data-route="mercados">Mercados</a>
+        <a href="#/cambio" data-route="cambio">Câmbio</a>
+        <a href="#/analises" data-route="analises">Análises</a>
+        <a href="#/calendario" data-route="calendario">Calendário</a>
         <div class="nav-more">
           <button type="button" class="nav-more-btn" data-toggle="morePanel">Mais <i data-icon="chevron"></i></button>
           <div class="dropdown-panel small" id="morePanel" hidden>
+            <a href="#/glossario">Glossário cripto</a>
             <button type="button" data-about>Sobre o cript-on</button>
-            <a href="#tendencias">Criptomoedas em tendência</a>
             <a href="https://www.coingecko.com/pt" target="_blank" rel="noopener">Dados por CoinGecko</a>
           </div>
         </div>
@@ -42,6 +44,11 @@
         <input id="searchInput" type="search" placeholder="Buscar criptomoedas, notícias, análises..." autocomplete="off" aria-label="Buscar">
         <kbd>/</kbd>
         <div class="search-results" id="searchResults" hidden></div>
+      </div>
+
+      <div class="fiat-toggle" role="group" aria-label="Moeda dos preços">
+        <button type="button" data-fiat="usd">US$</button>
+        <button type="button" data-fiat="brl">R$</button>
       </div>
 
       <div class="top-actions">
@@ -81,7 +88,9 @@
   </header>
 
   <!-- ============ CONTEÚDO ============ -->
-  <main class="layout">
+  <div class="ticker" id="ticker" aria-label="Indicadores do mercado"></div>
+
+  <main class="layout" data-view="">
 
     <!-- Coluna esquerda -->
     <aside class="col col-left">
@@ -96,7 +105,12 @@
         </div>
         <div class="status" id="status"><span class="dot"></span><span id="statusText">Carregando cotações…</span></div>
         <ul class="coin-list" id="marketList"></ul>
-        <button type="button" class="link-more" id="seeAllCoins">Ver todas as criptomoedas <i data-icon="arrow"></i></button>
+        <a class="link-more" href="#/mercados">Ver todas as criptomoedas <i data-icon="arrow"></i></a>
+      </section>
+
+      <section class="card" id="homeEvents">
+        <div class="card-head"><h2>Próximos eventos</h2><a class="link-small" href="#/calendario">Calendário</a></div>
+        <ul class="mini-events" id="homeEventsList"></ul>
       </section>
 
       <section class="card" id="favoritos">
@@ -167,7 +181,7 @@
         </div>
         <div class="pills" id="categoryTabs"></div>
         <div class="news-list" id="newsList"></div>
-        <button type="button" class="link-more" id="seeAllNews">Ver todas as notícias <i data-icon="arrow"></i></button>
+        <a class="link-more" href="#/noticias" id="seeAllNews">Ver todas as notícias <i data-icon="arrow"></i></a>
       </section>
     </div>
 
@@ -192,6 +206,16 @@
         <ul class="coin-list compact" id="trendList"></ul>
       </section>
 
+      <section class="card" id="homeFx">
+        <div class="card-head"><h2 class="with-icon"><i data-icon="globe" class="blue"></i> Câmbio hoje</h2><a class="link-small" href="#/cambio">Ver tudo</a></div>
+        <ul class="mini-fx" id="homeFxList"><li class="empty-note">Carregando…</li></ul>
+      </section>
+
+      <section class="card" id="homeFng">
+        <div class="card-head"><h2>Medo &amp; Ganância</h2><a class="link-small" href="#/analises">Análises</a></div>
+        <div id="homeFngBody" class="empty-note">Carregando…</div>
+      </section>
+
       <section class="card institutional">
         <div class="inst-icon"><i data-icon="globe"></i></div>
         <p class="inst-kicker">Notícias do mundo</p>
@@ -201,6 +225,14 @@
       </section>
     </aside>
   </main>
+
+  <!-- Páginas internas (preenchidas por pages.js) -->
+  <main class="page" data-view="noticias" hidden><div class="page-inner" id="pageNoticias"></div></main>
+  <main class="page" data-view="mercados" hidden><div class="page-inner" id="pageMercados"></div></main>
+  <main class="page" data-view="cambio" hidden><div class="page-inner" id="pageCambio"></div></main>
+  <main class="page" data-view="analises" hidden><div class="page-inner" id="pageAnalises"></div></main>
+  <main class="page" data-view="calendario" hidden><div class="page-inner" id="pageCalendario"></div></main>
+  <main class="page" data-view="glossario" hidden><div class="page-inner" id="pageGlossario"></div></main>
 
   <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
@@ -212,7 +244,7 @@
       <ul class="features">
         <li><i data-icon="globe"></i><span>Notícias internacionais<br>com tradução</span></li>
         <li><i data-icon="chart"></i><span>Gráficos em tempo real<br>com dados de mercado</span></li>
-        <li><i data-icon="bell"></i><span>Alertas personalizados<br>de preço e notícias</span></li>
+        <li><i data-icon="bell"></i><span>Câmbio e alertas<br>de preço em reais</span></li>
         <li><i data-icon="shield"></i><span>Conteúdo exclusivo<br>e análises de especialistas</span></li>
         <li><i data-icon="layout"></i><span>Plataforma moderna<br>e intuitiva</span></li>
       </ul>
@@ -231,5 +263,6 @@
 
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="pages.js"></script>
 </body>
 </html>

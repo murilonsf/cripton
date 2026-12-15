@@ -17,6 +17,9 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 
 - **Notícias**: títulos e resumos curtos dos feeds RSS públicos de cada site, sempre com link para a matéria original.
 - **Cotações e gráficos**: API pública da [CoinGecko](https://www.coingecko.com/), atualizada a cada minuto no navegador.
+- **Câmbio** (dólar, euro, libra, iene, peso argentino e outras em reais): [AwesomeAPI](https://docs.awesomeapi.com.br/api-de-moedas), com reserva na [Frankfurter](https://frankfurter.dev/) (Banco Central Europeu).
+- **Medo & Ganância**: [alternative.me](https://alternative.me/crypto/fear-and-greed-index/) · **Halving**: [mempool.space](https://mempool.space/)
+- **Calendário**: datas oficiais do Fed (FOMC) e do Copom para 2027, vencimentos de opções e halving calculados automaticamente.
 - **Custo**: zero. GitHub Pages e GitHub Actions são gratuitos para repositórios públicos.
 
 ## Arquivos
@@ -25,7 +28,8 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 |---|---|
 | `index.html` | Estrutura da página |
 | `style.css` | Visual |
-| `app.js` | Lógica do site (cotações, gráfico, notícias, busca, alertas) |
+| `app.js` | Página inicial: cotações, gráfico, notícias, busca, alertas, navegação |
+| `pages.js` | Páginas Notícias, Mercados, Câmbio, Análises, Calendário e Glossário |
 | `data.js` | Países, idiomas, categorias e cotações reserva |
 | `logo.svg` | Logo |
 | `news.json` | Notícias (gerado automaticamente pelo robô; não edite à mão) |
@@ -49,7 +53,7 @@ Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns m
 ## Personalizar
 
 - **Adicionar ou remover fontes**: edite a lista `FEEDS` no topo do `fetch_news.py`. Se um feed sair do ar, o robô apenas o ignora.
-- **Frequência**: troque `*/30` no `news.yml` (por exemplo, `0 * * * *` = de hora em hora).
+- **Frequência**: edite a linha `cron` no `.github/workflows/news.yml`.
 - **Cores**: variáveis no topo do `style.css`.
 
 ## Problemas comuns
