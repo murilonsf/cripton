@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:48:35.677027Z",
+ "updated_at": "2026-12-15T12:54:22.444509Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,76 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6fe690f646e8",
+   "url": "https://coinpost.jp/?p=752202",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-15T12:30:36Z",
+   "title_orig": "ビットコイン、半減期前の価格パターンが再び出現＝グラスノード",
+   "summary_orig": "オンチェーン分析企業のグラスノードは14日、ビットコイン価格が実現価格を下回る動きが過去4回の半減期前と同様に再び現れたと指摘した。過去4回はいずれもその後に実現価格を上回っており、次回の半減期は2028年4月中旬ごろの見通しだ。",
+   "title_pt": "Bitcoin: padrão de preços pré-halving reaparece — Glassnode",
+   "summary_pt": "A empresa de análise on-chain Glassnode observou, no dia 14, que o preço do Bitcoin voltou a cair abaixo do preço de realização, assim como aconteceu antes dos últimos quatro halvings. Em todas as quatro ocasiões anteriores, o preço superou o preço realizado posteriormente, e a próxima redução pela metade está prevista para meados de abril de 2028.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "7abb6da46011",
+   "url": "https://portaldobitcoin.uol.com.br/queda-do-bitcoin-levou-investidores-as-compras-em-vez-de-provocar-onda-de-vendas-aponta-levantamento/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-15T12:23:25Z",
+   "title_orig": "Queda do Bitcoin levou investidores às compras em vez de provocar onda de vendas, aponta levantamento",
+   "summary_orig": "Levantamento do MB mostra que número de compradores mais que dobrou durante a queda do Bitcoin, enquanto o de vendedores recuou",
+   "title_pt": "Queda do Bitcoin levou investidores às compras em vez de provocar onda de vendas, aponta levantamento",
+   "summary_pt": "Levantamento do MB mostra que número de compradores mais que dobrou durante a queda do Bitcoin, enquanto o de vendedores recuou",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "f3077e5477c1",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T12:15:00Z",
+   "title_orig": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+   "summary_orig": "",
+   "title_pt": "A Austrália vendeu metade do seu ouro, o que torna o futuro do Bitcoin nos bancos centrais mais incerto",
+   "summary_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "0d13b4ca64fa",
+   "url": "https://www.btc-echo.de/news/quanten-angst-bei-bitcoin-strike-ceo-sieht-gelegenheit-den-dip-zu-kaufen-242525/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-15T12:05:49Z",
+   "title_orig": "Quanten-Angst bei Bitcoin: Strike CEO sieht “Gelegenheit, den Dip zu kaufen”",
+   "summary_orig": "Während der Markt die Quantengefahr fürchtet, sieht Strike-CEO Jack Mallers eine Kaufgelegenheit. Ein Upgrade braucht Bitcoin trotzdem, aber nicht um jeden Preis. Source: BTC-ECHO BTC-ECHO",
+   "title_pt": "Medo quântico com o Bitcoin: CEO da Strike vê \"oportunidade de comprar na baixa\"",
+   "summary_pt": "Enquanto o mercado teme a ameaça quântica, o CEO da Strike, Jack Mallers, vê uma oportunidade de compra. O Bitcoin ainda precisa de uma atualização, mas não a qualquer custo. Fonte: BTC-ECHO BTC-ECHO",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "af9d977c7dfc",
+   "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T11:50:46Z",
+   "title_orig": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "summary_orig": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
+   "title_pt": "Vitalik Buterin diz que o Ethereum deve migrar para a segurança de 160 bits à medida que a ameaça da IA se aproxima",
+   "summary_pt": "O cofundador da Ethereum afirmou que a segurança de 128 bits pode não ser à prova de futuro à medida que a IA avança, e que a rede deve, eventualmente, ser atualizada.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "436dbd3bfe91",
    "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -68,6 +138,20 @@
    "coin": null
   },
   {
+   "id": "e8e85d53d64e",
+   "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T10:46:49Z",
+   "title_orig": "Live updates: Bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+   "summary_orig": "",
+   "title_pt": "Atualizações em tempo real: Bitcoin se recupera e chega a US$ 45 mil enquanto o dólar mira o oitavo ganho semanal",
+   "summary_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "180dc7f9ad1b",
    "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-com-disparada-do-dolar-e-novas-saidas-de-etfs/",
    "source": "Portal do Bitcoin",
@@ -108,6 +192,20 @@
    "summary_pt": "Dos antigos pesos-pesados das altcoins, quase nenhum se manteve na liderança por muito tempo. É provável que a situação não melhore muito no futuro. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "3c2b469698d7",
+   "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-15T10:21:44Z",
+   "title_orig": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+   "summary_orig": "",
+   "title_pt": "A Nvidia dá à Amazon quase um ano para pagar por chips de IA, enquanto as ações atingem novos patamares mais baixos",
+   "summary_pt": null,
+   "category": "mercado",
+   "coin": null
   },
   {
    "id": "07b940c0bdc1",
@@ -460,20 +558,6 @@
    "coin": null
   },
   {
-   "id": "1913e36ce3d4",
-   "url": "https://coinpost.jp/?p=752204",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-15T00:55:43Z",
-   "title_orig": "SBI、韓国Kbankと日韓ステーブルコイン送金で基本合意",
-   "summary_orig": "SBIホールディングスは14日、韓国のKbankとステーブルコインを活用した日韓間の送金・決済で協業する基本合意書を締結した。SBI新生銀行とKbankが円建てステーブルコインJPYSCなどを使い、テストネットで概念実証を行う予定。",
-   "title_pt": "SBI e Kbank da Coreia do Sul chegam a um acordo básico sobre remessas de stablecoins entre o Japão e a Coreia do Sul",
-   "summary_pt": "No dia 14, a SBI Holdings assinou um acordo básico com o Kbank da Coreia do Sul para colaborar em remessas e pagamentos entre o Japão e a Coreia do Sul usando stablecoins. O SBI Shinsei Bank e o Kbank planejam realizar uma prova de conceito em uma testnet usando a stablecoin JPYSC, denominada em ienes, entre outras.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "3f790e5b47ff",
    "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -679,7 +763,7 @@
    "title_orig": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "summary_orig": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
    "title_pt": "Dario Amodei consulta seu cavalo sobre grandes decisões, e a internet está se divertindo muito com isso",
-   "summary_pt": null,
+   "summary_pt": "O CEO da Anthropic disse à TIME que conversa com seu cavalo sobre grandes decisões. Calypso agora tem uma conta de paródia com dezenas de milhares de seguidores e um ecossistema de memes próspero.",
    "category": "mercado",
    "coin": null
   },
@@ -692,8 +776,8 @@
    "published": "2026-12-14T18:30:00Z",
    "title_orig": "Bitcoin-Haltefrist vorerst gerettet? Dieses Jahr kommt das Gesetz nicht mehr",
    "summary_orig": "Erst der 9., dann der 16. Dezember, und nun soll es in diesem Jahr gar nichts mehr werden. Für Klingbeils Krypto-Steuer wird damit vor allem ein Datum zum Problem. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O período de carência do Bitcoin está salvo por enquanto? A lei não será aprovada este ano",
+   "summary_pt": "Primeiro, dia 9 de dezembro, depois, dia 16 de dezembro, e agora parece que não vai acontecer mais nada este ano. Para o imposto sobre criptomoedas de Klingbeil, a data se torna o principal problema. Fonte: BTC-ECHO BTC-ECHO",
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -706,8 +790,8 @@
    "published": "2026-12-14T18:18:19Z",
    "title_orig": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
    "summary_orig": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O plano de recuperação de US$ 150 milhões da Drift fracassa com o fechamento da exchange sucessora",
+   "summary_pt": "A exchange descentralizada, relançada como Velocity, está encerrando suas atividades após não conseguir gerar receita de negociação suficiente para desbloquear o financiamento de recuperação da Tether e de outros parceiros.",
    "category": "mercado",
    "coin": null
   },
@@ -720,7 +804,7 @@
    "published": "2026-12-14T18:00:00Z",
    "title_orig": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
    "summary_orig": "",
-   "title_pt": null,
+   "title_pt": "O período de solicitação nos EUA é aberto para emissores de stablecoins, e o OCC recomenda uma ação rápida",
    "summary_pt": null,
    "category": "mercado",
    "coin": null
@@ -749,7 +833,7 @@
    "title_orig": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
    "summary_orig": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
    "title_pt": "A Trezor, criadora de carteiras de Bitcoin, afirma que mais dados de clientes foram expostos",
-   "summary_pt": null,
+   "summary_pt": "O fabricante de carteiras de hardware divulgou mais dois conjuntos de registros de clientes vazados, alguns datados de 2021, à medida que os incidentes de segurança de terceiros continuam a assolar o setor de autocustódia de criptomoedas.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -764,90 +848,6 @@
    "summary_orig": "Grupo teria extorquido mais de 12 mil empresas em todo o mundo, resultando em perdas de 355 milhões de euros Fonte: Europol lidera operação contra grupo de ransomware e recupera € 3 milhões em criptomoedas e dinheiro…",
    "title_pt": "Europol lidera operação contra grupo de ransomware e recupera € 3 milhões em criptomoedas e dinheiro",
    "summary_pt": "Grupo teria extorquido mais de 12 mil empresas em todo o mundo, resultando em perdas de 355 milhões de euros Fonte: Europol lidera operação contra grupo de ransomware e recupera € 3 milhões em criptomoedas e dinheiro…",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "8301d8a2effa",
-   "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T17:21:18Z",
-   "title_orig": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "summary_orig": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
-   "title_pt": "Joe Lubin diz que em breve você estará \"conversando com sua MetaMask\", à medida que a IA se torna a interface do usuário das criptomoedas",
-   "summary_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "f7e01a1551e0",
-   "url": "https://portaldobitcoin.uol.com.br/nova-bolsa-brasileira-a5x-fecha-acordo-com-gigante-global-para-lancar-futuro-de-bitcoin/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-14T17:19:00Z",
-   "title_orig": "Nova bolsa brasileira, A5X fecha acordo com gigante global para lançar futuro de Bitcoin",
-   "summary_orig": "Concorrente da B3, A5X firmou parceria com a FTSE Russell para futuros de Bitcoin e prevê iniciar suas operações no primeiro semestre de 2027",
-   "title_pt": "Nova bolsa brasileira, A5X fecha acordo com gigante global para lançar futuro de Bitcoin",
-   "summary_pt": "Concorrente da B3, A5X firmou parceria com a FTSE Russell para futuros de Bitcoin e prevê iniciar suas operações no primeiro semestre de 2027",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "b9b7cab29027",
-   "url": "https://www.btc-echo.de/news/wie-sicher-sind-trezor-kunden-noch-114-000-adressen-offengelegt-242505/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-14T17:09:21Z",
-   "title_orig": "Wie sicher sind Trezor-Kundendaten noch? 114.000 Adressen offengelegt",
-   "summary_orig": "Das Datenleck beim Versandpartner von Trezor ist deutlich größer als zunächst bekannt. Betroffen sind auch Bestellungen, die nach den eigenen Regeln längst hätten gelöscht sein müssen. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
-   "summary_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "556ec785b43c",
-   "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T17:06:54Z",
-   "title_orig": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "summary_orig": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-   "title_pt": "Hackers de IA exploram falha da Microsoft para invadir a NASA e agências governamentais dos EUA",
-   "summary_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "d7b2dbfda581",
-   "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T16:45:07Z",
-   "title_orig": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-   "summary_orig": "",
-   "title_pt": "O principal tribunal de Massachusetts reabre as portas para que o estado interrompa as apostas esportivas da Kalshi",
-   "summary_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "85569ef642f5",
-   "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-14T16:33:08Z",
-   "title_orig": "In the age of AI, cryptography cannot stand still",
-   "summary_orig": "",
-   "title_pt": "Na era da IA, a criptografia não pode ficar parada",
-   "summary_pt": null,
    "category": "mercado",
    "coin": null
   }
