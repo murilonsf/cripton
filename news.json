@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:28:39.909451Z",
+ "updated_at": "2026-12-15T14:57:51.837443Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -48,8 +48,8 @@
    "published": "2026-12-15T14:01:02Z",
    "title_orig": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
    "summary_orig": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Perdas com ataques a criptomoedas atingem recorde de US$ 9,6 bilhões em 2026, com o roubo da Binance dominando o cenário: CertiK",
+   "summary_pt": "Mesmo excluindo a Binance, as perdas aumentaram em um terço, disse a CertiK, já que os invasores atacaram os sistemas de assinatura e os dispositivos relacionados ao código.",
    "category": "mercado",
    "coin": null
   },
@@ -76,8 +76,8 @@
    "published": "2026-12-15T13:38:39Z",
    "title_orig": "Morning Minute: Will Clavicular Save Bitcoin?",
    "summary_orig": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Morning Minute: O Clavicular salvará o Bitcoin?",
+   "summary_pt": "O streamer de looksmaxxing de 20 anos acabou de ganhar o apoio de Nic Carter por seus conhecimentos sobre Bitcoin. É assim que a Geração Z entra no mundo das criptomoedas?",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -90,8 +90,8 @@
    "published": "2026-12-15T13:30:56Z",
    "title_orig": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
    "summary_orig": "ビットコイン開発者のオルロフスキー氏が、署名方式を強化するソフトフォーク案「Golditree」を提案した。鍵を隠す新出力形式とDecaf448署名を導入し、約6ヶ月後に耐量子のハッシュベース署名を加える2段階案で、移行は任意とする。",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Proposta de duas etapas para tornar o Bitcoin resistente à computação quântica, com soft fork sem migração forçada",
+   "summary_pt": "O desenvolvedor de Bitcoin, Orlovsky, propôs uma proposta de soft fork chamada \"Golditree\" para aprimorar o método de assinatura. Trata-se de uma proposta em duas etapas que introduz um novo formato de saída para ocultar chaves e a assinatura Decaf448 e, cerca de seis meses depois, adiciona uma assinatura baseada em hash resistente a computação quântica. A migração é opcional.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -104,8 +104,8 @@
    "published": "2026-12-15T13:30:00Z",
    "title_orig": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
    "summary_orig": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Os lançamentos de IA podem sugar o oxigênio das criptomoedas por 6 meses: CEO da Bybit",
+   "summary_pt": "O CEO da Bybit, Ben Zhou, afirma que as próximas listagens de IA podem prolongar a queda das criptomoedas, mas os agentes de IA também podem criar uma nova demanda por pagamentos com criptomoedas.",
    "category": "mercado",
    "coin": null
   },
@@ -118,8 +118,8 @@
    "published": "2026-12-15T13:30:00Z",
    "title_orig": "XRP fällt unter das Wochenhoch: Wie weit reicht der Abverkauf?",
    "summary_orig": "XRP hat seine Erholung bei 0,77 US-Dollar wieder abgegeben, und auch im XRP Ledger geht es nicht voran: Für ein wichtiges Sicherheits-Update fehlen bislang die nötigen Stimmen der Validatoren. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O XRP cai abaixo da máxima semanal: até onde vai a liquidação?",
+   "summary_pt": "O XRP perdeu novamente sua recuperação de US$ 0,77, e o XRP Ledger também não está avançando: até agora, uma importante atualização de segurança não conta com os votos necessários dos validadores. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "XRP"
   },
@@ -132,8 +132,8 @@
    "published": "2026-12-15T13:17:47Z",
    "title_orig": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
    "summary_orig": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Hong Kong utiliza CBDC de atacado para negociação de derivativos após o horário comercial",
+   "summary_pt": "O novo sistema de pagamentos de CBDC atacadista de Hong Kong oferece suporte à negociação de derivativos após o horário de expediente, antes de uma extensão planejada da sessão de 75 minutos em março de 2027.",
    "category": "mercado",
    "coin": null
   },
@@ -160,8 +160,8 @@
    "published": "2026-12-15T13:00:36Z",
    "title_orig": "米24州、予測市場めぐりCFTCを提訴 スポーツ契約容認の新規則に反発",
    "summary_orig": "米24州が14日、スポーツのイベント契約を認めるCFTCの予測市場規則は違法だとして提訴した。マサチューセッツ州最高裁はカルシへの差し止めを支持し、NY市議会はポリマーケットやコインベースなど5社に広告手法を問いただした。",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "24 estados dos EUA processam a CFTC por causa do mercado de apostas e reagem às novas regras que permitem contratos esportivos",
+   "summary_pt": "No dia 14, 24 estados dos EUA entraram com uma ação judicial alegando que as regras da CFTC para mercados de previsão que permitem contratos para eventos esportivos são ilegais. O Supremo Tribunal de Massachusetts apoiou a liminar contra a Kalshi, e o Conselho Municipal de Nova York questionou 5 empresas, incluindo a Polymarket e a Coinbase, sobre suas práticas de publicidade.",
    "category": "mercado",
    "coin": null
   },
@@ -174,8 +174,8 @@
    "published": "2026-12-15T12:55:22Z",
    "title_orig": "ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か",
    "summary_orig": "ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "As reservas excedentes da Tether, principal emissora de stablecoins, podem ter caído em mais de 70% devido à queda do Bitcoin e do ouro",
+   "summary_pt": "As reservas excedentes da Tether, uma das principais emissoras de stablecoins (o valor pelo qual os ativos superam os passivos), diminuiriam cerca de 76% se o ouro e o Bitcoin fossem reavaliados pelos preços mais baixos observados durante a recente queda acentuada. A Bloomberg fez uma estimativa no dia 15 e informou que os ativos superam os passivos.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -188,8 +188,8 @@
    "published": "2026-12-15T12:49:58Z",
    "title_orig": "Ledger traces private key vulnerability to operating system bug",
    "summary_orig": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Ledger rastreia a vulnerabilidade da chave privada até um bug do sistema operacional",
+   "summary_pt": "A Ledger revelou que um erro de programação produziu valores previsíveis usados em assinaturas digitais, permitindo que os invasores potencialmente recuperassem chaves privadas.",
    "category": "mercado",
    "coin": null
   },
