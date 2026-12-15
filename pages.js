@@ -260,18 +260,24 @@
   function renderTicker() {
     const g = ext.global, f = ext.fng[0], usd = ext.fx.USD, eur = ext.fx.EUR;
     const btc = CR.byId('bitcoin');
-    const items = [];
+    const items = [];   // [rótulo, valor, variação, explicação]
     if (g) {
-      items.push(['Cap. de mercado', CR.fmtCompact(g.total_market_cap?.usd), g.market_cap_change_percentage_24h_usd]);
-      items.push(['Volume 24h', CR.fmtCompact(g.total_volume?.usd)]);
-      items.push(['Dominância BTC', CR.nf2.format(g.market_cap_percentage?.btc || 0) + '%']);
+      items.push(['Mercado cripto', CR.fmtCompact(g.total_market_cap?.usd), g.market_cap_change_percentage_24h_usd,
+        'Valor somado de todas as criptomoedas e a variação nas últimas 24 horas']);
+      items.push(['Volume (24h)', CR.fmtCompact(g.total_volume?.usd), null, 'Total negociado em criptomoedas nas últimas 24 horas']);
+      items.push(['Dominância do Bitcoin', CR.nf2.format(g.market_cap_percentage?.btc || 0) + '%', null,
+        'Fatia do Bitcoin no valor total do mercado cripto']);
     }
-    if (f) items.push(['Medo & Ganância', `<b style="color:${fngColor(+f.value)}">${f.value}</b> ${FNG_PT[f.value_classification] || ''}`]);
-    if (usd) items.push([`${flagImg('us', 20)} Dólar`, nfBRL(usd.bid), usd.pct]);
-    if (eur) items.push([`${flagImg('eu', 20)} Euro`, nfBRL(eur.bid), eur.pct]);
-    if (btc && usd) items.push(['Bitcoin em reais', nfBRL(btc.current_price * usd.bid), btc.price_change_percentage_24h]);
+    if (f) items.push(['Medo & Ganância', `<i class="tk-dot" style="background:${fngColor(+f.value)}"></i>${f.value}/100 · ${FNG_PT[f.value_classification] || ''}`, null,
+      'Índice de sentimento do mercado: 0 = medo extremo, 100 = ganância extrema']);
+    if (usd) items.push([`${flagImg('us', 20)} Dólar`, nfBRL(usd.bid), usd.pct, 'Dólar comercial em reais e a variação do dia']);
+    if (eur) items.push([`${flagImg('eu', 20)} Euro`, nfBRL(eur.bid), eur.pct, 'Euro em reais e a variação do dia']);
+    if (btc && usd) items.push(['Bitcoin em reais', nfBRL(btc.current_price * usd.bid), btc.price_change_percentage_24h,
+      'Preço de 1 bitcoin convertido pelo dólar comercial, e a variação em 24h']);
     $('#ticker').innerHTML = items.length
-      ? `<div class="ticker-inner">${items.map(([k, v, ch]) => `<div class="tk"><span>${k}</span><b>${v}</b>${ch != null ? `<em class="${CR.cls(ch)}">${pct(ch)}</em>` : ''}</div>`).join('')}</div>`
+      ? `<div class="ticker-inner">${items.map(([k, v, ch, tip]) => `<div class="tk" title="${esc(tip)}">
+          <span class="tk-l">${k}</span>
+          <span class="tk-v"><b>${v}</b>${ch != null ? `<em class="${CR.cls(ch)}">${pct(ch)}</em>` : ''}</span></div>`).join('')}</div>`
       : '';
   }
 

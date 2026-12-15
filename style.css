@@ -487,16 +487,19 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
 .fiat-toggle button { padding: 5px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; color: var(--muted); }
 .fiat-toggle button.active { background: var(--blue); color: #fff; }
 
-/* Faixa de indicadores */
+/* Faixa de indicadores: rótulo em cima, valor embaixo */
 .ticker { border-bottom: 1px solid var(--border); background: rgba(10, 16, 29, .6); overflow-x: auto; scrollbar-width: none; }
 .ticker::-webkit-scrollbar { display: none; }
 .ticker:empty { display: none; }
-.ticker-inner { max-width: 1280px; margin: 0 auto; padding: 8px 20px; display: flex; gap: 26px; white-space: nowrap; }
-.tk { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; }
-.tk span { color: var(--muted-2); display: inline-flex; align-items: center; gap: 6px; }
-.tk b { font-weight: 600; font-variant-numeric: tabular-nums; }
-.tk em { font-style: normal; font-size: 11.5px; font-weight: 600; }
-.tk .flag { width: 16px; height: 11px; }
+.ticker-inner { max-width: 1280px; margin: 0 auto; padding: 9px 20px; display: flex; width: max-content; min-width: 100%; }
+.tk { flex: 0 0 auto; display: flex; flex-direction: column; gap: 2px; padding: 0 22px; border-left: 1px solid var(--border); white-space: nowrap; cursor: help; }
+.tk:first-child { padding-left: 0; border-left: 0; }
+.tk-l { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted-2); }
+.tk-l .flag { width: 15px; height: 10px; }
+.tk-v { display: flex; align-items: baseline; gap: 7px; }
+.tk-v b { font-size: 13.5px; font-weight: 600; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; gap: 6px; }
+.tk-v em { font-style: normal; font-size: 11.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tk-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 
 /* Páginas */
 .page { max-width: 1280px; margin: 22px auto 40px; padding: 0 20px; }
@@ -719,7 +722,8 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   .fiat-toggle button { padding: 5px 7px; }
   .toolbar-right, .toolbar-right .select, .toolbar-right .input { width: 100%; }
   .heatmap { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); grid-auto-rows: 64px; }
-  .ticker-inner { padding: 7px 12px; gap: 18px; }
+  .ticker-inner { padding: 8px 12px; }
+  .tk { padding: 0 14px; }
   .ev { padding: 13px; gap: 12px; }
   .mk-name small { display: none; }
   .mk-table td, .mk-table th { padding: 9px 6px; }
