@@ -66,6 +66,14 @@ Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns m
 
 Preencha os @ em `data.js` → `site.social` (`instagram`, `tiktok`) e os ícones aparecem no rodapé.
 
+## Tradução das notícias
+
+O robô usa, nesta ordem:
+1. **Microsoft Translator** (recomendado): plano F0 gratuito, 2 milhões de caracteres por mês. Cadastre os segredos `AZURE_TRANSLATOR_KEY` e `AZURE_TRANSLATOR_REGION` em Settings → Secrets and variables → Actions.
+2. **MyMemory** (reserva): gratuito, mas com limite diário baixo nos servidores do GitHub. Segredo opcional `MYMEMORY_EMAIL`.
+
+Se algo ficar sem tradução, o próprio site traduz no navegador do visitante (e guarda a tradução).
+
 ## Personalizar
 
 - **Adicionar ou remover fontes**: edite a lista `FEEDS` no topo do `fetch_news.py`. Se um feed sair do ar, o robô apenas o ignora.

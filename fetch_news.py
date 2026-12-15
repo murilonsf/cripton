@@ -47,6 +47,10 @@ MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
 TRANSLATE_BUDGET = 3000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
+# Tradutor da Microsoft (Azure AI Translator, plano F0 gratuito: 2 milhões de caracteres/mês).
+# Se as duas variáveis existirem, ele é usado primeiro; o MyMemory vira reserva.
+AZURE_KEY = os.environ.get("AZURE_TRANSLATOR_KEY", "").strip()
+AZURE_REGION = os.environ.get("AZURE_TRANSLATOR_REGION", "").strip()
 UA = "Mozilla/5.0 (compatible; cript-one-news-bot/1.0; +https://github.com/)"
 
 # --------------------------------------------------------------------------
@@ -163,6 +167,30 @@ class Translator:
         return html.unescape(out).strip()
 
 
+def azure_translate_batch(texts, lang):
+    """Traduz uma lista de textos de um idioma para pt-BR numa só chamada. Retorna lista (ou None)."""
+    if not (AZURE_KEY and texts):
+        return None
+    out = []
+    for i in range(0, len(texts), 50):  # até 50 textos por pedido
+        chunk = texts[i:i + 50]
+        try:
+            r = requests.post(
+                "https://api.cognitive.microsofttranslator.com/translate",
+                params={"api-version": "3.0", "from": lang, "to": "pt-br"},
+                headers={"Ocp-Apim-Subscription-Key": AZURE_KEY, "Ocp-Apim-Subscription-Region": AZURE_REGION or "global",
+                         "Content-Type": "application/json"},
+                json=[{"Text": t} for t in chunk], timeout=30)
+            if r.status_code != 200:
+                print(f"  ! Azure recusou ({r.status_code}): {r.text[:200]}")
+                return None
+            out.extend(item["translations"][0]["text"] for item in r.json())
+        except Exception as exc:
+            print(f"  ! Azure falhou: {exc}")
+            return None
+    return out
+
+
 # --------------------------------------------------------------------------
 # Coleta
 # --------------------------------------------------------------------------
@@ -255,7 +283,25 @@ def main():
             it["title_pt"] = old.get("title_pt") if old.get("title_orig") == it["title_orig"] else None
             it["summary_pt"] = old.get("summary_pt") if old.get("summary_orig") == it["summary_orig"] else None
 
-    # Traduz o que falta, das notícias mais recentes para as mais antigas (título + resumo juntos)
+    # 1) Tradutor da Microsoft, se configurado: traduz tudo o que falta de uma vez, por idioma
+    if AZURE_KEY:
+        by_lang = {}
+        for it in items:
+            if it["lang"] == "pt":
+                continue
+            for field in ("title", "summary"):
+                if not it.get(f"{field}_pt") and it.get(f"{field}_orig"):
+                    by_lang.setdefault(it["lang"], []).append((it, field))
+        done = 0
+        for lang, pairs in by_lang.items():
+            res = azure_translate_batch([it[f"{f}_orig"] for it, f in pairs], lang)
+            if res:
+                for (it, f), txt in zip(pairs, res):
+                    it[f"{f}_pt"] = txt.strip()
+                    done += 1
+        print(f"Azure: {done} textos traduzidos.")
+
+    # 2) Reserva: MyMemory, das notícias mais recentes para as mais antigas (título + resumo juntos)
     translate = Translator(TRANSLATE_BUDGET)
     for it in items:
         for field in ("title", "summary"):

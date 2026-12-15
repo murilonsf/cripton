@@ -33,6 +33,8 @@ jobs:
       - name: Buscar e traduzir notícias
         env:
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
         run: python fetch_news.py
 
       - name: Salvar news.json no repositório
