@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:24:41.086451Z",
+ "updated_at": "2026-12-15T11:36:25.725320Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -21,7 +21,7 @@
    "title_orig": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "summary_orig": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
    "title_pt": "Operação no Chipre desarticula golpe de investimento em criptomoedas de US$ 52 milhões com 2.600 vítimas",
-   "summary_pt": null,
+   "summary_pt": "Promotores franceses afirmaram que a rede usava plataformas de negociação falsas e empresas de fachada polonesas, com bens de luxo e contas bancárias apreendidos.",
    "category": "mercado",
    "coin": null
   },
@@ -35,7 +35,7 @@
    "title_orig": "EU regulator urges crypto users to avoid unauthorized providers",
    "summary_orig": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
    "title_pt": "Órgão regulador da UE recomenda que os usuários de criptomoedas evitem prestadores de serviços não autorizados",
-   "summary_pt": null,
+   "summary_pt": "O órgão de supervisão de valores mobiliários da UE está aconselhando os usuários de criptomoedas a verificar a autorização MiCA de seus provedores ou correr o risco de perder o acesso às proteções regulatórias.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -63,7 +63,7 @@
    "title_orig": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "summary_orig": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
    "title_pt": "O Bitcoin cai para US$ 44 mil com o dólar forte e a semana dos bancos centrais pesando sobre as criptomoedas",
-   "summary_pt": null,
+   "summary_pt": "Analistas afirmam que um Fed com postura agressiva, um dólar em ascensão e as decisões sobre taxas de juros na Europa e no Japão estão reduzindo o apetite pelo risco, fazendo com que os compradores de baixa não tenham pressa.",
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -77,7 +77,7 @@
    "title_orig": "Kein Allzeithoch mehr für Altcoins: Warum alte Rekorde außer Reichweite sind",
    "summary_orig": "Von den einstigen Altcoin-Schwergewichten ist kaum eines dauerhaft vorne geblieben. Viel besser dürfte es künftig auch nicht werden. Source: BTC-ECHO BTC-ECHO",
    "title_pt": "As altcoins não alcançam mais máximas históricas: por que os recordes antigos estão fora de alcance",
-   "summary_pt": null,
+   "summary_pt": "Dos antigos pesos-pesados das altcoins, quase nenhum se manteve na liderança por muito tempo. É provável que a situação não melhore muito no futuro. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -105,7 +105,7 @@
    "title_orig": "Trump Media in der Bitcoin-Falle: Droht jetzt der Zwangsverkauf?",
    "summary_orig": "Bitcoin notiert wieder dort, wo Trump Media Anfang Dezember Geld nachschießen musste. Seitdem wandern regelmäßig BTC zur Krypto-Börse Binance. Trennt sich der Konzern jetzt von seinen Bitcoin? Source: BTC-ECHO BTC-ECHO",
    "title_pt": "Trump Media na armadilha do Bitcoin: será que agora há o risco de venda forçada?",
-   "summary_pt": null,
+   "summary_pt": "O Bitcoin voltou a ser negociado no mesmo nível em que a Trump Media precisou injetar mais dinheiro no início de dezembro. Desde então, o BTC tem sido transferido regularmente para a exchange de criptomoedas Binance. Será que o grupo está se desfazendo dos seus Bitcoins agora? Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -119,7 +119,7 @@
    "title_orig": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
    "summary_orig": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
    "title_pt": "Hackers de criptomoedas batem recordes de roubo com um saque de US$ 9,6 bilhões em 2026: CertiK",
-   "summary_pt": null,
+   "summary_pt": "As perdas com segurança de criptomoedas aumentaram 149% em 2023, sendo que o hack da Binance foi responsável por dois terços das perdas, à medida que os comprometimentos de carteiras aumentaram.",
    "category": "mercado",
    "coin": null
   },
@@ -133,7 +133,7 @@
    "title_orig": "自民党、国債・株式トークン化に期限 ST課税見直しも提言",
    "summary_orig": "自民党のPTが第2次提言を公表した。財務省に国債トークン化の工程表を2026年度内、金融庁に上場株式の工程表を2027年夏に策定するよう求めた。一部のセキュリティ・トークン（ST）の課税見直しについても、2027年夏の方針決定を求めた。",
    "title_pt": "Partido Liberal Democrata propõe prazo para tokenização de títulos públicos e ações, além de revisão da tributação de ST",
-   "summary_pt": null,
+   "summary_pt": "O Grupo de Trabalho do Partido Liberal Democrata divulgou sua segunda recomendação. O grupo solicitou que o Ministério das Finanças elaborasse um cronograma para a tokenização de títulos públicos até o ano fiscal de 2026 e que a Agência de Serviços Financeiros elaborasse um cronograma para ações listadas até o verão de 2027. Também foi solicitada uma decisão de política para o verão de 2027 sobre a revisão da tributação de alguns security tokens (STs).",
    "category": "regulamentacao",
    "coin": null
   },
@@ -147,7 +147,7 @@
    "title_orig": "テラウルフ、8000億円規模の資金調達 アンソロピックに貸与するAIデータセンターに充当",
    "summary_orig": "米仮想通貨採掘・データセンター企業テラウルフは子会社を通じ、52.5億ドルの担保付社債を発行する計画だ。一部をアンソロピックに貸すデータセンターの建設費に充てる。",
    "title_pt": "TerraWulf capta US$ 5,3 bilhões para financiar data center de IA a ser emprestado à Anthropic",
-   "summary_pt": null,
+   "summary_pt": "A TeraWulf, empresa norte-americana de mineração de criptomoedas e data centers, planeja emitir US$ 5,25 bilhões em debêntures garantidas por meio de uma subsidiária. Parte do valor será destinada aos custos de construção de um data center que será alugado à Anthropic.",
    "category": "mercado",
    "coin": null
   },
@@ -175,7 +175,7 @@
    "title_orig": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "summary_orig": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
    "title_pt": "Bitcoin cai abaixo de US$ 45 mil à medida que a liquidação de ações de tecnologia se espalha pela Ásia",
-   "summary_pt": null,
+   "summary_pt": "O Bitcoin ampliou suas perdas à medida que as preocupações com o financiamento da IA abalaram os mercados globais, com um analista de mercado identificando US$ 40 mil como um potencial nível de suporte.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -189,7 +189,7 @@
    "title_orig": "LAタイムズ所有者系NantX、上場株ブロックチェーン決済でATS初承認＝WSJ",
    "summary_orig": "ロサンゼルス・タイムズのオーナー、スーン・シオン氏が支援するNANTグローバル・ファイナンスが、ブロックチェーン決済を使う上場株の代替取引システム（ATS）で米FINRAの承認を得た。トークン化株式の仕組みと規制上の位置づけを整理する。WSJが報じた。",
    "title_pt": "NantX, proprietária do LA Times, recebe primeira aprovação da ATS para liquidação de ações listadas em blockchain – WSJ",
-   "summary_pt": null,
+   "summary_pt": "A NANT Global Finance, apoiada por Soon-Shiong, proprietário do Los Angeles Times, recebeu a aprovação da FINRA dos EUA para um sistema de negociação alternativo (ATS) de ações listadas que utiliza pagamentos em blockchain. Esclarecimento do mecanismo das ações tokenizadas e de sua posição regulatória. A notícia foi publicada pelo WSJ.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -203,7 +203,7 @@
    "title_orig": "Bitcoin fällt unter 45.000 USD: Dollar-Rally und ETF-Abflüsse bringen neuen Gegenwind",
    "summary_orig": "Der Bitcoin-Kurs fällt unter 45.000 US-Dollar. Insbesondere ein starker Dollar sowie die Nettoabflüsse bei den Spot ETFs belasten derzeit den Markt. Diese Termine zählen jetzt. Source: BTC-ECHO BTC-ECHO",
    "title_pt": "O Bitcoin cai abaixo de US$ 45 mil: a valorização do dólar e as saídas de recursos dos ETFs criam novos ventos contrários",
-   "summary_pt": null,
+   "summary_pt": "O preço do Bitcoin cai abaixo de US$ 45 mil. Em particular, um dólar forte e as saídas líquidas dos ETFs à vista estão atualmente pressionando o mercado. Essas datas são importantes agora. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -217,7 +217,7 @@
    "title_orig": "米連銀総裁「AI投資は仮想通貨と違い明確なバブルの兆候は見えず」",
    "summary_orig": "米ミネアポリス連銀のカシュカリ総裁は米国時間13日、AI投資について完全なバブルに見える兆候は今は見ていないと述べ、仮想通貨には実際の使い道がないと批判した。就任以来、仮想通貨に批判的な発言を重ねている。",
    "title_pt": "Presidente do Federal Reserve dos EUA: \"Diferentemente das criptomoedas, os investimentos em IA não apresentam sinais claros de bolha\"",
-   "summary_pt": null,
+   "summary_pt": "No dia 13, horário dos EUA, o presidente do Federal Reserve de Minneapolis, Neel Kashkari, afirmou que, no momento, não vê sinais de que os investimentos em IA estejam em uma bolha completa e criticou as criptomoedas por não terem uma utilidade real. Desde que assumiu o cargo, ele tem feito repetidas declarações críticas às criptomoedas.",
    "category": "mercado",
    "coin": null
   },
@@ -231,7 +231,7 @@
    "title_orig": "信託型ステーブルコインの一部、トラベルルール対象に 金融庁が規則案",
    "summary_orig": "金融庁は15日、犯罪収益移転防止法の施行規則改正案を公表した。6月成立の改正法で、受益権原簿で保有者を追えない信託型ステーブルコインがトラベルルールの対象に加わったことを受け、定義規定を整える。意見募集は2027年1月22日まで。",
    "title_pt": "A Agência de Serviços Financeiros propõe regulamentação para algumas stablecoins do tipo fiduciário, sujeitas à Travel Rule",
-   "summary_pt": null,
+   "summary_pt": "No dia 15, a Agência de Serviços Financeiros publicou uma proposta de alteração do regulamento de implementação da Lei de Prevenção à Transferência de Produtos de Crimes. Com a aprovação da lei alterada em junho, as stablecoins do tipo fiduciário, cujos titulares não podem ser rastreados no registro de direitos de beneficiários, passaram a ser abrangidas pelas regras de viagem, e as disposições de definição estão sendo ajustadas em decorrência disso. O período para envio de comentários vai até 22 de janeiro de 2027.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -245,7 +245,7 @@
    "title_orig": "Here’s what happened in crypto today",
    "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": null,
+   "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, o blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -259,7 +259,7 @@
    "title_orig": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
    "summary_orig": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
    "title_pt": "\"Tire esse band-aid\": Vitalik Buterin apresenta a segurança de 160 bits do Ethereum",
-   "summary_pt": null,
+   "summary_pt": "Buterin afirma que o Ethereum deve buscar pelo menos 160 bits de segurança, pois a IA facilitará a quebra dos padrões criptográficos.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -273,7 +273,7 @@
    "title_orig": "メタプラネット、1600BTC移動 12月の純移動は保有の32％に＝分析",
    "summary_orig": "オンチェーン分析によると、メタプラネットは15日に1,600BTCを移し、うち1,410BTCがコインベース・プライムに入った。12月3日以降の純移動は約1万3530BTCで、開示保有量の32.3％にあたる。売却かは確認されていない。",
    "title_pt": "Metaplanet transfere 1.600 BTC. Transferências líquidas de dezembro equivalem a 32% dos ativos, segundo análise",
-   "summary_pt": null,
+   "summary_pt": "De acordo com análises on-chain, a Metaplanet transferiu 1.600 BTC no dia 15, dos quais 1.410 BTC entraram na Coinbase Prime. A transferência líquida desde 3 de dezembro foi de cerca de 13.530 BTC, o que representa 32,3% dos saldos divulgados. Não foi confirmado se houve venda.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -287,7 +287,7 @@
    "title_orig": "ヴィタリック、送金承認から2日以内なら取り消せるウォレット設計を提案",
    "summary_orig": "イーサリアム共同創設者のヴィタリック・ブテリン氏が、送金に最大2日間の取り消し猶予を設けるウォレットの設計例を提示した。従来型金融でも詐欺被害は回収できないとし、利用者が可逆性を選べる仕組みを提案した。",
    "title_pt": "Vitalik propõe um design de carteira que permite o cancelamento de transações até 2 dias após a aprovação",
-   "summary_pt": null,
+   "summary_pt": "Vitalik Buterin, cofundador do Ethereum, apresentou um exemplo de design de carteira que oferece um período de carência de até dois dias para o cancelamento de transferências. Ele afirmou que, mesmo no sistema financeiro tradicional, não é possível recuperar os valores perdidos em golpes e propôs um mecanismo que permita aos usuários optar pela reversibilidade.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -315,7 +315,7 @@
    "title_orig": "JBA Blockchain Award 2026、16日配信 JPYC岡部氏やCoinPost各務貴仁CEOも出演",
    "summary_orig": "日本ブロックチェーン協会（JBA）は16日、「JBA Blockchain Award 2026」をYouTubeでライブ配信する。電子決済手段型ステーブルコインを発行するJPYC株式会社の岡部典孝代表がスペシャルゲストとして出演する。",
    "title_pt": "JBA Blockchain Award 2026, transmissão no dia 16 com a participação de Okabe da JPYC e do CEO da CoinPost, Takahito Kakumu",
-   "summary_pt": null,
+   "summary_pt": "No dia 16, a Associação Japonesa de Blockchain (JBA) transmitirá ao vivo o \"JBA Blockchain Award 2026\" no YouTube. Noriaki Okabe, CEO da JPYC Co., Ltd., que emite stablecoins do tipo meio de pagamento eletrônico, participará como convidado especial.",
    "category": "mercado",
    "coin": null
   },
@@ -329,7 +329,7 @@
    "title_orig": "Vitalik Buterin will Krypto-Wallets sicherer machen als Banken",
    "summary_orig": "Ethereum-Gründer Vitalik Buterin hält den Betrugsschutz der Banken für überschätzt. Sein Gegenentwurf setzt dort an, wo Krypto bislang als besonders gnadenlos gilt. Source: BTC-ECHO BTC-ECHO",
    "title_pt": "Vitalik Buterin quer tornar as carteiras de criptomoedas mais seguras do que os bancos",
-   "summary_pt": null,
+   "summary_pt": "O fundador da Ethereum, Vitalik Buterin, considera que a proteção antifraude dos bancos é superestimada. Sua contraproposta começa onde as criptomoedas têm sido consideradas particularmente impiedosas até agora. Fonte: BTC-ECHO BTC-ECHO",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -343,7 +343,7 @@
    "title_orig": "Wie krisenfest ist Michael Saylors Bitcoin-Imperium?",
    "summary_orig": "Die MSTR-Aktie hat in drei Wochen fast ein Drittel verloren, Michael Saylor gibt sich dennoch gelassen. Hinter der Fassade hat Strategy seinen Kurs allerdings längst geändert. Source: BTC-ECHO BTC-ECHO",
    "title_pt": "Qual é o grau de resiliência do império do Bitcoin de Michael Saylor?",
-   "summary_pt": null,
+   "summary_pt": "As ações da MSTR perderam quase um terço do seu valor em três semanas, mas Michael Saylor permanece tranquilo. Por trás da fachada, no entanto, a Strategy já mudou de rumo há muito tempo. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -357,7 +357,7 @@
    "title_orig": "メタプラネット傘下スーパープラネット、8ビットコインを追加購入 10週連続買い増し",
    "summary_orig": "メタプラネット傘下で米ナスダック上場のスーパープラネットが、9日から11日に8BTCの仮想通貨ビットコインを追加購入した。保有量は2,168BTCのビットコインとなり、購入の開示は10週連続となった。",
    "title_pt": "Super Planet, subsidiária da Metaplanet, compra mais 8 Bitcoins, aumentando suas compras por 10 semanas consecutivas",
-   "summary_pt": null,
+   "summary_pt": "A Super Planet, listada na Nasdaq dos EUA e controlada pela Metaplanet, comprou mais 8 BTC da criptomoeda Bitcoin entre os dias 9 e 11. O saldo em carteira passou a ser de 2.168 BTC, e a divulgação das compras ocorreu por 10 semanas consecutivas.",
    "category": "bitcoin",
    "coin": "BTC"
   },
