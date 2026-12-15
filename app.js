@@ -1,5 +1,5 @@
 /* ==========================================================================
-   cript-on — lógica do site
+   cript-one — lógica do site
    Cotações e gráficos: API pública da CoinGecko (sem chave).
    Favoritos, alertas e preferências ficam salvos no navegador (localStorage).
    ========================================================================== */
@@ -105,7 +105,7 @@
     favorites: store.get('favorites', ['bitcoin', 'ethereum', 'solana']),
     alerts: store.get('alerts', []),
     notifications: store.get('notifications', [
-      { id: 1, text: 'Bem-vindo ao cript-on! Crie alertas de preço no painel de cada moeda.', at: Date.now(), read: false }
+      { id: 1, text: 'Bem-vindo ao cript-one! Crie alertas de preço no painel de cada moeda.', at: Date.now(), read: false }
     ]),
     trendTab: 'active',
     fiat: store.get('fiat', 'usd'),
@@ -166,7 +166,7 @@
       state.live = true;
       state.updatedAt = new Date();
     } catch (err) {
-      console.warn('[cript-on] CoinGecko indisponível, usando dados de exemplo.', err);
+      console.warn('[cript-one] CoinGecko indisponível, usando dados de exemplo.', err);
       if (!state.coins.length) state.coins = D.fallbackCoins.map(c => ({ ...c }));
       state.live = false;
     }
@@ -288,7 +288,7 @@
         if (!pts || pts.length < 2) throw new Error('sem dados');
         state.chartCache[key] = { t: Date.now(), pts };
       } catch (err) {
-        console.warn('[cript-on] gráfico indisponível, gerando série ilustrativa.', err);
+        console.warn('[cript-one] gráfico indisponível, gerando série ilustrativa.', err);
         pts = fakeSeries(byId(id), range);
       }
     }
@@ -411,12 +411,11 @@
   /* No GitHub Pages lemos o news.json direto do repositório (raw), que atualiza
      assim que o robô salva; no computador usamos o arquivo local. */
   function newsUrls() {
+    // funciona em qualquer endereço (github.io ou domínio próprio)
     const urls = [];
-    const h = location.hostname;
-    if (h.endsWith('.github.io')) {
-      const owner = h.split('.')[0];
-      const repo = location.pathname.split('/').filter(Boolean)[0] || h;
-      urls.push(`https://raw.githubusercontent.com/${owner}/${repo}/main/news.json`);
+    const s = D.site || {};
+    if (s.repo && location.protocol.startsWith('http') && !/^(localhost|127\.)/.test(location.hostname)) {
+      urls.push(`https://raw.githubusercontent.com/${s.repo}/${s.branch || 'main'}/news.json`);
     }
     urls.push('news.json');
     return urls;
@@ -436,7 +435,7 @@
         newsUpdatedAt = data.updated_at ? new Date(data.updated_at) : null;
         break;
       } catch (err) {
-        console.warn('[cript-on] não consegui ler', url, err);
+        console.warn('[cript-one] não consegui ler', url, err);
       }
     }
     newsLoaded = true;
@@ -460,7 +459,7 @@
       $('#heroTitle').textContent = newsLoaded ? 'As notícias estão a caminho' : 'Carregando notícias…';
       $('#heroMeta').textContent = '';
       $('#heroSummary').textContent = newsLoaded
-        ? 'O robô do cript-on busca notícias do mundo todo a cada 30 minutos. Volte em instantes.'
+        ? 'O robô do cript-one busca notícias do mundo todo a cada 30 minutos. Volte em instantes.'
         : '';
       read.hidden = true;
       return;
@@ -730,8 +729,8 @@
 
   function about() {
     openModal(`
-      <h2 id="modalTitle">Sobre o cript-on</h2>
-      <p>O cript-on reúne as principais notícias do mercado cripto do mundo todo, mostra de que país cada uma veio e permite alternar entre o texto original e a tradução para o português.</p>
+      <h2 id="modalTitle">Sobre o cript-one</h2>
+      <p>O cript-one reúne as principais notícias do mercado cripto do mundo todo, mostra de que país cada uma veio e permite alternar entre o texto original e a tradução para o português.</p>
       <p>As cotações e os gráficos são atualizados automaticamente a cada minuto com dados da CoinGecko. Você pode salvar moedas favoritas e criar alertas de preço — tudo fica guardado no seu navegador.</p>
       <p class="note">As informações do site têm caráter informativo e não constituem recomendação de investimento.</p>`);
   }
@@ -900,7 +899,7 @@
     const r = currentRoute();
     $$('[data-view]').forEach(v => { v.hidden = v.dataset.view !== r; });
     $$('.main-nav [data-route]').forEach(a => a.classList.toggle('active', a.dataset.route === r));
-    document.title = (r ? ROUTES[r] + ' · ' : '') + 'cript-on — Mais que notícias, o seu radar cripto';
+    document.title = (r ? ROUTES[r] + ' · ' : '') + 'cript-one — Mais que notícias, o seu radar cripto';
     $('#mainNav').classList.remove('open');
     if (r === '') {
       requestAnimationFrame(drawChart);

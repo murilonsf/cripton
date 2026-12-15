@@ -3,10 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>cript-on — Mais que notícias, o seu radar cripto</title>
+  <title>cript-one — Mais que notícias, o seu radar cripto</title>
   <meta name="description" content="Notícias internacionais do mundo cripto, traduzidas e organizadas, com cotações em tempo real.">
   <meta name="theme-color" content="#060a13">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Prévia ao compartilhar o link (WhatsApp, Instagram, X, LinkedIn…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="cript-one">
+  <meta property="og:title" content="cript-one — Mais que notícias, o seu radar cripto">
+  <meta property="og:description" content="Notícias cripto do mundo todo traduzidas para o português, cotações em tempo real, câmbio em reais, análises e calendário.">
+  <meta property="og:image" content="https://murilonsf.github.io/cripton/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://murilonsf.github.io/cripton/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,9 +32,9 @@
   <!-- ============ TOPO ============ -->
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="logo" href="#" aria-label="cript-on — início">
+      <a class="logo" href="#" aria-label="cript-one — início">
         <img src="logo.svg" alt="" width="30" height="30">
-        <span>cript-on</span>
+        <span>cript-one</span>
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Menu principal">
@@ -33,7 +48,7 @@
           <button type="button" class="nav-more-btn" data-toggle="morePanel">Mais <i data-icon="chevron"></i></button>
           <div class="dropdown-panel small" id="morePanel" hidden>
             <a href="#/glossario">Glossário cripto</a>
-            <button type="button" data-about>Sobre o cript-on</button>
+            <button type="button" data-about>Sobre o cript-one</button>
             <a href="https://www.coingecko.com/pt" target="_blank" rel="noopener">Dados por CoinGecko</a>
           </div>
         </div>
@@ -220,7 +235,7 @@
         <div class="inst-icon"><i data-icon="globe"></i></div>
         <p class="inst-kicker">Notícias do mundo</p>
         <h3>Notícias do mundo, <strong>em tempo real.</strong></h3>
-        <p>O cript-on traz as principais notícias internacionais, traduzidas e organizadas para você tomar melhores decisões.</p>
+        <p>O cript-one traz as principais notícias internacionais, traduzidas e organizadas para você tomar melhores decisões.</p>
         <button type="button" class="link-more" data-about>Saiba mais <i data-icon="arrow"></i></button>
       </section>
     </aside>
@@ -238,8 +253,9 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <a class="logo" href="#"><img src="logo.svg" alt="" width="30" height="30"><span>cript-on</span></a>
+        <a class="logo" href="#"><img src="logo.svg" alt="" width="30" height="30"><span>cript-one</span></a>
         <p>Mais que notícias, o seu radar cripto.</p>
+        <div class="social-links" id="socialLinks"></div>
       </div>
       <ul class="features">
         <li><i data-icon="globe"></i><span>Notícias internacionais<br>com tradução</span></li>
@@ -249,7 +265,7 @@
         <li><i data-icon="layout"></i><span>Plataforma moderna<br>e intuitiva</span></li>
       </ul>
     </div>
-    <p class="copyright">© <span id="year"></span> cript-on · Cotações fornecidas por <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · Não é recomendação de investimento.</p>
+    <p class="copyright">© <span id="year"></span> cript-one · Cotações fornecidas por <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · Não é recomendação de investimento.</p>
   </footer>
 
   <!-- Modal e toasts -->

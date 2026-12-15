@@ -1,0 +1,11 @@
+{
+  "name": "cript-one",
+  "short_name": "cript-one",
+  "description": "Notícias cripto do mundo todo, cotações e câmbio em reais.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#060a13",
+  "theme_color": "#060a13",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+            { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   cript-on — dados de exemplo
+   cript-one — dados de exemplo
    --------------------------------------------------------------------------
    As NOTÍCIAS reais ficam em news.json, gerado automaticamente pelo robô
    fetch_news.py (GitHub Actions) a cada 30 minutos.
@@ -8,6 +8,15 @@
    ========================================================================== */
 
 window.CRIPTON_DATA = {
+
+  /* ---------- Configuração do site ---------- */
+  site: {
+    name: 'cript-one',
+    repo: 'murilonsf/cripton',      // repositório do GitHub (de onde vem o news.json)
+    branch: 'main',
+    // Redes sociais: preencha com o @ (sem o @) e os ícones aparecem no rodapé
+    social: { instagram: '', tiktok: '' }
+  },
 
   /* Países: código (bandeira em flagcdn.com) -> nome e idioma original */
   countries: {

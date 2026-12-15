@@ -1,5 +1,5 @@
 /* ==========================================================================
-   cript-on — estilos
+   cript-one — estilos
    ========================================================================== */
 
 :root {
@@ -725,3 +725,10 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   .mk-table td, .mk-table th { padding: 9px 6px; }
   .search { min-width: 44px; }
 }
+
+/* redes sociais no rodapé */
+.social-links { display: flex; gap: 8px; margin-top: 10px; }
+.social-links:empty { display: none; }
+.social-links a { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--border-2); display: inline-flex; align-items: center; justify-content: center; color: var(--muted); }
+.social-links a:hover { color: #fff; border-color: var(--blue); }
+.social-links svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   cript-on — páginas internas
+   cript-one — páginas internas
    Notícias · Mercados · Câmbio · Análises · Calendário · Glossário
    + faixa de indicadores no topo e cartões extras da página inicial.
 
@@ -101,7 +101,7 @@
     try { fx = await awesomeLast(codes); src = 'AwesomeAPI'; } catch {
       try { fx = await awesomeLast(FRANKFURTER_OK); src = 'AwesomeAPI'; } catch {
         try { fx = await frankfurterLast(codes); src = 'Frankfurter (Banco Central Europeu)'; } catch (e) {
-          console.warn('[cript-on] câmbio indisponível', e);
+          console.warn('[cript-one] câmbio indisponível', e);
         }
       }
     }
@@ -346,7 +346,7 @@
         </div>
         <div class="news-grid" id="npGrid"></div>
         <section class="card sources-card"><h2>Fontes</h2><p id="npSources" class="muted"></p>
-          <p class="muted small">O cript-on mostra o título e um trecho do feed RSS público de cada site, sempre com link para a matéria completa. As traduções são automáticas.</p></section>`;
+          <p class="muted small">O cript-one mostra o título e um trecho do feed RSS público de cada site, sempre com link para a matéria completa. As traduções são automáticas.</p></section>`;
       $('#npQ').addEventListener('input', e => { ext.nf.q = e.target.value.trim().toLowerCase(); updateNoticias(); });
       $('#npCountry').addEventListener('change', e => { ext.nf.country = e.target.value; updateNoticias(); });
       $('#npSource').addEventListener('change', e => { ext.nf.source = e.target.value; updateNoticias(); });
@@ -687,7 +687,7 @@
   function gcalLink(e) {
     const a = e.date, b = new Date(a.getTime() + 864e5);
     const f = d => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
-    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.title)}&dates=${f(a)}/${f(b)}&details=${encodeURIComponent(e.desc + ' (via cript-on)')}`;
+    return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.title)}&dates=${f(a)}/${f(b)}&details=${encodeURIComponent(e.desc + ' (via cript-one)')}`;
   }
   function renderCalendario() {
     const root = $('#pageCalendario');
@@ -813,7 +813,22 @@
 
   /* data-coin dentro das tabelas/análises é tratado pelo app.js (abre o gráfico na página inicial) */
 
+  /* links das redes sociais no rodapé (preencha em data.js → site.social) */
+  function renderSocial() {
+    const el = $('#socialLinks'), soc = (D.site && D.site.social) || {};
+    if (!el) return;
+    const ICON = {
+      instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>',
+      tiktok: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.5 5 4.8"/>'
+    };
+    const URL = { instagram: h => `https://instagram.com/${h}`, tiktok: h => `https://www.tiktok.com/@${h}` };
+    el.innerHTML = Object.entries(soc).filter(([k, h]) => h && URL[k]).map(([k, h]) =>
+      `<a href="${URL[k](encodeURIComponent(h))}" target="_blank" rel="noopener" aria-label="${k}" title="@${esc(h)}">
+        <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg></a>`).join('');
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    renderSocial();
     renderHomeEvents();
     loadFX(); loadGlobal(); loadFng(); loadTip();
     setInterval(loadFX, 2 * 60e3);

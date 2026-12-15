@@ -1,4 +1,4 @@
-# cript-on 🌐₿
+# cript-one 🌐₿
 
 > Mais que notícias, o seu radar cripto.
 
@@ -50,6 +50,20 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 
 Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns minutos os horários agendados, e isso é normal.
 
+## Domínio próprio
+
+1. **GitHub**: Settings → Pages → *Custom domain* → digite o domínio (ex.: `seudominio.com`) → **Save**. Isso cria o arquivo `CNAME` no repositório.
+2. **Squarespace** (onde ficam os domínios comprados no Google): Domínios → seu domínio → **DNS** → *Custom records*:
+   - 4 registros **A**, host `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - 1 registro **CNAME**, host `www`, valor `murilonsf.github.io`
+   - Apague registros A/AAAA/CNAME antigos que já estiverem no `@` e no `www` (por exemplo, os do site padrão da Squarespace).
+3. Espere a verificação (de minutos a algumas horas) e marque **Enforce HTTPS** em Settings → Pages.
+4. Troque `https://murilonsf.github.io/cripton/` pelo novo endereço nas tags `og:image` do `index.html`.
+
+## Redes sociais
+
+Preencha os @ em `data.js` → `site.social` (`instagram`, `tiktok`) e os ícones aparecem no rodapé.
+
 ## Personalizar
 
 - **Adicionar ou remover fontes**: edite a lista `FEEDS` no topo do `fetch_news.py`. Se um feed sair do ar, o robô apenas o ignora.
@@ -64,7 +78,7 @@ Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns m
 
 ## Créditos e direitos
 
-- As notícias pertencem aos respectivos sites (Cointelegraph, CoinDesk, Decrypt, Portal do Bitcoin, Livecoins, BTC-ECHO, Journal du Coin, CoinPost). O cript-on mostra apenas título, um trecho curto do RSS e o link para a matéria completa.
+- As notícias pertencem aos respectivos sites (Cointelegraph, CoinDesk, Decrypt, Portal do Bitcoin, Livecoins, BTC-ECHO, Journal du Coin, CoinPost). O cript-one mostra apenas título, um trecho curto do RSS e o link para a matéria completa.
 - Cotações: CoinGecko · Tradução: MyMemory · Bandeiras: flagcdn.com
 
 As informações do site têm caráter informativo e não constituem recomendação de investimento.  

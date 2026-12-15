@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-cript-on — robô de notícias
+cript-one — robô de notícias
 ----------------------------
 Lê feeds RSS de sites de notícias cripto de vários países, traduz títulos e
 resumos para o português (API gratuita MyMemory) e grava tudo em news.json.
@@ -47,7 +47,7 @@ MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
 TRANSLATE_BUDGET = 3000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
-UA = "Mozilla/5.0 (compatible; cript-on-news-bot/1.0; +https://github.com/)"
+UA = "Mozilla/5.0 (compatible; cript-one-news-bot/1.0; +https://github.com/)"
 
 # --------------------------------------------------------------------------
 # Classificação automática (categoria e moeda relacionada)
