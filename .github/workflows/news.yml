@@ -3,7 +3,7 @@ name: Atualizar notícias
 on:
   schedule:
     - cron: "7,37 * * * *"   # a cada 30 min (minutos 7 e 37; evita o pico das horas cheias)
-  workflow_dispatch:         # permite rodar manualmente pela aba Actions
+  workflow_dispatch:         # permite rodar manualmente pela aba Actions 
   push:                      # roda na hora quando o robô ou este arquivo mudam
     paths:
       - fetch_news.py
