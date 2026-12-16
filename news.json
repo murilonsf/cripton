@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T14:06:44.942518Z",
+ "updated_at": "2026-12-16T14:07:59.862417Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -599,7 +599,7 @@
    "lead_orig": "この記事のポイント上場後に約2,500万XRPのXRPを積み増しSBIの出資は含み損約1億1,080万ドルXRP保有拡大仮想通貨XRPを保有するナスダック上場企業エバーノースは15日、11月30日時点で5億XRP超のXRPを保有していると発表した。",
    "title_pt": "A Evernorth, empresa listada nos EUA e com participação da SBI, detém mais de 500 milhões de XRP e inicia a gestão ativa de parte deles",
    "summary_pt": "A Evernym, listada na Nasdaq, detinha mais de 500 milhões de XRP em 30 de novembro e começou a gerenciar ativamente parte de seus XRP. Os investimentos relacionados à SBI Holdings registraram uma perda não realizada de aproximadamente US$ 110,8 milhões.",
-   "lead_pt": null,
+   "lead_pt": "Após a publicação deste artigo, foram adicionados cerca de 25 milhões de XRP. O investimento da SBI apresenta uma perda não realizada de aproximadamente US$ 110,8 milhões. A Evernym, empresa listada na Nasdaq que detém a criptomoeda XRP, anunciou no dia 15 que, em 30 de novembro, possuía mais de 500 milhões de XRP.",
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -615,7 +615,7 @@
    "lead_orig": "この記事のポイント平均取得単価722万3915円、7日公表分を約8％下回る10日決議の上限5億円枠で3回目の購入、累計1億9,000万円上限5億円の購入枠から1.2億円リミックスポイントは16日、ビットコイン（BTC）を1億2000万円分追加購入したと発表した。取得量は16.61149087BTC。平均取得単価は722万3915円となる。",
    "title_pt": "Remix Point compra mais 16,61 Bitcoins, totalizando mais de 26 BTC em 3 dias",
    "summary_pt": "A Remix Point anunciou no dia 16 que comprou mais 120 milhões de ienes em Bitcoins. A quantidade adquirida foi de 16,61149087 BTC, com um preço médio de aquisição de ¥ 7.223.915. Essa foi a terceira compra dentro do limite de 500 milhões de ienes estabelecido pela resolução do dia 10, após as compras dos dias 14 e 15, totalizando 190 milhões de ienes.",
-   "lead_pt": null,
+   "lead_pt": "Pontos-chave deste artigo: Preço médio de aquisição de ¥ 7.223.915, cerca de 8% abaixo do valor divulgado no dia 7. Terceira compra dentro do limite de ¥ 500 milhões aprovado no dia 10. Total de ¥ 190 milhões adquiridos, restando ¥ 120 milhões do limite de compra de ¥ 500 milhões. A Remixpoint anunciou no dia 16 que comprou mais ¥ 120 milhões em Bitcoin (BTC). A quantidade adquirida foi de 16,61149087 BTC. O preço médio de aquisição unitário foi de 7.223.915 ienes.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -631,7 +631,7 @@
    "lead_orig": "この記事のポイントセキュリタイズと協業トークン化ファンドの純資産価値（NAV）を提供耐量子署名をテストオンチェーン金融のインフラを開発するレッドストーン（RedStone）とトークン化大手セキュリタイズ（Securitize）は15日、暗号資産（仮想通貨）イーサリアム（ETH）のテストネット「Sepolia」上でレッドストーンが、耐量子署名を行ったオラ…",
    "title_pt": "Redstone, empresa fornecedora de oráculos, aplica assinaturas pós-quânticas aos dados de fundos tokenizados na rede de testes da ETH",
    "summary_pt": "A Redstone e a Securitize anunciaram que a Redstone forneceu dados de oráculo com assinaturas resistentes a computação quântica na testnet da criptomoeda Ethereum. Eles explicaram a importância desta iniciativa, entre outros aspectos.",
-   "lead_pt": null,
+   "lead_pt": "A RedStone, que desenvolve infraestrutura financeira on-chain para testar assinaturas resistentes a computação quântica, e a Securitize, líder em tokenização, anunciaram no dia 15 que a RedStone realizou uma assinatura resistente a computação quântica na testnet \"Sepolia\" da criptomoeda Ethereum (ETH)...",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -647,7 +647,7 @@
    "lead_orig": "この記事のポイント純入金は約2万1900BTC、保有量の約52％売却の開示なし、当日は監査人交代を開示8,410BTC、1日で最大の入金ビットコイン保有企業のメタプラネットに関連するウォレットから、米東部時間15日、コインベースの機関投資家向けサービス「コインベース・プライム（CoinbasePrime）」の入金アドレスへ計8,410ビットコイン（BTC）が送られた。",
    "title_pt": "Carteira relacionada à Metaplanet deposita 8.410 Bitcoins na Coinbase = Análise",
    "summary_pt": "De acordo com a Kairos Research, uma carteira associada à Metaplanet depositou 8.410 BTC na Coinbase Prime no dia 15, horário da costa leste dos EUA. Os depósitos líquidos desde 3 de dezembro totalizam cerca de 21.900 BTC, o que representa aproximadamente 52% dos ativos mantidos. A empresa não divulgou a venda.",
-   "lead_pt": null,
+   "lead_pt": "Os pontos principais deste artigo são: um depósito líquido de aproximadamente 21.900 BTC; nenhuma divulgação sobre a venda de cerca de 52% dos ativos; divulgação da troca de auditor no mesmo dia; 8.410 BTC; o maior depósito em um único dia. No dia 15, horário da costa leste dos Estados Unidos, um total de 8.410 Bitcoins (BTC) foi enviado de uma carteira associada à Metaplanet, uma empresa que detém Bitcoins, para o endereço de depósito do \"Coinbase Prime\", o serviço da Coinbase voltado para investidores institucionais.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -663,7 +663,7 @@
    "lead_orig": "この記事のポイント15年以上休眠、2万3,100BTC移動5年以上休眠、12万8,773BTC移動休眠ビットコイン15年以上動いていなかった2万3,100BTCのビットコイン（1,600億円以上）が、14日までの30日間にブロックチェーン上で移動し、過去最大となった。仮想通貨企業ギャラクシーの調査部門ギャラクシー・リサーチが15日にXで公表した。",
    "title_pt": "Bitcoins que estavam inativos há mais de 15 anos, com valor equivalente a ¥ 160 bilhões, foram movimentados em 30 dias. Seria uma medida contra computadores quânticos?",
    "summary_pt": "A Galaxy Research, divisão de pesquisa da empresa de criptomoedas Galaxy, anunciou que, nos 30 dias anteriores a 14 de setembro, foram movimentados 23.100 BTC que estavam inativos há mais de 15 anos, um valor cerca de 10 vezes maior do que o recorde anterior. Há fortes indícios de que isso seja uma preparação para os computadores quânticos.",
-   "lead_pt": null,
+   "lead_pt": "Destaques deste artigo: 23.100 BTC (mais de US$ 4,2 bilhões) que estavam inativos há mais de 15 anos foram movimentados. 128.773 BTC que estavam inativos há mais de 5 anos foram movimentados. Os 23.100 BTC (mais de US$ 4,2 bilhões) que estavam inativos há mais de 15 anos foram movimentados na blockchain nos 30 dias anteriores ao dia 14, tornando-se a maior movimentação já registrada. A Galaxy Research, divisão de pesquisa da empresa de criptomoedas Galaxy, anunciou a informação no X no dia 15.",
    "category": "bitcoin",
    "coin": "BTC"
   },
