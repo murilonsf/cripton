@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T14:07:59.862417Z",
+ "updated_at": "2026-12-16T15:00:56.747943Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bac04f827e05",
+   "url": "https://portaldobitcoin.uol.com.br/strategy-admite-que-exagerou-na-emissao-de-acoes-para-comprar-bitcoin/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-16T14:37:00Z",
+   "title_orig": "Strategy admite que exagerou na emissão de ações para comprar Bitcoin",
+   "summary_orig": "Strategy reconhece que emitiu ações preferenciais STRC acima da demanda do mercado e tem intensificado a recompra desses papéis",
+   "lead_orig": "A Strategy de Michael Saylor construiu sua marca com base em uma convicção inabalável. Um de seus executivos acaba de apresentar algo mais raro: um mea-culpa. Falando no Bitcoin Treasuries Podcast , Chaitanya “CJ” Jain, diretor de relações com investidores da Strategy, admitiu que a empresa vendeu ações preferenciais demais de seu produto principal, o Stretch (STRC), durante os primeiros e eufóricos meses de 2026.",
+   "title_pt": "Strategy admite que exagerou na emissão de ações para comprar Bitcoin",
+   "summary_pt": "Strategy reconhece que emitiu ações preferenciais STRC acima da demanda do mercado e tem intensificado a recompra desses papéis",
+   "lead_pt": "A Strategy de Michael Saylor construiu sua marca com base em uma convicção inabalável. Um de seus executivos acaba de apresentar algo mais raro: um mea-culpa. Falando no Bitcoin Treasuries Podcast , Chaitanya “CJ” Jain, diretor de relações com investidores da Strategy, admitiu que a empresa vendeu ações preferenciais demais de seu produto principal, o Stretch (STRC), durante os primeiros e eufóricos meses de 2026.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "1e76fac4b6af",
+   "url": "https://livecoins.com.br/governo-americano-acusa-cidadao-chines-de-facilitar-fraudes-milionarias-com-criptomoedas-em-myanmar/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-16T14:07:59Z",
+   "title_orig": "Governo americano acusa cidadão chinês de facilitar fraudes milionárias com criptomoedas em Myanmar",
+   "summary_orig": "EUA se mostram interessados em combater complexos de golpes na fronteira do Myanmar",
+   "lead_orig": "O Departamento de Justiça dos EUA anunciou nesta terça-feira (15) acusações criminais contra Wu Huagang, também conhecido como Jerry, suspeito de fornecer infraestrutura de comunicação que dava suporte a um completo de golpes em Myanmar. A empresa controlada pelo chinês seria a Laos Mobile.",
+   "title_pt": "Governo americano acusa cidadão chinês de facilitar fraudes milionárias com criptomoedas em Myanmar",
+   "summary_pt": "EUA se mostram interessados em combater complexos de golpes na fronteira do Myanmar",
+   "lead_pt": "O Departamento de Justiça dos EUA anunciou nesta terça-feira (15) acusações criminais contra Wu Huagang, também conhecido como Jerry, suspeito de fornecer infraestrutura de comunicação que dava suporte a um completo de golpes em Myanmar. A empresa controlada pelo chinês seria a Laos Mobile.",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "58542d75ab30",
-   "url": "https://livecoins.com.br/ataques-ao-setor-cripto-causaram-perdas-de-us-96-bilhoes-aponta-certik/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-15T17:54:43Z",
-   "title_orig": "Ataques ao setor cripto causaram perdas de US$ 9,6 bilhões, aponta CertiK",
-   "summary_orig": "CertiK afirma ter identificado 850 incidentes de segurança em 2026",
-   "lead_orig": "Em relatório publicado nesta terça-feira (15), a CertiK revelou que o setor de criptomoedas perdeu US$ 9,6 bilhões em 2026 com ataques. Deste total, mais de 80% estão ligados à exploração de vulnerabilidades, chegando a US$ 7,76 bilhões. O principal destaque fica obviamente para o roubo de US$ 6,39 bilhões contra a corretora Binance, sendo tanto a maior perda do ano quanto da história.",
-   "title_pt": "Ataques ao setor cripto causaram perdas de US$ 9,6 bilhões, aponta CertiK",
-   "summary_pt": "CertiK afirma ter identificado 850 incidentes de segurança em 2026",
-   "lead_pt": "Em relatório publicado nesta terça-feira (15), a CertiK revelou que o setor de criptomoedas perdeu US$ 9,6 bilhões em 2026 com ataques. Deste total, mais de 80% estão ligados à exploração de vulnerabilidades, chegando a US$ 7,76 bilhões. O principal destaque fica obviamente para o roubo de US$ 6,39 bilhões contra a corretora Binance, sendo tanto a maior perda do ano quanto da história.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "2b5eb968fc03",
-   "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T17:43:48Z",
-   "title_orig": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A WisdomTree obtém uma concessão da SEC que pode abrir o mercado de ETFs de US$ 16 trilhões para a tokenização",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
