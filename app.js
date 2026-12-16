@@ -165,20 +165,35 @@
       state.coins = list;
       state.live = true;
       state.updatedAt = new Date();
+      store.set('lastMarkets', { t: Date.now(), list: list.map(({ sparkline_in_7d, ...c }) => c) });
     } catch (err) {
-      console.warn('[cript-one] CoinGecko indisponível, usando dados de exemplo.', err);
-      if (!state.coins.length) state.coins = D.fallbackCoins.map(c => ({ ...c }));
+      console.warn('[cript-one] CoinGecko indisponível, mantendo a última cotação real.', err);
+      const last = store.get('lastMarkets', null);
+      if (!state.coins.length && last) { state.coins = last.list; state.updatedAt = new Date(last.t); }
       state.live = false;
     }
-    if (!byId(state.selected)) state.selected = state.coins[0]?.id;
-    renderStatus();
-    renderMarkets();
-    renderFavorites();
-    renderTrendCoins();
-    renderCoinPanel();
-    renderNews();          // a variação da moeda aparece nas notícias
+    if (state.coins.length && !byId(state.selected)) state.selected = state.coins[0].id;
+    keepFocus(() => {
+      renderStatus();
+      renderMarkets();
+      renderFavorites();
+      renderTrendCoins();
+      renderCoinPanel();
+      renderNews();          // a variação da moeda aparece nas notícias
+      window.CR?.onMarkets?.();
+    });
     checkAlerts();
-    window.CR?.onMarkets?.();
+  }
+
+  /* Redesenha sem tirar o foco de quem navega pelo teclado */
+  function keepFocus(render) {
+    const el = document.activeElement;
+    const box = el?.parentElement?.closest('[id]');
+    const data = el ? [...el.attributes].filter(a => a.name.startsWith('data-')) : [];
+    render();
+    if (!box || !data.length || el.isConnected) return;
+    const sel = el.tagName + data.map(a => `[${a.name}="${CSS.escape(a.value)}"]`).join('');
+    document.getElementById(box.id)?.querySelector(sel)?.focus({ preventScroll: true });
   }
 
   function renderStatus() {
@@ -187,17 +202,16 @@
     el.classList.toggle('offline', !state.live);
     $('#statusText').textContent = state.live
       ? `Ao vivo · atualizado às ${state.updatedAt.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`
-      : 'Offline · exibindo valores de exemplo';
+      : state.updatedAt ? `Sem conexão · cotações de ${fmtDate(state.updatedAt)}` : 'Cotações indisponíveis no momento';
   }
 
   function coinRow(c, { removable = false } = {}) {
     const ch = c.price_change_percentage_24h;
-    return `<li><button type="button" class="coin-row ${c.id === state.selected ? 'active' : ''}" data-coin="${esc(c.id)}">
+    return `<li class="${removable ? 'removable' : ''}"><button type="button" class="coin-row ${c.id === state.selected ? 'active' : ''}" data-coin="${esc(c.id)}">
       ${coinIcon(c)}
       <span class="cr-name"><b>${esc(c.symbol.toUpperCase())}</b><small>${esc(c.name)}</small></span>
       <span class="cr-price"><b>${fmtPrice(c.current_price)}</b><small class="${cls(ch)}">${fmtPct(ch)}</small></span>
-      ${removable ? `<span class="fav-remove" data-unfav="${esc(c.id)}" role="button" aria-label="Remover dos favoritos">${icon('x')}</span>` : ''}
-    </button></li>`;
+    </button>${removable ? `<button type="button" class="fav-remove" data-unfav="${esc(c.id)}" aria-label="Remover ${esc(c.name)} dos favoritos">${icon('x')}</button>` : ''}</li>`;
   }
 
   function renderMarkets() {
@@ -279,6 +293,7 @@
     if (cached && Date.now() - cached.t < 120_000) {
       pts = cached.pts;
     } else {
+      $('#chartLoading').textContent = 'Carregando gráfico…';
       $('#chartLoading').hidden = false;
       try {
         const res = await fetch(`${API}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=usd&days=${range}`);
@@ -288,11 +303,18 @@
         if (!pts || pts.length < 2) throw new Error('sem dados');
         state.chartCache[key] = { t: Date.now(), pts };
       } catch (err) {
-        console.warn('[cript-one] gráfico indisponível, gerando série ilustrativa.', err);
-        pts = fakeSeries(byId(id), range);
+        console.warn('[cript-one] gráfico indisponível', err);
+        pts = cached?.pts || [];
       }
     }
     if (token !== state.chartToken) return;   // usuário já trocou de moeda/período
+    if (!pts.length) {
+      state.chartPoints = [];
+      $('#chartSvg').innerHTML = '';
+      $('#chartLoading').hidden = false;
+      $('#chartLoading').textContent = 'Gráfico indisponível agora. Tente de novo em 1 minuto.';
+      return;
+    }
     if (pts.length > 400) {
       const step = Math.ceil(pts.length / 400);
       pts = pts.filter((_, i) => i % step === 0 || i === pts.length - 1);
@@ -300,26 +322,6 @@
     state.chartPoints = pts;
     $('#chartLoading').hidden = true;
     drawChart();
-  }
-
-  /* Série ilustrativa (ponte browniana) usada só quando a API falha */
-  function fakeSeries(c, range) {
-    const price = c?.current_price || 100;
-    const days = range === 'max' ? 2500 : Number(range);
-    const vol = { 1: 0.012, 7: 0.03, 30: 0.06, 90: 0.1, 365: 0.18, max: 0.35 }[range] || 0.03;
-    let seed = [...(c?.id || 'x')].reduce((a, ch) => a + ch.charCodeAt(0), 0) * 31 + days;
-    const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
-    const startPrice = range === '1'
-      ? price / (1 + (c?.price_change_percentage_24h || 0) / 100)
-      : price * (1 - (rnd() - 0.35) * vol * 2);
-    const n = 140, walk = [0];
-    for (let i = 1; i < n; i++) walk.push(walk[i - 1] + (rnd() - 0.5));
-    const end = Date.now(), start = end - days * 864e5;
-    return walk.map((w, i) => {
-      const t = i / (n - 1);
-      const bridge = w - walk[n - 1] * t;
-      return [start + (end - start) * t, Math.max(price * 0.01, startPrice + (price - startPrice) * t + bridge * price * vol * 0.35)];
-    });
   }
 
   function drawChart() {
@@ -766,10 +768,19 @@
   let lastFocus = null;
   function openModal(html) {
     lastFocus = document.activeElement;
+    delete $('#modalBody').dataset.news;   // não herda a notícia aberta antes
     $('#modalBody').innerHTML = html;
     $('#modal').hidden = false;
     document.body.style.overflow = 'hidden';
     $('#modalClose').focus();
+  }
+  /* Tab circula só dentro da janela aberta */
+  function trapFocus(e) {
+    const items = $$('button, a[href], input, select', $('#modal'));
+    const first = items[0], last = items[items.length - 1];
+    const inside = $('#modal').contains(document.activeElement);
+    if (e.shiftKey && (!inside || document.activeElement === first)) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && (!inside || document.activeElement === last)) { e.preventDefault(); first.focus(); }
   }
   function closeModal() {
     $('#modal').hidden = true;
@@ -857,7 +868,7 @@
       // Notícias
       const newsSearch = t.closest('[data-news-search]');
       if (newsSearch) { openNews(newsSearch.dataset.newsSearch); clearSearch(); return; }
-      const newsEl = t.closest('[data-news]:not(a)');
+      const newsEl = t.closest('[data-news]:not(#modalBody)');
       if (newsEl) { openNews(newsEl.dataset.news); return; }
 
       // Excluir alerta
@@ -892,7 +903,9 @@
         closePanels();
         $('#searchResults').hidden = true;
       }
+      if (e.key === 'Tab' && !$('#modal').hidden) trapFocus(e);
       if (e.key === 'Enter' && e.target.matches('[data-news]')) openNews(e.target.dataset.news);
+      if (e.key === 'Enter' && e.target.matches('li[data-coin]')) selectCoin(e.target.dataset.coin, { scroll: true });
       if (e.key === '/' && !e.target.matches('input, textarea, select')) { e.preventDefault(); $('#searchInput').focus(); }
     });
 
@@ -1036,7 +1049,10 @@
     setInterval(loadNews, NEWS_REFRESH_MS);
     await loadMarkets();
     loadChart();
-    setInterval(loadMarkets, REFRESH_MS);
+    setInterval(async () => {
+      await loadMarkets();
+      if (!state.chartPoints.length) loadChart();   // o gráfico tinha falhado: tenta de novo
+    }, REFRESH_MS);
   }
 
   window.CR = Object.assign(window.CR || {}, {

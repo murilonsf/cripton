@@ -372,8 +372,9 @@
     $$('#npCats button').forEach(b => b.classList.toggle('active', b.dataset.npCat === f.cat));
     $$('#npLang button').forEach(b => b.classList.toggle('active', (b.dataset.npLang === 'pt') === CR.state.translated));
     const cSel = $('#npCountry'), sSel = $('#npSource');
-    cSel.innerHTML = `<option value="">Todos os países</option>` + countries.map(c => `<option value="${c}" ${c === f.country ? 'selected' : ''}>${esc(CR.country({ country: c }).full)}</option>`).join('');
-    sSel.innerHTML = `<option value="">Todas as fontes</option>` + sources.map(s => `<option ${s === f.source ? 'selected' : ''}>${esc(s)}</option>`).join('');
+    const setOpts = (el, html) => { if (el.dataset.html !== html) { el.dataset.html = html; el.innerHTML = html; } };
+    setOpts(cSel, `<option value="">Todos os países</option>` + countries.map(c => `<option value="${c}" ${c === f.country ? 'selected' : ''}>${esc(CR.country({ country: c }).full)}</option>`).join(''));
+    setOpts(sSel, `<option value="">Todas as fontes</option>` + sources.map(s => `<option ${s === f.source ? 'selected' : ''}>${esc(s)}</option>`).join(''));
     const list = news.filter(n => (f.cat === 'todas' || n.category === f.cat)
       && (!f.country || n.country === f.country) && (!f.source || n.source === f.source)
       && (!f.q || [n.title_orig, n.title_pt, n.summary_orig, n.summary_pt].filter(Boolean).join(' ').toLowerCase().includes(f.q)));
@@ -434,11 +435,11 @@
     const shown = list.slice(0, limit);
     const favs = CR.state.favorites;
     $('#mkTable').innerHTML = `<thead><tr><th></th>${MK_COLS.map(([k, label, c]) =>
-      `<th class="${c} ${k === sort ? 'sorted' : ''}" ${k !== 'spark' ? `data-mk-sort="${k}"` : ''}>${label}${k === sort ? (dir > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead>
+      `<th class="${c} ${k === sort ? 'sorted' : ''}" ${k === sort ? `aria-sort="${dir > 0 ? 'ascending' : 'descending'}"` : ''}>${k === 'spark' ? label : `<button type="button" data-mk-sort="${k}">${label}${k === sort ? (dir > 0 ? ' ↑' : ' ↓') : ''}</button>`}</th>`).join('')}</tr></thead>
       <tbody>${shown.map(c => `<tr data-coin="${esc(c.id)}">
         <td><button type="button" class="star ${favs.includes(c.id) ? 'on' : ''}" data-mk-fav="${esc(c.id)}" aria-label="Favoritar">${icon('star')}</button></td>
         <td class="num muted hide-sm">${c.market_cap_rank ?? '—'}</td>
-        <td><span class="mk-name">${CR.coinIcon(c, 'sm')}<b>${esc(c.name)}</b><small>${esc(c.symbol.toUpperCase())}</small></span></td>
+        <td><button type="button" class="mk-name" data-coin="${esc(c.id)}">${CR.coinIcon(c, 'sm')}<b>${esc(c.name)}</b><small>${esc(c.symbol.toUpperCase())}</small></button></td>
         <td class="num"><b>${CR.fmtPrice(c.current_price)}</b></td>
         <td class="num hide-sm ${CR.cls(c.price_change_percentage_1h_in_currency)}">${pct(c.price_change_percentage_1h_in_currency)}</td>
         <td class="num ${CR.cls(c.price_change_percentage_24h)}">${pct(c.price_change_percentage_24h)}</td>
@@ -630,11 +631,11 @@
           <ul class="rank">${g7.slice(0, 4).map(c => rankRow(c, c.price_change_percentage_7d_in_currency)).join('')}</ul>
           <ul class="rank">${g7.slice(-4).reverse().map(c => rankRow(c, c.price_change_percentage_7d_in_currency)).join('')}</ul></section>
         <section class="card"><h2>Mais voláteis hoje</h2>
-          <ul class="rank">${vol.map(({ c, r }) => `<li data-coin="${esc(c.id)}">${CR.coinIcon(c, 'sm')}<span class="grow">${esc(c.name)}</span><b>${CR.nf2.format(r)}%</b></li>`).join('')}</ul>
+          <ul class="rank">${vol.map(({ c, r }) => `<li tabindex="0" data-coin="${esc(c.id)}">${CR.coinIcon(c, 'sm')}<span class="grow">${esc(c.name)}</span><b>${CR.nf2.format(r)}%</b></li>`).join('')}</ul>
           <p class="muted small">Diferença entre a máxima e a mínima das últimas 24h, em % do preço.</p></section>
       </div>`;
   }
-  const rankRow = (c, v) => `<li data-coin="${esc(c.id)}">${CR.coinIcon(c, 'sm')}<span class="grow">${esc(c.name)}</span><b class="${CR.cls(v)}">${pct(v)}</b></li>`;
+  const rankRow = (c, v) => `<li tabindex="0" data-coin="${esc(c.id)}">${CR.coinIcon(c, 'sm')}<span class="grow">${esc(c.name)}</span><b class="${CR.cls(v)}">${pct(v)}</b></li>`;
 
   /* ==========================================================================
      PÁGINA: CALENDÁRIO
@@ -797,7 +798,8 @@
     if (sort) {
       const k = sort.dataset.mkSort;
       ext.mk.dir = ext.mk.sort === k ? -ext.mk.dir : (k === 'name' || k === 'market_cap_rank' ? 1 : -1);
-      ext.mk.sort = k; updateMercados(); return;
+      ext.mk.sort = k; updateMercados();
+      $(`#mkTable [data-mk-sort="${k}"]`)?.focus({ preventScroll: true }); return;
     }
     const fav = t.closest('[data-mk-fav]');
     if (fav) { e.stopPropagation(); CR.toggleFavorite(fav.dataset.mkFav); updateMercados(); return; }

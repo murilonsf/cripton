@@ -45,8 +45,8 @@ MAX_ITEMS = 60            # notícias guardadas no news.json
 MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
 MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
-TRANSLATE_BUDGET = 3000   # caracteres traduzidos por execução (cota grátis: 50 mil/dia com e-mail)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
+TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
 # Tradutor da Microsoft (Azure AI Translator, plano F0 gratuito: 2 milhões de caracteres/mês).
 # Se as duas variáveis existirem, ele é usado primeiro; o MyMemory vira reserva.
 AZURE_KEY = os.environ.get("AZURE_TRANSLATOR_KEY", "").strip()
@@ -101,16 +101,18 @@ def detect_coin(text: str):
 # --------------------------------------------------------------------------
 # Texto
 # --------------------------------------------------------------------------
-TAIL_RX = re.compile(r"\s*(The post|O post|Der Beitrag|L[’']article|Continue reading|Leia mais|Read more|Weiterlesen|続きを読む)\b.*$",
-                     re.IGNORECASE | re.DOTALL)
+TAIL_RX = re.compile(
+    r"\s*(?:\b(?:The post|O post|Der Beitrag|L[’']article)\b.{0,300}?"
+    r"\b(?:appeared first on|apareceu primeiro|erschien zuerst|est apparu en premier)\b.*"
+    r"|\b(?:Continue reading|Leia mais|Read more|Weiterlesen)\b\W*|続きを読む\W*)$",
+    re.IGNORECASE | re.DOTALL)
 
 
-def clean(raw: str) -> str:
+def clean(raw: str, tail: bool = True) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
     text = html.unescape(text)
     text = re.sub(r"\s+", " ", text).strip()
-    text = TAIL_RX.sub("", text).strip()
-    return text
+    return TAIL_RX.sub("", text).strip() if tail else text
 
 
 def truncate(text: str, limit: int) -> str:
@@ -153,7 +155,7 @@ class Translator:
                              headers={"User-Agent": UA})
             data = r.json()
         except Exception as exc:  # rede, JSON inválido…
-            print(f"  ! tradução falhou: {exc}")
+            print(f"  ! tradução falhou: {type(exc).__name__}")  # exc traz a URL com o e-mail
             return None
         out = (data.get("responseData") or {}).get("translatedText") or ""
         status = str(data.get("responseStatus"))
@@ -212,7 +214,7 @@ def fetch_feed(feed: dict):
     parsed = feedparser.parse(r.content)
     items = []
     for e in parsed.entries[:30]:
-        title = clean(e.get("title", ""))
+        title = clean(e.get("title", ""), tail=False)
         link = (e.get("link") or "").strip()
         date = entry_date(e)
         if not title or not link.startswith("http") or not date:
@@ -255,6 +257,10 @@ def main():
     if not collected:
         print("Nenhuma fonte respondeu; news.json mantido.")
         return 0
+
+    # Fonte que falhou agora: mantém as notícias dela da execução anterior
+    responderam = {it["source"] for it in collected}
+    collected += [it for it in previous.values() if it["source"] not in responderam]
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     now = datetime.now(timezone.utc) + timedelta(minutes=10)
