@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:10:19.636860Z",
+ "updated_at": "2026-12-16T13:14:20.821777Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,6 +24,20 @@
    "summary_pt": "Um algoritmo clássico proposto não oferece nenhum atalho prático para recuperar chaves privadas de Bitcoin, mas pode desafiar suposições de segurança de longa data.",
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "34cad5320983",
+   "url": "https://portaldobitcoin.uol.com.br/banco-central-publica-novas-regras-para-monitorar-reservas-e-investidores-de-criptomoedas/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-16T13:04:00Z",
+   "title_orig": "Banco Central publica novas regras para monitorar reservas e investidores de criptomoedas",
+   "summary_orig": "Empresas terão de comprovar reservas e fornecer informações individualizadas de clientes com saldo ou movimentações de US$ 10 mil ou mais",
+   "title_pt": "Banco Central publica novas regras para monitorar reservas e investidores de criptomoedas",
+   "summary_pt": "Empresas terão de comprovar reservas e fornecer informações individualizadas de clientes com saldo ou movimentações de US$ 10 mil ou mais",
+   "category": "regulamentacao",
+   "coin": null
   },
   {
    "id": "74940cfdad51",
@@ -836,20 +850,6 @@
    "summary_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "efce7b767e7a",
-   "url": "https://www.btc-echo.de/news/hat-sich-strategy-mit-strc-verkalkuliert-saylors-firma-raeumt-fehler-ein-242572/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-15T17:41:40Z",
-   "title_orig": "Hat sich Strategy mit STRC verkalkuliert? Saylors Firma räumt Fehler ein",
-   "summary_orig": "Strategy gibt erstmals offen zu, bei seiner Vorzugsaktie STRC übertrieben zu haben. Die Folgen tragen vor allem die Aktionäre. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": "A Strategy errou nos cálculos com o STRC? A empresa de Saylor admite erros",
-   "summary_pt": "Pela primeira vez, a Strategy admite abertamente ter exagerado em sua ação preferencial STRC. As consequências recaem principalmente sobre os acionistas. Fonte: BTC-ECHO BTC-ECHO",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
