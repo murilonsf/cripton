@@ -8,7 +8,7 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 
 ```
  Feeds RSS de sites cripto (EUA, Brasil, Alemanha, França, Japão)
-        │  a cada 30 min, o GitHub Actions roda o fetch_news.py
+        │  a cada hora, o GitHub Actions roda o fetch_news.py
         ▼
  Tradução automática para PT-BR (API gratuita MyMemory)
         ▼
@@ -34,7 +34,7 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 | `logo.svg` | Logo |
 | `news.json` | Notícias (gerado automaticamente pelo robô; não edite à mão) |
 | `fetch_news.py` | Robô que busca, traduz e classifica as notícias |
-| `.github/workflows/news.yml` | Agenda o robô para rodar a cada 30 min |
+| `.github/workflows/news.yml` | Roda o robô (disparado a cada hora pelo cron-job.org; o agendamento do GitHub é reserva) |
 
 ## Configuração (uma vez só)
 
@@ -50,7 +50,7 @@ Site no ar: **https://criptone.com.br**
    Com isso, o limite gratuito de tradução sobe de 5 mil para 50 mil caracteres por dia. O e-mail fica oculto e não aparece no site.
 4. **Rode pela primeira vez**: aba **Actions** → *Atualizar notícias* → **Run workflow**. Em 1–2 minutos aparece um commit "Atualiza notícias" e o site já mostra as notícias.
 
-Depois disso, ele roda sozinho a cada 30 minutos. O GitHub pode atrasar alguns minutos os horários agendados, e isso é normal.
+Depois disso, ele roda sozinho a cada hora, disparado por um cronjob externo. O agendamento do próprio GitHub fica como reserva e costuma atrasar ou pular horários.
 
 ## Domínio próprio
 

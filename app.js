@@ -9,7 +9,7 @@
   const D = window.CRIPTON_DATA;
   const API = 'https://api.coingecko.com/api/v3';
   const REFRESH_MS = 60_000;          // atualiza cotações a cada 1 min
-  const NEWS_PREVIEW = 5;             // notícias visíveis antes de "Ver todas"
+  const NEWS_PREVIEW = 9;             // notícias visíveis antes de "Ver todas"
 
   /* ---------- utilidades ---------- */
   const $ = (s, r = document) => r.querySelector(s);
@@ -304,7 +304,7 @@
         state.chartCache[key] = { t: Date.now(), pts };
       } catch (err) {
         console.warn('[cript-one] gráfico indisponível', err);
-        pts = cached?.pts || [];
+        pts = cached?.pts || sparkPoints(byId(id), range);
       }
     }
     if (token !== state.chartToken) return;   // usuário já trocou de moeda/período
@@ -322,6 +322,14 @@
     state.chartPoints = pts;
     $('#chartLoading').hidden = true;
     drawChart();
+  }
+
+  /* Reserva do gráfico: preços reais (hora a hora) que já vêm com a lista de moedas */
+  function sparkPoints(c, range) {
+    const hours = { 1: 24, 7: 168 }[range], prices = c?.sparkline_in_7d?.price;
+    if (!hours || !prices?.length || !state.updatedAt) return [];
+    const end = state.updatedAt.getTime(), last = prices.slice(-hours);
+    return [...last.map((p, i) => [end - (last.length - i) * 36e5, p]), [end, c.current_price]];
   }
 
   function drawChart() {
@@ -526,16 +534,17 @@
     return `<div class="nr-change"><b class="${cls(ch)}">${fmtPct(ch)}</b><small>${esc(n.coin)}</small></div>`;
   }
 
+  // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
+  const heroNews = () => news.find(x => x.lang !== 'pt' && x.title_pt) || news[0];
   function renderHero() {
-    // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
-    const n = news.find(x => x.lang !== 'pt' && x.title_pt) || news[0];
+    const n = heroNews();
     const read = $('#heroRead');
     if (!n) {
       $('#heroTags').innerHTML = '';
       $('#heroTitle').textContent = newsLoaded ? 'As notícias estão a caminho' : 'Carregando notícias…';
       $('#heroMeta').textContent = '';
       $('#heroSummary').textContent = newsLoaded
-        ? 'O robô do cript-one busca notícias do mundo todo a cada 30 minutos. Volte em instantes.'
+        ? 'O robô do cript-one busca notícias do mundo todo a cada hora. Volte em instantes.'
         : '';
       read.hidden = true;
       return;
@@ -576,7 +585,7 @@
   }
 
   function renderLatest() {
-    const list = news.filter(n => state.category === 'todas' || n.category === state.category);
+    const list = news.filter(n => state.category === 'todas' ? n !== heroNews() : n.category === state.category);
     const shown = state.showAllNews ? list : list.slice(0, NEWS_PREVIEW);
     if (!newsLoaded) { $('#newsList').innerHTML = '<p class="news-empty">Carregando notícias…</p>'; $('#seeAllNews').hidden = true; return; }
     $('#newsList').innerHTML = shown.length ? shown.map(n => {
@@ -590,14 +599,16 @@
         </div>
         ${coinChangeHtml(n)}
       </article>`;
-    }).join('') : `<p class="news-empty">${news.length ? 'Nenhuma notícia nesta categoria agora.' : 'Ainda não há notícias. Elas são atualizadas automaticamente a cada 30 minutos.'}</p>`;
+    }).join('') : `<p class="news-empty">${news.length ? 'Nenhuma notícia nesta categoria agora.' : 'Ainda não há notícias. Elas são atualizadas automaticamente a cada hora.'}</p>`;
     $('#seeAllNews').hidden = !news.length;
   }
 
   function renderHot() {
     $('#newsUpdated').textContent = newsUpdatedAt ? `Atualizado ${timeAgo(newsUpdatedAt).toLowerCase()}` : '';
     if (!news.length) { $('#hotNews').innerHTML = `<li class="empty-note">${newsLoaded ? 'Sem notícias no momento.' : 'Carregando…'}</li>`; return; }
-    $('#hotNews').innerHTML = news.slice(0, 5).map(n => {
+    const seen = new Set();       // a mais recente de cada país, sem repetir o destaque
+    const tour = news.filter(n => n !== heroNews() && !seen.has(n.country) && seen.add(n.country)).slice(0, 6);
+    $('#hotNews').innerHTML = tour.map(n => {
       const ct = country(n);
       return `<li><div class="tn-item" data-news="${esc(n.id)}" tabindex="0" role="button">
         <div class="nr-meta">${flag(n.country)} ${esc(ct.name)} ${trTag(n)}</div>

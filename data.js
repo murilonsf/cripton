@@ -2,7 +2,7 @@
    cript-one — dados de exemplo
    --------------------------------------------------------------------------
    As NOTÍCIAS reais ficam em news.json, gerado automaticamente pelo robô
-   fetch_news.py (GitHub Actions) a cada 30 minutos.
+   fetch_news.py (GitHub Actions) a cada hora.
    As COTAÇÕES vêm ao vivo da API da CoinGecko; se ela falhar, o site mostra
    a última cotação real salva no navegador, com a hora.
    ========================================================================== */
