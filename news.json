@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:01:12.249278Z",
+ "updated_at": "2026-12-16T13:01:16.402011Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,20 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2037ed92df59",
+   "url": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-16T12:13:58Z",
+   "title_orig": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
+   "summary_orig": "Sistema da Cilada Cripto e da AuditKey detectou a campanha no Instagram Fonte: Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump Veja mais notícias sobre Bitcoin…",
+   "title_pt": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
+   "summary_pt": "Sistema da Cilada Cripto e da AuditKey detectou a campanha no Instagram Fonte: Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump Veja mais notícias sobre Bitcoin…",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "bab58baa1f5e",
    "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-abaixo-de-us-44-mil-e-mercado-cripto-enfrenta-sequencia-de-medo-extremo/",
@@ -259,7 +273,7 @@
    "title_orig": "英中銀、ポンド建てステーブルコイン規則を最終化 発行上限約8.3兆円",
    "summary_orig": "英中銀は15日、ポンド建てシステミック・ステーブルコインの最終規則を公表した。1銘柄あたり400億ポンドの発行上限を維持し、裏付け資産の30％以上を無利息の中銀預金で保有、償還は24時間以内と定めた。規範の正式制定は立法後となる。",
    "title_pt": "Banco da Inglaterra finaliza regulamentação de stablecoins denominadas em libras esterlinas, com limite de emissão de aproximadamente ¥ 8,3 trilhões",
-   "summary_pt": null,
+   "summary_pt": "No dia 15, o Banco da Inglaterra anunciou as regras finais para as stablecoins sistêmicas denominadas em libras esterlinas. O limite máximo de emissão de 40 bilhões de libras por ativo foi mantido, mais de 30% dos ativos de reserva devem ser mantidos em depósitos sem juros no banco central, e o resgate deve ocorrer em até 24 horas. A promulgação oficial das normas ocorrerá após a legislação.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -273,7 +287,7 @@
    "title_orig": "SwissquoteとTaurus、アークのメインネット上で耐量子取引を実行",
    "summary_orig": "Taurusは、サークルのL1ブロックチェーンArc上でSwissquoteと耐量子取引を実行したと発表。仮想通貨イーサリアムのテストネットでも実験を行った。",
    "title_pt": "Swissquote e Taurus realizam transações resistentes a ataques quânticos na mainnet da Ark",
-   "summary_pt": null,
+   "summary_pt": "A Taurus anunciou que realizou transações resistentes a computação quântica com a Swissquote na blockchain L1 Arc da Circle. Também foram realizados testes na testnet da criptomoeda Ethereum.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -286,8 +300,8 @@
    "published": "2026-12-16T06:00:10Z",
    "title_orig": "AI執筆の論文、楕円曲線の新解法を主張 ビットコイン攻撃は示さず",
    "summary_orig": "中国清華大学のポスドク研究者が、楕円曲線の離散対数問題を準指数時間で解くとする論文を公開した。原稿の大半はオープンAIのCodexが生成し、人間による検証は済んでいない。ビットコインの鍵への実用的な影響は論文自身も主張していない。",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Artigo escrito por IA propõe novo método de solução para curvas elípticas, mas não demonstra ataques ao Bitcoin",
+   "summary_pt": "Um pesquisador de pós-doutorado da Universidade Tsinghua, na China, publicou um artigo afirmando que o problema do logaritmo discreto de curvas elípticas pode ser resolvido em tempo quase exponencial. A maior parte do texto foi gerada pelo Codex da OpenAI e ainda não foi verificada por humanos. O próprio artigo não afirma haver impactos práticos sobre as chaves do Bitcoin.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -552,8 +566,8 @@
    "published": "2026-12-15T21:47:40Z",
    "title_orig": "WisdomTree secures SEC relief for tokenized ETF shares",
    "summary_orig": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A WisdomTree obtém isenção da SEC para ações de ETF tokenizadas",
+   "summary_pt": "A flexibilização regulatória poderia abrir novos canais de negociação e liquidação para o setor de ETFs dos EUA, que movimenta US$ 16 trilhões, sem exigir que os emissores criem fundos separados.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -580,7 +594,7 @@
    "published": "2026-12-15T21:19:08Z",
    "title_orig": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
    "summary_orig": "",
-   "title_pt": null,
+   "title_pt": "A CFTC dos EUA considera ampliar o horário de negociação, ouvindo veteranos do setor de criptomoedas que operam 24 horas por dia, 7 dias por semana",
    "summary_pt": null,
    "category": "mercado",
    "coin": null
@@ -594,8 +608,8 @@
    "published": "2026-12-15T21:10:26Z",
    "title_orig": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
    "summary_orig": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Proposta da Aave busca reduzir os empréstimos de tokens, pois os riscos superam a receita",
+   "summary_pt": "A consultoria de riscos LlamaRisk quer interromper novos empréstimos de quatro tokens, incluindo LINK e GNO, em vários mercados da Aave para limitar a exposição a dívidas incobráveis.",
    "category": "defi",
    "coin": "LINK"
   },
@@ -608,8 +622,8 @@
    "published": "2026-12-15T20:46:03Z",
    "title_orig": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "summary_orig": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling…",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O Zcash está se preparando para se tornar resistente a ataques quânticos: veja como",
+   "summary_pt": "A Zcash Foundation lançou o Zebra 8.0.0, preparando o terreno para a atualização da rede de quinta-feira, que introduz assinaturas resistentes a ataques quânticos para pagamentos transparentes e começa a retirar o Sapling mais antigo da criptomoeda…",
    "category": "mercado",
    "coin": null
   },
@@ -622,8 +636,8 @@
    "published": "2026-12-15T20:44:48Z",
    "title_orig": "Bank of England lays out final terms for sterling stablecoins",
    "summary_orig": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Banco da Inglaterra estabelece as condições finais para as stablecoins atreladas à libra esterlina",
+   "summary_pt": "Os emissores de stablecoins teriam acesso à liquidez do banco central, mas enfrentariam um limite de emissão de US$ 51,3 bilhões e restrições sobre a receita proveniente das reservas.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -636,8 +650,8 @@
    "published": "2026-12-15T20:26:28Z",
    "title_orig": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "summary_orig": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Nvidia interrompe os envios de chips de IA para a China que está legalmente autorizada a vender",
+   "summary_pt": "A retirada da fabricante de chips coloca em dúvida bilhões de dólares em vendas potenciais, poucos dias antes de o secretário de Comércio, Howard Lutnick, enfrentar os legisladores sobre a forma como Washington está lidando com as restrições a chips de IA avançados.",
    "category": "mercado",
    "coin": null
   },
@@ -650,8 +664,8 @@
    "published": "2026-12-15T19:16:03Z",
    "title_orig": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "summary_orig": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Ações da Anthropic disparam após a fabricante do Claude fechar um acordo de US$ 1,9 bilhão para um data center na Austrália",
+   "summary_pt": "As ações da Anthropic atingiram um novo patamar após a empresa garantir um contrato de locação de 15 anos em Sydney, já que as previsões otimistas de Wall Street e a crescente demanda por computação impulsionam a alta das ações da empresa de IA após o IPO.",
    "category": "mercado",
    "coin": null
   },
@@ -692,8 +706,8 @@
    "published": "2026-12-15T19:10:43Z",
    "title_orig": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "summary_orig": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Ethereum testa saídas de staking mais rápidas enquanto US$ 2 bilhões em ETH aguardam saque",
+   "summary_pt": "O upgrade Glamsterdam pode aumentar a capacidade de saque diária em mais de cinco vezes, à medida que os analistas avaliam o impacto potencial sobre o preço do Ether.",
    "category": "defi",
    "coin": "ETH"
   },
@@ -706,8 +720,8 @@
    "published": "2026-12-15T18:46:03Z",
    "title_orig": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "summary_orig": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A SEC acaba de abrir caminho para que a WisdomTree coloque ações de ETF diretamente no blockchain",
+   "summary_pt": "A primeira carta de não ação do tipo permite que um único fundo da Lei de 1940 emita ações tanto na forma convencional quanto na forma tokenizada, conversíveis na proporção de uma por uma, com o token servindo como a ação real do fundo.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -720,8 +734,8 @@
    "published": "2026-12-15T18:22:50Z",
    "title_orig": "Ohne MiCA-Lizenz kein Schutz: ESMA warnt Krypto-Anleger",
    "summary_orig": "Wer bei einem Anbieter ohne MiCA-Lizenz handelt, verliert wichtigen Schutz. Die ESMA rät zu drei Schritten. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Sem licença MiCA, não há proteção: a ESMA alerta os investidores em criptomoedas",
+   "summary_pt": "Quem negocia com um provedor sem licença MiCA perde uma proteção importante. A ESMA recomenda três etapas. Fonte: BTC-ECHO BTC-ECHO",
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -734,8 +748,8 @@
    "published": "2026-12-15T18:19:39Z",
    "title_orig": "US stablecoin rules could push Circle and SoFi toward Treasurys",
    "summary_orig": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "As regras dos EUA para as stablecoins podem levar a Circle e a SoFi aos títulos do Tesouro",
+   "summary_pt": "Um novo limite de concentração de reservas de 40% poderia direcionar a Circle para títulos do Tesouro de maior rendimento, ao mesmo tempo em que corroeria uma das vantagens competitivas da SoFi como banco.",
    "category": "mercado",
    "coin": null
   },
@@ -748,7 +762,7 @@
    "published": "2026-12-15T18:16:03Z",
    "title_orig": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "summary_orig": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-   "title_pt": null,
+   "title_pt": "A estratégia de Saylor admite que ela emitiu STRC em excesso para financiar suas compras de Bitcoin",
    "summary_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -762,7 +776,7 @@
    "published": "2026-12-15T18:00:00Z",
    "title_orig": "Ethereum-Prognose: Darum steht die Kurserholung auf wackeligen Beinen",
    "summary_orig": "Die Kryptowährung Ethereum (ETH) zeigt erste Bodenbildungstendenzen. Welche Kursmarken für eine nachhaltige Umkehrbewegung überwunden werden müssten, verrät die neueste Ethereum-Kursanalyse. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
+   "title_pt": "Previsão do Ethereum: eis por que a recuperação do preço está em uma situação instável",
    "summary_pt": null,
    "category": "ethereum",
    "coin": "ETH"
@@ -790,7 +804,7 @@
    "published": "2026-12-15T17:43:48Z",
    "title_orig": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
    "summary_orig": "",
-   "title_pt": null,
+   "title_pt": "A WisdomTree obtém uma concessão da SEC que pode abrir o mercado de ETFs de US$ 16 trilhões para a tokenização",
    "summary_pt": null,
    "category": "regulamentacao",
    "coin": null
@@ -835,20 +849,6 @@
    "title_pt": null,
    "summary_pt": null,
    "category": "ethereum",
-   "coin": "BTC"
-  },
-  {
-   "id": "6bd90d4a3bc5",
-   "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T17:15:36Z",
-   "title_orig": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "summary_orig": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-   "title_pt": null,
-   "summary_pt": null,
-   "category": "bitcoin",
    "coin": "BTC"
   }
  ]
