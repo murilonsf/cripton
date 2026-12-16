@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:00:51.144024Z",
+ "updated_at": "2026-12-16T22:00:48.116779Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "d86f1d9e4988",
+   "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T21:44:46Z",
+   "title_orig": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "summary_orig": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+   "lead_orig": "",
+   "title_pt": "A mineração de Bitcoin pode voltar com a mudança na economia da IA: estrategista do Fórum Econômico Mundial",
+   "summary_pt": "Os mineradores de Bitcoin garantiram cerca de US$ 150 bilhões em contratos relacionados à IA, mas a concorrência crescente pode remodelar a economia desses negócios.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "ba3410178574",
+   "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T21:19:53Z",
+   "title_orig": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "summary_orig": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+   "lead_orig": "",
+   "title_pt": "Os mercados de commodities estão divididos quanto à negociação 24 horas, 7 dias por semana, à medida que as plataformas de criptomoedas ganham terreno",
+   "summary_pt": "Os participantes do setor alertaram sobre os riscos da negociação de futuros de petróleo 24 horas por dia, enquanto os contratos de petróleo bruto na Hyperliquid atraíram um volume mensal de US$ 4,15 bilhões.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "70249fbb304e",
    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
@@ -938,38 +970,6 @@
    "lead_pt": "Os pontos-chave deste artigo são: A Taurus, uma empresa de tecnologia financeira sediada na Suíça, que também realiza experimentos na testnet da Ethereum e adota o algoritmo SLH-DSA para executar transações resistentes a computação quântica, anunciou no dia 15 que realizou uma transação ao vivo resistente a computação quântica com o banco digital suíço Swissquote na blockchain de camada 1 (L1) da Circle, chamada Arc.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "f1642dff7e96",
-   "url": "https://coinpost.jp/?p=752450",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-16T06:00:10Z",
-   "title_orig": "AI執筆の論文、楕円曲線の新解法を主張 ビットコイン攻撃は示さず",
-   "summary_orig": "中国清華大学のポスドク研究者が、楕円曲線の離散対数問題を準指数時間で解くとする論文を公開した。原稿の大半はオープンAIのCodexが生成し、人間による検証は済んでいない。ビットコインの鍵への実用的な影響は論文自身も主張していない。",
-   "lead_orig": "この記事のポイントCodexが設計・執筆の大半を担い、人間による検証は未了実用的な鍵長への攻撃は論文自身が主張せずAI執筆の論文、検証は未了中国清華大学のポスドク研究者、カイイ・ジャン（KaiyiZhang）氏が15日、数学論文の公開サイト「Hexagon」に査読前論文を投稿した。",
-   "title_pt": "Artigo escrito por IA propõe novo método de solução para curvas elípticas, mas não demonstra ataques ao Bitcoin",
-   "summary_pt": "Um pesquisador de pós-doutorado da Universidade Tsinghua, na China, publicou um artigo afirmando que o problema do logaritmo discreto de curvas elípticas pode ser resolvido em tempo quase exponencial. A maior parte do texto foi gerada pelo Codex da OpenAI e ainda não foi verificada por humanos. O próprio artigo não afirma haver impactos práticos sobre as chaves do Bitcoin.",
-   "lead_pt": "Pontos-chave deste artigo O Codex foi responsável pela maior parte do design e da redação, e a verificação humana ainda não foi concluída. O próprio artigo não alega um ataque a chaves de comprimento prático. Trata-se de um artigo escrito por IA, e a verificação ainda não foi concluída. No dia 15, Kaiyi Zhang, pesquisador de pós-doutorado da Universidade Tsinghua da China, publicou um artigo pré-revisão no site de artigos de matemática \"Hexagon\".",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "4159c150c4f2",
-   "url": "https://coinpost.jp/?p=752338",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-16T04:35:24Z",
-   "title_orig": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
-   "summary_orig": "ビットゴーのマイク・ベルシェCEOが14日、ビットコインへの導入案が議論されている署名方式SHRINCSを批判した。数キロバイトの節約と引き換えに署名の安全性が損なわれる恐れがあると主張し、ブロックストリームのバックCEOとXで議論した。",
-   "lead_orig": "この記事のポイントSHRINCSは古いバックアップで署名の安全性低下もバックCEOはビットゴーCEOの指摘を妥当と評価新署名方式案の安全性で議論仮想通貨の保管サービス大手ビットゴーのマイク・ベルシェCEOが14日、ビットコインへの導入案が議論されている量子コンピュータに耐える署名方式「SHRINCS」の問題点を、Xで指摘した。",
-   "title_pt": "\"Preocupação com a redução da segurança\": CEO da BitGo discute com Adam Back sobre a nova proposta de método de assinatura para o Bitcoin",
-   "summary_pt": "No dia 14, Mike Belshe, CEO da BitGo, criticou o método de assinatura SHRINCS, cuja proposta de implementação no Bitcoin está sendo debatida. Ele argumentou que a segurança das assinaturas poderia ser comprometida em troca de economizar alguns kilobytes e discutiu o assunto com o CEO da Blockstream, Adam Back, no X.",
-   "lead_pt": "Pontos-chave deste artigo: O SHRINCS apresenta uma redução na segurança das assinaturas em backups antigos. O CEO da BitGo considera válida a observação do CEO da BitGo. Há um debate sobre a segurança do novo método de assinatura proposto. O CEO da BitGo, Mike Belshe, uma das principais empresas de serviços de custódia de criptomoedas, apontou no dia 14, no X, os problemas do método de assinatura \"SHRINCS\", resistente a computadores quânticos, cuja proposta de implementação no Bitcoin está sendo debatida.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
