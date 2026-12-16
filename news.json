@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:01:16.402011Z",
+ "updated_at": "2026-12-16T13:10:19.636860Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,62 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "35e98de25e1a",
+   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T13:05:34Z",
+   "title_orig": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "summary_orig": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+   "title_pt": "Artigo sobre IA afirma avanço criptográfico, mas não representa ameaça imediata ao Bitcoin",
+   "summary_pt": "Um algoritmo clássico proposto não oferece nenhum atalho prático para recuperar chaves privadas de Bitcoin, mas pode desafiar suposições de segurança de longa data.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "74940cfdad51",
+   "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T13:01:02Z",
+   "title_orig": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "summary_orig": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+   "title_pt": "De ações da Apple a títulos do Tesouro: a Coinbase adiciona ETFs da BlackRock ao seu portfólio básico",
+   "summary_pt": "A exchange está adicionando tokens emitidos pela Coinbase vinculados a 11 fundos da iShares — abrangendo títulos do Tesouro, ouro e ações internacionais — permitindo que investidores elegíveis de fora dos Estados Unidos negociem uma exposição diversificada sem necessidade de permissão.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "c16463fd6622",
+   "url": "https://coinpost.jp/?p=752488",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-16T13:00:30Z",
+   "title_orig": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
+   "summary_orig": "クリプトクアントのダークフォスト氏は16日、ビットコインのマイナー収益指標「プエル倍数」が0.6に低下したと指摘した。過去2回は2月と6月の目先の安値と重なった一方、相場の勢いが続くかは判断できないとしている。",
+   "title_pt": "O múltiplo de Puell de 0,6 indica um pequeno prejuízo para o Bitcoin, sugerindo a formação de um fundo, segundo analistas.",
+   "summary_pt": "No dia 16, Ki Young Ju, CEO da CryptoQuant, observou que o \"múltiplo de Puell\", um indicador de receita dos mineradores de Bitcoin, caiu para 0,6. Embora as duas últimas vezes tenham coincidido com os pontos mais baixos de fevereiro e junho, não é possível determinar se o impulso do mercado continuará.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "ce5cfe918fe9",
+   "url": "https://www.btc-echo.de/news/wlfi-kurs-nach-dem-absturz-droht-jetzt-auch-noch-der-widerruf-der-banklizenz-242613/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-16T13:00:00Z",
+   "title_orig": "WLFI-Kurs nach dem Absturz: Droht jetzt auch noch der Widerruf der Banklizenz?",
+   "summary_orig": "Nach den Kursturbulenzen bei World Liberty Financial wächst der politische Gegenwind. Im US-Senat wurde nun über die vorläufige Bankgenehmigung des Krypto-Projekts diskutiert. Source: BTC-ECHO BTC-ECHO",
+   "title_pt": "Cotação da WLFI após a queda: A licença bancária também corre o risco de ser revogada agora?",
+   "summary_pt": "Após a turbulência nos preços da World Liberty Financial, a oposição política está aumentando. O Senado dos EUA agora debateu a licença bancária provisória do projeto de criptomoedas. Fonte: BTC-ECHO BTC-ECHO",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "2037ed92df59",
    "url": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
@@ -530,20 +586,6 @@
    "coin": null
   },
   {
-   "id": "55c1bbc9ba84",
-   "url": "https://coinpost.jp/?p=752337",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-15T22:30:22Z",
-   "title_orig": "追徴総額44億円、申告漏れは156億円 国税庁の暗号資産取引調査で",
-   "summary_orig": "国税庁は、2025年7月から2026年6月までの所得税の調査状況を公表した。暗号資産取引を行う個人547件への実地調査で追徴税額は総額44億円となり、1件当たり796万円と所得税の実地調査全体の2.2倍だった。",
-   "title_pt": "Total de 4,4 bilhões de ienes em impostos adicionais e 15,6 bilhões de ienes em declarações omitidas na investigação da Agência Nacional de Administração Tributária sobre transações de criptoativos",
-   "summary_pt": "A Agência Nacional de Administração Tributária divulgou os resultados das auditorias de imposto de renda realizadas de julho de 2025 a junho de 2026. Em uma auditoria presencial de 547 indivíduos que negociam criptomoedas, o valor total dos impostos adicionais cobrados foi de 4,4 bilhões de ienes, ou 7,96 milhões de ienes por indivíduo, o que representa 2,2 vezes o valor médio de todas as auditorias presenciais de imposto de renda.",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "f6d8480fe2aa",
    "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -740,20 +782,6 @@
    "coin": "BTC"
   },
   {
-   "id": "e46aa19cd553",
-   "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T18:19:39Z",
-   "title_orig": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-   "summary_orig": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-   "title_pt": "As regras dos EUA para as stablecoins podem levar a Circle e a SoFi aos títulos do Tesouro",
-   "summary_pt": "Um novo limite de concentração de reservas de 40% poderia direcionar a Circle para títulos do Tesouro de maior rendimento, ao mesmo tempo em que corroeria uma das vantagens competitivas da SoFi como banco.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "f53d04eff9d3",
    "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
    "source": "Decrypt",
@@ -763,7 +791,7 @@
    "title_orig": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
    "summary_orig": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
    "title_pt": "A estratégia de Saylor admite que ela emitiu STRC em excesso para financiar suas compras de Bitcoin",
-   "summary_pt": null,
+   "summary_pt": "O chefe de relações com investidores, CJ Jain, disse em um podcast que a Strategy vendeu muitas ações preferenciais da Stretch durante o entusiasmo do início de 2026, uma rara admissão de erro por parte da gigante do tesouro de Bitcoin.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -777,7 +805,7 @@
    "title_orig": "Ethereum-Prognose: Darum steht die Kurserholung auf wackeligen Beinen",
    "summary_orig": "Die Kryptowährung Ethereum (ETH) zeigt erste Bodenbildungstendenzen. Welche Kursmarken für eine nachhaltige Umkehrbewegung überwunden werden müssten, verrät die neueste Ethereum-Kursanalyse. Source: BTC-ECHO BTC-ECHO",
    "title_pt": "Previsão do Ethereum: eis por que a recuperação do preço está em uma situação instável",
-   "summary_pt": null,
+   "summary_pt": "A criptomoeda Ethereum (ETH) está mostrando os primeiros sinais de formação de um fundo. A mais recente análise do preço do Ethereum revela quais níveis de preço precisariam ser superados para uma reversão sustentável. Fonte: BTC-ECHO BTC-ECHO",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -818,37 +846,9 @@
    "published": "2026-12-15T17:41:40Z",
    "title_orig": "Hat sich Strategy mit STRC verkalkuliert? Saylors Firma räumt Fehler ein",
    "summary_orig": "Strategy gibt erstmals offen zu, bei seiner Vorzugsaktie STRC übertrieben zu haben. Die Folgen tragen vor allem die Aktionäre. Source: BTC-ECHO BTC-ECHO",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Strategy errou nos cálculos com o STRC? A empresa de Saylor admite erros",
+   "summary_pt": "Pela primeira vez, a Strategy admite abertamente ter exagerado em sua ação preferencial STRC. As consequências recaem principalmente sobre os acionistas. Fonte: BTC-ECHO BTC-ECHO",
    "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "5a53e3f68606",
-   "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T17:35:46Z",
-   "title_orig": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-   "summary_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "701d7697e406",
-   "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T17:29:27Z",
-   "title_orig": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "summary_orig": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-   "title_pt": null,
-   "summary_pt": null,
-   "category": "ethereum",
    "coin": "BTC"
   }
  ]
