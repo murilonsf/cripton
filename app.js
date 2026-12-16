@@ -7,6 +7,7 @@
   'use strict';
 
   const D = window.CRIPTON_DATA;
+  const ART = window.CRIPTON_ART;
   const API = 'https://api.coingecko.com/api/v3';
   const REFRESH_MS = 60_000;          // atualiza cotações a cada 1 min
   const NEWS_PREVIEW = 9;             // notícias visíveis antes de "Ver todas"
@@ -31,14 +32,14 @@
   const fmtNum = v => { const a = Math.abs(v); return (a >= 1 ? nf2 : a >= 0.01 ? nf4 : nf8).format(v); };
   const useBRL = () => state.fiat === 'brl' && state.usdbrl > 0;
   const fiatFactor = () => useBRL() ? state.usdbrl : 1;
-  const fiatPrefix = () => useBRL() ? 'R$ ' : '$ ';
+  const fiatPrefix = () => useBRL() ? 'R$ ' : 'US$ ';
   /* preço de cripto na moeda escolhida (dados de origem sempre em US$) */
   function fmtPrice(v) {
     if (v == null || isNaN(v)) return '—';
     return fiatPrefix() + fmtNum(v * fiatFactor());
   }
-  /* sempre em dólar (alertas) */
-  const fmtUSD = v => (v == null || isNaN(v)) ? '—' : '$ ' + fmtNum(v);
+  /* alertas guardam a moeda em que foram criados */
+  const fmtIn = (v, cur) => (cur === 'brl' ? 'R$ ' : 'US$ ') + fmtNum(v);
   const fmtPct = v => (v == null || isNaN(v)) ? '—' : (v >= 0 ? '+' : '') + nf2.format(v) + '%';
   const fmtCompact = v => (v == null || isNaN(v)) ? '—' : fiatPrefix() + nfCompact.format(v * fiatFactor());
   const cls = v => (v ?? 0) >= 0 ? 'up' : 'down';
@@ -108,8 +109,8 @@
       { id: 1, text: 'Bem-vindo ao cript-one! Crie alertas de preço no painel de cada moeda.', at: Date.now(), read: false }
     ]),
     trendTab: 'active',
-    fiat: store.get('fiat', 'usd'),
-    usdbrl: null,
+    fiat: store.get('fiat', 'brl'),
+    usdbrl: store.get('usdbrl', null),
     manageFavs: false,
     chartCache: {},
     chartPoints: [],
@@ -155,9 +156,32 @@
   const isExcluded = c => EXCLUDE.has(c.id) || /usd|eur/i.test(c.symbol) ||
     /(wrapped|staked|bridged|restaked|tokenized|gold)/i.test(c.name);
 
+  /* não deixa a página esperando uma API lenta */
+  const getFast = url => fetch(url, { signal: AbortSignal.timeout(12_000) });
+
+  /* Cópia das cotações salva pelo robô de hora em hora (market.json) */
+  let snapshot = null, snapshotAt = 0;
+  async function loadSnapshot() {
+    if (Date.now() - snapshotAt < 10 * 60_000) return snapshot;
+    for (const url of dataUrls('market.json')) {
+      try {
+        const res = await getFast(`${url}?t=${Date.now()}`);
+        const data = res.ok ? await res.json() : null;
+        if (data?.coins?.length) { snapshot = data; snapshotAt = Date.now(); break; }
+      } catch { /* tenta o próximo endereço */ }
+    }
+    return snapshot;
+  }
+  const hhmm = d => d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  /* "10:33" se for de hoje; senão, "15 de dez., 10:33" */
+  function when(d) {
+    d = new Date(d);
+    return d.toDateString() === new Date().toDateString() ? hhmm(d) : d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' }) + ', ' + hhmm(d);
+  }
+
   async function loadMarkets() {
     try {
-      const res = await fetch(`${API}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=1h,24h,7d`);
+      const res = await getFast(`${API}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=1h,24h,7d`);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
       const list = data.filter(c => !isExcluded(c));
@@ -168,8 +192,11 @@
       store.set('lastMarkets', { t: Date.now(), list: list.map(({ sparkline_in_7d, ...c }) => c) });
     } catch (err) {
       console.warn('[cript-one] CoinGecko indisponível, mantendo a última cotação real.', err);
-      const last = store.get('lastMarkets', null);
-      if (!state.coins.length && last) { state.coins = last.list; state.updatedAt = new Date(last.t); }
+      const last = store.get('lastMarkets', null), snap = await loadSnapshot();
+      const best = [last && { t: last.t, list: last.list }, snap && { t: snap.updated_at, list: snap.coins.filter(c => !isExcluded(c)) }]
+        .filter(Boolean).sort((a, b) => b.t - a.t)[0];
+      if (best && (!state.updatedAt || best.t > +state.updatedAt)) { state.coins = best.list; state.updatedAt = new Date(best.t); }
+      if (snap?.usdbrl && !(state.usdbrl > 0)) state.usdbrl = snap.usdbrl;
       state.live = false;
     }
     if (state.coins.length && !byId(state.selected)) state.selected = state.coins[0].id;
@@ -201,8 +228,8 @@
     el.classList.toggle('live', state.live);
     el.classList.toggle('offline', !state.live);
     $('#statusText').textContent = state.live
-      ? `Ao vivo · atualizado às ${state.updatedAt.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`
-      : state.updatedAt ? `Sem conexão · cotações de ${fmtDate(state.updatedAt)}` : 'Cotações indisponíveis no momento';
+      ? `Ao vivo · atualizado às ${hhmm(state.updatedAt)}`
+      : state.updatedAt ? `Preços das ${when(state.updatedAt)} · buscando novos` : 'Buscando cotações…';
   }
 
   function coinRow(c, { removable = false } = {}) {
@@ -270,6 +297,7 @@
     $('#cpIcon').innerHTML = coinIcon(c, 'lg');
     $('#cpName').innerHTML = `${esc(c.name)} <span>(${esc(c.symbol.toUpperCase())})</span>`;
     $('#cpPrice').textContent = fmtPrice(c.current_price);
+    $('#cpTime').textContent = state.updatedAt ? `Preço das ${when(state.updatedAt)}` : '';
     const ch = $('#cpChange');
     ch.textContent = fmtPct(c.price_change_percentage_24h);
     ch.className = 'cp-change ' + cls(c.price_change_percentage_24h);
@@ -289,22 +317,25 @@
     const token = ++state.chartToken;
     const key = id + '|' + range;
     const cached = state.chartCache[key];
-    let pts;
+    let pts, savedAt = null;
     if (cached && Date.now() - cached.t < 120_000) {
       pts = cached.pts;
     } else {
       $('#chartLoading').textContent = 'Carregando gráfico…';
       $('#chartLoading').hidden = false;
       try {
-        const res = await fetch(`${API}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=usd&days=${range}`);
+        const res = await getFast(`${API}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=usd&days=${range}`);
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const j = await res.json();
         pts = j.prices;
         if (!pts || pts.length < 2) throw new Error('sem dados');
         state.chartCache[key] = { t: Date.now(), pts };
+        saveChart(key, pts);
       } catch (err) {
         console.warn('[cript-one] gráfico indisponível', err);
-        pts = cached?.pts || sparkPoints(byId(id), range);
+        const saved = await lastChart(key, id, range);
+        pts = saved?.pts || [];
+        savedAt = saved?.t;
       }
     }
     if (token !== state.chartToken) return;   // usuário já trocou de moeda/período
@@ -312,7 +343,8 @@
       state.chartPoints = [];
       $('#chartSvg').innerHTML = '';
       $('#chartLoading').hidden = false;
-      $('#chartLoading').textContent = 'Gráfico indisponível agora. Tente de novo em 1 minuto.';
+      $('#chartNote').hidden = true;
+      $('#chartLoading').textContent = 'Ainda não temos este período salvo. Tentamos de novo a cada minuto.';
       return;
     }
     if (pts.length > 400) {
@@ -321,7 +353,25 @@
     }
     state.chartPoints = pts;
     $('#chartLoading').hidden = true;
+    $('#chartNote').hidden = !savedAt;
+    $('#chartNote').textContent = savedAt ? `Gráfico salvo às ${when(savedAt)}. Buscando a versão atual.` : '';
+    state.chartSaved = !!savedAt;
     drawChart();
+  }
+
+  /* Guarda os últimos gráficos no navegador, com a hora */
+  function saveChart(key, pts) {
+    const all = store.get('charts', {}), step = Math.ceil(pts.length / 150);
+    delete all[key];
+    all[key] = { t: Date.now(), pts: pts.filter((_, i) => i % step === 0 || i === pts.length - 1) };
+    Object.keys(all).slice(0, -12).forEach(k => delete all[k]);
+    store.set('charts', all);
+  }
+  /* Último gráfico real conhecido: do navegador, do robô ou da lista de moedas (o mais novo) */
+  async function lastChart(key, id, range) {
+    const spark = sparkPoints(byId(id), range), snap = await loadSnapshot();
+    return [store.get('charts', {})[key], snap?.charts?.[key], spark.length && { t: +state.updatedAt, pts: spark }]
+      .filter(c => c?.pts?.length > 1).sort((a, b) => b.t - a.t)[0];
   }
 
   /* Reserva do gráfico: preços reais (hora a hora) que já vêm com a lista de moedas */
@@ -466,7 +516,6 @@
       store.set('trcache', trCache);
       if (!quiet) state.overrides[n.id] = true;
       renderNews();
-      if (!$('#modal').hidden && $('#modalBody').dataset.news === String(n.id)) openNews(n.id);
       return true;
     } catch (err) {
       console.warn('[cript-one] tradução indisponível', err);
@@ -492,19 +541,19 @@
 
   /* No GitHub Pages lemos o news.json direto do repositório (raw), que atualiza
      assim que o robô salva; no computador usamos o arquivo local. */
-  function newsUrls() {
+  function dataUrls(file) {
     // funciona em qualquer endereço (github.io ou domínio próprio)
     const urls = [];
     const s = D.site || {};
     if (s.repo && location.protocol.startsWith('http') && !/^(localhost|127\.)/.test(location.hostname)) {
-      urls.push(`https://raw.githubusercontent.com/${s.repo}/${s.branch || 'main'}/news.json`);
+      urls.push(`https://raw.githubusercontent.com/${s.repo}/${s.branch || 'main'}/${file}`);
     }
-    urls.push('news.json');
+    urls.push(file);
     return urls;
   }
 
   async function loadNews() {
-    for (const url of newsUrls()) {
+    for (const url of dataUrls('news.json')) {
       try {
         const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) continue;
@@ -535,7 +584,9 @@
   }
 
   // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
-  const heroNews = () => news.find(x => x.lang !== 'pt' && x.title_pt) || news[0];
+  // resumões diários ("o que aconteceu hoje") não viram manchete
+  const ROUNDUP = /what happened|o que aconteceu|daily (recap|brief)/i;
+  const heroNews = () => news.find(x => x.lang !== 'pt' && x.title_pt && !ROUNDUP.test(x.title_orig)) || news[0];
   function renderHero() {
     const n = heroNews();
     const read = $('#heroRead');
@@ -554,7 +605,7 @@
     let tag = '';
     if (n.lang !== 'pt') {
       tag = hasTranslation(n)
-        ? `<span class="tag-tr ${isTranslated(n) ? '' : 'orig'}">${isTranslated(n) ? 'Traduzido para português' : `Texto original (${esc(langName)})`}</span>`
+        ? `<span class="tag-tr ${isTranslated(n) ? '' : 'orig'}">${isTranslated(n) ? 'Título e resumo em português' : `Texto original (${esc(langName)})`}</span>`
         : `<span class="tag-tr orig">Tradução em breve</span>`;
     }
     $('#heroTags').innerHTML = `<span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}`;
@@ -562,15 +613,14 @@
     $('#heroMeta').innerHTML = `Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}`;
     $('#heroSummary').textContent = nSummary(n);
     read.hidden = false;
-    read.href = n.url;
+    read.href = newsHref(n);
     $('#langOrigLabel').textContent = `Original (${langName})`;
     $$('.lp-opt').forEach(b => {
       const active = (b.dataset.lang === 'pt') === (n.lang === 'pt' ? state.translated : isTranslated(n));
       b.classList.toggle('active', active);
       b.setAttribute('aria-checked', active);
     });
-    const c = n.coin && bySymbol(n.coin);
-    $('.hero-bg span').textContent = { BTC: '₿', ETH: 'Ξ' }[n.coin] || (c ? c.symbol[0].toUpperCase() : '₿');
+    if ($('#heroArt').dataset.id !== String(n.id)) { $('#heroArt').dataset.id = n.id; $('#heroArt').innerHTML = ART.art(n, { plain: true }); }
   }
 
   function renderCategoryTabs() {
@@ -579,9 +629,8 @@
   }
 
   function thumb(n) {
-    const col = D.coinColors[String(n.coin).toLowerCase()] || '#3b82f6';
-    const c = n.coin ? (bySymbol(n.coin) || { symbol: n.coin.toLowerCase() }) : null;
-    return `<div class="thumb" style="background-image:url('https://flagcdn.com/w160/${esc(n.country)}.png'),linear-gradient(135deg,${col}55,#0b1220)">${c ? coinIcon(c, 'sm') : ''}</div>`;
+    const c = n.coin && bySymbol(n.coin);
+    return `<div class="thumb">${ART.art(n)}${c ? coinIcon(c, 'sm') : ''}</div>`;
   }
 
   function renderLatest() {
@@ -604,7 +653,7 @@
   }
 
   function renderHot() {
-    $('#newsUpdated').textContent = newsUpdatedAt ? `Atualizado ${timeAgo(newsUpdatedAt).toLowerCase()}` : '';
+    $('#newsUpdated').textContent = newsUpdatedAt ? `De hora em hora · última ${timeAgo(newsUpdatedAt).toLowerCase()}` : '';
     if (!news.length) { $('#hotNews').innerHTML = `<li class="empty-note">${newsLoaded ? 'Sem notícias no momento.' : 'Carregando…'}</li>`; return; }
     const seen = new Set();       // a mais recente de cada país, sem repetir o destaque
     const tour = news.filter(n => n !== heroNews() && !seen.has(n.country) && seen.add(n.country)).slice(0, 6);
@@ -635,55 +684,29 @@
     toast(translated ? 'Notícias exibidas em português' : 'Notícias exibidas no idioma original');
   }
 
+  /* cada notícia tem página própria: #/noticia/ID */
+  const newsHref = n => '#/noticia/' + encodeURIComponent(n.id);
   function openNews(id) {
     const n = findNews(id);
-    if (!n) return;
-    const ct = country(n);
-    const tr = isTranslated(n);
-    const langName = LANGS[n.lang] || 'idioma original';
-    let tag = '';
-    if (hasTranslation(n)) {
-      tag = `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr-modal="${esc(n.id)}">
-        ${tr ? `Traduzido · ver original (${esc(langName)})` : 'Original · ver em português'}</button>`;
-    } else if (n.lang !== 'pt') {
-      tag = `<button type="button" class="tag-tr" data-translate="${esc(n.id)}">Em ${esc(langName)} · Traduzir para o português</button>`;
-    }
-    openModal(`
-      <div class="hero-tags"><span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}</div>
-      <h2 id="modalTitle">${esc(nTitle(n))}</h2>
-      <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}</p>
-      ${(nSummary(n) || n.summary_orig) ? `<p>${esc(nSummary(n) || n.summary_orig)}</p>` : ''}
-      <div class="modal-actions">
-        <a class="btn-primary link-btn" href="${esc(n.url)}" target="_blank" rel="noopener">Ler a notícia completa no ${esc(n.source)} ${icon('arrow')}</a>
-        ${coinBlurb(n)}
-      </div>
-      <p class="note">Título e resumo vêm do feed RSS público de ${esc(n.source)}.${hasTranslation(n) ? ' A tradução é automática e pode ter imprecisões.' : ''}</p>`);
-    $('#modalBody').dataset.news = String(n.id);
-  }
-  function coinBlurb(n) {
-    const c = n.coin && bySymbol(n.coin);
-    if (!c) return '';
-    return `<button type="button" class="action-btn" data-coin-modal="${esc(c.id)}">
-      ${coinIcon(c, 'sm')}<span>${esc(c.name)} ${fmtPrice(c.current_price)}
-      <b class="${cls(c.price_change_percentage_24h)}">${fmtPct(c.price_change_percentage_24h)}</b> · ver gráfico</span></button>`;
+    if (n) location.hash = newsHref(n);
   }
 
   /* ==========================================================================
      ALERTAS E NOTIFICAÇÕES
      ========================================================================== */
   function openAlertForm() {
-    const c = byId(state.selected);
+    const c = byId(state.selected), cur = useBRL() ? 'brl' : 'usd';
     if (!c) return;
     openModal(`
       <h2 id="modalTitle">Criar alerta de preço</h2>
-      <p>Você será avisado aqui no site quando <b>${esc(c.name)}</b> atingir o valor escolhido. Preço atual: <b>${fmtUSD(c.current_price)}</b>.</p>
+      <p>Você será avisado aqui no site quando <b>${esc(c.name)}</b> atingir o valor escolhido. Preço atual: <b>${fmtPrice(c.current_price)}</b>.</p>
       <form id="alertForm">
         <div class="form-row">
           <label>Condição
             <select name="dir"><option value="above">Subir acima de</option><option value="below">Cair abaixo de</option></select>
           </label>
-          <label>Preço (US$)
-            <input name="target" type="number" step="any" min="0" required value="${(c.current_price * 1.05).toPrecision(6)}">
+          <label>Preço (${useBRL() ? 'R$' : 'US$'})
+            <input name="target" type="number" step="any" min="0" required value="${+(c.current_price * fiatFactor() * 1.05).toPrecision(6)}">
           </label>
         </div>
         <button type="submit" class="btn-primary">Salvar alerta</button>
@@ -694,11 +717,11 @@
       const fd = new FormData(e.target);
       const target = parseFloat(String(fd.get('target')).replace(',', '.'));
       if (!(target > 0)) return toast('Informe um preço válido', 'warn');
-      state.alerts.push({ id: Date.now(), coinId: c.id, symbol: c.symbol.toUpperCase(), name: c.name, dir: fd.get('dir'), target, triggered: false });
+      state.alerts.push({ id: Date.now(), coinId: c.id, symbol: c.symbol.toUpperCase(), name: c.name, dir: fd.get('dir'), target, cur, triggered: false });
       store.set('alerts', state.alerts);
       renderAlertsPanel();
       closeModal();
-      toast(`Alerta criado: ${c.symbol.toUpperCase()} ${fd.get('dir') === 'above' ? 'acima de' : 'abaixo de'} ${fmtUSD(target)}`, 'success');
+      toast(`Alerta criado: ${c.symbol.toUpperCase()} ${fd.get('dir') === 'above' ? 'acima de' : 'abaixo de'} ${fmtIn(target, cur)}`, 'success');
     });
   }
 
@@ -709,10 +732,11 @@
       if (a.triggered) return;
       const c = byId(a.coinId);
       if (!c) return;
-      const p = c.current_price;
+      if (a.cur === 'brl' && !(state.usdbrl > 0)) return;
+      const p = c.current_price * (a.cur === 'brl' ? state.usdbrl : 1);
       if ((a.dir === 'above' && p >= a.target) || (a.dir === 'below' && p <= a.target)) {
         a.triggered = true; changed = true;
-        const msg = `${a.symbol} ${a.dir === 'above' ? 'passou de' : 'caiu abaixo de'} ${fmtUSD(a.target)} — agora em ${fmtUSD(p)}`;
+        const msg = `${a.symbol} ${a.dir === 'above' ? 'passou de' : 'caiu abaixo de'} ${fmtIn(a.target, a.cur)} — agora em ${fmtIn(p, a.cur)}`;
         addNotification('🔔 ' + msg);
         toast('🔔 ' + msg, 'success');
       }
@@ -739,7 +763,7 @@
 
   function renderAlertsPanel() {
     $('#alertsList').innerHTML = state.alerts.length
-      ? state.alerts.map(a => `<li><div class="grow"><b>${esc(a.symbol)}</b> ${a.dir === 'above' ? 'acima de' : 'abaixo de'} ${fmtUSD(a.target)}
+      ? state.alerts.map(a => `<li><div class="grow"><b>${esc(a.symbol)}</b> ${a.dir === 'above' ? 'acima de' : 'abaixo de'} ${fmtIn(a.target, a.cur)}
           <small>${a.triggered ? '✅ Disparado' : '⏳ Aguardando'}</small></div>
           <button type="button" class="remove" data-del-alert="${a.id}" aria-label="Excluir alerta">${icon('trash')}</button></li>`).join('')
       : '<li><span class="empty">Nenhum alerta criado. Abra o painel de uma moeda e clique em “Criar alerta de preço”.</span></li>';
@@ -779,7 +803,6 @@
   let lastFocus = null;
   function openModal(html) {
     lastFocus = document.activeElement;
-    delete $('#modalBody').dataset.news;   // não herda a notícia aberta antes
     $('#modalBody').innerHTML = html;
     $('#modal').hidden = false;
     document.body.style.overflow = 'hidden';
@@ -825,14 +848,6 @@
     }
   }
 
-  function about() {
-    openModal(`
-      <h2 id="modalTitle">Sobre o cript-one</h2>
-      <p>O cript-one reúne as principais notícias do mercado cripto do mundo todo, mostra de que país cada uma veio e permite alternar entre o texto original e a tradução para o português.</p>
-      <p>As cotações e os gráficos são atualizados automaticamente a cada minuto com dados da CoinGecko. Você pode salvar moedas favoritas e criar alertas de preço — tudo fica guardado no seu navegador.</p>
-      <p class="note">As informações do site têm caráter informativo e não constituem recomendação de investimento.</p>`);
-  }
-
   /* ==========================================================================
      EVENTOS
      ========================================================================== */
@@ -854,16 +869,6 @@
         renderNews();
         return;
       }
-      const trm = t.closest('[data-tr-modal]');
-      if (trm) {
-        const n = findNews(trm.dataset.trModal);
-        if (!n) return;
-        state.overrides[n.id] = !isTranslated(n);
-        renderNews();
-        openNews(n.id);
-        return;
-      }
-
       // Remover favorito (modo gerenciar)
       const unfav = t.closest('[data-unfav]');
       if (unfav) { e.stopPropagation(); toggleFavorite(unfav.dataset.unfav); return; }
@@ -873,13 +878,11 @@
       if (coinBtn) { selectCoin(coinBtn.dataset.coin, { scroll: window.innerWidth < 900 }); return; }
       const coinSearch = t.closest('[data-coin-search]');
       if (coinSearch) { selectCoin(coinSearch.dataset.coinSearch, { scroll: true }); clearSearch(); return; }
-      const coinModal = t.closest('[data-coin-modal]');
-      if (coinModal) { closeModal(); selectCoin(coinModal.dataset.coinModal, { scroll: true }); return; }
 
       // Notícias
       const newsSearch = t.closest('[data-news-search]');
       if (newsSearch) { openNews(newsSearch.dataset.newsSearch); clearSearch(); return; }
-      const newsEl = t.closest('[data-news]:not(#modalBody)');
+      const newsEl = t.closest('[data-news]');
       if (newsEl) { openNews(newsEl.dataset.news); return; }
 
       // Excluir alerta
@@ -897,7 +900,7 @@
       const opn = t.closest('[data-open]');
       if (opn) { togglePanel(opn.dataset.open, true); return; }
 
-      if (t.closest('[data-about]')) { closePanels(); about(); return; }
+      if (t.closest('[data-about]')) { closePanels(); location.hash = '#/sobre'; return; }
       const fiatBtn = t.closest('[data-fiat]');
       if (fiatBtn) { setFiat(fiatBtn.dataset.fiat); return; }
 
@@ -992,7 +995,8 @@
      NAVEGAÇÃO ENTRE PÁGINAS (#/mercados, #/cambio…)
      ========================================================================== */
   const ROUTES = { '': '', noticias: 'Notícias', mercados: 'Mercados', cambio: 'Câmbio',
-    analises: 'Análises', calendario: 'Calendário', glossario: 'Glossário' };
+    analises: 'Análises', calendario: 'Calendário', glossario: 'Glossário',
+    noticia: 'Notícia', sobre: 'Sobre', privacidade: 'Privacidade' };
   function currentRoute() {
     const h = location.hash;
     if (!h.startsWith('#/')) return '';
@@ -1002,7 +1006,7 @@
   function route() {
     const r = currentRoute();
     $$('[data-view]').forEach(v => { v.hidden = v.dataset.view !== r; });
-    $$('.main-nav [data-route]').forEach(a => a.classList.toggle('active', a.dataset.route === r));
+    $$('.main-nav [data-route]').forEach(a => a.classList.toggle('active', a.dataset.route === (r === 'noticia' ? 'noticias' : r)));
     document.title = (r ? ROUTES[r] + ' · ' : '') + 'cript-one — Mais que notícias, o seu radar cripto';
     $('#mainNav').classList.remove('open');
     if (r === '') {
@@ -1031,9 +1035,10 @@
     rerenderPrices();
   }
   function setUsdBrl(v) {
-    const first = !(state.usdbrl > 0);
+    const changed = state.usdbrl !== v;
     state.usdbrl = v;
-    if (state.fiat === 'brl' && first) rerenderPrices();
+    store.set('usdbrl', v);
+    if (state.fiat === 'brl' && changed) keepFocus(rerenderPrices);
     else renderFiatToggle();
   }
 
@@ -1062,13 +1067,13 @@
     loadChart();
     setInterval(async () => {
       await loadMarkets();
-      if (!state.chartPoints.length) loadChart();   // o gráfico tinha falhado: tenta de novo
+      if (!state.chartPoints.length || state.chartSaved) loadChart();   // o gráfico tinha falhado: tenta de novo
     }, REFRESH_MS);
   }
 
   window.CR = Object.assign(window.CR || {}, {
     $, $$, esc, icon, hydrateIcons, store, state,
-    fmtPrice, fmtUSD, fmtPct, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
+    fmtPrice, fmtPct, when, findNews, newsHref, art: ART.art, themeOf: ART.themeOf, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
     fiatFactor, fiatPrefix, useBRL,
     coinIcon, flag, country, byId, bySymbol,
     getNews: () => news, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,

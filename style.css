@@ -237,11 +237,8 @@ i[data-icon] svg { width: 18px; height: 18px; stroke: currentColor; fill: none; 
   mask-image: linear-gradient(90deg, transparent 20%, #000 80%);
   -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000 80%);
 }
-.hero-bg span {
-  position: absolute; right: 6%; top: 50%; transform: translateY(-50%) rotate(-12deg);
-  font-size: 290px; font-weight: 800; line-height: 1;
-  color: transparent; -webkit-text-stroke: 2px rgba(96, 165, 250, .16);
-}
+.hero-bg span { position: absolute; right: 0; bottom: 14px; width: 46%; opacity: .34; }
+.hero-bg .art { display: block; width: 100%; }
 .hero-content { position: relative; max-width: min(590px, calc(100% - 232px)); }
 .hero-tags { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
 .country-chip {
@@ -343,7 +340,6 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   position: relative; width: 92px; height: 60px; border-radius: 9px; overflow: hidden;
   background-color: #13203a; background-size: cover; background-position: center; border: 1px solid var(--border-2);
 }
-.thumb::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(6, 10, 19, .15), rgba(6, 10, 19, .65)); }
 .thumb .coin-ico { position: absolute; right: 6px; bottom: 6px; z-index: 1; box-shadow: 0 0 0 2px rgba(6, 10, 19, .7); }
 .nr-meta { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--muted); margin-bottom: 4px; flex-wrap: wrap; }
 .nr-title { font-weight: 600; font-size: 13.5px; line-height: 1.35; margin-bottom: 3px; }
@@ -456,7 +452,7 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   .card { padding: 15px; }
   .hero { padding: 18px; }
   .hero h1 { font-size: 22px; }
-  .hero-bg span { font-size: 180px; }
+  .hero-bg span { display: none; }
   .cp-actions { grid-template-columns: 1fr 1fr; }
   .news-row { grid-template-columns: 64px minmax(0, 1fr); }
   .thumb { width: 64px; height: 48px; }
@@ -532,12 +528,7 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
   transition: border-color .15s, transform .15s;
 }
 .ncard:hover { border-color: var(--border-2); transform: translateY(-2px); }
-/* bandeira inteira à esquerda: cortada, algumas ficam irreconhecíveis */
-.ncard-img {
-  position: relative; height: 76px; display: flex; align-items: flex-end; justify-content: flex-end; gap: 8px; padding: 10px 12px;
-  background-color: #13203a; background-repeat: no-repeat; background-size: auto 100%, cover; background-position: left center, center;
-}
-.ncard-img::after { content: ''; position: absolute; inset: 0; background: rgba(6, 10, 19, .28); }
+.ncard-img { position: relative; height: 112px; overflow: hidden; display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; padding: 10px 12px; }
 .ncard-img .coin-ico { position: relative; z-index: 1; order: 2; box-shadow: 0 0 0 2px rgba(6, 10, 19, .7); }
 .ncard-cat { position: relative; z-index: 1; font-size: 12px; font-weight: 600; background: rgba(6, 10, 19, .7); border: 1px solid var(--border-2); padding: 2px 9px; border-radius: 999px; }
 .ncard-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
@@ -769,8 +760,6 @@ li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
 /* ação principal do destaque em botão cheio */
 .hero .btn-outline { background: var(--blue-btn); border-color: var(--blue-btn); color: #fff; font-weight: 600; }
 .hero .btn-outline:hover { filter: brightness(1.1); }
-/* a miniatura já é a bandeira: não repete ao lado do país */
-.news-row .nr-meta .flag, .ncard .nr-meta .flag { display: none; }
 /* variação da moeda é informação de apoio, não compete com a manchete */
 .nr-change b, .ncard-foot .nr-change b { font-size: 12px; font-weight: 600; }
 .more-news { justify-content: center; align-self: center; height: 42px; padding: 0 22px; }
@@ -798,9 +787,57 @@ li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
   .fx-foot small { display: none; }
   .toolbar-right { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
   .toolbar-right .input { grid-column: 1 / -1; }
-  .ncard-img { height: 64px; }
+  .ncard-img { height: 104px; }
   #newsList .news-row:nth-child(n+7) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---- ilustrações, notícia e páginas de texto ---- */
+.thumb .art, .ncard-img .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ncard:hover .art, .news-row:hover .art { filter: brightness(1.12); }
+.hero-summary { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.day-text { color: #c5cee0; line-height: 1.7; }
+.cp-time { color: var(--muted); font-size: 12px; margin-top: 2px; }
+.chart-note { color: var(--gold); font-size: 12px; margin-top: 8px; }
+.back-link { color: var(--blue-2); font-size: 13px; align-self: flex-start; padding: 6px 0; }
+.back-link:hover { text-decoration: underline; }
+.article-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 18px; align-items: start; }
+.article { overflow: hidden; padding: 26px; }
+.article-art { margin: -26px -26px 22px; height: 190px; }
+.article-art .art { display: block; width: 100%; height: 100%; }
+.article h1 { font-size: 30px; line-height: 1.2; font-weight: 800; letter-spacing: -.025em; margin-bottom: 12px; max-width: 24em; }
+.article-text { font-size: 16.5px; line-height: 1.7; color: #d3dbea; max-width: 40em; margin-bottom: 14px; }
+.article-cta { display: flex; align-items: center; gap: 16px; border-top: 1px solid var(--border); margin-top: 20px; padding-top: 20px; }
+.article-cta .btn-primary { flex-shrink: 0; }
+.article-cta p { color: var(--muted); font-size: 13px; }
+.article .note { color: var(--muted-2); font-size: 12.5px; margin-top: 16px; }
+.article-side { display: flex; flex-direction: column; gap: 18px; }
+.side-coin { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; }
+.side-coin:hover { border-color: var(--border-2); }
+.side-coin .grow { flex: 1; min-width: 0; }
+.side-coin b, .side-coin small { display: block; }
+.side-coin small { font-size: 12px; }
+.side-coin .grow small { color: var(--blue-2); }
+.terms dt { font-weight: 600; font-size: 13.5px; margin-top: 12px; }
+.terms dd { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.terms .link-small { display: inline-block; margin-top: 14px; }
+.more-title { font-size: 19px; margin: 10px 0 14px; }
+.doc { max-width: 760px; }
+.doc .card p, .doc .card li { color: #c5cee0; font-size: 15px; line-height: 1.7; }
+.doc .card ul { list-style: disc; padding-left: 20px; }
+.doc .card p + ul, .doc .card ul + p { margin-top: 8px; }
+.doc .card a { color: var(--blue-2); text-decoration: underline; }
+.footer-links { max-width: 1280px; margin: 0 auto; padding: 0 20px 10px; display: flex; gap: 22px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.footer-links a { padding: 6px 0; }
+.footer-links a:hover { color: var(--text); text-decoration: underline; }
+@media (max-width: 900px) { .article-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .article { padding: 18px; }
+  .article-art { margin: -18px -18px 18px; height: 130px; }
+  .article h1 { font-size: 24px; }
+  .article-text { font-size: 16px; }
+  .article-cta { flex-direction: column; align-items: stretch; }
+  .article-cta .btn-primary { justify-content: center; }
 }

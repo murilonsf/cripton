@@ -2,7 +2,7 @@
 
 > Mais que notícias, o seu radar cripto.
 
-Portal de notícias do mundo cripto global, com **notícias reais** de vários países traduzidas para o português e **cotações em tempo real**. Tudo 100% gratuito.
+Portal de notícias do mundo cripto global, com **notícias reais** de vários países traduzidas para o português e **cotações atualizadas a cada minuto**. Tudo 100% gratuito.
 
 ## Como funciona
 
@@ -31,8 +31,10 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 | `app.js` | Página inicial: cotações, gráfico, notícias, busca, alertas, navegação |
 | `pages.js` | Páginas Notícias, Mercados, Câmbio, Análises, Calendário e Glossário |
 | `data.js` | Países, idiomas, categorias, calendário e glossário |
+| `art.js` | Ilustrações próprias por tema (SVG) |
 | `logo.svg` | Logo |
 | `news.json` | Notícias (gerado automaticamente pelo robô; não edite à mão) |
+| `market.json` | Cópia das cotações e gráficos do Bitcoin, salva a cada hora (usada quando a CoinGecko falha) |
 | `fetch_news.py` | Robô que busca, traduz e classifica as notícias |
 | `.github/workflows/news.yml` | Roda o robô (disparado a cada hora pelo cron-job.org; o agendamento do GitHub é reserva) |
 
@@ -64,7 +66,7 @@ Depois disso, ele roda sozinho a cada hora, disparado por um cronjob externo. O 
 
 ## Redes sociais
 
-Preencha os @ em `data.js` → `site.social` (`instagram`, `tiktok`) e os ícones aparecem no rodapé.
+Preencha em `data.js` → `site`: os @ em `social` (`instagram`, `tiktok`), um `email` de contato do site e, em `team`, quem faz o cript-one. Tudo aparece na página Sobre, e os ícones das redes também no rodapé.
 
 ## Tradução das notícias
 

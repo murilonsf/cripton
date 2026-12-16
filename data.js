@@ -15,7 +15,9 @@ window.CRIPTON_DATA = {
     repo: 'murilonsf/cripton',      // repositório do GitHub (de onde vem o news.json)
     branch: 'main',
     // Redes sociais: preencha com o @ (sem o @) e os ícones aparecem no rodapé
-    social: { instagram: '', tiktok: '' }
+    social: { instagram: '', tiktok: '' },
+    email: '',                      // e-mail de contato público (use um só do site, não o pessoal)
+    team: ''                        // quem faz o site; preenchido, aparece na página Sobre
   },
 
   /* Países: código (bandeira em flagcdn.com) -> nome e idioma original */
@@ -99,6 +101,9 @@ window.CRIPTON_DATA = {
     ['DeFi', 'Finanças descentralizadas: empréstimos, trocas e rendimentos feitos por contratos inteligentes, sem banco intermediário.'],
     ['DEX', 'Corretora descentralizada, onde as trocas acontecem diretamente entre carteiras por meio de contratos inteligentes.'],
     ['Dominância', 'Fatia que uma criptomoeda representa no valor total do mercado cripto. A do Bitcoin é a mais acompanhada.'],
+    ['Computação quântica', 'Tipo de computação que, no futuro, pode quebrar parte da criptografia atual. Por isso várias redes já estudam assinaturas “pós-quânticas”.'],
+    ['Criptografia', 'Técnicas matemáticas que protegem informações. Nas criptomoedas, garantem que só o dono da chave consiga mover os fundos.'],
+    ['CVM', 'Comissão de Valores Mobiliários: órgão que regula o mercado de investimentos no Brasil.'],
     ['ETF', 'Fundo negociado em bolsa. ETFs de Bitcoin permitem investir no preço da moeda pela bolsa tradicional.'],
     ['Exchange', 'Corretora onde se compram e vendem criptomoedas.'],
     ['Gas', 'Taxa paga para executar transações e contratos na rede Ethereum e em outras redes semelhantes.'],
@@ -109,16 +114,19 @@ window.CRIPTON_DATA = {
     ['Layer 2', 'Rede construída sobre outra blockchain (como Ethereum) para deixar as transações mais rápidas e baratas.'],
     ['Liquidez', 'Facilidade de comprar ou vender um ativo sem mexer muito no preço.'],
     ['Memecoin', 'Criptomoeda inspirada em memes ou piadas da internet, normalmente muito volátil.'],
+    ['MiCA', 'Conjunto de regras da União Europeia para criptoativos. Empresas precisam de licença para atender clientes no bloco.'],
     ['Mineração', 'Processo em que computadores validam transações e criam novos blocos, recebendo moedas como recompensa.'],
     ['NFT', 'Token não fungível: um certificado digital único registrado na blockchain, usado para arte, itens de jogos etc.'],
     ['Proof of Stake', 'Mecanismo em que validadores travam moedas como garantia para confirmar blocos. Usado pelo Ethereum.'],
     ['Proof of Work', 'Mecanismo em que mineradores gastam poder computacional para confirmar blocos. Usado pelo Bitcoin.'],
     ['Satoshi', 'A menor fração do Bitcoin: 0,00000001 BTC.'],
+    ['SEC', 'Órgão que regula o mercado de ações e investimentos nos Estados Unidos, parecido com a CVM no Brasil.'],
     ['Seed phrase', 'Sequência de 12 ou 24 palavras que recupera uma carteira. Nunca deve ser compartilhada.'],
     ['Smart contract', 'Programa que roda na blockchain e executa regras automaticamente quando as condições são cumpridas.'],
     ['Stablecoin', 'Criptomoeda atrelada a um ativo estável, como o dólar (ex.: USDT, USDC).'],
     ['Staking', 'Travar moedas para ajudar a validar uma rede de prova de participação e receber recompensas.'],
     ['Token', 'Ativo digital criado sobre uma blockchain já existente.'],
+    ['Tokenização', 'Representar um bem, como uma ação ou um título, por um token registrado em blockchain.'],
     ['Volatilidade', 'Intensidade das variações de preço. Criptomoedas costumam ser muito mais voláteis que ações.'],
     ['Volume', 'Valor total negociado de um ativo em um período, normalmente nas últimas 24 horas.']
   ],

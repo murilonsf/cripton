@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>cript-one — Mais que notícias, o seu radar cripto</title>
-  <meta name="description" content="Notícias internacionais do mundo cripto, traduzidas e organizadas, com cotações em tempo real.">
+  <meta name="description" content="Notícias internacionais do mundo cripto, com título e resumo em português, e cotações em reais.">
   <meta name="theme-color" content="#060a13">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="icon" href="icon-512.png" type="image/png" sizes="512x512">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="cript-one">
   <meta property="og:title" content="cript-one — Mais que notícias, o seu radar cripto">
-  <meta property="og:description" content="Notícias cripto do mundo todo traduzidas para o português, cotações em tempo real, câmbio em reais, análises e calendário.">
+  <meta property="og:description" content="Notícias cripto do mundo todo com título e resumo em português, cotações em reais, câmbio, análises e calendário.">
   <meta property="og:image" content="https://criptone.com.br/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612161045">
+  <link rel="stylesheet" href="style.css?v=202612161130">
 </head>
 <body>
 
@@ -50,7 +50,7 @@
           <button type="button" class="nav-more-btn" data-toggle="morePanel">Mais <i data-icon="chevron"></i></button>
           <div class="dropdown-panel small" id="morePanel" hidden>
             <a href="#/glossario">Glossário cripto</a>
-            <button type="button" data-about>Sobre o cript-one</button>
+            <a href="#/sobre">Sobre e contato</a>
             <a href="https://www.coingecko.com/pt" target="_blank" rel="noopener">Dados por CoinGecko</a>
           </div>
         </div>
@@ -142,13 +142,13 @@
     <!-- Coluna central -->
     <div class="col col-center">
       <article class="card hero" id="hero">
-        <div class="hero-bg" aria-hidden="true"><span>₿</span></div>
+        <div class="hero-bg" aria-hidden="true"><span id="heroArt"></span></div>
         <div class="hero-content">
           <div class="hero-tags" id="heroTags"></div>
           <h1 id="heroTitle">Carregando…</h1>
           <p class="meta" id="heroMeta"></p>
           <p class="hero-summary" id="heroSummary"></p>
-          <a class="btn-outline" id="heroRead" href="#" target="_blank" rel="noopener" hidden>Ler notícia completa <i data-icon="arrow"></i></a>
+          <a class="btn-outline" id="heroRead" href="#" hidden>Ver notícia em português <i data-icon="arrow"></i></a>
         </div>
         <div class="lang-panel" role="radiogroup" aria-label="Idioma das notícias">
           <div class="lp-title"><i data-icon="globe"></i> Idioma</div>
@@ -157,10 +157,17 @@
         </div>
       </article>
 
+      <section class="card" id="homeSummary" hidden>
+        <div class="card-head"><h2>O mercado hoje</h2><span class="upd-tag" id="homeSummaryTime"></span></div>
+        <p class="day-text" id="homeSummaryText"></p>
+        <a class="link-more" href="#/analises">Ver análises completas <i data-icon="arrow"></i></a>
+      </section>
+
       <section class="card coin-panel" id="coinPanel">
         <div class="cp-info">
           <div class="cp-head"><span id="cpIcon"></span><h2 id="cpName">—</h2></div>
           <div class="cp-price" id="cpPrice">—</div>
+          <div class="cp-time" id="cpTime"></div>
           <div class="cp-change-wrap"><span class="cp-change" id="cpChange">—</span> <small>(24h)</small></div>
           <dl class="cp-stats">
             <div><dt>Máxima (24h)</dt><dd id="cpHigh">—</dd></div>
@@ -181,6 +188,7 @@
             <div class="chart-tip" id="chartTip" hidden></div>
             <div class="chart-loading" id="chartLoading">Carregando gráfico…</div>
           </div>
+          <p class="chart-note" id="chartNote" role="status" hidden></p>
         </div>
         <div class="cp-actions">
           <a class="action-btn" id="cpFull" href="#" target="_blank" rel="noopener">Ver gráfico completo <i data-icon="arrow"></i></a>
@@ -235,8 +243,8 @@
       <section class="card institutional">
         <div class="inst-icon"><i data-icon="globe"></i></div>
         <p class="inst-kicker">Notícias do mundo</p>
-        <h3>Notícias do mundo, <strong>em tempo real.</strong></h3>
-        <p>O cript-one traz as principais notícias internacionais, traduzidas e organizadas para você tomar melhores decisões.</p>
+        <h3>Uma leitura rápida, <strong>de hora em hora.</strong></h3>
+        <p>O cript-one reúne notícias cripto de vários países, com título e resumo em português e link para a matéria original.</p>
         <button type="button" class="link-more" data-about>Saiba mais <i data-icon="arrow"></i></button>
       </section>
     </aside>
@@ -249,6 +257,35 @@
   <main class="page" data-view="analises" hidden><div class="page-inner" id="pageAnalises"></div></main>
   <main class="page" data-view="calendario" hidden><div class="page-inner" id="pageCalendario"></div></main>
   <main class="page" data-view="glossario" hidden><div class="page-inner" id="pageGlossario"></div></main>
+  <main class="page" data-view="noticia" hidden><div class="page-inner" id="pageNoticia"></div></main>
+
+  <main class="page" data-view="sobre" hidden><div class="page-inner doc">
+    <header class="page-head"><div><h1>Sobre o cript-one</h1><p>O que é o site, de onde vêm as informações e como falar com a gente.</p></div></header>
+    <section class="card"><h2>O que fazemos</h2>
+      <p>O cript-one é um site brasileiro que reúne notícias sobre criptomoedas publicadas em vários países. Mostramos de onde veio cada uma, com título e resumo em português, e sempre levamos você à matéria original.</p></section>
+    <section class="card" id="teamCard" hidden><h2>Quem faz</h2><p id="teamText"></p></section>
+    <section class="card"><h2>Como as notícias chegam aqui</h2>
+      <ul><li>De hora em hora, um programa lê os feeds públicos destes sites: Cointelegraph, CoinDesk, Decrypt, Portal do Bitcoin, Livecoins, BTC-ECHO, Journal du Coin e CoinPost.</li>
+      <li>Título e resumo são traduzidos automaticamente. Pode haver erros, por isso o título original aparece na página da notícia.</li>
+      <li>Não copiamos a matéria inteira: ela pertence à fonte, e o link leva até lá.</li></ul></section>
+    <section class="card"><h2>De onde vêm os preços</h2>
+      <p>As cotações são da CoinGecko e o câmbio, da AwesomeAPI ou do Banco Central Europeu. Os preços aparecem com o horário. Se a fonte falhar, mostramos a última cotação salva e avisamos de quando ela é.</p></section>
+    <section class="card"><h2>O que o cript-one nunca faz</h2>
+      <ul><li>Não vende criptomoedas nem recebe depósitos.</li><li>Não pede senha, chave privada nem frase de recuperação.</li><li>Não dá recomendação de investimento.</li></ul>
+      <p>Se alguém pedir isso em nosso nome, é golpe.</p></section>
+    <section class="card"><h2>Contato</h2><p>Achou um erro ou é dono de uma das fontes? Fale com a gente:</p><ul id="contactList"></ul></section>
+  </div></main>
+
+  <main class="page" data-view="privacidade" hidden><div class="page-inner doc">
+    <header class="page-head"><div><h1>Privacidade</h1><p>Atualizado em 16 de dezembro de 2026.</p></div></header>
+    <section class="card"><h2>O que guardamos</h2>
+      <p>Não há cadastro, e o cript-one não usa cookies próprios nem ferramentas de análise de visitas. Favoritos, alertas, preferências e as últimas cotações ficam salvos só no seu navegador. Para apagar, abra o menu do perfil e toque em “Limpar dados salvos”.</p></section>
+    <section class="card"><h2>Serviços de terceiros</h2>
+      <p>Para funcionar, a página busca dados direto do seu navegador nestes serviços, que recebem seu endereço IP, como em qualquer acesso à internet:</p>
+      <ul><li>GitHub: hospeda o site e as notícias.</li><li>CoinGecko, AwesomeAPI, Frankfurter, alternative.me e mempool.space: preços e indicadores.</li><li>Google Fonts e flagcdn: letras e bandeiras.</li><li>MyMemory: traduz o texto de uma notícia quando ela ainda não tem tradução.</li></ul>
+      <p>Cada um segue a própria política de privacidade. Ao abrir uma matéria, valem as regras do site da fonte.</p></section>
+    <section class="card"><h2>Dúvidas</h2><p>Os canais de contato estão na página <a href="#/sobre">Sobre</a>.</p></section>
+  </div></main>
 
   <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
@@ -260,12 +297,13 @@
       </div>
       <ul class="features">
         <li><i data-icon="globe"></i><span>Notícias internacionais<br>com tradução</span></li>
-        <li><i data-icon="chart"></i><span>Gráficos em tempo real<br>com dados de mercado</span></li>
-        <li><i data-icon="bell"></i><span>Câmbio em reais<br>e alertas de preço</span></li>
+        <li><i data-icon="chart"></i><span>Cotações em reais<br>atualizadas a cada minuto</span></li>
+        <li><i data-icon="bell"></i><span>Câmbio do dia<br>e alertas de preço</span></li>
         <li><i data-icon="shield"></i><span>Análises automáticas<br>com dados de mercado</span></li>
         <li><i data-icon="layout"></i><span>Plataforma moderna<br>e intuitiva</span></li>
       </ul>
     </div>
+    <nav class="footer-links" aria-label="Institucional"><a href="#/sobre">Sobre e contato</a><a href="#/privacidade">Privacidade</a><a href="#/glossario">Glossário</a></nav>
     <p class="copyright">© <span id="year"></span> cript-one · Cotações fornecidas por <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · Não é recomendação de investimento.</p>
   </footer>
 
@@ -278,8 +316,9 @@
   </div>
   <div class="toasts" id="toasts" aria-live="polite"></div>
 
-  <script src="data.js?v=202612161045"></script>
-  <script src="app.js?v=202612161045"></script>
-  <script src="pages.js?v=202612161045"></script>
+  <script src="data.js?v=202612161130"></script>
+  <script src="art.js?v=202612161130"></script>
+  <script src="app.js?v=202612161130"></script>
+  <script src="pages.js?v=202612161130"></script>
 </body>
 </html>

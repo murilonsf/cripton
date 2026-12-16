@@ -109,7 +109,7 @@ TAIL_RX = re.compile(
     r"\b(?:appeared first on|apareceu primeiro|erschien zuerst|est apparu en premier)\b.*"
     r"|\b(?:Continue reading|Leia mais|Read more|Weiterlesen)\b\W*|続きを読む\W*)$",
     re.IGNORECASE | re.DOTALL)
-SOURCE_RX = re.compile(r"\s*(?:Source: BTC-ECHO\b.*|Fonte: .{0,300}?Veja mais notícias\b.*)$", re.DOTALL)
+SOURCE_RX = re.compile(r"\s*(?:(?:Source|Fonte): BTC-ECHO\b.*|Fonte: .{0,300}?Veja mais notícias\b.*)$", re.DOTALL)
 
 
 def clean(raw: str, tail: bool = True) -> str:
@@ -284,7 +284,7 @@ def get_json(url: str, tries: int = 3):
 
 
 def rounded(v: float):
-    return float(f"{v:.6g}")
+    return float(f"{v:.5g}")
 
 
 def update_market():
@@ -299,10 +299,10 @@ def update_market():
         old = {}
     now_ms = int(time.time() * 1000)
     coins = []
-    for i, c in enumerate(data):
+    for i, c in enumerate(data[:60]):          # arquivo pequeno: ele é salvo no repositório a cada hora
         coin = {k: c.get(k) for k in COIN_FIELDS}
         spark = (c.get("sparkline_in_7d") or {}).get("price") or []
-        if i < 15 and spark:
+        if i < 8 and spark:
             coin["sparkline_in_7d"] = {"price": [rounded(p) for p in spark]}
         coins.append(coin)
     charts = old.get("charts") or {}
@@ -310,7 +310,7 @@ def update_market():
         time.sleep(4)
         hist = (get_json(f"{GECKO}/coins/bitcoin/market_chart?vs_currency=usd&days={days}", tries=2) or {}).get("prices") or []
         if len(hist) > 1:
-            step = max(1, len(hist) // 120)
+            step = max(1, len(hist) // 60)
             pts = hist[::step] + ([hist[-1]] if (len(hist) - 1) % step else [])
             charts[f"bitcoin|{days}"] = {"t": now_ms, "pts": [[int(t), rounded(p)] for t, p in pts]}
     fx = get_json("https://economia.awesomeapi.com.br/json/last/USD-BRL", tries=1)
@@ -371,7 +371,8 @@ def main():
             it["title_pt"], it["summary_pt"], it["lead_pt"] = it["title_orig"], it["summary_orig"], it.get("lead_orig", "")
         else:
             it["title_pt"] = old.get("title_pt") if old.get("title_orig") == it["title_orig"] else None
-            it["summary_pt"] = old.get("summary_pt") if old.get("summary_orig") == it["summary_orig"] else None
+            same = it["summary_orig"] in (old.get("summary_orig"), SOURCE_RX.sub("", old.get("summary_orig") or ""))
+            it["summary_pt"] = SOURCE_RX.sub("", old["summary_pt"]) if same and old.get("summary_pt") else None
             it["lead_pt"] = old.get("lead_pt") if old.get("lead_orig") == it.get("lead_orig") else None
 
     # 1) Tradutor da Microsoft, se configurado: traduz tudo o que falta de uma vez, por idioma

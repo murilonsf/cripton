@@ -138,12 +138,12 @@
   /* ---------- Mercado global, Medo & Ganância, bloco do Bitcoin ---------- */
   async function loadGlobal() {
     try { ext.global = (await getJSON('https://api.coingecko.com/api/v3/global')).data; } catch { /* mantém o anterior */ }
-    renderTicker();
+    renderTicker(); renderHomeSummary();
     refreshPage(['mercados', 'analises']);
   }
   async function loadFng() {
     try { ext.fng = (await getJSON('https://api.alternative.me/fng/?limit=31')).data || []; } catch { }
-    renderTicker(); renderHomeFng();
+    renderTicker(); renderHomeFng(); renderHomeSummary();
     refreshPage(['analises']);
   }
   async function loadTip() {
@@ -272,8 +272,7 @@
       'Índice de sentimento do mercado: 0 = medo extremo, 100 = ganância extrema']);
     if (usd) items.push([`${flagImg('us', 20)} Dólar`, nfBRL(usd.bid), usd.pct, 'Dólar comercial em reais e a variação do dia']);
     if (eur) items.push([`${flagImg('eu', 20)} Euro`, nfBRL(eur.bid), eur.pct, 'Euro em reais e a variação do dia']);
-    if (btc && usd) items.push(['Bitcoin em reais', nfBRL(btc.current_price * usd.bid), btc.price_change_percentage_24h,
-      'Preço de 1 bitcoin convertido pelo dólar comercial, e a variação em 24h']);
+    if (btc) items.push(['Bitcoin', CR.fmtPrice(btc.current_price), btc.price_change_percentage_24h, 'Preço de 1 bitcoin e a variação em 24h']);
     $('#ticker').innerHTML = items.length
       ? `<div class="ticker-inner">${items.map(([k, v, ch, tip]) => `<div class="tk" title="${esc(tip)}">
           <span class="tk-l">${k}</span>
@@ -318,19 +317,87 @@
      PÁGINA: NOTÍCIAS
      ========================================================================== */
   function newsCard(n) {
-    const ct = CR.country(n);
-    const col = D.coinColors[String(n.coin).toLowerCase()] || '#3b82f6';
-    const c = n.coin ? (CR.bySymbol(n.coin) || { symbol: n.coin.toLowerCase() }) : null;
-    const sum = CR.nSummary(n);
+    const c = n.coin && CR.bySymbol(n.coin), sum = CR.nSummary(n);
     return `<article class="ncard" data-news="${esc(n.id)}" tabindex="0">
-      <div class="ncard-img" style="background-image:url('https://flagcdn.com/w320/${esc(n.country)}.png'),linear-gradient(135deg,${col}66,#0b1220)">
-        ${c ? CR.coinIcon(c, 'sm') : ''}<span class="ncard-cat">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span></div>
+      <div class="ncard-img">${CR.art(n, { shape: 'card' })}${c ? CR.coinIcon(c, 'sm') : ''}<span class="ncard-cat">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span></div>
       <div class="ncard-body">
-        <div class="nr-meta">${CR.flag(n.country)} ${esc(ct.name)} ${CR.trTag(n)}</div>
+        <div class="nr-meta">${CR.flag(n.country)} ${esc(CR.country(n).name)} ${CR.trTag(n)}</div>
         <h3>${esc(CR.nTitle(n))}</h3>
         ${sum ? `<p>${esc(sum)}</p>` : ''}
         <div class="ncard-foot"><span>${esc(n.source)} · ${CR.timeAgo(n.date)}</span>${CR.coinChangeHtml(n)}</div>
       </div></article>`;
+  }
+
+  /* ==========================================================================
+     PÁGINA: NOTÍCIA (#/noticia/ID)
+     ========================================================================== */
+  const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const STEMS = { 'Criptografia': 'criptograf', 'Computação quântica': 'quantic', 'Tokenização': 'tokeniz', 'Chave privada': 'chaves? privad' };
+  const TERMS = D.glossary.map(([term, text]) => {
+    if (STEMS[term]) return { term, text, rx: new RegExp(`(^|[^a-z0-9])${STEMS[term]}`) };
+    const names = [...term.matchAll(/[^()]+/g)].map(m => plain(m[0]).trim()).filter(x => x.length > 2);
+    return { term, text, rx: new RegExp(`(^|[^a-z0-9])(${names.map(x => x.replace(/[.*+?^${}|[\]\\]/g, '\\$&')).join('|')})(s|es)?(?![a-z0-9])`) };
+  }).filter(t => !['Token', 'Volume', 'Satoshi', 'Exchange'].includes(t.term));
+  const termsIn = text => { const t = plain(text); return TERMS.filter(x => x.rx.test(t)).slice(0, 4); };
+
+  function related(n) {
+    const theme = CR.themeOf(n);
+    const score = x => (x.coin && x.coin === n.coin ? 2 : 0) + (CR.themeOf(x) === theme ? 2 : 0) + (x.category === n.category ? 1 : 0);
+    return CR.getNews().filter(x => x.id !== n.id).map((x, i) => ({ x, s: score(x) * 100 - i })).sort((a, b) => b.s - a.s).slice(0, 4).map(r => r.x);
+  }
+  function renderNoticia() {
+    const root = $('#pageNoticia'), n = CR.findNews(decodeURIComponent(location.hash.split('/')[2] || ''));
+    const back = '<a class="back-link" href="#/noticias">← Todas as notícias</a>';
+    if (!n) {
+      root.innerHTML = back + (CR.newsLoaded()
+        ? '<section class="card article"><h1>Esta notícia já saiu da lista</h1><p>O cript-one guarda só as notícias mais recentes. Veja o que está acontecendo agora em Notícias.</p></section>'
+        : '<p class="muted">Carregando notícia…</p>');
+      return;
+    }
+    const foreign = n.lang !== 'pt', tr = CR.isTranslated(n);
+    const lang = (CR.LANGS[n.lang] || 'idioma original').toLowerCase();
+    const summary = CR.nSummary(n) || (foreign && !tr ? n.summary_orig : '');
+    const lead = (foreign ? (tr ? n.lead_pt : n.lead_orig) : n.lead_orig) || '';
+    const repeats = summary && lead && plain(lead).startsWith(plain(summary).slice(0, 40));
+    const paras = [repeats ? '' : summary, lead].filter(Boolean);
+    const terms = termsIn([n.title_pt, n.title_orig, n.summary_pt, n.lead_pt].filter(Boolean).join(' '));
+    const c = n.coin && CR.bySymbol(n.coin), more = related(n);
+    root.innerHTML = `${back}
+      <div class="article-grid">
+        <article class="card article">
+          <div class="article-art">${CR.art(n, { shape: 'wide' })}</div>
+          <div class="hero-tags"><span class="country-chip">${CR.flag(n.country)} ${esc(CR.country(n).full)}</span><span class="chip">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span>${CR.trTag(n)}</div>
+          <h1>${esc(CR.nTitle(n))}</h1>
+          <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(CR.fmtDate(n.date))}</p>
+          ${paras.length ? paras.map(p => `<p class="article-text">${esc(p)}</p>`).join('') : `<p class="article-text muted">${foreign && n.summary_orig ? 'O resumo em português está sendo preparado.' : `${esc(n.source)} não liberou um resumo desta matéria.`}</p>`}
+          <div class="article-cta">
+            <a class="btn-primary link-btn" href="${esc(n.url)}" target="_blank" rel="noopener">${foreign ? `Ler original em ${esc(lang)}` : 'Ler matéria completa'} ${icon('arrow')}</a>
+            <p>${foreign ? `A matéria completa está em ${esc(lang)}, no site ${esc(n.source)}. No Chrome ou no Edge, use a opção “Traduzir” do menu do navegador para ler em português.` : `A matéria completa está no site ${esc(n.source)}, em português.`}</p>
+          </div>
+          ${foreign && tr ? `<p class="note">Título original: ${esc(n.title_orig)}. A tradução é automática e pode ter imprecisões.</p>` : ''}
+        </article>
+        <aside class="article-side">
+          ${c ? `<button type="button" class="card side-coin" data-coin="${esc(c.id)}">${CR.coinIcon(c)}<span class="grow"><b>${esc(c.name)}</b><small>ver gráfico</small></span>
+            <span class="num"><b>${CR.fmtPrice(c.current_price)}</b><small class="${CR.cls(c.price_change_percentage_24h)}">${pct(c.price_change_percentage_24h)} em 24h</small></span></button>` : ''}
+          ${terms.length ? `<section class="card terms"><h2>Para entender</h2><dl>${terms.map(t => `<dt>${esc(t.term)}</dt><dd>${esc(t.text)}</dd>`).join('')}</dl><a class="link-small" href="#/glossario">Glossário completo</a></section>` : ''}
+        </aside>
+      </div>
+      ${more.length ? `<section><h2 class="more-title">Continue lendo</h2><div class="news-grid">${more.map(newsCard).join('')}</div></section>` : ''}`;
+    document.title = CR.nTitle(n) + ' · cript-one';
+  }
+
+  /* ==========================================================================
+     PÁGINAS: SOBRE E PRIVACIDADE (texto fixo no index.html; aqui só o contato)
+     ========================================================================== */
+  function renderSobre() {
+    const s = D.site, links = [];
+    if (s.email) links.push(`<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`);
+    if (s.social.instagram) links.push(`<a href="https://instagram.com/${encodeURIComponent(s.social.instagram)}" target="_blank" rel="noopener">Instagram @${esc(s.social.instagram)}</a>`);
+    if (s.social.tiktok) links.push(`<a href="https://www.tiktok.com/@${encodeURIComponent(s.social.tiktok)}" target="_blank" rel="noopener">TikTok @${esc(s.social.tiktok)}</a>`);
+    links.push(`<a href="https://github.com/${esc(s.repo)}/issues/new" target="_blank" rel="noopener">Enviar mensagem pelo GitHub</a> (a mensagem fica pública)`);
+    $('#contactList').innerHTML = links.map(l => `<li>${l}</li>`).join('');
+    $('#teamCard').hidden = !s.team;
+    $('#teamText').textContent = s.team;
   }
 
   function renderNoticias() {
@@ -369,7 +436,7 @@
     const sources = [...new Set(news.map(n => n.source))].sort();
     const upd = CR.newsUpdatedAt();
     $('#npStats').textContent = news.length
-      ? `${news.length} notícias de ${sources.length} fontes em ${countries.length} países${upd ? ' · atualizado ' + CR.timeAgo(upd).toLowerCase() : ''}`
+      ? `${news.length} notícias de ${sources.length} fontes em ${countries.length} países${upd ? ' · atualizadas a cada hora, última ' + CR.timeAgo(upd).toLowerCase() : ''}`
       : (CR.newsLoaded() ? 'Nenhuma notícia disponível agora.' : 'Carregando…');
     $$('#npCats button').forEach(b => b.classList.toggle('active', b.dataset.npCat === f.cat));
     $$('#npLang button').forEach(b => b.classList.toggle('active', (b.dataset.npLang === 'pt') === CR.state.translated));
@@ -568,24 +635,18 @@
     const x = Math.max(-10, Math.min(10, v || 0)) / 10;
     return x >= 0 ? `rgba(34,197,94,${0.15 + x * 0.65})` : `rgba(239,68,68,${0.15 - x * 0.65})`;
   }
-  function renderAnalises() {
-    const root = $('#pageAnalises');
+  /* O dia em um parágrafo: usado em Análises e na página inicial */
+  function marketSummary() {
     const coins = CR.state.coins, g = ext.global, f = ext.fng;
-    if (!coins.length) { root.innerHTML = '<header class="page-head"><div><h1>Análises</h1><p>Carregando dados do mercado…</p></div></header>'; return; }
+    if (!coins.length) return '';
     const btc = CR.byId('bitcoin'), eth = CR.byId('ethereum');
     const up24 = coins.filter(c => c.price_change_percentage_24h > 0).length;
-    const up7 = coins.filter(c => c.price_change_percentage_7d_in_currency > 0).length;
-    const by = k => [...coins].filter(c => c[k] != null).sort((a, b) => b[k] - a[k]);
-    const g24 = by('price_change_percentage_24h'), g7 = by('price_change_percentage_7d_in_currency');
+    const g24 = coins.filter(c => c.price_change_percentage_24h != null).sort((a, b) => b.price_change_percentage_24h - a.price_change_percentage_24h);
     const best = g24[0], worst = g24[g24.length - 1];
-    const vol = [...coins].filter(c => c.high_24h && c.low_24h && c.current_price)
-      .map(c => ({ c, r: (c.high_24h - c.low_24h) / c.current_price * 100 })).sort((a, b) => b.r - a.r).slice(0, 8);
     const fv = f[0] ? +f[0].value : null;
     const mood = fv == null ? '' : fv < 25 ? 'medo extremo' : fv < 45 ? 'medo' : fv < 55 ? 'neutralidade' : fv < 75 ? 'ganância' : 'ganância extrema';
-    const avg = arr => arr.reduce((s, x) => s + x, 0) / (arr.length || 1);
-    const fWeek = f.length >= 8 ? avg(f.slice(0, 7).map(x => +x.value)) : null;
-
-    const summary = [
+    const fWeek = f.length >= 8 ? f.slice(0, 7).reduce((t, x) => t + +x.value, 0) / 7 : null;
+    return [
       g ? `O mercado cripto soma <b>${CR.fmtCompact(g.total_market_cap.usd)}</b> em valor de mercado, ${g.market_cap_change_percentage_24h_usd >= 0 ? 'alta' : 'queda'} de <b class="${CR.cls(g.market_cap_change_percentage_24h_usd)}">${pct(g.market_cap_change_percentage_24h_usd)}</b> nas últimas 24 horas.` : '',
       btc ? `O Bitcoin é negociado a <b>${CR.fmtPrice(btc.current_price)}</b> (<span class="${CR.cls(btc.price_change_percentage_24h)}">${pct(btc.price_change_percentage_24h)}</span> no dia, <span class="${CR.cls(btc.price_change_percentage_7d_in_currency)}">${pct(btc.price_change_percentage_7d_in_currency)}</span> na semana)${g ? ` e responde por ${CR.nf2.format(g.market_cap_percentage.btc)}% do mercado` : ''}.` : '',
       eth ? `O Ethereum está em <b>${CR.fmtPrice(eth.current_price)}</b> (<span class="${CR.cls(eth.price_change_percentage_24h)}">${pct(eth.price_change_percentage_24h)}</span> em 24h).` : '',
@@ -593,6 +654,26 @@
       best && worst ? `Maior alta: <b>${esc(best.name)}</b> (<span class="up">${pct(best.price_change_percentage_24h)}</span>); maior queda: <b>${esc(worst.name)}</b> (<span class="down">${pct(worst.price_change_percentage_24h)}</span>).` : '',
       fv != null ? `O índice de Medo & Ganância marca <b style="color:${fngColor(fv)}">${fv}</b>, indicando <b>${mood}</b>${fWeek != null ? ` (média de 7 dias: ${Math.round(fWeek)})` : ''}.` : ''
     ].filter(Boolean).join(' ');
+  }
+  function renderHomeSummary() {
+    const text = marketSummary();
+    $('#homeSummary').hidden = !text;
+    $('#homeSummaryText').innerHTML = text;
+    $('#homeSummaryTime').textContent = CR.state.updatedAt ? `Preços das ${CR.when(CR.state.updatedAt)}` : '';
+  }
+  function renderAnalises() {
+    const root = $('#pageAnalises');
+    const coins = CR.state.coins, g = ext.global, f = ext.fng;
+    if (!coins.length) { root.innerHTML = '<header class="page-head"><div><h1>Análises</h1><p>Carregando dados do mercado…</p></div></header>'; return; }
+    const up24 = coins.filter(c => c.price_change_percentage_24h > 0).length;
+    const up7 = coins.filter(c => c.price_change_percentage_7d_in_currency > 0).length;
+    const by = k => [...coins].filter(c => c[k] != null).sort((a, b) => b[k] - a[k]);
+    const g7 = by('price_change_percentage_7d_in_currency');
+    const vol = [...coins].filter(c => c.high_24h && c.low_24h && c.current_price)
+      .map(c => ({ c, r: (c.high_24h - c.low_24h) / c.current_price * 100 })).sort((a, b) => b.r - a.r).slice(0, 8);
+    const fv = f[0] ? +f[0].value : null;
+
+    const summary = marketSummary();
 
     const heat = coins.slice(0, 40);
     const dom = g?.market_cap_percentage || {};
@@ -606,7 +687,7 @@
 
     const hist = f.slice(0, 30).reverse();
     root.innerHTML = `
-      <header class="page-head"><div><h1>Análises</h1><p>Leituras automáticas do mercado, calculadas a partir de dados em tempo real. Não são recomendação de investimento.</p></div></header>
+      <header class="page-head"><div><h1>Análises</h1><p>Leituras automáticas do mercado, calculadas com as cotações mais recentes. Não são recomendação de investimento.</p></div></header>
       <section class="card summary-card"><div class="card-head"><h2>Resumo do mercado agora</h2><span class="upd-tag">Gerado automaticamente</span></div><p>${summary}</p></section>
 
       <div class="an-grid">
@@ -777,16 +858,22 @@
     cambio: { render: renderCambio },
     analises: { render: renderAnalises },
     calendario: { render: renderCalendario },
-    glossario: { render: renderGlossario }
+    glossario: { render: renderGlossario },
+    noticia: { render: renderNoticia },
+    sobre: { render: renderSobre }
   };
   CR.pages = pages;
-  CR.onNews = () => { if (CR.currentRoute() === 'noticias') updateNoticias(); };
+  CR.onNews = () => {
+    if (CR.currentRoute() === 'noticias') updateNoticias();
+    if (CR.currentRoute() === 'noticia') renderNoticia();
+  };
   CR.onMarkets = () => {
-    renderTicker();
+    renderTicker(); renderHomeSummary();
     const r = CR.currentRoute();
     if (r === 'mercados') updateMercados();
     if (r === 'analises') renderAnalises();
     if (r === 'cambio') updateCambio();
+    if (r === 'noticia') renderNoticia();
   };
 
   document.addEventListener('click', e => {
