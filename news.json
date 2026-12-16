@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:01:30.135654Z",
+ "updated_at": "2026-12-16T21:00:51.144024Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "70249fbb304e",
+   "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T20:36:03Z",
+   "title_orig": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "summary_orig": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+   "lead_orig": "",
+   "title_pt": "Pesquisador chinês usa a OpenAI para atacar a criptografia do Bitcoin — os detentores devem se preocupar?",
+   "summary_pt": "Um pesquisador da Tsinghua afirma que o GPT-6.3 Astra encontrou uma nova maneira de atacar a matemática por trás das assinaturas do Bitcoin sem o uso de computadores quânticos. O método ainda é mais lento do que os ataques existentes ao Bitcoin.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "2494fcb2cb61",
+   "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T20:20:56Z",
+   "title_orig": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+   "summary_orig": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+   "lead_orig": "",
+   "title_pt": "A Drift Foundation afirma que os esforços de recuperação continuarão, apesar do fechamento da Velocity",
+   "summary_pt": "Milhões de dólares em criptomoedas roubadas permanecem congelados ou bloqueados, enquanto os resgates do fundo de recuperação mais do que quadruplicaram desde segunda-feira.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "bc653cfa9780",
    "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
@@ -938,38 +970,6 @@
    "lead_pt": "Pontos-chave deste artigo: O SHRINCS apresenta uma redução na segurança das assinaturas em backups antigos. O CEO da BitGo considera válida a observação do CEO da BitGo. Há um debate sobre a segurança do novo método de assinatura proposto. O CEO da BitGo, Mike Belshe, uma das principais empresas de serviços de custódia de criptomoedas, apontou no dia 14, no X, os problemas do método de assinatura \"SHRINCS\", resistente a computadores quânticos, cuja proposta de implementação no Bitcoin está sendo debatida.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "a68e1d66b493",
-   "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T04:32:00Z",
-   "title_orig": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "summary_orig": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
-   "lead_orig": "",
-   "title_pt": "As seguradoras de criptomoedas podem analisar os planos pós-quânticos nas próximas renovações",
-   "summary_pt": "O impulso do setor de criptomoedas em direção à resistência quântica também pode ser moldado pelo que o CEO da Relm chama de \"mão invisível do progresso\": a disponibilidade de cobertura de seguro.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "22889661ad09",
-   "url": "https://www.btc-echo.de/news/neue-stablecoin-regeln-in-den-usa-circle-profitiert-sofi-verliert-242575/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T03:30:00Z",
-   "title_orig": "Neue Stablecoin-Regeln in den USA: Circle profitiert, SoFi verliert",
-   "summary_orig": "Eine neue Obergrenze zwingt Stablecoin-Emittenten, ihre Reserven umzuschichten. Für Circle und SoFi hat das gegensätzliche Folgen.",
-   "lead_orig": "",
-   "title_pt": "Novas regras para stablecoins nos EUA: a Circle se beneficia, a SoFi perde",
-   "summary_pt": "Um novo limite máximo obriga os emissores de stablecoins a realocar suas reservas. Para a Circle e a SoFi, isso tem consequências opostas.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
