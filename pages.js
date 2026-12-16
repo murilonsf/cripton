@@ -28,7 +28,7 @@
     global: null,
     fng: [],
     tipHeight: null,
-    nf: { cat: 'todas', country: '', source: '', q: '' },
+    nf: { cat: 'todas', country: '', source: '', q: '', limit: 12 },
     mk: { sort: 'market_cap', dir: -1, q: '', limit: 50 },
     cal: { month: null, type: 'todos', day: null },
     glossQ: ''
@@ -351,11 +351,13 @@
           </div>
         </div>
         <div class="news-grid" id="npGrid"></div>
+        <button type="button" class="action-btn more-news" id="npMore" hidden></button>
         <section class="card sources-card"><h2>Fontes</h2><p id="npSources" class="muted"></p>
           <p class="muted small">O cript-one mostra o título e um trecho do feed RSS público de cada site, sempre com link para a matéria completa. As traduções são automáticas.</p></section>`;
-      $('#npQ').addEventListener('input', e => { ext.nf.q = e.target.value.trim().toLowerCase(); updateNoticias(); });
-      $('#npCountry').addEventListener('change', e => { ext.nf.country = e.target.value; updateNoticias(); });
-      $('#npSource').addEventListener('change', e => { ext.nf.source = e.target.value; updateNoticias(); });
+      $('#npQ').addEventListener('input', e => { ext.nf.q = e.target.value.trim().toLowerCase(); ext.nf.limit = 12; updateNoticias(); });
+      $('#npCountry').addEventListener('change', e => { ext.nf.country = e.target.value; ext.nf.limit = 12; updateNoticias(); });
+      $('#npSource').addEventListener('change', e => { ext.nf.source = e.target.value; ext.nf.limit = 12; updateNoticias(); });
+      $('#npMore').addEventListener('click', () => { const from = ext.nf.limit; ext.nf.limit += 12; updateNoticias(); $$('#npGrid .ncard')[from]?.focus({ preventScroll: true }); });
     }
     updateNoticias();
   }
@@ -378,8 +380,11 @@
     const list = news.filter(n => (f.cat === 'todas' || n.category === f.cat)
       && (!f.country || n.country === f.country) && (!f.source || n.source === f.source)
       && (!f.q || [n.title_orig, n.title_pt, n.summary_orig, n.summary_pt].filter(Boolean).join(' ').toLowerCase().includes(f.q)));
-    $('#npGrid').innerHTML = list.length ? list.map(newsCard).join('')
+    $('#npGrid').innerHTML = list.length ? list.slice(0, f.limit).map(newsCard).join('')
       : `<p class="news-empty">${news.length ? 'Nenhuma notícia com esses filtros.' : 'As notícias aparecem aqui assim que o robô terminar a próxima atualização.'}</p>`;
+    const left = list.length - f.limit;
+    $('#npMore').hidden = left <= 0;
+    $('#npMore').textContent = `Mostrar mais notícias (${Math.max(left, 0)})`;
     $('#npSources').innerHTML = sources.map(s => `<span class="chip">${esc(s)}</span>`).join(' ');
   }
 
@@ -390,7 +395,7 @@
     ['market_cap_rank', '#', 'num hide-sm'], ['name', 'Moeda', ''], ['current_price', 'Preço', 'num'],
     ['price_change_percentage_1h_in_currency', '1h', 'num hide-sm'], ['price_change_percentage_24h', '24h', 'num'],
     ['price_change_percentage_7d_in_currency', '7d', 'num hide-sm'], ['market_cap', 'Cap. de mercado', 'num hide-md'],
-    ['total_volume', 'Volume (24h)', 'num hide-md'], ['spark', 'Últimos 7 dias', 'hide-md']
+    ['total_volume', 'Volume (24h)', 'num hide-md'], ['spark', 'Últimos 7 dias', 'num hide-md']
   ];
   function renderMercados() {
     const root = $('#pageMercados');
@@ -520,7 +525,7 @@
         <div class="fx-head">${flagImg(c.flag)}<span><b>${c.code}</b><small>${esc(c.name)}</small></span></div>
         <div class="fx-price">${nfBRL(q.bid)}</div>
         <div class="fx-foot"><span class="${CR.cls(q.pct)}">${pct(q.pct)}</span>
-        ${q.high && q.bid >= 0.1 ? `<small>mín ${nfBRL(q.low)} · máx ${nfBRL(q.high)}</small>` : q.high ? '<small>hoje</small>' : '<small>fechamento do dia</small>'}</div></button>`;
+        ${q.high && q.bid >= 0.1 ? `<small><span>mín ${nfBRL(q.low)}</span><span>máx ${nfBRL(q.high)}</span></small>` : q.high ? '<small>hoje</small>' : '<small>fechamento do dia</small>'}</div></button>`;
     }).join('') || '<p class="news-empty">Não foi possível carregar o câmbio agora. Tente recarregar a página em instantes.</p>';
     $('#fxInverse').innerHTML = D.currencies.filter(c => ext.fx[c.code]).map(c =>
       `<div>${flagImg(c.flag, 20)}<span>${c.code}</span><b>${(1 / ext.fx[c.code].bid).toLocaleString('pt-BR', { maximumFractionDigits: c.code === 'JPY' || c.code === 'ARS' || c.code === 'CLP' ? 2 : 4 })}</b></div>`).join('');
@@ -804,7 +809,7 @@
     const fav = t.closest('[data-mk-fav]');
     if (fav) { e.stopPropagation(); CR.toggleFavorite(fav.dataset.mkFav); updateMercados(); return; }
     const cat = t.closest('[data-np-cat]');
-    if (cat) { ext.nf.cat = cat.dataset.npCat; updateNoticias(); return; }
+    if (cat) { ext.nf.cat = cat.dataset.npCat; ext.nf.limit = 12; updateNoticias(); return; }
     const lang = t.closest('[data-np-lang]');
     if (lang) { CR.setLanguage(lang.dataset.npLang === 'pt'); return; }
     const ct = t.closest('[data-cal-type]');
