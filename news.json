@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T13:14:20.821777Z",
+ "updated_at": "2026-12-16T14:00:34.759460Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,34 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T13:44:09Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, o blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "category": "regulamentacao",
+   "coin": "BTC"
+  },
+  {
+   "id": "ef329f4d73a4",
+   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T13:15:00Z",
+   "title_orig": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "summary_orig": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+   "title_pt": "O staking de Ethereum se mantém apesar da fila de saída de 1,5 milhão de ETH: Figment",
+   "summary_pt": "A fila de saída de staking do Ethereum chega a 1,52 milhão de ETH, enquanto a Figment afirma que a atualização Glamsterdam pode reduzir o tempo de espera para saída de 26 dias para cerca de uma semana.",
+   "category": "defi",
+   "coin": "ETH"
+  },
   {
    "id": "35e98de25e1a",
    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -376,20 +404,6 @@
    "coin": "BTC"
   },
   {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T05:54:59Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, o blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "category": "regulamentacao",
-   "coin": "BTC"
-  },
-  {
    "id": "4159c150c4f2",
    "url": "https://coinpost.jp/?p=752338",
    "source": "CoinPost",
@@ -752,20 +766,6 @@
    "summary_pt": "Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi e Solar também foram afetadas pela vulnerabilidade Fonte: Ledger divulga detalhes técnicos sobre vulnerabilidade em carteiras Bitcoin e afirma que falha afeta outras 7…",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "c4c71fae01ea",
-   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T19:10:43Z",
-   "title_orig": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "summary_orig": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-   "title_pt": "A Ethereum testa saídas de staking mais rápidas enquanto US$ 2 bilhões em ETH aguardam saque",
-   "summary_pt": "O upgrade Glamsterdam pode aumentar a capacidade de saque diária em mais de cinco vezes, à medida que os analistas avaliam o impacto potencial sobre o preço do Ether.",
-   "category": "defi",
-   "coin": "ETH"
   },
   {
    "id": "018dffd95b3e",
