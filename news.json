@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T16:01:04.565240Z",
+ "updated_at": "2026-12-16T17:00:53.844009Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1c58a9df9c60",
+   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T16:24:15Z",
+   "title_orig": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "summary_orig": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin cai abaixo de US$ 43 mil à medida que os investidores retiram US$ 780 milhões dos ETFs",
+   "summary_pt": "Os investidores estão se preparando para possíveis aumentos das taxas de juros no Reino Unido e no Japão esta semana, além das tensões comerciais renovadas entre os Estados Unidos e a China no início de 2027.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "339c95f7225f",
+   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T16:18:09Z",
+   "title_orig": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "summary_orig": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin continua caindo à medida que o medo extremo se apodera do mercado de criptomoedas",
+   "summary_pt": "O Bitcoin está de volta perto de suas mínimas de dezembro, à medida que os saques de ETFs aumentam e os traders se preparam para aumentos nas taxas de juros. Uma quebra abaixo do suporte pode colocar US$ 40 mil ao alcance antes do final do ano.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "45dc2242e2a3",
    "url": "https://livecoins.com.br/bcb-amplia-monitoramento-sobre-reservas-e-carteiras-de-corretoras-de-criptomoedas/",
@@ -876,22 +908,6 @@
    "coin": null
   },
   {
-   "id": "015c25bfe9d4",
-   "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T20:44:48Z",
-   "title_orig": "Bank of England lays out final terms for sterling stablecoins",
-   "summary_orig": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-   "lead_orig": "",
-   "title_pt": "Banco da Inglaterra estabelece as condições finais para as stablecoins atreladas à libra esterlina",
-   "summary_pt": "Os emissores de stablecoins teriam acesso à liquidez do banco central, mas enfrentariam um limite de emissão de US$ 51,3 bilhões e restrições sobre a receita proveniente das reservas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "b7808ba269b1",
    "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
    "source": "Decrypt",
@@ -954,22 +970,6 @@
    "lead_pt": "A Ledger, famosa fabricante de carteiras de hardware para criptomoedas, publicou nesta terça-feira (15) um relatório técnico sobre o incidente que causou perdas para investidores de Bitcoin que utilizavam endereços do tipo Taproot . A investigação aponta que outras sete criptomoedas menores foram afetadas pela falha.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "018dffd95b3e",
-   "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T18:46:03Z",
-   "title_orig": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "summary_orig": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-   "lead_orig": "",
-   "title_pt": "A SEC acaba de abrir caminho para que a WisdomTree coloque ações de ETF diretamente no blockchain",
-   "summary_pt": "A primeira carta de não ação do tipo permite que um único fundo da Lei de 1940 emita ações tanto na forma convencional quanto na forma tokenizada, conversíveis na proporção de uma por uma, com o token servindo como a ação real do fundo.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
