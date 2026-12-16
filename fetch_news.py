@@ -41,10 +41,13 @@ FEEDS = [
 ]
 
 OUTPUT = Path(__file__).with_name("news.json")
+MARKET = Path(__file__).with_name("market.json")   # cópia das cotações, usada quando a CoinGecko falha no navegador
 MAX_ITEMS = 60            # notícias guardadas no news.json
 MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
 MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
+LEAD_CHARS = 420          # trecho de abertura mostrado na página da notícia (nunca a matéria inteira)
+LEAD_BUDGET = 1500        # caracteres de aberturas traduzidos por execução
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
 # Tradutor da Microsoft (Azure AI Translator, plano F0 gratuito: 2 milhões de caracteres/mês).
@@ -106,13 +109,14 @@ TAIL_RX = re.compile(
     r"\b(?:appeared first on|apareceu primeiro|erschien zuerst|est apparu en premier)\b.*"
     r"|\b(?:Continue reading|Leia mais|Read more|Weiterlesen)\b\W*|続きを読む\W*)$",
     re.IGNORECASE | re.DOTALL)
+SOURCE_RX = re.compile(r"\s*(?:Source: BTC-ECHO\b.*|Fonte: .{0,300}?Veja mais notícias\b.*)$", re.DOTALL)
 
 
 def clean(raw: str, tail: bool = True) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
     text = html.unescape(text)
     text = re.sub(r"\s+", " ", text).strip()
-    return TAIL_RX.sub("", text).strip() if tail else text
+    return SOURCE_RX.sub("", TAIL_RX.sub("", text)).strip() if tail else text
 
 
 def truncate(text: str, limit: int) -> str:
@@ -123,6 +127,22 @@ def truncate(text: str, limit: int) -> str:
     if space > limit - 50:
         cut = cut[:space]
     return cut.rstrip(" ,.;:-–") + "…"
+
+
+def opening(entry, summary: str) -> str:
+    """Primeiras frases do texto do feed, quando a fonte oferece mais que o resumo."""
+    bodies = [clean(c.get("value", "")) for c in entry.get("content") or []]
+    bodies.append(clean(entry.get("summary") or ""))
+    body = max(bodies, key=len)
+    if len(body) < len(summary) + 80:
+        return ""
+    cut = body[:LEAD_CHARS]
+    while len(cut.encode("utf-8")) > 480:      # limite por pedido do tradutor
+        cut = cut[:-10]
+    if len(cut) == len(body):
+        return body
+    end = max(cut.rfind(p) for p in (". ", "! ", "? ", "。"))
+    return cut[:end + 1] if end > 80 else truncate(cut, len(cut) - 1)
 
 
 def fit_bytes(text: str, max_bytes: int = 480) -> str:
@@ -231,13 +251,77 @@ def fetch_feed(feed: dict):
             "published": date.isoformat().replace("+00:00", "Z"),
             "title_orig": title,
             "summary_orig": summary,
+            "lead_orig": opening(e, summary),
         })
-    print(f"✓ {feed['source']}: {len(items)} notícias")
+    print(f"✓ {feed['source']}: {len(items)} notícias, {sum(bool(i['lead_orig']) for i in items)} com trecho de abertura")
     return items
 
 
 def norm_title(t: str) -> str:
     return re.sub(r"[^\w]+", " ", t.lower()).strip()
+
+
+# --------------------------------------------------------------------------
+# Cotações: cópia de hora em hora (market.json)
+# --------------------------------------------------------------------------
+GECKO = "https://api.coingecko.com/api/v3"
+COIN_FIELDS = ("id", "symbol", "name", "image", "current_price", "market_cap", "market_cap_rank", "total_volume", "high_24h", "low_24h",
+               "price_change_percentage_24h", "price_change_percentage_1h_in_currency", "price_change_percentage_7d_in_currency")
+
+
+def get_json(url: str, tries: int = 3):
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=20, headers={"User-Agent": UA})
+            if r.status_code == 200:
+                return r.json()
+            print(f"  ! {url.split('/')[2]} respondeu {r.status_code}")
+        except Exception as exc:
+            print(f"  ! {url.split('/')[2]}: {type(exc).__name__}")
+        if i < tries - 1:
+            time.sleep(15 * (i + 1))
+    return None
+
+
+def rounded(v: float):
+    return float(f"{v:.6g}")
+
+
+def update_market():
+    data = get_json(f"{GECKO}/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true"
+                    "&price_change_percentage=1h,24h,7d")
+    if not data:
+        print("Cotações indisponíveis; market.json mantido.")
+        return
+    try:
+        old = json.loads(MARKET.read_text(encoding="utf-8"))
+    except Exception:
+        old = {}
+    now_ms = int(time.time() * 1000)
+    coins = []
+    for i, c in enumerate(data):
+        coin = {k: c.get(k) for k in COIN_FIELDS}
+        spark = (c.get("sparkline_in_7d") or {}).get("price") or []
+        if i < 15 and spark:
+            coin["sparkline_in_7d"] = {"price": [rounded(p) for p in spark]}
+        coins.append(coin)
+    charts = old.get("charts") or {}
+    for days in ("30", "90", "365"):
+        time.sleep(4)
+        hist = (get_json(f"{GECKO}/coins/bitcoin/market_chart?vs_currency=usd&days={days}", tries=2) or {}).get("prices") or []
+        if len(hist) > 1:
+            step = max(1, len(hist) // 120)
+            pts = hist[::step] + ([hist[-1]] if (len(hist) - 1) % step else [])
+            charts[f"bitcoin|{days}"] = {"t": now_ms, "pts": [[int(t), rounded(p)] for t, p in pts]}
+    fx = get_json("https://economia.awesomeapi.com.br/json/last/USD-BRL", tries=1)
+    try:
+        usdbrl = float(fx["USDBRL"]["bid"])
+    except Exception:
+        alt = get_json("https://api.frankfurter.dev/v1/latest?base=USD&symbols=BRL", tries=1) or {}
+        usdbrl = (alt.get("rates") or {}).get("BRL") or old.get("usdbrl")
+    MARKET.write_text(json.dumps({"updated_at": now_ms, "usdbrl": usdbrl, "coins": coins, "charts": charts},
+                                 ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"market.json salvo: {len(coins)} moedas, {len(charts)} gráficos, dólar {usdbrl}.")
 
 
 def main():
@@ -284,10 +368,11 @@ def main():
     for it in items:
         old = previous.get(it["url"], {})
         if it["lang"] == "pt":
-            it["title_pt"], it["summary_pt"] = it["title_orig"], it["summary_orig"]
+            it["title_pt"], it["summary_pt"], it["lead_pt"] = it["title_orig"], it["summary_orig"], it.get("lead_orig", "")
         else:
             it["title_pt"] = old.get("title_pt") if old.get("title_orig") == it["title_orig"] else None
             it["summary_pt"] = old.get("summary_pt") if old.get("summary_orig") == it["summary_orig"] else None
+            it["lead_pt"] = old.get("lead_pt") if old.get("lead_orig") == it.get("lead_orig") else None
 
     # 1) Tradutor da Microsoft, se configurado: traduz tudo o que falta de uma vez, por idioma
     if AZURE_KEY:
@@ -295,7 +380,7 @@ def main():
         for it in items:
             if it["lang"] == "pt":
                 continue
-            for field in ("title", "summary"):
+            for field in ("title", "summary", "lead"):
                 if not it.get(f"{field}_pt") and it.get(f"{field}_orig"):
                     by_lang.setdefault(it["lang"], []).append((it, field))
         done = 0
@@ -313,13 +398,21 @@ def main():
         for field in ("title", "summary"):
             if it["lang"] != "pt" and not it.get(f"{field}_pt") and it.get(f"{field}_orig"):
                 it[f"{field}_pt"] = translate(it[f"{field}_orig"], it["lang"])
+    # Por último, os trechos de abertura, com uma cota própria para não faltar para os títulos
+    translate.budget = min(TRANSLATE_BUDGET, translate.used + LEAD_BUDGET)
+    for it in items:
+        if it["lang"] != "pt" and not it.get("lead_pt") and it.get("lead_orig"):
+            it["lead_pt"] = translate(it["lead_orig"], it["lang"])
     print(f"Traduzidos {translate.used} caracteres nesta execução.")
 
     # Classificação usando original + tradução
     for it in items:
-        text = " ".join(filter(None, [it["title_orig"], it.get("title_pt"), it["summary_orig"]]))
-        it["category"] = classify(text)
-        it["coin"] = detect_coin(text)
+        title = " ".join(filter(None, [it["title_orig"], it.get("title_pt")]))
+        it["category"] = classify(title)
+        if it["category"] == "mercado":        # título neutro: olha o resumo, mas citar uma moeda de passagem não conta
+            by_summary = classify(it["summary_orig"])
+            it["category"] = by_summary if by_summary in ("regulamentacao", "defi") else "mercado"
+        it["coin"] = detect_coin(title)        # só se a moeda for assunto do título
 
     old_items = [{k: v for k, v in p.items()} for p in previous.values()]
     if sorted(old_items, key=lambda x: x["url"]) == sorted(items, key=lambda x: x["url"]):
@@ -337,4 +430,8 @@ def main():
 
 
 if __name__ == "__main__":
+    try:
+        update_market()
+    except Exception as exc:     # cotação nunca pode impedir as notícias
+        print(f"Cotações falharam: {type(exc).__name__}")
     sys.exit(main())
