@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:00:56.747943Z",
+ "updated_at": "2026-12-16T16:01:04.565240Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "45dc2242e2a3",
+   "url": "https://livecoins.com.br/bcb-amplia-monitoramento-sobre-reservas-e-carteiras-de-corretoras-de-criptomoedas/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-16T15:41:20Z",
+   "title_orig": "BCB amplia monitoramento sobre reservas e carteiras de corretoras de criptomoedas",
+   "summary_orig": "Resolução entra em vigor em 1º de janeiro de 2027",
+   "lead_orig": "O Banco Central do Brasil (BCB) publicou nesta terça-feira (15) a Resolução BCB n° 629 de 15/12/2026, ampliando o monitoramento sobre reservas e carteiras de corretoras de criptomoedas. Os destaques ficam para detalhes sobre como as provas de reservas devem ser apresentadas, informações sobre endereços de carteiras, dados sobre posições dos clientes, staking, dentre outros.",
+   "title_pt": "BCB amplia monitoramento sobre reservas e carteiras de corretoras de criptomoedas",
+   "summary_pt": "Resolução entra em vigor em 1º de janeiro de 2027",
+   "lead_pt": "O Banco Central do Brasil (BCB) publicou nesta terça-feira (15) a Resolução BCB n° 629 de 15/12/2026, ampliando o monitoramento sobre reservas e carteiras de corretoras de criptomoedas. Os destaques ficam para detalhes sobre como as provas de reservas devem ser apresentadas, informações sobre endereços de carteiras, dados sobre posições dos clientes, staking, dentre outros.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "c87a5f9545df",
+   "url": "https://www.btc-echo.de/news/weltweit-groesste-kaspa-wallet-leergeraeumt-ledger-sicherheitsluecke-trifft-bitpanda-242640/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-16T15:10:09Z",
+   "title_orig": "Weltweit größte Kaspa-Wallet leergeräumt: Ledger-Sicherheitslücke trifft Bitpanda",
+   "summary_orig": "Ein Fehler in Ledgers Kaspa-App machte private Schlüssel berechenbar. Jetzt liegen Millionen KAS bei einer dritten Partei.",
+   "lead_orig": "",
+   "title_pt": "A maior carteira Kaspa do mundo foi esvaziada: a vulnerabilidade de segurança da Ledger afeta a Bitpanda",
+   "summary_pt": "Um erro no aplicativo Kaspa da Ledger tornou as chaves privadas previsíveis. Agora, milhões de KAS estão nas mãos de terceiros.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "bd886b9bb3ea",
+   "url": "https://www.btc-echo.de/news/agentic-payment-ist-jetzt-live-auf-btc-echo-so-funktioniert-es-242262/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-16T15:00:00Z",
+   "title_orig": "Agentic Payment ist jetzt live auf BTC‑ECHO – so funktioniert es",
+   "summary_orig": "Ab sofort können KI-Agenten BTC-ECHO lesen und für Plus+-Inhalte selbst bezahlen. Die Technik dahinter stammt von AllUnity. Was man dafür braucht und wie es funktioniert, erklären wir hier.",
+   "lead_orig": "",
+   "title_pt": "O Agentic Payment já está disponível no BTC‑ECHO – veja como funciona",
+   "summary_pt": "A partir de agora, os agentes de IA podem ler o BTC-ECHO e pagar pelos conteúdos Plus+ por conta própria. A tecnologia por trás disso é da AllUnity. Aqui explicamos o que é necessário e como funciona.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "bac04f827e05",
    "url": "https://portaldobitcoin.uol.com.br/strategy-admite-que-exagerou-na-emissao-de-acoes-para-comprar-bitcoin/",
@@ -922,54 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "b0bd6ec3d1a8",
-   "url": "https://www.btc-echo.de/news/ohne-mica-lizenz-kein-schutz-esma-warnt-krypto-anleger-242573/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-15T18:22:50Z",
-   "title_orig": "Ohne MiCA-Lizenz kein Schutz: ESMA warnt Krypto-Anleger",
-   "summary_orig": "Wer bei einem Anbieter ohne MiCA-Lizenz handelt, verliert wichtigen Schutz. Die ESMA rät zu drei Schritten.",
-   "lead_orig": "",
-   "title_pt": "Sem licença MiCA, não há proteção: a ESMA alerta os investidores em criptomoedas",
-   "summary_pt": "Quem negocia com um provedor sem licença MiCA perde uma proteção importante. A ESMA recomenda três etapas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "f53d04eff9d3",
-   "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-15T18:16:03Z",
-   "title_orig": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "summary_orig": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-   "lead_orig": "",
-   "title_pt": "A estratégia de Saylor admite que ela emitiu STRC em excesso para financiar suas compras de Bitcoin",
-   "summary_pt": "O chefe de relações com investidores, CJ Jain, disse em um podcast que a Strategy vendeu muitas ações preferenciais da Stretch durante o entusiasmo do início de 2026, uma rara admissão de erro por parte da gigante do tesouro de Bitcoin.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "45f2caf5b607",
-   "url": "https://www.btc-echo.de/news/ethereum-prognose-darum-steht-die-kurserholung-auf-wackeligen-beinen-242542/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-15T18:00:00Z",
-   "title_orig": "Ethereum-Prognose: Darum steht die Kurserholung auf wackeligen Beinen",
-   "summary_orig": "Die Kryptowährung Ethereum (ETH) zeigt erste Bodenbildungstendenzen. Welche Kursmarken für eine nachhaltige Umkehrbewegung überwunden werden müssten, verrät die neueste Ethereum-Kursanalyse.",
-   "lead_orig": "",
-   "title_pt": "Previsão do Ethereum: eis por que a recuperação do preço está em uma situação instável",
-   "summary_pt": "A criptomoeda Ethereum (ETH) está mostrando os primeiros sinais de formação de um fundo. A mais recente análise do preço do Ethereum revela quais níveis de preço precisariam ser superados para uma reversão sustentável.",
-   "lead_pt": null,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
