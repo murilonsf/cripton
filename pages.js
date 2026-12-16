@@ -363,7 +363,7 @@
     const terms = termsIn([n.title_pt, n.title_orig, n.summary_pt, n.lead_pt].filter(Boolean).join(' '));
     const c = n.coin && CR.bySymbol(n.coin), more = related(n);
     root.innerHTML = `${back}
-      <div class="article-grid">
+      <div class="article-grid ${c || terms.length ? '' : 'single'}">
         <article class="card article">
           <div class="article-art">${CR.art(n, { shape: 'wide' })}</div>
           <div class="hero-tags"><span class="country-chip">${CR.flag(n.country)} ${esc(CR.country(n).full)}</span><span class="chip">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span>${CR.trTag(n)}</div>
