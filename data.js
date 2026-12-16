@@ -3,8 +3,8 @@
    --------------------------------------------------------------------------
    As NOTÍCIAS reais ficam em news.json, gerado automaticamente pelo robô
    fetch_news.py (GitHub Actions) a cada 30 minutos.
-   As COTAÇÕES vêm ao vivo da API da CoinGecko; `fallbackCoins` só é usado
-   se a API estiver fora do ar ou limitar as requisições.
+   As COTAÇÕES vêm ao vivo da API da CoinGecko; se ela falhar, o site mostra
+   a última cotação real salva no navegador, com a hora.
    ========================================================================== */
 
 window.CRIPTON_DATA = {
@@ -139,23 +139,5 @@ window.CRIPTON_DATA = {
     'pax-gold', 'jito-staked-sol', 'rocket-pool-eth', 'binance-staked-sol', 'susds',
     'ethena-staked-usde', 'blackrock-usd-institutional-digital-liquidity-fund', 'usd1-wlfi',
     'figure-heloc', 'lombard-staked-btc', 'solv-btc', 'kelp-dao-restaked-eth', 'mantle-staked-ether'
-  ],
-
-  /* Usado só se a CoinGecko não responder */
-  fallbackCoins: [
-    { id: 'bitcoin',     symbol: 'btc',  name: 'Bitcoin',   current_price: 64238.12, price_change_percentage_24h: 2.48,  high_24h: 65102.47, low_24h: 62341.26, total_volume: 32.4e9, market_cap: 1.27e12 },
-    { id: 'ethereum',    symbol: 'eth',  name: 'Ethereum',  current_price: 3421.75,  price_change_percentage_24h: 1.92,  high_24h: 3480.10,  low_24h: 3350.40,  total_volume: 15.1e9, market_cap: 4.1e11 },
-    { id: 'binancecoin', symbol: 'bnb',  name: 'BNB',       current_price: 589.40,   price_change_percentage_24h: 1.34,  high_24h: 596.00,   low_24h: 578.20,   total_volume: 1.8e9,  market_cap: 8.6e10 },
-    { id: 'solana',      symbol: 'sol',  name: 'Solana',    current_price: 142.32,   price_change_percentage_24h: 3.21,  high_24h: 145.80,   low_24h: 136.90,   total_volume: 3.2e9,  market_cap: 6.5e10 },
-    { id: 'ripple',      symbol: 'xrp',  name: 'XRP',       current_price: 0.52,     price_change_percentage_24h: 0.87,  high_24h: 0.53,     low_24h: 0.51,     total_volume: 1.1e9,  market_cap: 2.9e10 },
-    { id: 'dogecoin',    symbol: 'doge', name: 'Dogecoin',  current_price: 0.12,     price_change_percentage_24h: 2.11,  high_24h: 0.124,    low_24h: 0.117,    total_volume: 0.9e9,  market_cap: 1.7e10 },
-    { id: 'cardano',     symbol: 'ada',  name: 'Cardano',   current_price: 0.35,     price_change_percentage_24h: 1.56,  high_24h: 0.356,    low_24h: 0.342,    total_volume: 0.4e9,  market_cap: 1.2e10 },
-    { id: 'tron',        symbol: 'trx',  name: 'TRON',      current_price: 0.16,     price_change_percentage_24h: 0.73,  high_24h: 0.162,    low_24h: 0.158,    total_volume: 0.5e9,  market_cap: 1.4e10 },
-    { id: 'avalanche-2', symbol: 'avax', name: 'Avalanche', current_price: 28.47,    price_change_percentage_24h: 2.38,  high_24h: 29.10,    low_24h: 27.60,    total_volume: 0.6e9,  market_cap: 1.1e10 },
-    { id: 'chainlink',   symbol: 'link', name: 'Chainlink', current_price: 14.22,    price_change_percentage_24h: 1.21,  high_24h: 14.50,    low_24h: 13.90,    total_volume: 0.4e9,  market_cap: 8.4e9 },
-    { id: 'polkadot',    symbol: 'dot',  name: 'Polkadot',  current_price: 6.12,     price_change_percentage_24h: -1.42, high_24h: 6.30,     low_24h: 6.02,     total_volume: 0.2e9,  market_cap: 8.1e9 },
-    { id: 'litecoin',    symbol: 'ltc',  name: 'Litecoin',  current_price: 81.30,    price_change_percentage_24h: -0.64, high_24h: 82.90,    low_24h: 80.10,    total_volume: 0.4e9,  market_cap: 6.1e9 },
-    { id: 'toncoin',     symbol: 'ton',  name: 'Toncoin',   current_price: 5.41,     price_change_percentage_24h: -2.05, high_24h: 5.60,     low_24h: 5.33,     total_volume: 0.2e9,  market_cap: 1.3e10 },
-    { id: 'shiba-inu',   symbol: 'shib', name: 'Shiba Inu', current_price: 0.0000172, price_change_percentage_24h: 4.12, high_24h: 0.0000175, low_24h: 0.0000163, total_volume: 0.3e9, market_cap: 1.0e10 }
   ]
 };

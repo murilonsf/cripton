@@ -736,3 +736,23 @@ button.tag-tr:hover { background: rgba(59, 130, 246, .28); }
 .social-links a { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--border-2); display: inline-flex; align-items: center; justify-content: center; color: var(--muted); }
 .social-links a:hover { color: #fff; border-color: var(--blue); }
 .social-links svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (max-width: 640px) {
+  .pills.small { flex-wrap: wrap; }
+  .col-left, .col-right { grid-template-columns: minmax(0, 1fr); }
+  .topbar-inner { flex-wrap: wrap; gap: 10px; }
+  .logo { flex-shrink: 0; }
+  .features { flex: 1 0 100%; min-width: 0; }
+  .features li span { min-width: 0; overflow-wrap: anywhere; }
+  .features br { display: none; }
+  .fiat-toggle { margin-left: auto; }
+  .search { order: 5; flex: 1 0 100%; max-width: none; }
+}
+
+/* ---- teclado e acessibilidade ---- */
+.mk-table th button { font: inherit; color: inherit; white-space: nowrap; }
+.mk-name { text-align: left; }
+li.removable { display: flex; align-items: center; gap: 10px; }
+li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
+.fx-chart-card .card-head { flex-wrap: wrap; }
+.fav-remove svg { display: block; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }

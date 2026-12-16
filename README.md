@@ -30,7 +30,7 @@ Portal de notícias do mundo cripto global, com **notícias reais** de vários p
 | `style.css` | Visual |
 | `app.js` | Página inicial: cotações, gráfico, notícias, busca, alertas, navegação |
 | `pages.js` | Páginas Notícias, Mercados, Câmbio, Análises, Calendário e Glossário |
-| `data.js` | Países, idiomas, categorias e cotações reserva |
+| `data.js` | Países, idiomas, categorias, calendário e glossário |
 | `logo.svg` | Logo |
 | `news.json` | Notícias (gerado automaticamente pelo robô; não edite à mão) |
 | `fetch_news.py` | Robô que busca, traduz e classifica as notícias |
@@ -76,6 +76,7 @@ Se algo ficar sem tradução, o próprio site traduz no navegador do visitante (
 
 ## Personalizar
 
+- **Limite de tradução por execução**: `TRANSLATE_BUDGET` no `fetch_news.py` (12 mil caracteres com `MYMEMORY_EMAIL`, 3 mil sem).
 - **Adicionar ou remover fontes**: edite a lista `FEEDS` no topo do `fetch_news.py`. Se um feed sair do ar, o robô apenas o ignora.
 - **Frequência**: edite a linha `cron` no `.github/workflows/news.yml`.
 - **Cores**: variáveis no topo do `style.css`.
