@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T15:01:32.118175Z",
+ "updated_at": "2026-12-17T16:01:08.223916Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3807ad6c48f5",
+   "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T15:27:34Z",
+   "title_orig": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "summary_orig": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+   "lead_orig": "",
+   "title_pt": "Morning Minute: a IA mira na criptografia do Bitcoin",
+   "summary_pt": "No entanto, o Bitcoin subiu 4% durante a noite, apesar das novas descobertas de criptografia e das saídas contínuas. Será que finalmente chegou a hora do Santa Rally?",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "b660c510c4a9",
+   "url": "https://livecoins.com.br/ue-sanciona-kucoin-e-outras-12-plataformas-de-criptomoedas-por-supostas-ligacoes-com-a-russia/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T15:04:26Z",
+   "title_orig": "UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia",
+   "summary_orig": "KuCoin disse discordar das sanções e que saldos de clientes estão seguros",
+   "lead_orig": "A União Europeia anunciou nesta quinta-feira (17) o 22º pacote de sanções contra a Rússia. O destaque fica para a adição da KuCoin, uma das maiores corretoras de criptomoedas do mundo, à lista. Além dela, outras doze plataformas de criptomoedas e sete mineradoras foram sancionadas. No total, as novas sanções atingem 82 indivíduos e 81 organizações, estendendo-se para outros setores fora do mercado cripto.",
+   "title_pt": "UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia",
+   "summary_pt": "KuCoin disse discordar das sanções e que saldos de clientes estão seguros",
+   "lead_pt": "A União Europeia anunciou nesta quinta-feira (17) o 22º pacote de sanções contra a Rússia. O destaque fica para a adição da KuCoin, uma das maiores corretoras de criptomoedas do mundo, à lista. Além dela, outras doze plataformas de criptomoedas e sete mineradoras foram sancionadas. No total, as novas sanções atingem 82 indivíduos e 81 organizações, estendendo-se para outros setores fora do mercado cripto.",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "6e46f2c10ae9",
    "url": "https://www.btc-echo.de/news/bitcoin-kurs-nach-dem-ezb-zinsentscheid-so-reagiert-der-markt-auf-die-erhoehung-242706/",
@@ -935,38 +967,6 @@
    "lead_orig": "",
    "title_pt": "A Ucrânia arrecada US$ 7,7 milhões para o esforço de guerra com a primeira venda de criptomoedas apreendidas",
    "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "b177a6e0bf4e",
-   "url": "https://livecoins.com.br/fundador-da-cryptoquant-diz-que-us-30-mil-e-o-pior-cenario-que-ele-enxerga-para-o-bitcoin/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-16T17:17:37Z",
-   "title_orig": "Fundador da CryptoQuant diz que US$ 30 mil é o pior cenário que ele enxerga para o Bitcoin",
-   "summary_orig": "Índice de medo e ganância está em 'medo extremo'; análises de especialistas ajudam a entender os motivos deste sentimento estar tão negativo",
-   "lead_orig": "Ki Young Ju, fundador da CryptoQuant, acredita que o Bitcoin pode já ter atingido seu fundo neste ciclo, nos US$ 40.000. No entanto, o analista afirma que a criptomoeda pode cair para US$ 30.000 no pior cenário. Quem também fez previsões nesta semana foi Cobra, dono do site Bitcoin.org.",
-   "title_pt": "Fundador da CryptoQuant diz que US$ 30 mil é o pior cenário que ele enxerga para o Bitcoin",
-   "summary_pt": "Índice de medo e ganância está em 'medo extremo'; análises de especialistas ajudam a entender os motivos deste sentimento estar tão negativo",
-   "lead_pt": "Ki Young Ju, fundador da CryptoQuant, acredita que o Bitcoin pode já ter atingido seu fundo neste ciclo, nos US$ 40.000. No entanto, o analista afirma que a criptomoeda pode cair para US$ 30.000 no pior cenário. Quem também fez previsões nesta semana foi Cobra, dono do site Bitcoin.org.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "42b8ef91d22d",
-   "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T17:15:02Z",
-   "title_orig": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-   "summary_orig": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial…",
-   "lead_orig": "",
-   "title_pt": "Jensen Huang, da Nvidia, admite ter tido mais casos extraconjugais à medida que os problemas legais aumentam",
-   "summary_pt": "O CEO da Nvidia teria revelado relacionamentos adicionais com cidadãs estrangeiras durante um depoimento confidencial, enquanto as autoridades de Nova York investigam o que o conselho da fabricante de chips sabia sobre seus relacionamentos e...",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
