@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:01:28.320945Z",
+ "updated_at": "2026-12-17T08:00:52.824595Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4e29f9fb3b4d",
+   "url": "https://www.btc-echo.de/news/gegenwind-fuer-bitcoin-ezb-vor-dritter-zinserhoehung-im-laufenden-jahr-242663/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T07:58:48Z",
+   "title_orig": "Gegenwind für Bitcoin: EZB vor dritter Zinserhöhung im laufenden Jahr",
+   "summary_orig": "Die EZB entscheidet heute über die dritte Zinserhöhung 2026, die Fed hat bereits angezogen. Was das für Bitcoin und den Krypto-Markt bedeutet.",
+   "lead_orig": "",
+   "title_pt": "Ventos contrários para o Bitcoin: BCE prestes a fazer o terceiro aumento da taxa de juros no ano em curso",
+   "summary_pt": "O BCE decide hoje sobre o terceiro aumento da taxa de juros de 2026, e o Fed já aumentou as taxas. O que isso significa para o Bitcoin e o mercado de criptomoedas.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "f45ddc73f026",
    "url": "https://www.btc-echo.de/news/bitcoin-erholt-sich-strategy-ceo-bekraeftigt-vier-jahres-zyklus-242662/",
@@ -952,22 +968,6 @@
    "title_pt": "\"IA, criptomoedas e computação quântica são tecnologias que transformarão a estrutura social do século XXI\" – Franklin Templeton",
    "summary_pt": "O departamento de ativos digitais da Franklin Templeton publicou um relatório que discute o impacto da IA, das criptomoedas, incluindo as criptomoedas, e dos computadores quânticos nas transações comerciais e na sociedade.",
    "lead_pt": "Os pontos principais deste artigo são: A IA evolui para um modelo de agente por meio de três estágios. A sinergia entre computadores quânticos e IA/criptomoedas. Prevê-se que isso impulsionará a inovação no século XXI. O departamento de ativos digitais da grande gestora de ativos Franklin Templeton publicou um relatório no dia 9, discutindo a inteligência artificial (IA), a tecnologia de criptomoedas e a computação quântica como três tecnologias que transformarão o comércio e a estrutura social no século XXI...",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "444d80fffe53",
-   "url": "https://www.btc-echo.de/news/krypto-und-vermoegensberatung-worueber-50-experten-in-frankfurt-diskutieren-242623/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T11:21:16Z",
-   "title_orig": "Krypto und Vermögensberatung: Worüber 50 Experten in Frankfurt diskutieren",
-   "summary_orig": "Mehr als 200 Investoren und Finanzexperten kommen im Februar 2027 in Frankfurt zusammen. Beim Forum für Digitale Vermögenswerte geht es um die Zukunft der Vermögensberatung.",
-   "lead_orig": "",
-   "title_pt": "Criptomoedas e consultoria patrimonial: o que 50 especialistas estão debatendo em Frankfurt",
-   "summary_pt": "Mais de 200 investidores e especialistas financeiros se reunirão em Frankfurt em fevereiro de 2027. O Fórum de Ativos Digitais trata do futuro da consultoria de ativos.",
-   "lead_pt": null,
    "category": "mercado",
    "coin": null
   }
