@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T08:00:52.824595Z",
+ "updated_at": "2026-12-17T09:00:53.231211Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "f8db9cbe0eff",
+   "url": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T08:26:58Z",
+   "title_orig": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
+   "summary_orig": "Polícia Civil e Ministério Público cumprem 36 mandados na Grande São Paulo e bloqueiam valores de 46 pessoas e 30 empresas",
+   "lead_orig": "A Polícia Civil de São Paulo deflagrou nesta quarta-feira (16) a Operação Springfield contra uma rede suspeita de movimentar e ocultar dinheiro de fraudes eletrônicas com repasses ao mercado de criptomoedas. Em um dos levantamentos do inquérito , empresas sob suspeita receberam R$ 261,58 milhões e transferiram R$ 261,35 milhões a terceiros em operações financeiras atípicas.",
+   "title_pt": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
+   "summary_pt": "Polícia Civil e Ministério Público cumprem 36 mandados na Grande São Paulo e bloqueiam valores de 46 pessoas e 30 empresas",
+   "lead_pt": "A Polícia Civil de São Paulo deflagrou nesta quarta-feira (16) a Operação Springfield contra uma rede suspeita de movimentar e ocultar dinheiro de fraudes eletrônicas com repasses ao mercado de criptomoedas. Em um dos levantamentos do inquérito , empresas sob suspeita receberam R$ 261,58 milhões e transferiram R$ 261,35 milhões a terceiros em operações financeiras atípicas.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "b7d96543eeb3",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T08:17:35Z",
+   "title_orig": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "summary_orig": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "4e29f9fb3b4d",
    "url": "https://www.btc-echo.de/news/gegenwind-fuer-bitcoin-ezb-vor-dritter-zinserhoehung-im-laufenden-jahr-242663/",
@@ -89,6 +121,22 @@
    "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
    "lead_pt": null,
    "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "48f995294cb9",
+   "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T05:19:56Z",
+   "title_orig": "Major privacy coin debuts quantum defenses on its mainnet",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
    "coin": null
   },
   {
@@ -920,54 +968,6 @@
    "title_pt": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
    "summary_pt": "Sistema da Cilada Cripto e da AuditKey detectou a campanha no Instagram",
    "lead_pt": "Uma família de 24 tokens na rede Solana usa a imagem de Donald Trump e promete dividendos de um suposto “fundo nacional de petróleo” dos Estados Unidos. Segundo o Auditor de Ciladas, sistema de monitoramento criado pela Cilada Cripto em parceria com a AuditKey, a maior parte dessa família é conduzida pela mesma estrutura de carteiras.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "09e3018269f2",
-   "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T12:01:03Z",
-   "title_orig": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: o Bitcoin se recupera dos piores níveis, enquanto as ações registram grandes ganhos",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "bab58baa1f5e",
-   "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-abaixo-de-us-44-mil-e-mercado-cripto-enfrenta-sequencia-de-medo-extremo/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-16T11:42:00Z",
-   "title_orig": "Bitcoin hoje: BTC cai abaixo de US$ 44 mil e mercado cripto enfrenta sequência de medo extremo",
-   "summary_orig": "ETFs de Bitcoin acumulam saídas, enquanto temor de altas de juros nos EUA e crise no setor de tecnologia pressionam os mercados",
-   "lead_orig": "O Bitcoin (BTC) volta a operar em queda nesta quarta-feira (16), em meio à deterioração do sentimento dos investidores nos mercados globais, à perspectiva de novas altas de juros nos Estados Unidos e à continuidade das retiradas de recursos dos ETFs (fundos negociados em bolsa) de criptomoedas. Nesta manhã, o Bitcoin tem queda de 2,7%, cotado a US$ 43.729 em 24 horas.",
-   "title_pt": "Bitcoin hoje: BTC cai abaixo de US$ 44 mil e mercado cripto enfrenta sequência de medo extremo",
-   "summary_pt": "ETFs de Bitcoin acumulam saídas, enquanto temor de altas de juros nos EUA e crise no setor de tecnologia pressionam os mercados",
-   "lead_pt": "O Bitcoin (BTC) volta a operar em queda nesta quarta-feira (16), em meio à deterioração do sentimento dos investidores nos mercados globais, à perspectiva de novas altas de juros nos Estados Unidos e à continuidade das retiradas de recursos dos ETFs (fundos negociados em bolsa) de criptomoedas. Nesta manhã, o Bitcoin tem queda de 2,7%, cotado a US$ 43.729 em 24 horas.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "5ace05388e4a",
-   "url": "https://coinpost.jp/?p=752417",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-16T11:30:13Z",
-   "title_orig": "「AI、クリプト、量子が21世紀の社会構造に変革をもたらす技術に」＝フランクリン・テンプルトン",
-   "summary_orig": "フランクリン・テンプルトンのデジタル資産部門が、AI・仮想通貨含むクリプト・量子コンピュータが商取引や社会に与える影響を論じたレポートを公開した。",
-   "lead_orig": "この記事のポイントAIは3段階を経てエージェント型に進化量子コンピュータとAI・クリプトの相乗効果21世紀のイノベーションを牽引と予想資産運用大手フランクリン・テンプルトンのデジタル資産部門は9日、21世紀の商業と社会構造を変革する3つの技術として、人工知能（AI）、クリプト（暗号）技術、量子コンピューティングを論じるレポートを発表…",
-   "title_pt": "\"IA, criptomoedas e computação quântica são tecnologias que transformarão a estrutura social do século XXI\" – Franklin Templeton",
-   "summary_pt": "O departamento de ativos digitais da Franklin Templeton publicou um relatório que discute o impacto da IA, das criptomoedas, incluindo as criptomoedas, e dos computadores quânticos nas transações comerciais e na sociedade.",
-   "lead_pt": "Os pontos principais deste artigo são: A IA evolui para um modelo de agente por meio de três estágios. A sinergia entre computadores quânticos e IA/criptomoedas. Prevê-se que isso impulsionará a inovação no século XXI. O departamento de ativos digitais da grande gestora de ativos Franklin Templeton publicou um relatório no dia 9, discutindo a inteligência artificial (IA), a tecnologia de criptomoedas e a computação quântica como três tecnologias que transformarão o comércio e a estrutura social no século XXI...",
    "category": "mercado",
    "coin": null
   }
