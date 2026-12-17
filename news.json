@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:00:55.501657Z",
+ "updated_at": "2026-12-17T03:30:57.022547Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "8a9a152137fb",
+   "url": "https://www.btc-echo.de/news/wir-wollen-defi-in-den-mainstream-bringen-coinbase-ueber-regulierung-und-selbstverwahrung-242651/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T03:00:00Z",
+   "title_orig": "“Wir wollen DeFi in den Mainstream bringen”: Coinbase über Regulierung und Selbstverwahrung",
+   "summary_orig": "Coinbase will zum Tor für dezentrale Anwendungen werden. Was Europa dafür ändern muss, verrät Roeland Van der Stappen im Interview.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "defi",
+   "coin": null
+  },
   {
    "id": "88c67c06df80",
    "url": "https://coinpost.jp/?p=752580",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "f9b45183924a",
-   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T10:05:34Z",
-   "title_orig": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "summary_orig": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-   "lead_orig": "",
-   "title_pt": "A estratégia admite a emissão excessiva de STRC e busca caixa para as quedas do Bitcoin",
-   "summary_pt": "A Strategy está considerando uma abordagem mais cautelosa para as vendas de ações preferenciais após a emissão de 75,3 milhões de ações da STRC no primeiro semestre de 2026.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
