@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:01:16.160784Z",
+ "updated_at": "2026-12-17T21:11:15.545016Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "58081fdddf58",
+   "url": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T21:02:33Z",
+   "title_orig": "Receita Federal anuncia DeCripto 2.0 para corretoras de criptomoedas",
+   "summary_orig": "A Receita Federal do Brasil (RFB) anunciou nesta quinta-feira (17) a publicação da versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a atualização do Manual da DeCripto. Segundo o órgão, a nova versão saiu…",
+   "lead_orig": "A Receita Federal do Brasil (RFB) anunciou nesta quinta-feira (17) a publicação da versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a atualização do Manual da DeCripto. Segundo o órgão, a nova versão saiu na quarta-feira (16) e vale apenas para prestadores de serviços de criptomoedas a partir do período de apuração de dezembro de 2026 , com entrega da declaração em janeiro de 2027.",
+   "title_pt": "Receita Federal anuncia DeCripto 2.0 para corretoras de criptomoedas",
+   "summary_pt": "A Receita Federal do Brasil (RFB) anunciou nesta quinta-feira (17) a publicação da versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a atualização do Manual da DeCripto. Segundo o órgão, a nova versão saiu…",
+   "lead_pt": "A Receita Federal do Brasil (RFB) anunciou nesta quinta-feira (17) a publicação da versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a atualização do Manual da DeCripto. Segundo o órgão, a nova versão saiu na quarta-feira (16) e vale apenas para prestadores de serviços de criptomoedas a partir do período de apuração de dezembro de 2026 , com entrega da declaração em janeiro de 2027.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "6468795b2d12",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T20:55:43Z",
+   "title_orig": "Japan’s megabanks near stablecoin trading approval: Report",
+   "summary_orig": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "55e25b6aeb8e",
    "url": "https://coinpost.jp/?p=752687",
@@ -908,22 +940,6 @@
    "coin": null
   },
   {
-   "id": "02cb649976a9",
-   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T05:14:29Z",
-   "title_orig": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-   "summary_orig": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-   "lead_orig": "",
-   "title_pt": "Justin Drake recomenda que os usuários do Tornado Cash saiam \"nos próximos dias\"",
-   "summary_pt": "Drake também revelou que uma equipe de sete especialistas da Ethereum Foundation descobriu um \"ataque muito mais devastador\" à criptografia de curva elíptica, que ainda não foi divulgado publicamente.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "7d4c405c0709",
    "url": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
    "source": "BTC-ECHO",
@@ -953,22 +969,6 @@
    "summary_pt": "A Coinbase quer se tornar a porta de entrada para aplicativos descentralizados. Roeland Van der Stappen revela em entrevista o que a Europa precisa mudar para isso.",
    "lead_pt": null,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "88c67c06df80",
-   "url": "https://coinpost.jp/?p=752580",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T02:45:29Z",
-   "title_orig": "X Money、全米ユーザーへの提供を正式発表 仮想通貨は未対応",
-   "summary_orig": "X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブルコインには対応していない。",
-   "lead_orig": "この記事のポイント有料プランの加入は不要に口座とカードはクロスリバー銀行が提供XMoney、全米ユーザーに提供X（旧Twitter）の決済サービス「XMoney」の公式アカウントは16日（米国時間）、条件を満たす米国のすべてのユーザーが利用できると発表した。有料プラン「Premium」「Premium+」への加入条件は、9月下旬に外れたと報じられていた。",
-   "title_pt": "X Money anuncia oficialmente o lançamento para usuários dos Estados Unidos. Criptomoedas ainda não são compatíveis.",
-   "summary_pt": "No dia 16, o X Money anunciou oficialmente que o serviço estará disponível para todos os usuários dos Estados Unidos que atenderem aos requisitos. Não é necessário assinar um plano pago, e este anúncio oficial confirma a disponibilidade total do serviço. As transferências entre usuários são gratuitas e também é possível usar cartões de débito Visa, mas não há compatibilidade com criptomoedas nem com stablecoins.",
-   "lead_pt": "Destaques deste artigo Não é necessário assinar um plano pago A conta e o cartão são fornecidos pelo Cross River Bank O XMoney está disponível para usuários em todos os Estados Unidos A conta oficial do serviço de pagamentos \"XMoney\" do X (antigo Twitter) anunciou no dia 16 (horário dos EUA) que o serviço está disponível para todos os usuários dos Estados Unidos que atendam aos requisitos. Foi divulgado que os requisitos para assinar os planos pagos \"Premium\" e \"Premium+\" foram removidos no final de setembro.",
-   "category": "mercado",
    "coin": null
   }
  ]
