@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:00:51.608534Z",
+ "updated_at": "2026-12-17T02:01:13.541366Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,38 @@
  ],
  "items": [
   {
+   "id": "92e3c85e5908",
+   "url": "https://coinpost.jp/?p=752559",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T01:21:56Z",
+   "title_orig": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
+   "summary_orig": "リミックスポイントは17日、上限5億円の購入枠に基づき、ビットコイン8.56BTCを6000万円で追加購入したと発表。平均取得単価は701万2000円で、7日の購入時を約1割下回った。下落局面に備えた指値注文の一部が約定した。",
+   "lead_orig": "この記事のポイント平均取得単価701万2,000円、7日購入分を約1割下回る下落局面に備えた段階的な指値注文が一部約定下落局面の指値注文が一部約定リミックスポイントは17日、ビットコイン（BTC）を6,000万円分追加購入したと発表した。取得量は8.55675984BTC。平均取得単価は701万2,000円だった。10日に公表した上限5億円の追加購入方針に沿った取得となる。",
+   "title_pt": "Remix Point compra mais 8,56 Bitcoins por 60 milhões de ienes",
+   "summary_pt": "A Remix Point anunciou no dia 17 que comprou mais 8,56 BTC por 60 milhões de ienes, com base em um limite de compra de até 500 milhões de ienes. O preço médio de aquisição foi de 7.012.000 ienes, cerca de 10% menor do que no momento da compra no dia 7. Parte das ordens limitadas preparadas para a fase de queda foi executada.",
+   "lead_pt": "Destaques deste artigo: Preço médio de aquisição de 7.012.000 ienes, cerca de 10% abaixo do preço de compra do dia 7. Ordens limitadas graduais em preparação para uma fase de queda, com algumas ordens sendo executadas. Ordens limitadas em uma fase de queda, com algumas ordens sendo executadas. A Remix Point anunciou no dia 17 que comprou mais 60 milhões de ienes em Bitcoin (BTC). A quantidade adquirida foi de 8,55675984 BTC. O preço médio de aquisição foi de 7.012.000 ienes. Essa aquisição está alinhada com a política de compra adicional de até ¥ 500 milhões anunciada no dia 10.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "ebc5eb03c267",
+   "url": "https://coinpost.jp/?p=752535",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T01:00:37Z",
+   "title_orig": "公開鍵が露出したビットコイン、約92万BTC減少 バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
+   "summary_orig": "クリプトクアントは、量子対策を背景に公開鍵が見えるビットコインが12月3日のピークから約92万BTC減少したと指摘。仮想通貨取引所バイナンスなどが移動させている。",
+   "lead_orig": "この記事のポイント量子リスクへの備えか、公開鍵未露出のアドレスへ移動するBTCバイナンスはBTC準備金の73%を未使用アドレスで管理ビットコインの一部、公開鍵を隠すアドレスへ移動暗号資産（仮想通貨）分析企業クリプトクアントは15日、米国家安全保障局（NSA）が耐量子暗号への早急な移行を呼びかけて以来、オンチェーン上で公開鍵が確認可能…",
+   "title_pt": "O número de Bitcoins com chaves públicas expostas diminuiu em cerca de 920 mil BTC. A Binance e outras plataformas transferiram os fundos para endereços não utilizados, segundo a CryptoQuant.",
+   "summary_pt": "A CryptoQuant apontou que o número de Bitcoins com chaves públicas visíveis diminuiu em cerca de 920 mil BTC desde o pico de 3 de dezembro, devido às medidas de proteção contra computação quântica. A Binance e outras exchanges de criptomoedas estão fazendo essas transferências.",
+   "lead_pt": "Os pontos principais deste artigo são: Preparação para o risco quântico ou transferência de BTC para endereços com chaves públicas não reveladas. A Binance gerencia 73% de suas reservas de BTC em endereços não utilizados. Parte do Bitcoin é transferida para endereços que ocultam as chaves públicas. A empresa de análise de criptomoedas CryptoQuant informou no dia 15 que, desde que a Agência de Segurança Nacional dos Estados Unidos (NSA) pediu uma transição urgente para a criptografia resistente a ataques quânticos, as chaves públicas podem ser verificadas na cadeia de blocos...",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "2d7a149d468b",
    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -19,10 +51,10 @@
    "lang": "en",
    "published": "2026-12-17T00:44:15Z",
    "title_orig": "SEC staff says certain DeFi lending activities don’t require registration",
-   "summary_orig": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "summary_orig": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
    "lead_orig": "",
    "title_pt": "A equipe da SEC afirma que certas atividades de empréstimo de DeFi não exigem registro",
-   "summary_pt": "O mercado de empréstimos descentralizados abrange mais de 600 protocolos, com quase US$ 37 bilhões em valor total bloqueado.",
+   "summary_pt": "Os protocolos de empréstimos descentralizados detêm quase US$ 37 bilhões em valor total bloqueado, sendo que a Aave e a Morpho respondem por mais da metade do mercado.",
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
@@ -938,38 +970,6 @@
    "lead_pt": "Sete líderes da Microsoft reuniram suas principais previsões sobre inteligência artificial (IA) para 2027 e apontaram que o debate agora se desloca das capacidades técnicas para os impactos no trabalho, na ciência, na saúde e na segurança digital.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "38d5d490d20a",
-   "url": "https://www.btc-echo.de/news/krypto-schluessel-ohne-quantencomputer-geknackt-was-anleger-jetzt-wissen-muessen-242585/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T09:00:00Z",
-   "title_orig": "Krypto-Schlüssel ohne Quantencomputer geknackt: Was Anleger jetzt wissen müssen",
-   "summary_orig": "Um an private Bitcoin-Schlüssel zu gelangen, braucht es nicht unbedingt einen Quantencomputer. Wie deutsche Wissenschaftler eine bereits seit Jahren bekannte Schwachstelle ausnutzen konnten.",
-   "lead_orig": "",
-   "title_pt": "Chaves criptográficas decifradas sem computadores quânticos: o que os investidores precisam saber agora",
-   "summary_pt": "Para obter chaves privadas de Bitcoin, nem sempre é necessário um computador quântico. Como cientistas alemães conseguiram explorar uma vulnerabilidade conhecida há anos.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "98f63db51beb",
-   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T08:43:09Z",
-   "title_orig": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "summary_orig": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin pode atingir um patamar de US$ 40 mil ou cair para US$ 30 mil, afirma o CEO da CryptoQuant",
-   "summary_pt": "O Bitcoin é negociado próximo a US$ 44 mil depois que o Índice de Medo e Ganância das Criptomoedas atingiu sua mínima histórica, com os analistas avaliando um possível fundo do mercado.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
