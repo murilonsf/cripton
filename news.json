@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:00:52.110418Z",
+ "updated_at": "2026-12-17T13:01:07.500477Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "687bb8d2d0b8",
+   "url": "https://livecoins.com.br/justica-do-parana-enquadra-corretoras-de-criptomoedas-no-cdc-apos-roubo-em-plataforma/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T12:45:02Z",
+   "title_orig": "Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma",
+   "summary_orig": "Decisão da 9ª Câmara Cível rejeita argumento de risco especulativo em falhas de segurança e inverte o ônus da prova em favor do usuário",
+   "lead_orig": "A 9ª Câmara Cível do Tribunal de Justiça do Estado do Paraná (TJPR) reconheceu que os serviços de custódia e intermediação de criptomoedas têm natureza financeira e seguem as normas do Código de Defesa do Consumidor (CDC) .",
+   "title_pt": "Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma",
+   "summary_pt": "Decisão da 9ª Câmara Cível rejeita argumento de risco especulativo em falhas de segurança e inverte o ônus da prova em favor do usuário",
+   "lead_pt": "A 9ª Câmara Cível do Tribunal de Justiça do Estado do Paraná (TJPR) reconheceu que os serviços de custódia e intermediação de criptomoedas têm natureza financeira e seguem as normas do Código de Defesa do Consumidor (CDC) .",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "9b2f7aeab07c",
+   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T12:30:46Z",
+   "title_orig": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "summary_orig": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+   "lead_orig": "",
+   "title_pt": "A Fireblocks afirma que sua ferramenta de segurança evitou US$ 500 milhões em possíveis roubos de criptomoedas",
+   "summary_pt": "A Fireblocks detectou ferramentas de ataque baseadas em IA em mais da metade dos incidentes de comprometimento de chaves de API que investigou desde setembro.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "402ce6b21be0",
+   "url": "https://portaldobitcoin.uol.com.br/stablecoin-da-b3-itau-e-outros-grandes-bancos-esta-perto-de-ficar-pronta/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T12:13:00Z",
+   "title_orig": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
+   "summary_orig": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais",
+   "lead_orig": "A Open BRL, stablecoin pareada ao real que está sendo desenvolvida pela B3 em parceria com seis grandes instituições financeiras brasileiras, está na reta final de desenvolvimento e deverá operar em múltiplas blockchains, incluindo redes públicas e privadas.",
+   "title_pt": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
+   "summary_pt": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais",
+   "lead_pt": "A Open BRL, stablecoin pareada ao real que está sendo desenvolvida pela B3 em parceria com seis grandes instituições financeiras brasileiras, está na reta final de desenvolvimento e deverá operar em múltiplas blockchains, incluindo redes públicas e privadas.",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "51283ddd750b",
    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -796,22 +844,6 @@
    "coin": "BTC"
   },
   {
-   "id": "1c58a9df9c60",
-   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T16:24:15Z",
-   "title_orig": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "summary_orig": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin cai abaixo de US$ 43 mil à medida que os investidores retiram US$ 780 milhões dos ETFs",
-   "summary_pt": "Os investidores estão se preparando para possíveis aumentos das taxas de juros no Reino Unido e no Japão esta semana, além das tensões comerciais renovadas entre os Estados Unidos e a China no início de 2027.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "339c95f7225f",
    "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "source": "Decrypt",
@@ -937,38 +969,6 @@
    "summary_pt": "EUA se mostram interessados em combater complexos de golpes na fronteira do Myanmar",
    "lead_pt": "O Departamento de Justiça dos EUA anunciou nesta terça-feira (15) acusações criminais contra Wu Huagang, também conhecido como Jerry, suspeito de fornecer infraestrutura de comunicação que dava suporte a um completo de golpes em Myanmar. A empresa controlada pelo chinês seria a Laos Mobile.",
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "0775b79b27b8",
-   "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T14:00:00Z",
-   "title_orig": "Bitcoin's obituaries are back, and that's a good thing",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Os obituários do Bitcoin estão de volta, e isso é bom",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "3e0923989ba4",
-   "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T13:13:29Z",
-   "title_orig": "Turkey makes first known arrests over promotion of crypto prediction markets",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Turquia faz as primeiras prisões conhecidas por promoção de mercados de previsão de criptomoedas",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
