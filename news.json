@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:00:45.575879Z",
+ "updated_at": "2026-12-17T12:00:52.110418Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "51283ddd750b",
+   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T11:39:11Z",
+   "title_orig": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "summary_orig": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+   "lead_orig": "",
+   "title_pt": "Cofundador da Solana prevê finalidade de blocos resistente a ataques quânticos no primeiro trimestre de 2027",
+   "summary_pt": "A proposta permitiria que os validadores usassem assinaturas resistentes a computação quântica para comprovar a finalidade dos blocos sem alterar a forma como os usuários assinam as transações.",
+   "lead_pt": null,
+   "category": "altcoins",
+   "coin": "SOL"
+  },
+  {
+   "id": "0642cbfca762",
+   "url": "https://www.btc-echo.de/news/krypto-gegner-im-senat-jetzt-leitet-brown-den-cftc-ausschuss-242670/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T11:11:00Z",
+   "title_orig": "Krypto-Gegner im Senat: Jetzt leitet Brown den CFTC-Ausschuss",
+   "summary_orig": "Der Demokrat Sherrod Brown leitet im neuen Kongress den Senatsausschuss, der für die CFTC zuständig ist. Warum das für die Krypto-Branche kein Grund zum feiern ist.",
+   "lead_orig": "",
+   "title_pt": "Opositores das criptomoedas no Senado: agora Brown preside à Comissão da CFTC",
+   "summary_pt": "No novo Congresso, o democrata Sherrod Brown preside à comissão do Senado responsável pela CFTC. Por que isso não é motivo de comemoração para o setor de criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "4e67174fa9be",
+   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T11:06:15Z",
+   "title_orig": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Atualizações em tempo real: Bitcoin recupera US$ 45 mil com a queda do dólar e a alta das ações de tecnologia",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "e4fd5b81bdec",
    "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -908,22 +956,6 @@
    "coin": "BTC"
   },
   {
-   "id": "ef329f4d73a4",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T13:15:00Z",
-   "title_orig": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "summary_orig": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-   "lead_orig": "",
-   "title_pt": "O staking de Ethereum se mantém apesar da fila de saída de 1,5 milhão de ETH: Figment",
-   "summary_pt": "A fila de saída de staking do Ethereum chega a 1,52 milhão de ETH, enquanto a Figment afirma que a atualização Glamsterdam pode reduzir o tempo de espera para saída de 26 dias para cerca de uma semana.",
-   "lead_pt": null,
-   "category": "defi",
-   "coin": "ETH"
-  },
-  {
    "id": "3e0923989ba4",
    "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
    "source": "CoinDesk",
@@ -935,38 +967,6 @@
    "lead_orig": "",
    "title_pt": "Turquia faz as primeiras prisões conhecidas por promoção de mercados de previsão de criptomoedas",
    "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "34cad5320983",
-   "url": "https://portaldobitcoin.uol.com.br/banco-central-publica-novas-regras-para-monitorar-reservas-e-investidores-de-criptomoedas/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-16T13:04:00Z",
-   "title_orig": "Banco Central publica novas regras para monitorar reservas e investidores de criptomoedas",
-   "summary_orig": "Empresas terão de comprovar reservas e fornecer informações individualizadas de clientes com saldo ou movimentações de US$ 10 mil ou mais",
-   "lead_orig": "O Banco Central publicou na terça-feira (15) uma nova resolução que amplia a fiscalização das corretoras de criptomoedas no Brasil, estabelecendo regras para o envio de provas de reservas, informações individualizadas sobre investidores e dados relacionados a operações de staking e transferências para carteiras de autocustódia.",
-   "title_pt": "Banco Central publica novas regras para monitorar reservas e investidores de criptomoedas",
-   "summary_pt": "Empresas terão de comprovar reservas e fornecer informações individualizadas de clientes com saldo ou movimentações de US$ 10 mil ou mais",
-   "lead_pt": "O Banco Central publicou na terça-feira (15) uma nova resolução que amplia a fiscalização das corretoras de criptomoedas no Brasil, estabelecendo regras para o envio de provas de reservas, informações individualizadas sobre investidores e dados relacionados a operações de staking e transferências para carteiras de autocustódia.",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "74940cfdad51",
-   "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T13:01:02Z",
-   "title_orig": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "summary_orig": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-   "lead_orig": "",
-   "title_pt": "De ações da Apple a títulos do Tesouro: a Coinbase adiciona ETFs da BlackRock ao seu portfólio básico",
-   "summary_pt": "A exchange está adicionando tokens emitidos pela Coinbase vinculados a 11 fundos da iShares — abrangendo títulos do Tesouro, ouro e ações internacionais — permitindo que investidores elegíveis de fora dos Estados Unidos negociem uma exposição diversificada sem necessidade de permissão.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
