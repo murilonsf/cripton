@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T02:01:13.541366Z",
+ "updated_at": "2026-12-17T03:00:55.501657Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "88c67c06df80",
+   "url": "https://coinpost.jp/?p=752580",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T02:45:29Z",
+   "title_orig": "X Money、全米ユーザーへの提供を正式発表 仮想通貨は未対応",
+   "summary_orig": "X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブルコインには対応していない。",
+   "lead_orig": "この記事のポイント有料プランの加入は不要に口座とカードはクロスリバー銀行が提供XMoney、全米ユーザーに提供X（旧Twitter）の決済サービス「XMoney」の公式アカウントは16日（米国時間）、条件を満たす米国のすべてのユーザーが利用できると発表した。有料プラン「Premium」「Premium+」への加入条件は、9月下旬に外れたと報じられていた。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "ebee413a0116",
+   "url": "https://coinpost.jp/?p=752565",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T02:45:10Z",
+   "title_orig": "米複数州の司法長官、米国と中国のAI企業を提訴 オープンAIやグーグルなどに安全確認要請",
+   "summary_orig": "米4州の司法長官は、オープンAIやグーグルなどの主要なAI開発企業を提訴し、独立した安全管理体制の要請などを求めた。なお、広く使用される商用AIは訴訟の対象外だとした。",
+   "lead_orig": "この記事のポイント金融サービスへの影響にも言及広く使われる商用AIの制限は求めず安全確認を要請米国のロードアイランド州など4州の司法長官は16日、独立した安全管理体制の要請などを求めて、米オープンAIなどの主要なAI（人工知能）開発企業を提訴した。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "ef8f40827c36",
+   "url": "https://coinpost.jp/?p=752569",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T02:06:35Z",
+   "title_orig": "コインベース、ポケモンカードの開封サービス開始 USDCで購入",
+   "summary_orig": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引いたカードは保管・発送・売却から選べる。",
+   "lead_orig": "この記事のポイント在庫はCollectorCryptが供給、抽選の証明をオンチェーンで公開対象カードは72時間以内に売却可、X投稿では価値の94％実物カードを引くデジタルパック米仮想通貨取引所コインベースは16日（米国時間）、アプリ上でパックを開封し、鑑定済みのポケモンカードの実物を引けるサービス「CoinbaseCollect」を開始した。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "92e3c85e5908",
    "url": "https://coinpost.jp/?p=752559",
@@ -922,54 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "63645da204f2",
-   "url": "https://www.btc-echo.de/news/37-milliarden-in-defi-krediten-parallelen-zur-finanzkrise-von-2008-242538/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T10:00:00Z",
-   "title_orig": "37 Milliarden in DeFi-Krediten: Parallelen zur Finanzkrise von 2008?",
-   "summary_orig": "Auf DeFi-Plattformen stehen Kredite über 37 Milliarden US-Dollar aus. Viele davon ruhen auf Sicherheiten, die selbst auf Pump gekauft sind.",
-   "lead_orig": "",
-   "title_pt": "US$ 37 bilhões em empréstimos DeFi: paralelos com a crise financeira de 2008?",
-   "summary_pt": "Há mais de US$ 37 bilhões em empréstimos pendentes nas plataformas DeFi. Muitos deles se baseiam em garantias que também foram compradas a crédito.",
-   "lead_pt": null,
-   "category": "defi",
-   "coin": null
-  },
-  {
-   "id": "7565f2d1e129",
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-warum-analysten-wieder-mit-ueber-100-000-us-dollar-rechnen-242598/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T09:55:59Z",
-   "title_orig": "Bitcoin-Prognose 2027: Warum Analysten wieder mit über 100.000 US-Dollar rechnen",
-   "summary_orig": "Ist der nächste Bitcoin-Bullenmarkt näher, als viele Anleger denken? Der Schweizer Krypto-Dienstleister Bitcoin Suisse sieht einige Parallelen zu vergangenen Marktzyklen.",
-   "lead_orig": "",
-   "title_pt": "Previsão do Bitcoin para 2027: por que os analistas esperam novamente mais de US$ 100 mil",
-   "summary_pt": "O próximo mercado em alta do Bitcoin está mais perto do que muitos investidores imaginam? A empresa suíça de serviços de criptomoedas Bitcoin Suisse identifica alguns paralelos com ciclos de mercado anteriores.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "8c89d3cd8bc5",
-   "url": "https://livecoins.com.br/em-previsao-para-2027-microsoft-alerta-para-golpes-com-agentes-de-ia-e-salto-de-240-em-codigo/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-16T09:45:03Z",
-   "title_orig": "Em previsão para 2027, Microsoft alerta para golpes com agentes de IA e salto de 240% em código",
-   "summary_orig": "Sete líderes da empresa destacam riscos de cibercrime, segurança de agentes, salto de 240% na produção de código e avanços quânticos",
-   "lead_orig": "Sete líderes da Microsoft reuniram suas principais previsões sobre inteligência artificial (IA) para 2027 e apontaram que o debate agora se desloca das capacidades técnicas para os impactos no trabalho, na ciência, na saúde e na segurança digital.",
-   "title_pt": "Em previsão para 2027, Microsoft alerta para golpes com agentes de IA e salto de 240% em código",
-   "summary_pt": "Sete líderes da empresa destacam riscos de cibercrime, segurança de agentes, salto de 240% na produção de código e avanços quânticos",
-   "lead_pt": "Sete líderes da Microsoft reuniram suas principais previsões sobre inteligência artificial (IA) para 2027 e apontaram que o debate agora se desloca das capacidades técnicas para os impactos no trabalho, na ciência, na saúde e na segurança digital.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
