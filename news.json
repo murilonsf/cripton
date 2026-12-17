@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:00:53.231211Z",
+ "updated_at": "2026-12-17T10:00:53.198930Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "88b8ebe3ef4a",
+   "url": "https://www.btc-echo.de/news/strategy-in-der-todesspirale-peter-schiff-legt-nach-242665/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T09:41:37Z",
+   "title_orig": "Strategy in der “Todesspirale”? Peter Schiff legt nach",
+   "summary_orig": "Peter Schiff sieht Strategy in einer Todesspirale, die Aktie verliert in einer Woche 20 Prozent. Geht es für Michael Saylors Bitcoin-Unternehmen weiter abwärts?",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "4573b3407258",
+   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T09:26:02Z",
+   "title_orig": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "summary_orig": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "f8db9cbe0eff",
    "url": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
@@ -936,38 +968,6 @@
    "title_pt": "Cotação da WLFI após a queda: A licença bancária também corre o risco de ser revogada agora?",
    "summary_pt": "Após a turbulência nos preços da World Liberty Financial, a oposição política está aumentando. O Senado dos EUA agora debateu a licença bancária provisória do projeto de criptomoedas.",
    "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "0027ae9fcbd4",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T12:21:44Z",
-   "title_orig": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A queda do Ether deixa o USDT da Tether como o segundo maior token de criptomoedas",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
-   "id": "2037ed92df59",
-   "url": "https://livecoins.com.br/auditor-de-ciladas-expoe-operacao-por-tras-de-tokens-falsos-de-fundo-de-petroleo-com-a-imagem-de-trump/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-16T12:13:58Z",
-   "title_orig": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
-   "summary_orig": "Sistema da Cilada Cripto e da AuditKey detectou a campanha no Instagram",
-   "lead_orig": "Uma família de 24 tokens na rede Solana usa a imagem de Donald Trump e promete dividendos de um suposto “fundo nacional de petróleo” dos Estados Unidos. Segundo o Auditor de Ciladas, sistema de monitoramento criado pela Cilada Cripto em parceria com a AuditKey, a maior parte dessa família é conduzida pela mesma estrutura de carteiras.",
-   "title_pt": "Auditor de Ciladas expõe operação por trás de tokens falsos de “fundo de petróleo” com a imagem de Trump",
-   "summary_pt": "Sistema da Cilada Cripto e da AuditKey detectou a campanha no Instagram",
-   "lead_pt": "Uma família de 24 tokens na rede Solana usa a imagem de Donald Trump e promete dividendos de um suposto “fundo nacional de petróleo” dos Estados Unidos. Segundo o Auditor de Ciladas, sistema de monitoramento criado pela Cilada Cripto em parceria com a AuditKey, a maior parte dessa família é conduzida pela mesma estrutura de carteiras.",
    "category": "mercado",
    "coin": null
   }
