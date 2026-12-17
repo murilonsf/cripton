@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:30:57.022547Z",
+ "updated_at": "2026-12-17T04:00:58.495815Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7d4c405c0709",
+   "url": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T03:30:00Z",
+   "title_orig": "Während Bitcoin noch diskutiert: Zcash rüstet sich gegen Quantencomputer",
+   "summary_orig": "Mit Bonsai bekommt Zcash erstmals quantensichere Adressen. Für die anonymen Coins gilt das aber noch nicht.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "8a9a152137fb",
    "url": "https://www.btc-echo.de/news/wir-wollen-defi-in-den-mainstream-bringen-coinbase-ueber-regulierung-und-selbstverwahrung-242651/",
@@ -953,22 +969,6 @@
    "summary_pt": "Projeto que determina a separação entre os recursos dos clientes e o patrimônio das empresas de criptomoedas segue para sanção presidencial",
    "lead_pt": "O Senado Federal aprovou na noite de terça-feira (15) o Projeto de Lei (PL) 4.932/2023, que estabelece a obrigatoriedade da segregação patrimonial entre as prestadoras de serviços de ativos virtuais e seus clientes. Na prática, a medida busca proteger as criptomoedas e os recursos financeiros dos investidores em caso de falência ou dificuldades financeiras das corretoras.",
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "1390f3963a0d",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T10:26:07Z",
-   "title_orig": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "summary_orig": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-   "lead_orig": "",
-   "title_pt": "A ZKsync vota para acabar com a aprovação obrigatória dos detentores de tokens para atualizações de protocolo",
-   "summary_pt": "A proposta faz parte de uma reformulação da governança em novembro, que removeu os Guardiões da ZKsync e transferiu seus poderes de veto para a Fundação ZKsync.",
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
