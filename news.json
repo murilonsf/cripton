@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:31:04.985712Z",
+ "updated_at": "2026-12-17T11:00:45.575879Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e4fd5b81bdec",
+   "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T10:51:54Z",
+   "title_orig": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "summary_orig": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+   "lead_orig": "",
+   "title_pt": "A UE adota o 22º pacote de sanções contra a Rússia, visando empresas de criptomoedas",
+   "summary_pt": "A União Europeia ampliou suas sanções contra a Rússia para atingir as redes de pagamentos em criptomoedas vinculadas à A7 e proibir transações com plataformas no Quirguistão.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "1a3e21264c69",
+   "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-e-recupera-os-us-45-mil-com-reacao-das-bolsas-e-expectativa-por-decisoes-de-juros/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T10:43:33Z",
+   "title_orig": "Bitcoin hoje: BTC sobe e recupera os US$ 45 mil com reação das bolsas e expectativa por decisões de juros",
+   "summary_orig": "Bitcoin recupera parte das perdas após cair abaixo de US$ 43 mil, mas saídas dos ETFs e perspectiva de altas de juros limitam recuperação",
+   "lead_orig": "O Bitcoin (BTC) tenta recuperar parte das perdas recentes nesta quinta-feira (17), acompanhando, ainda que de maneira tímida, a recuperação dos mercados globais de ações, enquanto investidores aguardam uma série de decisões de política monetária que devem reforçar o cenário de juros elevados nas principais economias do mundo. Nesta manhã, o Bitcoin tem alta de 1,6%, cotado a US$ 45.178 em 24 horas.",
+   "title_pt": "Bitcoin hoje: BTC sobe e recupera os US$ 45 mil com reação das bolsas e expectativa por decisões de juros",
+   "summary_pt": "Bitcoin recupera parte das perdas após cair abaixo de US$ 43 mil, mas saídas dos ETFs e perspectiva de altas de juros limitam recuperação",
+   "lead_pt": "O Bitcoin (BTC) tenta recuperar parte das perdas recentes nesta quinta-feira (17), acompanhando, ainda que de maneira tímida, a recuperação dos mercados globais de ações, enquanto investidores aguardam uma série de decisões de política monetária que devem reforçar o cenário de juros elevados nas principais economias do mundo. Nesta manhã, o Bitcoin tem alta de 1,6%, cotado a US$ 45.178 em 24 horas.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "f594e52863d3",
    "url": "https://www.btc-echo.de/news/investmentchef-gibt-einblicke-bei-bitcoin-und-banken-242626/",
@@ -908,22 +940,6 @@
    "coin": null
   },
   {
-   "id": "35e98de25e1a",
-   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T13:05:34Z",
-   "title_orig": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "summary_orig": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
-   "lead_orig": "",
-   "title_pt": "Artigo sobre IA afirma avanço criptográfico, mas não representa ameaça imediata ao Bitcoin",
-   "summary_pt": "Um algoritmo clássico proposto não oferece nenhum atalho prático para recuperar chaves privadas de Bitcoin, mas pode desafiar suposições de segurança de longa data.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "34cad5320983",
    "url": "https://portaldobitcoin.uol.com.br/banco-central-publica-novas-regras-para-monitorar-reservas-e-investidores-de-criptomoedas/",
    "source": "Portal do Bitcoin",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "c16463fd6622",
-   "url": "https://coinpost.jp/?p=752488",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-16T13:00:30Z",
-   "title_orig": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
-   "summary_orig": "クリプトクアントのダークフォスト氏は16日、ビットコインのマイナー収益指標「プエル倍数」が0.6に低下したと指摘した。過去2回は2月と6月の目先の安値と重なった一方、相場の勢いが続くかは判断できないとしている。",
-   "lead_orig": "この記事のポイント前回2回のシグナル後、BTCは約32％・約48％上昇と同氏勢いの持続や新サイクル入りは判断できないと注記マイナー収益指標、買いシグナルとされる0.6にオンチェーン分析企業クリプトクアントの公認アナリスト、ダークフォスト（Darkfost）氏は16日、ビットコイン（BTC）のマイナー収益を示す指標「プエル倍数（PuellMultiple…",
-   "title_pt": "O múltiplo de Puell de 0,6 indica um pequeno prejuízo para o Bitcoin, sugerindo a formação de um fundo, segundo analistas.",
-   "summary_pt": "No dia 16, Ki Young Ju, CEO da CryptoQuant, observou que o \"múltiplo de Puell\", um indicador de receita dos mineradores de Bitcoin, caiu para 0,6. Embora as duas últimas vezes tenham coincidido com os pontos mais baixos de fevereiro e junho, não é possível determinar se o impulso do mercado continuará.",
-   "lead_pt": "O ponto principal deste artigo é que, após os dois últimos sinais, o BTC subiu cerca de 32% e cerca de 48%, e não é possível determinar se o impulso continuará ou se entrará em um novo ciclo. Darkfost, analista certificado da empresa de análise on-chain CryptoQuant, observou que o indicador de receita dos mineradores, considerado um sinal de compra quando atinge 0,6, o \"Múltiplo de Puell (Puell Multiple)...\"",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
