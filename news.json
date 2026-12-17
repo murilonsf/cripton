@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:01:06.276216Z",
+ "updated_at": "2026-12-17T01:00:51.608534Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2d7a149d468b",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T00:44:15Z",
+   "title_orig": "SEC staff says certain DeFi lending activities don’t require registration",
+   "summary_orig": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "lead_orig": "",
+   "title_pt": "A equipe da SEC afirma que certas atividades de empréstimo de DeFi não exigem registro",
+   "summary_pt": "O mercado de empréstimos descentralizados abrange mais de 600 protocolos, com quase US$ 37 bilhões em valor total bloqueado.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "c11b70fce609",
+   "url": "https://coinpost.jp/?p=752531",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T00:15:16Z",
+   "title_orig": "トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC",
+   "summary_orig": "CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。",
+   "lead_orig": "この記事のポイント今回の分析はCNBCが独自に試算USD1の循環供給量も減少トランプ一族の資産価値が減少米メディア大手CNBCは16日、米トランプ大統領一家の中核となる暗号資産（仮想通貨）関連の3つの資産の評価額が、2026年初めと比較して今月8日時点で88％減少したと報じた。",
+   "title_pt": "Três ativos relacionados a criptomoedas da família Trump terão uma queda de 88% no valor, chegando a cerca de US$ 5,8 bilhões em 2026 = CNBC",
+   "summary_pt": "A CNBC informou que o valor de mercado dos três principais ativos relacionados a criptomoedas da família do ex-presidente dos EUA, Donald Trump, havia caído 88% em 8 de dezembro, em comparação com o início de 2024. Também foi observado que a oferta circulante da stablecoin USD1 diminuiu.",
+   "lead_pt": "O ponto deste artigo Nesta análise, a CNBC fez seus próprios cálculos. A oferta circulante de USD1 também diminuiu, e o valor dos ativos da família Trump diminuiu. A CNBC, uma grande mídia dos EUA, informou no dia 16 que o valor dos três principais ativos relacionados a criptomoedas (moedas virtuais) da família do presidente dos EUA, Donald Trump, diminuiu 88% em 8 de outubro em comparação com o início de 2024.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "8e04304d8260",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-16T23:54:23Z",
+   "title_orig": "Robinhood joins crypto firms seeking US national bank charters",
+   "summary_orig": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "lead_orig": "",
+   "title_pt": "A Robinhood se junta às empresas de criptomoedas que buscam licenças bancárias nacionais dos EUA",
+   "summary_pt": "A Robinhood segue a exchange de criptomoedas OKX e a empresa de pagamentos MoonPay na busca por uma licença bancária nacional de custódia nas últimas semanas.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -922,54 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "6f8de3026ce0",
-   "url": "https://www.btc-echo.de/news/chainlink-und-nyse-warum-tokenisierte-aktien-jetzt-echtzeitkurse-bekommen-242594/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T08:11:21Z",
-   "title_orig": "Chainlink und NYSE: Warum tokenisierte Aktien jetzt Echtzeitkurse bekommen",
-   "summary_orig": "Die Wall Street treibt die Tokenisierung von Wertpapieren weiter voran. Mit der New York Stock Exchange gewinnt Chainlink einen weiteren namhaften Partner aus der traditionellen Finanzwelt.",
-   "lead_orig": "",
-   "title_pt": "Chainlink e NYSE: por que as ações tokenizadas agora têm cotações em tempo real",
-   "summary_pt": "Wall Street continua a impulsionar a tokenização de valores mobiliários. Com a Bolsa de Valores de Nova York, a Chainlink conquista mais um parceiro de renome do mundo financeiro tradicional.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "LINK"
-  },
-  {
-   "id": "3ebd82beb4b0",
-   "url": "https://coinpost.jp/?p=752481",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-16T08:08:14Z",
-   "title_orig": "PayPay連携一年経過のバイナンスジャパン、利用状況を公表",
-   "summary_orig": "バイナンスジャパンとPayPayは16日、PayPayマネーで仮想通貨を売買できる連携サービスの利用状況を公表した。連携ユーザーの61.1％が20代と30代だった。豊崎代表はCoinPostの取材で、PayPayとの3カ年計画を語っている。",
-   "lead_orig": "この記事のポイント連携ユーザーの6割が20代と30代ユーザー数・取引額の実数は非公表公表された利用状況バイナンスジャパン（BinanceJapan）とPayPayは16日、PayPayマネーとの連携サービスの利用状況を公表した。サービス開始は2025年11月21日で、1年以上が経過している。",
-   "title_pt": "Um ano após a integração com o PayPay, a Binance Japan divulga dados de uso",
-   "summary_pt": "No dia 16, a Binance Japan e a PayPay divulgaram os dados de uso do serviço integrado que permite comprar e vender criptomoedas com o PayPay Money. 61,1% dos usuários do serviço integrado tinham entre 20 e 30 anos. Em entrevista ao CoinPost, o CEO Toyosaki falou sobre o plano de três anos com o PayPay.",
-   "lead_pt": "Pontos-chave deste artigo 60% dos usuários da integração têm entre 20 e 30 anos Os números reais de usuários e o valor das transações não foram divulgados Dados divulgados sobre o uso do serviço No dia 16, a Binance Japan e o PayPay divulgaram dados sobre o uso do serviço de integração com o PayPay Money. O serviço foi lançado em 21 de novembro de 2023, há mais de um ano.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "4b63a161a94d",
-   "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T08:07:29Z",
-   "title_orig": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "summary_orig": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-   "lead_orig": "",
-   "title_pt": "A Zcash atualiza o Zebra e supera um grande obstáculo para pagamentos resistentes a computação quântica",
-   "summary_pt": "A fundação pediu aos operadores de nós que instalassem o Zebra 8.0.0 antes da atualização NU8 de quinta-feira, que também interromperá novos depósitos no Sapling.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
