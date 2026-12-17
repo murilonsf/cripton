@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T20:00:43.560198Z",
+ "updated_at": "2026-12-17T21:01:16.160784Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "55e25b6aeb8e",
+   "url": "https://coinpost.jp/?p=752687",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-17T20:50:19Z",
+   "title_orig": "イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定",
+   "summary_orig": "イーサリアム財団の研究者7人が楕円曲線暗号への深刻な攻撃を特定した。ドレイク氏は10億ドル超を預かる機関に早めの資金移動を勧め、トルネード・キャッシュ利用者にも退出を促した。",
+   "lead_orig": "この記事のポイントイーサリアム財団の研究者7人が攻撃を特定トルネード・キャッシュ利用者に早期の退出を促す未公表の深刻な攻撃イーサリアム財団の研究者7人のチームが、楕円曲線暗号に対し、清華大学の研究者が公表した従来型コンピュータ向けのアルゴリズム研究とみられる成果より深刻な攻撃を特定した。",
+   "title_pt": "Pesquisador da Ethereum Foundation identifica um ataque grave não divulgado à criptografia de curva elíptica",
+   "summary_pt": "Sete pesquisadores da Fundação Ethereum identificaram um ataque grave à criptografia de curva elíptica. Drake aconselhou as instituições que administram mais de US$ 1 bilhão a transferir os fundos o mais rápido possível e também incentivou os usuários do Tornado Cash a retirarem seus fundos.",
+   "lead_pt": "Pontos-chave deste artigo Uma equipe de sete pesquisadores da Ethereum Foundation identificou um ataque grave não divulgado que incentiva os usuários do Tornado Cash a saírem antecipadamente Uma equipe de sete pesquisadores da Ethereum Foundation identificou um ataque mais grave do que os resultados de uma pesquisa de algoritmos para computadores convencionais publicada por pesquisadores da Universidade Tsinghua sobre criptografia de curva elíptica.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "4ff29bfe564f",
+   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T20:05:41Z",
+   "title_orig": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "summary_orig": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+   "lead_orig": "",
+   "title_pt": "O Mercado Bitcoin do Brasil reabre os saques de criptomoedas seis semanas após o hack",
+   "summary_pt": "A bolsa brasileira liberou o Bitcoin, o Ethereum e o USDT para saírem da plataforma, com 188 das 220 moedas sem restrições.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "3b7c24e26d2c",
+   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T20:05:06Z",
+   "title_orig": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "summary_orig": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+   "lead_orig": "",
+   "title_pt": "A S&P classifica o Ethereum como o de menor risco para empréstimos DeFi, à frente da Solana e da Base",
+   "summary_pt": "A S&P Global Ratings avaliou quatro grandes blockchains, destacando preocupações com a segurança, a confiabilidade e a centralização da rede, à medida que a DeFi enfrenta a pressão do mercado.",
+   "lead_pt": null,
+   "category": "defi",
+   "coin": "ETH"
+  },
   {
    "id": "764b536f96ca",
    "url": "https://portaldobitcoin.uol.com.br/mais-de-us-10-bilhoes-roubados-por-que-2026-foi-o-pior-ano-da-historia-das-criptomoedas-em-seguranca/",
@@ -922,54 +970,6 @@
    "lead_pt": "Destaques deste artigo Não é necessário assinar um plano pago A conta e o cartão são fornecidos pelo Cross River Bank O XMoney está disponível para usuários em todos os Estados Unidos A conta oficial do serviço de pagamentos \"XMoney\" do X (antigo Twitter) anunciou no dia 16 (horário dos EUA) que o serviço está disponível para todos os usuários dos Estados Unidos que atendam aos requisitos. Foi divulgado que os requisitos para assinar os planos pagos \"Premium\" e \"Premium+\" foram removidos no final de setembro.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "ebee413a0116",
-   "url": "https://coinpost.jp/?p=752565",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T02:45:10Z",
-   "title_orig": "米複数州の司法長官、米国と中国のAI企業を提訴 オープンAIやグーグルなどに安全確認要請",
-   "summary_orig": "米4州の司法長官は、オープンAIやグーグルなどの主要なAI開発企業を提訴し、独立した安全管理体制の要請などを求めた。なお、広く使用される商用AIは訴訟の対象外だとした。",
-   "lead_orig": "この記事のポイント金融サービスへの影響にも言及広く使われる商用AIの制限は求めず安全確認を要請米国のロードアイランド州など4州の司法長官は16日、独立した安全管理体制の要請などを求めて、米オープンAIなどの主要なAI（人工知能）開発企業を提訴した。",
-   "title_pt": "Procuradores-gerais de vários estados dos EUA processam empresas de IA dos EUA e da China, solicitando verificações de segurança da OpenAI, Google e outras",
-   "summary_pt": "Os procuradores-gerais de quatro estados dos EUA entraram com uma ação judicial contra grandes empresas desenvolvedoras de IA, como a OpenAI e o Google, exigindo, entre outras coisas, um sistema independente de gestão de segurança. Além disso, foi afirmado que as IAs comerciais amplamente utilizadas não são alvo do processo.",
-   "lead_pt": "Este artigo aborda o impacto nos serviços financeiros. Também menciona que a IA comercial amplamente utilizada não exige restrições, mas requer verificação de segurança. No dia 16, os procuradores-gerais de quatro estados dos EUA, incluindo Rhode Island, entraram com uma ação judicial contra as principais empresas desenvolvedoras de IA (inteligência artificial), como a OpenAI dos EUA, exigindo, entre outras coisas, um sistema independente de controle de segurança.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "ef8f40827c36",
-   "url": "https://coinpost.jp/?p=752569",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T02:06:35Z",
-   "title_orig": "コインベース、ポケモンカードの開封サービス開始 USDCで購入",
-   "summary_orig": "米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引いたカードは保管・発送・売却から選べる。",
-   "lead_orig": "この記事のポイント在庫はCollectorCryptが供給、抽選の証明をオンチェーンで公開対象カードは72時間以内に売却可、X投稿では価値の94％実物カードを引くデジタルパック米仮想通貨取引所コインベースは16日（米国時間）、アプリ上でパックを開封し、鑑定済みのポケモンカードの実物を引けるサービス「CoinbaseCollect」を開始した。",
-   "title_pt": "A Coinbase lança um serviço de abertura de cartas Pokémon, com compras em USDC",
-   "summary_pt": "No dia 16, a Coinbase dos EUA lançou o \"Coinbase Collect\", um serviço que permite abrir pacotes no aplicativo e obter cartas Pokémon físicas autenticadas. O pagamento é feito com a stablecoin USDC, e o comprovante do sorteio é publicado on-chain. É possível escolher entre guardar, enviar ou vender a carta obtida.",
-   "lead_pt": "O estoque de pontos deste artigo é fornecido pela CollectorCrypt. O comprovante do sorteio é publicado no blockchain. As cartas podem ser vendidas dentro de 72 horas. Em uma publicação no X, 94% do valor é da carta física. Pacote digital que permite sortear cartas físicas. A Coinbase, corretora de criptomoedas dos EUA, lançou no dia 16 (horário dos EUA) o serviço \"CoinbaseCollect\", que permite abrir pacotes no aplicativo e sortear cartas Pokémon físicas já autenticadas.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "92e3c85e5908",
-   "url": "https://coinpost.jp/?p=752559",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T01:21:56Z",
-   "title_orig": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
-   "summary_orig": "リミックスポイントは17日、上限5億円の購入枠に基づき、ビットコイン8.56BTCを6000万円で追加購入したと発表。平均取得単価は701万2000円で、7日の購入時を約1割下回った。下落局面に備えた指値注文の一部が約定した。",
-   "lead_orig": "この記事のポイント平均取得単価701万2,000円、7日購入分を約1割下回る下落局面に備えた段階的な指値注文が一部約定下落局面の指値注文が一部約定リミックスポイントは17日、ビットコイン（BTC）を6,000万円分追加購入したと発表した。取得量は8.55675984BTC。平均取得単価は701万2,000円だった。10日に公表した上限5億円の追加購入方針に沿った取得となる。",
-   "title_pt": "Remix Point compra mais 8,56 Bitcoins por 60 milhões de ienes",
-   "summary_pt": "A Remix Point anunciou no dia 17 que comprou mais 8,56 BTC por 60 milhões de ienes, com base em um limite de compra de até 500 milhões de ienes. O preço médio de aquisição foi de 7.012.000 ienes, cerca de 10% menor do que no momento da compra no dia 7. Parte das ordens limitadas preparadas para a fase de queda foi executada.",
-   "lead_pt": "Destaques deste artigo: Preço médio de aquisição de 7.012.000 ienes, cerca de 10% abaixo do preço de compra do dia 7. Ordens limitadas graduais em preparação para uma fase de queda, com algumas ordens sendo executadas. Ordens limitadas em uma fase de queda, com algumas ordens sendo executadas. A Remix Point anunciou no dia 17 que comprou mais 60 milhões de ienes em Bitcoin (BTC). A quantidade adquirida foi de 8,55675984 BTC. O preço médio de aquisição foi de 7.012.000 ienes. Essa aquisição está alinhada com a política de compra adicional de até ¥ 500 milhões anunciada no dia 10.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
