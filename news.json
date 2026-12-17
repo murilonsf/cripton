@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:00:58.495815Z",
+ "updated_at": "2026-12-17T06:00:58.462090Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "02cb649976a9",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T05:14:29Z",
+   "title_orig": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "summary_orig": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "7d4c405c0709",
    "url": "https://www.btc-echo.de/news/waehrend-bitcoin-noch-diskutiert-zcash-ruestet-sich-gegen-quantencomputer-242659/",
@@ -169,22 +185,6 @@
    "summary_pt": "A Robinhood segue a exchange de criptomoedas OKX e a empresa de pagamentos MoonPay na busca por uma licença bancária nacional de custódia nas últimas semanas.",
    "lead_pt": null,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T22:18:37Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, o blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
    "coin": null
   },
   {
