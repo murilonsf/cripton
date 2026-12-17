@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:00:53.198930Z",
+ "updated_at": "2026-12-17T10:31:04.985712Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,22 @@
  ],
  "items": [
   {
+   "id": "f594e52863d3",
+   "url": "https://www.btc-echo.de/news/investmentchef-gibt-einblicke-bei-bitcoin-und-banken-242626/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-17T10:00:00Z",
+   "title_orig": "Bitcoin als Anlageklasse: Sygnum-Investmentchef nennt Gründe für den Wandel",
+   "summary_orig": "Banken öffnen sich immer stärker für Bitcoin. Sygnum-Investmentchef Fabian Dori erklärt, was hinter dem Sinneswandel steckt.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin como classe de ativos: Diretor de Investimentos da Sygnum explica os motivos da mudança",
+   "summary_pt": "Os bancos estão cada vez mais abertos ao Bitcoin. O diretor de investimentos da Sygnum, Fabian Dori, explica o que está por trás dessa mudança de atitude.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "88b8ebe3ef4a",
    "url": "https://www.btc-echo.de/news/strategy-in-der-todesspirale-peter-schiff-legt-nach-242665/",
    "source": "BTC-ECHO",
@@ -21,11 +37,27 @@
    "title_orig": "Strategy in der “Todesspirale”? Peter Schiff legt nach",
    "summary_orig": "Peter Schiff sieht Strategy in einer Todesspirale, die Aktie verliert in einer Woche 20 Prozent. Geht es für Michael Saylors Bitcoin-Unternehmen weiter abwärts?",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Estratégia na \"espiral da morte\"? Peter Schiff insiste",
+   "summary_pt": "Peter Schiff vê a Strategy em uma espiral mortal, com as ações perdendo 20% em uma semana. A empresa de Bitcoin de Michael Saylor vai continuar caindo?",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
+  },
+  {
+   "id": "40ef57f37e7e",
+   "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T09:38:54Z",
+   "title_orig": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Ninguém está abandonando os futuros de Bitcoin, mesmo nos momentos mais baixos do mercado em baixa. Veja por que isso é importante",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "4573b3407258",
@@ -37,8 +69,8 @@
    "title_orig": "Zcash activates quantum-resistant payments in latest network upgrade",
    "summary_orig": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O Zcash ativa pagamentos resistentes a ataques quânticos na última atualização da rede",
+   "summary_pt": "Os detentores de Zcash agora podem transferir seus fundos para endereços protegidos por assinaturas baseadas em hash, à medida que a rede começa a eliminar gradualmente seu pool de privacidade mais antigo.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -69,8 +101,8 @@
    "title_orig": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "summary_orig": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O Bitcoin recupera os US$ 45 mil com a alta das ações do setor de tecnologia devido ao otimismo em relação aos chips entre os EUA e a China",
+   "summary_pt": "O Bitcoin subiu junto com as ações de tecnologia, mas o Índice de Medo e Ganância das Criptomoedas permaneceu em \"medo extremo\" antes da decisão de juros do BCE.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -165,7 +197,7 @@
    "title_orig": "Major privacy coin debuts quantum defenses on its mainnet",
    "summary_orig": "",
    "lead_orig": "",
-   "title_pt": null,
+   "title_pt": "Principal moeda de privacidade lança defesas quânticas em sua mainnet",
    "summary_pt": null,
    "lead_pt": null,
    "category": "mercado",
@@ -938,38 +970,6 @@
    "lead_pt": "O ponto principal deste artigo é que, após os dois últimos sinais, o BTC subiu cerca de 32% e cerca de 48%, e não é possível determinar se o impulso continuará ou se entrará em um novo ciclo. Darkfost, analista certificado da empresa de análise on-chain CryptoQuant, observou que o indicador de receita dos mineradores, considerado um sinal de compra quando atinge 0,6, o \"Múltiplo de Puell (Puell Multiple)...\"",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "acab5a244d6f",
-   "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-16T13:00:00Z",
-   "title_orig": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A BlackRock expande o alcance dos ETFs da iShares com os fundos tokenizados da Coinbase na Base",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "ce5cfe918fe9",
-   "url": "https://www.btc-echo.de/news/wlfi-kurs-nach-dem-absturz-droht-jetzt-auch-noch-der-widerruf-der-banklizenz-242613/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-16T13:00:00Z",
-   "title_orig": "WLFI-Kurs nach dem Absturz: Droht jetzt auch noch der Widerruf der Banklizenz?",
-   "summary_orig": "Nach den Kursturbulenzen bei World Liberty Financial wächst der politische Gegenwind. Im US-Senat wurde nun über die vorläufige Bankgenehmigung des Krypto-Projekts diskutiert.",
-   "lead_orig": "",
-   "title_pt": "Cotação da WLFI após a queda: A licença bancária também corre o risco de ser revogada agora?",
-   "summary_pt": "Após a turbulência nos preços da World Liberty Financial, a oposição política está aumentando. O Senado dos EUA agora debateu a licença bancária provisória do projeto de criptomoedas.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
