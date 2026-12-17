@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:00:55.194244Z",
+ "updated_at": "2026-12-17T20:00:43.560198Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "764b536f96ca",
+   "url": "https://portaldobitcoin.uol.com.br/mais-de-us-10-bilhoes-roubados-por-que-2026-foi-o-pior-ano-da-historia-das-criptomoedas-em-seguranca/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-17T19:56:27Z",
+   "title_orig": "Mais de US$ 10 bilhões roubados: por que 2026 foi o pior ano da história das criptomoedas em segurança",
+   "summary_orig": "Chainalysis mostra que valor roubado mais que dobrou este ano, enquanto ataques ligados à Coreia do Norte somaram quase US$ 8 bilhões",
+   "lead_orig": "Hackers roubaram mais de US$ 10 bilhões em criptomoedas entre janeiro e o início de dezembro de 2026, o maior valor já registrado na história do setor e mais que o dobro dos US$ 4,34 bilhões contabilizados em todo o ano passado, segundo levantamento divulgado nesta quinta-feira (17) pela empresa de análise de blockchain Chainalysis .",
+   "title_pt": "Mais de US$ 10 bilhões roubados: por que 2026 foi o pior ano da história das criptomoedas em segurança",
+   "summary_pt": "Chainalysis mostra que valor roubado mais que dobrou este ano, enquanto ataques ligados à Coreia do Norte somaram quase US$ 8 bilhões",
+   "lead_pt": "Hackers roubaram mais de US$ 10 bilhões em criptomoedas entre janeiro e o início de dezembro de 2026, o maior valor já registrado na história do setor e mais que o dobro dos US$ 4,34 bilhões contabilizados em todo o ano passado, segundo levantamento divulgado nesta quinta-feira (17) pela empresa de análise de blockchain Chainalysis .",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "d30e9a03605b",
    "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
@@ -74,6 +90,22 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "e0668172bda6",
+   "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-17T18:00:00Z",
+   "title_orig": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A Base da Coinbase convoca a Aave, a Uniswap e outras 31 empresas para se prepararem para as ameaças quânticas",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "defi",
+   "coin": null
   },
   {
    "id": "3d5c35ec414e",
@@ -938,38 +970,6 @@
    "lead_pt": "Destaques deste artigo: Preço médio de aquisição de 7.012.000 ienes, cerca de 10% abaixo do preço de compra do dia 7. Ordens limitadas graduais em preparação para uma fase de queda, com algumas ordens sendo executadas. Ordens limitadas em uma fase de queda, com algumas ordens sendo executadas. A Remix Point anunciou no dia 17 que comprou mais 60 milhões de ienes em Bitcoin (BTC). A quantidade adquirida foi de 8,55675984 BTC. O preço médio de aquisição foi de 7.012.000 ienes. Essa aquisição está alinhada com a política de compra adicional de até ¥ 500 milhões anunciada no dia 10.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "ebc5eb03c267",
-   "url": "https://coinpost.jp/?p=752535",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T01:00:37Z",
-   "title_orig": "公開鍵が露出したビットコイン、約92万BTC減少 バイナンスなどが未使用アドレスへ移動＝クリプトクアント",
-   "summary_orig": "クリプトクアントは、量子対策を背景に公開鍵が見えるビットコインが12月3日のピークから約92万BTC減少したと指摘。仮想通貨取引所バイナンスなどが移動させている。",
-   "lead_orig": "この記事のポイント量子リスクへの備えか、公開鍵未露出のアドレスへ移動するBTCバイナンスはBTC準備金の73%を未使用アドレスで管理ビットコインの一部、公開鍵を隠すアドレスへ移動暗号資産（仮想通貨）分析企業クリプトクアントは15日、米国家安全保障局（NSA）が耐量子暗号への早急な移行を呼びかけて以来、オンチェーン上で公開鍵が確認可能…",
-   "title_pt": "O número de Bitcoins com chaves públicas expostas diminuiu em cerca de 920 mil BTC. A Binance e outras plataformas transferiram os fundos para endereços não utilizados, segundo a CryptoQuant.",
-   "summary_pt": "A CryptoQuant apontou que o número de Bitcoins com chaves públicas visíveis diminuiu em cerca de 920 mil BTC desde o pico de 3 de dezembro, devido às medidas de proteção contra computação quântica. A Binance e outras exchanges de criptomoedas estão fazendo essas transferências.",
-   "lead_pt": "Os pontos principais deste artigo são: Preparação para o risco quântico ou transferência de BTC para endereços com chaves públicas não reveladas. A Binance gerencia 73% de suas reservas de BTC em endereços não utilizados. Parte do Bitcoin é transferida para endereços que ocultam as chaves públicas. A empresa de análise de criptomoedas CryptoQuant informou no dia 15 que, desde que a Agência de Segurança Nacional dos Estados Unidos (NSA) pediu uma transição urgente para a criptografia resistente a ataques quânticos, as chaves públicas podem ser verificadas na cadeia de blocos...",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "2d7a149d468b",
-   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T00:44:15Z",
-   "title_orig": "SEC staff says certain DeFi lending activities don’t require registration",
-   "summary_orig": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
-   "lead_orig": "",
-   "title_pt": "A equipe da SEC afirma que certas atividades de empréstimo de DeFi não exigem registro",
-   "summary_pt": "Os protocolos de empréstimos descentralizados detêm quase US$ 37 bilhões em valor total bloqueado, sendo que a Aave e a Morpho respondem por mais da metade do mercado.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
