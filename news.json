@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T05:00:45.274900Z",
+ "updated_at": "2026-12-18T06:30:26.145027Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T06:00:00Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "fb7eac308217",
    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -920,22 +936,6 @@
    "title_pt": "Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma",
    "summary_pt": "Decisão da 9ª Câmara Cível rejeita argumento de risco especulativo em falhas de segurança e inverte o ônus da prova em favor do usuário",
    "lead_pt": "A 9ª Câmara Cível do Tribunal de Justiça do Estado do Paraná (TJPR) reconheceu que os serviços de custódia e intermediação de criptomoedas têm natureza financeira e seguem as normas do Código de Defesa do Consumidor (CDC) .",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "9b2f7aeab07c",
-   "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T12:30:46Z",
-   "title_orig": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "summary_orig": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-   "lead_orig": "",
-   "title_pt": "A Fireblocks afirma que sua ferramenta de segurança evitou US$ 500 milhões em possíveis roubos de criptomoedas",
-   "summary_pt": "A Fireblocks detectou ferramentas de ataque baseadas em IA em mais da metade dos incidentes de comprometimento de chaves de API que investigou desde setembro.",
-   "lead_pt": null,
    "category": "mercado",
    "coin": null
   },
