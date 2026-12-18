@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:59:27.423304Z",
+ "updated_at": "2026-12-18T02:00:54.807790Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "47b8919115ac",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T01:45:14Z",
+   "title_orig": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "summary_orig": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "lead_orig": "",
+   "title_pt": "A Coinbase se junta à OKX na oferta de futuros perpétuos de varejo na Austrália",
+   "summary_pt": "O lançamento aumenta a concorrência entre as exchanges de criptomoedas que estão correndo para se tornarem \"exchanges completas\" na Austrália e no mundo.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "77237d786ee1",
+   "url": "https://coinpost.jp/?p=752717",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T01:00:38Z",
+   "title_orig": "2026年の仮想通貨盗難、過去最高の1.6兆円超 北朝鮮系が約8割＝分析",
+   "summary_orig": "チェイナリシスの年次レポートによると、2026年の仮想通貨盗難額は100億ドルを超え過去最高を更新した。北朝鮮系が約80億ドルを奪い、バイナンス1件で64億ドルが流出。AIモデルの公開と攻撃件数の増加の重なりも指摘した。",
+   "lead_orig": "この記事のポイントバイナンス1件で64億ドル、年間の約65％攻撃は春の週2件から秋に週4件超、AIとの関連も指摘過去最高の盗難額、2.3倍にブロックチェーン分析企業チェイナリシス（Chainalysis）は17日、仮想通貨の盗難に関する年次レポートを公表した。",
+   "title_pt": "Roubo de criptomoedas em 2026: mais de ¥ 1,6 trilhão, o maior valor já registrado. Cerca de 80% dos casos relacionados à Coreia do Norte — análise",
+   "summary_pt": "De acordo com o relatório anual da Chainalysis, o valor dos roubos de criptomoedas em 2026 ultrapassou US$ 10 bilhões, estabelecendo um novo recorde histórico. Grupos ligados à Coreia do Norte roubaram cerca de US$ 8 bilhões, e US$ 6,4 bilhões foram desviados em um único incidente na Binance. Também foi apontada a coincidência entre o lançamento de modelos de IA e o aumento no número de ataques.",
+   "lead_pt": "Os pontos-chave deste artigo são: Um ataque à Binance resultou em US$ 6,4 bilhões, representando cerca de 65% dos ataques anuais. O número de ataques aumentou de 2 por semana na primavera para mais de 4 por semana no outono. Também foi apontada a relação com a IA. O valor roubado atingiu um recorde histórico, aumentando em 2,3 vezes. A empresa de análise de blockchain Chainalysis publicou seu relatório anual sobre roubos de criptomoedas no dia 17.",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "f91fb3864992",
    "url": "https://coinpost.jp/?p=752681",
@@ -924,22 +956,6 @@
    "coin": null
   },
   {
-   "id": "51283ddd750b",
-   "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T11:39:11Z",
-   "title_orig": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "summary_orig": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-   "lead_orig": "",
-   "title_pt": "Cofundador da Solana prevê finalidade de blocos resistente a ataques quânticos no primeiro trimestre de 2027",
-   "summary_pt": "A proposta permitiria que os validadores usassem assinaturas resistentes a computação quântica para comprovar a finalidade dos blocos sem alterar a forma como os usuários assinam as transações.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "SOL"
-  },
-  {
    "id": "0642cbfca762",
    "url": "https://www.btc-echo.de/news/krypto-gegner-im-senat-jetzt-leitet-brown-den-cftc-ausschuss-242670/",
    "source": "BTC-ECHO",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "4e67174fa9be",
-   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T11:06:15Z",
-   "title_orig": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: o Bitcoin recupera os US$ 46 mil enquanto o Nasdaq sobe 4%",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
