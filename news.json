@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:01:02.357204Z",
+ "updated_at": "2026-12-18T11:00:53.644140Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "60fcd7f64405",
+   "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T10:31:02Z",
+   "title_orig": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "summary_orig": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+   "lead_orig": "",
+   "title_pt": "Lutnick espera uma acusação \"muito em breve\" para Alice Huang, a mulher no centro do escândalo da Nvidia",
+   "summary_pt": "O secretário de Comércio enfrentou a ira de ambos os partidos em uma audiência no Senado sobre o contrabando de chips, enquanto o procurador-geral se distanciou do assunto.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "cb317657199e",
+   "url": "https://www.btc-echo.de/news/bis-zu-725-prozent-rendite-aave-integriert-neuen-tether-stablecoin-242745/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-18T10:05:16Z",
+   "title_orig": "Bis zu 7,25 Prozent Rendite: Aave integriert neuen Tether-Stablecoin",
+   "summary_orig": "Bis zu 80 Prozent der Spareinlagen sollen künftig in USAT-Kredite auf Avalanche fließen. Rückenwind kommt dabei von der SEC.",
+   "lead_orig": "",
+   "title_pt": "Rendimento de até 7,25%: Aave integra nova stablecoin da Tether",
+   "summary_pt": "No futuro, até 80% das poupanças deverão ser destinadas a empréstimos USAT na Avalanche. A SEC está dando um empurrãozinho nesse sentido.",
+   "lead_pt": null,
+   "category": "defi",
+   "coin": null
+  },
+  {
+   "id": "58c2bce65225",
+   "url": "https://livecoins.com.br/brasil-usa-blockchain-ia-e-gov-br-no-mercado-regulado-de-carbono-que-preve-arrecadar-r-57-bilhoes/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-18T10:02:07Z",
+   "title_orig": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
+   "summary_orig": "Registro Central do SBCE vai escriturar cotas ambientais em blockchain 24 horas por dia com integração à B3, à CVM e ao Ministério da Fazenda",
+   "lead_orig": "O Serpro vai desenvolver a infraestrutura digital do mercado regulado de carbono no Brasil por meio do Registro Central do Sistema Brasileiro de Comércio de Emissões (SBCE).",
+   "title_pt": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
+   "summary_pt": "Registro Central do SBCE vai escriturar cotas ambientais em blockchain 24 horas por dia com integração à B3, à CVM e ao Ministério da Fazenda",
+   "lead_pt": "O Serpro vai desenvolver a infraestrutura digital do mercado regulado de carbono no Brasil por meio do Registro Central do Sistema Brasileiro de Comércio de Emissões (SBCE).",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "2acebb4d4fc9",
    "url": "https://www.btc-echo.de/news/satoshis-bitcoin-bedroht-keine-bekannte-rettung-242671/",
@@ -921,54 +969,6 @@
    "summary_pt": "KuCoin disse discordar das sanções e que saldos de clientes estão seguros",
    "lead_pt": "A União Europeia anunciou nesta quinta-feira (17) o 22º pacote de sanções contra a Rússia. O destaque fica para a adição da KuCoin, uma das maiores corretoras de criptomoedas do mundo, à lista. Além dela, outras doze plataformas de criptomoedas e sete mineradoras foram sancionadas. No total, as novas sanções atingem 82 indivíduos e 81 organizações, estendendo-se para outros setores fora do mercado cripto.",
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "6e46f2c10ae9",
-   "url": "https://www.btc-echo.de/news/bitcoin-kurs-nach-dem-ezb-zinsentscheid-so-reagiert-der-markt-auf-die-erhoehung-242706/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-17T14:57:49Z",
-   "title_orig": "Bitcoin-Kurs nach dem EZB-Zinsentscheid: So reagiert der Markt auf die Erhöhung",
-   "summary_orig": "Die Europäische Zentralbank hat ihre letzte Zinsentscheidung für dieses Jahr getroffen. Für Bitcoin-Anleger dürfte ein anderer Termin von größerer Bedeutung sein.",
-   "lead_orig": "",
-   "title_pt": "Cotação do Bitcoin após a decisão do BCE sobre as taxas de juros: como o mercado reagiu ao aumento",
-   "summary_pt": "O Banco Central Europeu tomou sua última decisão sobre as taxas de juros para este ano. Para os investidores em Bitcoin, outra data deve ser de maior importância.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "5482d0b91041",
-   "url": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-17T14:11:55Z",
-   "title_orig": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
-   "summary_orig": "Proposta nascida na CPI das Pirâmides Financeiras obriga contas individualizadas e proíbe derivativos sem aval da CVM",
-   "lead_orig": "O Senado Federal aprovou o Projeto de Lei (PL) 4.932/2023, que institui a segregação patrimonial obrigatória em corretoras de criptomoedas no Brasil, e encaminhou o texto para a sanção do presidente Luiz Inácio Lula da Silva. Após a deliberação no Plenário nesta semana, a proposta chegou ao Núcleo de Redação Legislativa na quarta-feira (16) e encerrou a tramitação no Congresso Nacional.",
-   "title_pt": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
-   "summary_pt": "Proposta nascida na CPI das Pirâmides Financeiras obriga contas individualizadas e proíbe derivativos sem aval da CVM",
-   "lead_pt": "O Senado Federal aprovou o Projeto de Lei (PL) 4.932/2023, que institui a segregação patrimonial obrigatória em corretoras de criptomoedas no Brasil, e encaminhou o texto para a sanção do presidente Luiz Inácio Lula da Silva. Após a deliberação no Plenário nesta semana, a proposta chegou ao Núcleo de Redação Legislativa na quarta-feira (16) e encerrou a tramitação no Congresso Nacional.",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "e51ebe692584",
-   "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T14:00:00Z",
-   "title_orig": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "summary_orig": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-   "lead_orig": "",
-   "title_pt": "Roubo de criptomoedas atinge recorde de US$ 10 bilhões em 2026, à medida que a IA remodela as ameaças à segurança: Chainalysis",
-   "summary_pt": "Hackers suspeitos de serem norte-coreanos roubaram quase US$ 8 bilhões em 2026, já que o lançamento de novos modelos de IA coincidiu com um aumento nos exploits de criptomoedas relacionados a códigos.",
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
