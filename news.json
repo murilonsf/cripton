@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:01:03.493178Z",
+ "updated_at": "2026-12-18T21:01:11.170385Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "ee69ae05a458",
+   "url": "https://coinpost.jp/?p=752835",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T20:55:23Z",
+   "title_orig": "マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し",
+   "summary_orig": "マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。",
+   "lead_orig": "この記事のポイントマイクロソフト、詳細計画を2027年1月下旬に公表マイクロソフト幹部が脆弱システムの隔離を推奨対策期限を前倒し米国家安全保障局（NSA）が暗号技術の移行を急ぐよう求め、仮想通貨が売られる中、マイクロソフトは米国時間18日、製品とサービスを量子コンピュータによる暗号アルゴリズムへの攻撃から守る目標を、2029年から2…",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "38271a2837b9",
+   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T20:49:01Z",
+   "title_orig": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "summary_orig": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "d26ba225bd9a",
+   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T20:42:03Z",
+   "title_orig": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "summary_orig": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "70a2b735fb42",
    "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -922,54 +970,6 @@
    "lead_pt": "Pontos-chave deste artigo As medidas de proteção contra computação quântica e IA do Ethereum estão sendo desenvolvidas em três frentes paralelas. Vitalik Buterin está otimista em relação à privacidade nos próximos seis meses. Progresso das medidas de proteção contra computação quântica e IA. Em 17 de setembro, Vitalik Buterin, cofundador da criptomoeda Ethereum, publicou no X que está muito confiante de que o Ethereum em breve estará protegido contra computação quântica e IA.",
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "6bf62a3af077",
-   "url": "https://coinpost.jp/?p=752728",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T02:00:42Z",
-   "title_orig": "クラーケン、トークン化未上場株の取引サービス「xPO」発表 27年1月にローンチ予定",
-   "summary_orig": "仮想通貨取引所クラーケンは、トークン化未上場株の取引サービスxPOを発表。最初はソラナ、イーサリアム、インク、Xレイヤーのブロックチェーン上で発行することなどを説明した。",
-   "lead_orig": "この記事のポイントソラナやイーサリアムなどのブロックチェーンで発行日本や米国などは利用不可未上場株をトークン化暗号資産（仮想通貨）取引所クラーケンは17日、未上場企業の株式への経済的なエクスポージャーを提供する新サービス「xPO」を発表した。",
-   "title_pt": "Kraken anuncia o \"xPO\", um serviço de negociação de ações tokenizadas não listadas, com lançamento previsto para janeiro de 2027",
-   "summary_pt": "A Kraken, corretora de criptomoedas, anunciou o xPO, um serviço de negociação de ações tokenizadas não listadas. Inicialmente, foi explicado que as ações seriam emitidas nas blockchains Solana, Ethereum, Ink e X Layer.",
-   "lead_pt": "Pontos-chave deste artigo Emissões em blockchains como Solana e Ethereum Indisponíveis no Japão e nos Estados Unidos Tokenização de ações de empresas não listadas em bolsa A Kraken, uma exchange de criptomoedas, anunciou no dia 17 o lançamento do \"xPO\", um novo serviço que oferece exposição econômica a ações de empresas não listadas em bolsa.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "47b8919115ac",
-   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T01:45:14Z",
-   "title_orig": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-   "summary_orig": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-   "lead_orig": "",
-   "title_pt": "A Coinbase se junta à OKX na oferta de futuros perpétuos de varejo na Austrália",
-   "summary_pt": "O lançamento aumenta a concorrência entre as exchanges de criptomoedas que estão correndo para se tornarem \"exchanges completas\" na Austrália e no mundo.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "77237d786ee1",
-   "url": "https://coinpost.jp/?p=752717",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T01:00:38Z",
-   "title_orig": "2026年の仮想通貨盗難、過去最高の1.6兆円超 北朝鮮系が約8割＝分析",
-   "summary_orig": "チェイナリシスの年次レポートによると、2026年の仮想通貨盗難額は100億ドルを超え過去最高を更新した。北朝鮮系が約80億ドルを奪い、バイナンス1件で64億ドルが流出。AIモデルの公開と攻撃件数の増加の重なりも指摘した。",
-   "lead_orig": "この記事のポイントバイナンス1件で64億ドル、年間の約65％攻撃は春の週2件から秋に週4件超、AIとの関連も指摘過去最高の盗難額、2.3倍にブロックチェーン分析企業チェイナリシス（Chainalysis）は17日、仮想通貨の盗難に関する年次レポートを公表した。",
-   "title_pt": "Roubo de criptomoedas em 2026: mais de ¥ 1,6 trilhão, o maior valor já registrado. Cerca de 80% dos casos relacionados à Coreia do Norte — análise",
-   "summary_pt": "De acordo com o relatório anual da Chainalysis, o valor dos roubos de criptomoedas em 2026 ultrapassou US$ 10 bilhões, estabelecendo um novo recorde histórico. Grupos ligados à Coreia do Norte roubaram cerca de US$ 8 bilhões, e US$ 6,4 bilhões foram desviados em um único incidente na Binance. Também foi apontada a coincidência entre o lançamento de modelos de IA e o aumento no número de ataques.",
-   "lead_pt": "Os pontos-chave deste artigo são: Um ataque à Binance resultou em US$ 6,4 bilhões, representando cerca de 65% dos ataques anuais. O número de ataques aumentou de 2 por semana na primavera para mais de 4 por semana no outono. Também foi apontada a relação com a IA. O valor roubado atingiu um recorde histórico, aumentando em 2,3 vezes. A empresa de análise de blockchain Chainalysis publicou seu relatório anual sobre roubos de criptomoedas no dia 17.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
