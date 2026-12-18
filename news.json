@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T04:00:49.639826Z",
+ "updated_at": "2026-12-18T05:00:45.274900Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fb7eac308217",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T04:43:46Z",
+   "title_orig": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "summary_orig": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "lead_orig": "",
+   "title_pt": "Empresas de criptomoedas defendem a flexibilidade na atualização quântica da Ethereum",
+   "summary_pt": "As empresas de criptomoedas alertaram que as escolhas dos desenvolvedores da Ethereum para esquemas de assinatura resistentes a computação quântica compatíveis podem ter implicações de conformidade regulatória e custos.",
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "916d6e1cb170",
    "url": "https://coinpost.jp/?p=752736",
@@ -250,22 +266,6 @@
    "lead_pt": "Pontos-chave deste artigo: Quatro tipos de medidas de proteção contra computação quântica para o XRP; A assinatura mais pequena é de 135 bytes no UOV; Teste do XRP Ledger; Nenhum método cumpre todos os critérios de desempenho; Medidas de proteção contra computação quântica para o XRP; O CTO da XRP Ledger Foundation, Dennis Angel, revelou em uma publicação no X no dia 17 que quatro tipos de tecnologias de criptografia preparadas para computação quântica foram implementadas na testnet \"AlphaNet\".",
    "category": "altcoins",
    "coin": "XRP"
-  },
-  {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T21:59:21Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu hoje no mundo das criptomoedas? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "14a435aee2cb",
