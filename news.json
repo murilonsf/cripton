@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T07:01:08.366257Z",
+ "updated_at": "2026-12-18T08:01:00.712338Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3f9c6756d885",
+   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T07:24:15Z",
+   "title_orig": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "summary_orig": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "b9bb19c86b17",
+   "url": "https://coinpost.jp/?p=752765",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T07:22:50Z",
+   "title_orig": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
+   "summary_orig": "与党が18日に決定した2027年度税制改正大綱で、信託型ステーブルコインの受益者別調書などを提出不要とする措置が示された。口座内限定のJPYSCのパブリックチェーン流通や、3メガバンクの共同発行計画への影響を整理する。",
+   "lead_orig": "この記事のポイント2027年1月以後の事由から受益者別調書が不要3メガ銀、電子決済手段等取引業の登録へ＝報道大綱に信託型SCの調書見直し自民党と日本維新の会は18日、2027年度与党税制改正大綱を決定した。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "570cf077584d",
    "url": "https://coinpost.jp/?p=752759",
@@ -828,22 +860,6 @@
    "coin": "BTC"
   },
   {
-   "id": "4422cfeaefb8",
-   "url": "https://coinpost.jp/?p=752661",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T14:30:00Z",
-   "title_orig": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
-   "summary_orig": "クリプトクアントのキ・ヨンジュCEOは17日、量子攻撃で失われうるビットコインは最悪でも約200万BTCとの試算を示した。攻撃が成功しても、初期の価格変動は売りより恐怖によるとみる。取引所の移管で公開鍵の露出は縮小している。",
-   "lead_orig": "この記事のポイント残る約400万BTCはQ-Day前に移行可能と指摘バイナンスなど取引所が移管、露出BTCは10日間で約59万BTC減最悪でも供給の約10％と試算仮想通貨データ分析企業クリプトクアントのキ・ヨンジュCEOは17日、量子コンピュータによる攻撃で失われうるビットコイン（BTC）は、最悪の場合でも約200万BTCとの試算をXに投稿した。",
-   "title_pt": "CEO da CryptoQuant estima que a perda máxima em um ataque quântico seria de cerca de 2 milhões de Bitcoins",
-   "summary_pt": "No dia 17, o CEO da CryptoQuant, Ki Young-Joo, apresentou uma estimativa de que, na pior das hipóteses, cerca de 2 milhões de BTC poderiam ser perdidos em um ataque quântico. Mesmo que o ataque seja bem-sucedido, acredita-se que as flutuações iniciais de preços se devam mais ao medo do que às vendas. A exposição das chaves públicas está diminuindo devido à transferência das exchanges.",
-   "lead_pt": "Este artigo destaca que cerca de 4 milhões de BTCs restantes podem ser transferidos antes do Q-Day. Exchanges como a Binance realizaram transferências, e a exposição de BTCs diminuiu em cerca de 590 mil BTCs em 10 dias. Estima-se que, no pior cenário, isso represente cerca de 10% da oferta. No dia 17, Ki Young-Joo, CEO da empresa de análise de dados de criptomoedas CryptoQuant, publicou no X uma estimativa de que, no pior cenário, cerca de 2 milhões de BTCs poderiam ser perdidos devido a ataques de computadores quânticos.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "5482d0b91041",
    "url": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula/",
    "source": "Livecoins",
@@ -889,22 +905,6 @@
    "summary_pt": "Os ETFs de Bitcoin e Ether sofreram fortes saques em 2026, à medida que a demanda por fundos de criptomoedas mais recentes persistiu, embora sejam esperados mais fechamentos de produtos em 2027.",
    "lead_pt": null,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "3fca93ccee69",
-   "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T13:00:00Z",
-   "title_orig": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "summary_orig": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
-   "lead_orig": "",
-   "title_pt": "As ações tokenizadas encontram um motor de crescimento improvável nas memecoins",
-   "summary_pt": "Um relatório da Birdeye constatou que as ações tokenizadas foram a classe de ativos do mundo real que mais cresceu em 2026, com os pares de memecoins ajudando a impulsionar os volumes de negociação.",
-   "lead_pt": null,
-   "category": "altcoins",
    "coin": null
   },
   {
