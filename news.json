@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:01:27.407736Z",
+ "updated_at": "2026-12-18T22:26:10.381685Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e1591a6fd452",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T22:05:48Z",
+   "title_orig": "Binance restricts KuCoin transactions following EU sanctions",
+   "summary_orig": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+   "lead_orig": "",
+   "title_pt": "A Binance restringe as transações da KuCoin após as sanções da UE",
+   "summary_pt": "A exchange de criptomoedas alertou que as tentativas de transações envolvendo entidades sancionadas podem desencadear análises de conformidade e restrições de carteira.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T21:58:56Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "166e96208c54",
+   "url": "https://coinpost.jp/?p=752832",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T21:55:17Z",
+   "title_orig": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
+   "summary_orig": "米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。",
+   "lead_orig": "この記事のポイント米通知は新規発行トークンと手数料報酬が対象通知は報酬の所得源泉を判断していない暫定措置の内容米財務省と米内国歳入庁（IRS）は18日、外国法人と非居住外国人個人に支払われる仮想通貨のステーキング報酬のうち適格なものについて、支払者が源泉徴収を行わなくてよいとする暫定措置を「通知2027-4」で公…",
+   "title_pt": "Medida provisória das autoridades dos EUA dispensa a retenção na fonte sobre as recompensas de staking de investidores estrangeiros",
+   "summary_pt": "O Departamento do Tesouro dos EUA e o Internal Revenue Service (IRS) anunciaram medidas provisórias que dispensam os pagadores de reter impostos sobre as recompensas de staking de criptomoedas pagas a pessoas jurídicas estrangeiras e pessoas físicas estrangeiras não residentes. A fonte de renda das recompensas não foi determinada.",
+   "lead_pt": "Os pontos principais deste artigo são: A notificação dos EUA se refere a tokens recém-emitidos e recompensas de taxas. A notificação não determina a fonte de renda das recompensas. O conteúdo da medida provisória. O Departamento do Tesouro dos EUA e o Internal Revenue Service (IRS) dos EUA anunciaram no dia 18, na \"Notificação 2027-4\", uma medida provisória que dispensa o pagador de reter impostos na fonte sobre recompensas de staking de criptomoedas elegíveis pagas a pessoas jurídicas estrangeiras e pessoas físicas estrangeiras não residentes...",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "8137b0a71908",
    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -492,22 +540,6 @@
    "coin": "BTC"
   },
   {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T14:43:56Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "6ec86a3bc45f",
    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "b9bb19c86b17",
-   "url": "https://coinpost.jp/?p=752765",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T07:22:50Z",
-   "title_orig": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
-   "summary_orig": "与党が18日に決定した2027年度税制改正大綱で、信託型ステーブルコインの受益者別調書などを提出不要とする措置が示された。口座内限定のJPYSCのパブリックチェーン流通や、3メガバンクの共同発行計画への影響を整理する。",
-   "lead_orig": "この記事のポイント2027年1月以後の事由から受益者別調書が不要3メガ銀、電子決済手段等取引業の登録へ＝報道大綱に信託型SCの調書見直し自民党と日本維新の会は18日、2027年度与党税制改正大綱を決定した。",
-   "title_pt": "Decididas as diretrizes para a reforma tributária de 2027, não será mais necessário apresentar declarações legais para stablecoins de tipo fiduciário",
-   "summary_pt": "No esboço da reforma tributária para o ano fiscal de 2027, aprovado pelo partido no poder no dia 18, foram apresentadas medidas para dispensar a necessidade de apresentar relatórios por beneficiário de stablecoins do tipo fiduciário, entre outros. Analisamos o impacto na circulação de JPYSC em blockchain pública, limitada a contas, e no plano de emissão conjunta dos três grandes bancos.",
-   "lead_pt": "O ponto principal deste artigo é que, a partir de janeiro de 2027, não será mais necessário um relatório por beneficiário para os três grandes bancos, que se registrarão como empresas de transações com meios de pagamento eletrônico, etc. = No resumo da notícia, há uma revisão do relatório sobre as empresas de custódia de valores mobiliários (SC) do tipo fiduciário. No dia 18, o Partido Liberal Democrata e o Nippon Ishin no Kai decidiram o resumo da reforma tributária do partido governista para o ano fiscal de 2027.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "570cf077584d",
-   "url": "https://coinpost.jp/?p=752759",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T07:00:40Z",
-   "title_orig": "ビットコイン開発者、批判受け暗号の更新案を修正 導入しやすさを重視",
-   "summary_orig": "ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新案の新版Waystoneを公表した。批判を受け、新たな暗号の一部を将来止める仕組みを削除し、導入のしやすさを優先する内容に改めた。",
-   "lead_orig": "この記事のポイントビットコイン暗号更新案の新版を公表楕円曲線暗号の導入を優先、将来の移行は複雑に暗号更新案を修正ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新に向けた共同提案の新版「Waystone」を公表したとXに投稿した。",
-   "title_pt": "Desenvolvedor de Bitcoin revisa proposta de atualização de criptografia após críticas, priorizando a facilidade de implementação",
-   "summary_pt": "No dia 18, o desenvolvedor de Bitcoin Matt Corallo anunciou a nova versão da proposta de atualização da tecnologia de criptografia, chamada Waystone. Em resposta às críticas, ele removeu o mecanismo que interromperia parte da nova criptografia no futuro e alterou o conteúdo para priorizar a facilidade de implementação.",
-   "lead_pt": "Pontos-chave deste artigo Nova versão da proposta de atualização de criptografia do Bitcoin Prioridade para a introdução da criptografia de curva elíptica Transição futura será complexa Proposta de atualização de criptografia revisada Matt Corallo, desenvolvedor do Bitcoin, publicou no X, no dia 18, que lançou uma nova versão da proposta conjunta de atualização de criptografia chamada \"Waystone\".",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
