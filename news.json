@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:26:10.381685Z",
+ "updated_at": "2026-12-18T23:01:00.293000Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6c2db49d43c4",
+   "url": "https://coinpost.jp/?p=752831",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T22:35:15Z",
+   "title_orig": "イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定",
+   "summary_orig": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
+   "lead_orig": "この記事のポイントデフォルトアカウントが量子耐性署名を検証機関投資家の保管業者はスマートコントラクトを回避量子耐性アカウント仮想通貨イーサリアム（ETH）の開発者は17日、ベルリンのコア開発者会合で、スマートコントラクトのコードを使わず量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "e1591a6fd452",
    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "3f9c6756d885",
-   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T07:24:15Z",
-   "title_orig": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "summary_orig": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-   "lead_orig": "",
-   "title_pt": "O Ether recupera a 2ª posição do USDT enquanto o Bitcoin cai abaixo de US$ 45 mil",
-   "summary_pt": "O Ether recuperou sua posição como a segunda maior criptomoeda, à medida que o otimismo nas redes sociais atingiu o nível mais alto em cinco meses e os fluxos de entrada de ETFs de ETH se recuperaram.",
-   "lead_pt": null,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
