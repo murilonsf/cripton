@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T02:00:54.807790Z",
+ "updated_at": "2026-12-18T03:00:52.695648Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "76a92b56d267",
+   "url": "https://coinpost.jp/?p=752722",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T02:30:49Z",
+   "title_orig": "『イーサリアム3.0』へ機能向上が加速、ヴィタリックが量子・AI対策を楽観視",
+   "summary_orig": "仮想通貨イーサリアムの共同創設者ヴィタリック・ブテリン氏が17日、Xで、イーサリアムが近く量子コンピュータとAIに対して安全になると強い確信を示した。「イーサリアム3.0」と呼べる機能強化の加速や、プライバシーも楽観視している。",
+   "lead_orig": "この記事のポイントイーサリアムの量子・AI対策は3系統で並行ブテリン氏、6カ月先のプライバシーに楽観的量子・AI対策の進捗仮想通貨イーサリアムの共同創設者、ヴィタリック・ブテリン氏が17日、Xへの投稿で、イーサリアムが近く量子コンピュータとAIに対して安全になると強い確信を示した。",
+   "title_pt": "Aceleração das melhorias de funcionalidades para o \"Ethereum 3.0\", com Vitalik otimista em relação às medidas contra a computação quântica e a IA",
+   "summary_pt": "No dia 17, Vitalik Buterin, cofundador da criptomoeda Ethereum, expressou no X sua forte convicção de que o Ethereum em breve estará seguro contra computadores quânticos e IA. Ele também está otimista em relação à aceleração das melhorias que podem ser chamadas de \"Ethereum 3.0\" e à privacidade.",
+   "lead_pt": "Pontos-chave deste artigo As medidas de proteção contra computação quântica e IA do Ethereum estão sendo desenvolvidas em três frentes paralelas. Vitalik Buterin está otimista em relação à privacidade nos próximos seis meses. Progresso das medidas de proteção contra computação quântica e IA. Em 17 de setembro, Vitalik Buterin, cofundador da criptomoeda Ethereum, publicou no X que está muito confiante de que o Ethereum em breve estará protegido contra computação quântica e IA.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "6bf62a3af077",
+   "url": "https://coinpost.jp/?p=752728",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T02:00:42Z",
+   "title_orig": "クラーケン、トークン化未上場株の取引サービス「xPO」発表 27年1月にローンチ予定",
+   "summary_orig": "仮想通貨取引所クラーケンは、トークン化未上場株の取引サービスxPOを発表。最初はソラナ、イーサリアム、インク、Xレイヤーのブロックチェーン上で発行することなどを説明した。",
+   "lead_orig": "この記事のポイントソラナやイーサリアムなどのブロックチェーンで発行日本や米国などは利用不可未上場株をトークン化暗号資産（仮想通貨）取引所クラーケンは17日、未上場企業の株式への経済的なエクスポージャーを提供する新サービス「xPO」を発表した。",
+   "title_pt": "Kraken anuncia o \"xPO\", um serviço de negociação de ações tokenizadas não listadas, com lançamento previsto para janeiro de 2027",
+   "summary_pt": "A Kraken, corretora de criptomoedas, anunciou o xPO, um serviço de negociação de ações tokenizadas não listadas. Inicialmente, foi explicado que as ações seriam emitidas nas blockchains Solana, Ethereum, Ink e X Layer.",
+   "lead_pt": "Pontos-chave deste artigo Emissões em blockchains como Solana e Ethereum Indisponíveis no Japão e nos Estados Unidos Tokenização de ações de empresas não listadas em bolsa A Kraken, uma exchange de criptomoedas, anunciou no dia 17 o lançamento do \"xPO\", um novo serviço que oferece exposição econômica a ações de empresas não listadas em bolsa.",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "47b8919115ac",
    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -810,38 +842,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "93f8d0555401",
-   "url": "https://coinpost.jp/?p=752670",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T13:10:29Z",
-   "title_orig": "ジーキャッシュが先陣を切る、量子対策を備えたアップグレードをメインネットで実装",
-   "summary_orig": "仮想通貨ジーキャッシュのネットワークアップグレード「NU8」が17日、メインネットで稼働した。量子コンピュータに耐えるBonsai方式の透明アドレスを導入し、旧型のシールドプールSaplingへの新規入金を停止した。",
-   "lead_orig": "この記事のポイントBonsai方式の透明アドレスを導入旧型Saplingへの新規入金を停止アップグレード稼働仮想通貨ジーキャッシュ（ZEC）のネットワークアップグレード「NU8」が17日、メインネットで稼働し、量子コンピュータに耐える『Bonsai』方式の透明アドレス（取引内容が公開される通常のアドレス）が加わった。",
-   "title_pt": "Zcash lidera o caminho com a implementação de uma atualização com proteção quântica na rede principal",
-   "summary_pt": "A atualização de rede \"NU8\" da criptomoeda Zcash entrou em operação na rede principal no dia 17. Foi introduzido o endereço transparente do método Bonsai, resistente a computadores quânticos, e suspensos os novos depósitos no pool de blindagem Sapling do tipo antigo.",
-   "lead_pt": "Pontos principais deste artigo Introdução dos endereços transparentes do método Bonsai Interrupção de novos depósitos no Sapling antigo Ativação da atualização A atualização de rede \"NU8\" da criptomoeda Zcash (ZEC) foi ativada na rede principal no dia 17, e os endereços transparentes (endereços comuns nos quais os detalhes das transações são divulgados) do método \"Bonsai\", resistente a computadores quânticos, foram adicionados.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "2fd301f29343",
-   "url": "https://coinpost.jp/?p=752613",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T13:00:29Z",
-   "title_orig": "ソラナ保有の上場5社、評価額72.8％減 保有量は2割増＝分析",
-   "summary_orig": "ソラナ（SOL）を財務資産として保有する主な上場5社の評価額が16日時点で8億8,160万ドルとなり、2025年10月のピークから72.8％減った。保有量は21.8％増の1,663万SOL。SOL価格の下落が買い増し分を上回った。",
-   "lead_orig": "この記事のポイント最大手フォワードが5社合計の5割超を保有デファイ・デベロップメントは14週連続で買い増しSOL保有上場5社の評価額が縮小ソラナ（SOL）を財務資産として保有する仮想通貨関連銘柄のうち、主な上場5社の保有SOLの評価額が16日時点で8億8,160万ドルとなった。2025年10月のピーク（32億4,000万ドル）から72.8％減っている。",
-   "title_pt": "Cinco empresas listadas que detêm Solana veem suas avaliações caírem 72,8%, enquanto suas participações aumentam 20% – análise",
-   "summary_pt": "O valor de mercado das cinco principais empresas listadas que detêm Solana (SOL) como ativo financeiro era de US$ 881,6 milhões no dia 16, uma queda de 72,8% em relação ao pico de outubro de 2025. O volume detido aumentou 21,8%, chegando a 16,63 milhões de SOL. A queda no preço do SOL superou o aumento nas compras.",
-   "lead_pt": "Destaques deste artigo: A Forward, a maior empresa, detém mais de 50% do total de 5 empresas. A DeFi Development aumentou suas compras por 14 semanas consecutivas. O valor de mercado das 5 empresas listadas que detêm SOL diminuiu. Entre as empresas relacionadas a criptomoedas que detêm Solana (SOL) como ativo financeiro, o valor de mercado do SOL detido pelas 5 principais empresas listadas era de US$ 881,6 milhões no dia 16. Isso representa uma queda de 72,8% em relação ao pico de outubro de 2021 (US$ 3,24 bilhões).",
-   "category": "altcoins",
-   "coin": "SOL"
   },
   {
    "id": "3fca93ccee69",
