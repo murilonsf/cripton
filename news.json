@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:00:57.030453Z",
+ "updated_at": "2026-12-18T13:00:56.947881Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b5248c7b5e9f",
+   "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T12:55:58Z",
+   "title_orig": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
+   "summary_orig": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+   "lead_orig": "",
+   "title_pt": "Por que a zona de US$ 40 mil do Bitcoin é \"um nível a ser observado, e não uma linha a ser defendida\"",
+   "summary_pt": "Os grandes compradores estão se posicionando abaixo dos níveis mais baixos recentes do Bitcoin, afirmou a Glassnode, e muito menos detentores estão vendendo moedas com prejuízo do que há duas semanas.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "5eb06a5333a5",
+   "url": "https://portaldobitcoin.uol.com.br/desenvolvedores-do-bitcoin-apresentam-nova-proposta-de-protecao-contra-ataques-quanticos/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-18T12:14:00Z",
+   "title_orig": "Desenvolvedores do Bitcoin apresentam nova proposta de proteção contra ataques quânticos",
+   "summary_orig": "Batizada de Waystone, proposta prevê novas formas de proteger as transações de Bitcoin e retira mecanismo de bloqueio que gerou divergências",
+   "lead_orig": "Desenvolvedores do Bitcoin (BTC) apresentaram na quinta-feira (17) uma nova proposta para reforçar a segurança da maior criptomoeda do mundo diante dos avanços da computação quântica e da inteligência artificial . Batizada de Waystone, a iniciativa prevê a introdução de novos tipos de endereços que permitiriam aos usuários proteger seus bitcoins com diferentes sistemas criptográficos.",
+   "title_pt": "Desenvolvedores do Bitcoin apresentam nova proposta de proteção contra ataques quânticos",
+   "summary_pt": "Batizada de Waystone, proposta prevê novas formas de proteger as transações de Bitcoin e retira mecanismo de bloqueio que gerou divergências",
+   "lead_pt": "Desenvolvedores do Bitcoin (BTC) apresentaram na quinta-feira (17) uma nova proposta para reforçar a segurança da maior criptomoeda do mundo diante dos avanços da computação quântica e da inteligência artificial . Batizada de Waystone, a iniciativa prevê a introdução de novos tipos de endereços que permitiriam aos usuários proteger seus bitcoins com diferentes sistemas criptográficos.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "2213cd53362c",
+   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T12:00:07Z",
+   "title_orig": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "summary_orig": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+   "lead_orig": "",
+   "title_pt": "A Aave considera uma contribuição de US$ 53 milhões do tesouro para quitar a dívida da Kelp na Ethereum",
+   "summary_pt": "A receita de liquidação proveniente da onda de vendas de dezembro ajudou a Aave a suprir o déficit de financiamento na Ethereum, mas ainda há um déficit de US$ 40 milhões na Arbitrum.",
+   "lead_pt": null,
+   "category": "defi",
+   "coin": "ETH"
+  },
   {
    "id": "4cf266a36a41",
    "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
@@ -876,22 +924,6 @@
    "coin": null
   },
   {
-   "id": "20714f3dfbb8",
-   "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T17:12:06Z",
-   "title_orig": "Crypto lobby resets Washington strategy as Democrats take Congress",
-   "summary_orig": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-   "lead_orig": "",
-   "title_pt": "O lobby das criptomoedas redefine sua estratégia em Washington com a vitória dos democratas no Congresso",
-   "summary_pt": "Com a improbabilidade de que a ampla legislação sobre criptomoedas avance, os grupos de defesa estão priorizando a conscientização dos legisladores, o engajamento bipartidário e a regulamentação federal.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "b13f29f03ffe",
    "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "source": "Decrypt",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "d07b7bba3c55",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T16:11:38Z",
-   "title_orig": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Criptomoedas para consultores: pagamentos, confiança e IA: o ano dos ativos digitais",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "ea458af3db7d",
-   "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T16:09:17Z",
-   "title_orig": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A UE corta todo o setor de criptomoedas do Quirguistão no mais recente pacote de sanções contra a Rússia",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
