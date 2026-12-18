@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:23:32.790727Z",
+ "updated_at": "2026-12-18T19:00:54.331898Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "272010a071e4",
+   "url": "https://portaldobitcoin.uol.com.br/por-que-os-us-40-mil-se-tornaram-um-preco-decisivo-para-o-bitcoin/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-18T18:44:00Z",
+   "title_orig": "Por que os US$ 40 mil se tornaram um preço decisivo para o Bitcoin",
+   "summary_orig": "Dados mostram US$ 278 mi em ordens de compra entre US$ 38 mil e US$ 41 mil e investidores demonstram menos disposição para vender Bitcoin",
+   "lead_orig": "O Bitcoin está sendo negociado logo acima de uma crescente barreira de ordens de compra, e os detentores parecem menos dispostos a vender com prejuízo, de acordo com a empresa de análise on-chain Glassnode. A principal criptomoeda estava sendo negociada em torno de US$ 44.300 na manhã de sexta-feira, acumulando uma queda de 2,8% nas últimas 24 horas e de 5% na última semana.",
+   "title_pt": "Por que os US$ 40 mil se tornaram um preço decisivo para o Bitcoin",
+   "summary_pt": "Dados mostram US$ 278 mi em ordens de compra entre US$ 38 mil e US$ 41 mil e investidores demonstram menos disposição para vender Bitcoin",
+   "lead_pt": "O Bitcoin está sendo negociado logo acima de uma crescente barreira de ordens de compra, e os detentores parecem menos dispostos a vender com prejuízo, de acordo com a empresa de análise on-chain Glassnode. A principal criptomoeda estava sendo negociada em torno de US$ 44.300 na manhã de sexta-feira, acumulando uma queda de 2,8% nas últimas 24 horas e de 5% na última semana.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "28655c6f3006",
    "url": "https://livecoins.com.br/binance-proibe-transacoes-com-kucoin-e-outras-17-plataformas-de-criptomoedas-apos-sancoes-da-uniao-europeia/",
@@ -952,22 +968,6 @@
    "title_pt": "A gigante mineradora norte-americana CleanSpark vendeu cerca de 7.442 BTC desde o final de setembro",
    "summary_pt": "A CleanSpark, uma grande empresa de mineração dos EUA, anunciou que vendeu cerca de 7.442 BTC em Bitcoins desde 30 de setembro, obtendo cerca de 60 bilhões de ienes com a venda. Em 15 de dezembro, a empresa detinha cerca de 7.543 BTC.",
    "lead_pt": "A venda de pontos neste artigo é posicionada como uma monetização estratégica. O número de Bitcoins mantidos em 15 de novembro era de aproximadamente 7.543 BTC. Situação das reservas de Bitcoin: A CleanSpark, uma grande empresa de mineração dos Estados Unidos, anunciou no dia 17 que, após 30 de setembro, vendeu aproximadamente 7.442 BTC de Bitcoin (BTC), obtendo um valor de venda de cerca de US$ 370 milhões (aproximadamente ¥ 60 bilhões, considerando a taxa de câmbio de US$ 1 = ¥ 161,47).",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "0eef05ff3757",
-   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T22:59:41Z",
-   "title_orig": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "summary_orig": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-   "lead_orig": "",
-   "title_pt": "Dados de clientes da Ledger são expostos novamente, desta vez por meio do fornecedor de avaliações do criador de carteiras de Bitcoin",
-   "summary_pt": "A Ledger afirma que uma violação no seu fornecedor de avaliações de produtos pode ter revelado quais carteiras de hardware os clientes compraram e quando, dando aos golpistas uma forma convincente de se passar pela equipe de suporte da empresa.",
-   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   }
