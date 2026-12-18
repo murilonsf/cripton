@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:30:26.145027Z",
+ "updated_at": "2026-12-18T07:01:08.366257Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "570cf077584d",
+   "url": "https://coinpost.jp/?p=752759",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T07:00:40Z",
+   "title_orig": "ビットコイン開発者、批判受け暗号の更新案を修正 導入しやすさを重視",
+   "summary_orig": "ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新案の新版Waystoneを公表した。批判を受け、新たな暗号の一部を将来止める仕組みを削除し、導入のしやすさを優先する内容に改めた。",
+   "lead_orig": "この記事のポイントビットコイン暗号更新案の新版を公表楕円曲線暗号の導入を優先、将来の移行は複雑に暗号更新案を修正ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新に向けた共同提案の新版「Waystone」を公表したとXに投稿した。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "6eda72b4cdce",
+   "url": "https://www.btc-echo.de/news/japan-hebt-leitzins-auf-31-jahres-hoch-bitcoin-etfs-mit-abfluessen-242740/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-18T06:58:54Z",
+   "title_orig": "Japan hebt Leitzins auf 31-Jahres-Hoch: Bitcoin ETFs mit Abflüssen",
+   "summary_orig": "Nvidia springt um fast zwölf Prozent und die Wall Street feiert. Bei Bitcoin fehlt dagegen bislang noch das Geld der Großanleger.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -828,22 +860,6 @@
    "coin": null
   },
   {
-   "id": "5b9601f2ba54",
-   "url": "https://coinpost.jp/?p=752655",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T14:00:49Z",
-   "title_orig": "仮想通貨年初来43％安、法定通貨評価は逆張りサインか＝サンティメント",
-   "summary_orig": "サンティメントは17日、ドル高が2026年の仮想通貨安の主因の一つとする分析を公開した。ドル指数は21カ月ぶりの高水準にある。トレーダーの間で法定通貨を評価する声が広がる現状を、過去の底とドルの転換点の関係から読み解く。",
-   "lead_orig": "この記事のポイントBTCとドル関連の投稿、12月5日に3カ月で最多DXY104割れと5万ドル回復を反転の条件にドル高と仮想通貨の逆相関オンチェーン分析企業サンティメント（Santiment）は17日、ドル高が2026年の仮想通貨市場の低迷を招いた主因の一つだとする分析レポートを公開した。",
-   "title_pt": "Criptomoedas caem 43% desde o início do ano, e a valorização em relação às moedas fiduciárias pode ser um sinal de contra-tendência = Sentiment",
-   "summary_pt": "No dia 17, a Santiment publicou uma análise afirmando que a valorização do dólar será um dos principais fatores responsáveis pela desvalorização das criptomoedas em 2026. O índice do dólar está no nível mais alto em 21 meses. A situação atual, em que cresce entre os traders a tendência de valorizar as moedas fiduciárias, pode ser interpretada a partir da relação entre os pontos de inflexão do dólar e os pontos mais baixos observados no passado.",
-   "lead_pt": "O ponto principal deste artigo é sobre publicações relacionadas ao BTC e ao dólar. Em 5 de dezembro, o índice DXY caiu abaixo de 104 pela primeira vez em três meses, e o BTC recuperou o valor de US$ 50 mil. As condições para essa reversão são a alta do dólar e a correlação inversa com as criptomoedas. A empresa de análise on-chain Santiment publicou um relatório de análise em 17 de dezembro, afirmando que a alta do dólar foi um dos principais fatores que levaram ao declínio do mercado de criptomoedas em 2022.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "e51ebe692584",
    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "402ce6b21be0",
-   "url": "https://portaldobitcoin.uol.com.br/stablecoin-da-b3-itau-e-outros-grandes-bancos-esta-perto-de-ficar-pronta/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-17T12:13:00Z",
-   "title_orig": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
-   "summary_orig": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais",
-   "lead_orig": "A Open BRL, stablecoin pareada ao real que está sendo desenvolvida pela B3 em parceria com seis grandes instituições financeiras brasileiras, está na reta final de desenvolvimento e deverá operar em múltiplas blockchains, incluindo redes públicas e privadas.",
-   "title_pt": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
-   "summary_pt": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais",
-   "lead_pt": "A Open BRL, stablecoin pareada ao real que está sendo desenvolvida pela B3 em parceria com seis grandes instituições financeiras brasileiras, está na reta final de desenvolvimento e deverá operar em múltiplas blockchains, incluindo redes públicas e privadas.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
