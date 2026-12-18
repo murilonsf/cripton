@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:01:07.583200Z",
+ "updated_at": "2026-12-18T18:23:32.790727Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "28655c6f3006",
+   "url": "https://livecoins.com.br/binance-proibe-transacoes-com-kucoin-e-outras-17-plataformas-de-criptomoedas-apos-sancoes-da-uniao-europeia/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-18T18:17:27Z",
+   "title_orig": "Binance proíbe transações com Kucoin e outras 17 plataformas de criptomoedas após sanções da União Europeia",
+   "summary_orig": "Binance já havia bloqueado depósitos e saques da MEXC em novembro, também por questões regulatórias",
+   "lead_orig": "A Binance, maior corretora de criptomoedas do mundo, anunciou nesta sexta-feira (18) que estará deixando de processar transações de criptomoedas com a KuCoin e outras 17 plataformas. A decisão está ligada às sanções anunciadas pela União Europeia nesta quinta-feira (17) . O texto recomenda que usuários não enviem, nem recebam, direta ou indiretamente, criptomoedas das empresas mencionadas.",
+   "title_pt": "Binance proíbe transações com Kucoin e outras 17 plataformas de criptomoedas após sanções da União Europeia",
+   "summary_pt": "Binance já havia bloqueado depósitos e saques da MEXC em novembro, também por questões regulatórias",
+   "lead_pt": "A Binance, maior corretora de criptomoedas do mundo, anunciou nesta sexta-feira (18) que estará deixando de processar transações de criptomoedas com a KuCoin e outras 17 plataformas. A decisão está ligada às sanções anunciadas pela União Europeia nesta quinta-feira (17) . O texto recomenda que usuários não enviem, nem recebam, direta ou indiretamente, criptomoedas das empresas mencionadas.",
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "f43bc4e509a3",
    "url": "https://livecoins.com.br/stj-solta-fundador-da-onilx-da-prisao-fabio-lino-com-tornozeleira-e-veto-a-criptomoedas/",
@@ -28,6 +44,22 @@
    "coin": null
   },
   {
+   "id": "65da7a733a44",
+   "url": "https://www.btc-echo.de/news/jetzt-bitcoin-kaufen-diese-3-gruende-sprechen-dagegen-242687/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-18T18:00:00Z",
+   "title_orig": "Jetzt Bitcoin kaufen? Diese 3 Gründe sprechen dagegen",
+   "summary_orig": "Ein Bitcoin-Einstieg scheint derzeit so attraktiv wie schon lange nicht mehr. Aber nicht jeder sollte jetzt in die Kryptowährung investieren. Welche drei Gründe gegen einen Kauf sprechen.",
+   "lead_orig": "",
+   "title_pt": "Comprar Bitcoin agora? Estes 3 motivos falam contra isso",
+   "summary_pt": "Atualmente, investir em Bitcoin parece mais atraente do que nunca. Mas nem todo mundo deve investir em criptomoedas agora. Quais são os três motivos que desaconselham a compra?",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "81545e9c95af",
    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
    "source": "Decrypt",
@@ -37,8 +69,8 @@
    "title_orig": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "summary_orig": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Coinbase dispensa o provedor de verificação de identidade após violação de dados de clientes",
+   "summary_pt": "A Coinbase afirma que os fundos dos clientes permanecem seguros, mas parou de compartilhar informações com a empresa de verificação de identidade após uma violação de segurança ter afetado um número não divulgado de clientes da exchange de criptomoedas.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -53,8 +85,8 @@
    "title_orig": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "summary_orig": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O Bitcoin recupera os US$ 45 mil enquanto o Japão eleva as taxas de juros para o nível mais alto em 31 anos",
+   "summary_pt": "O Bitcoin se recuperou e superou os US$ 45 mil, enquanto o Japão elevou as taxas de juros para o nível mais alto desde 1995.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -85,8 +117,8 @@
    "title_orig": "Ist die erste Blockchain quantensicher? Das Projekt Bittensor legt vor",
    "summary_orig": "Bittensor hat seine Blockchain komplett auf Post-Quanten-Signaturen umgestellt. Welche Signalwirkung hat der Schritt im Krypto-Space?",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O primeiro blockchain é resistente a ataques quânticos? O projeto Bittensor apresenta",
+   "summary_pt": "A Bittensor migrou totalmente sua blockchain para assinaturas pós-quânticas. Qual é o efeito sinalizador dessa medida no universo das criptomoedas?",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -101,8 +133,8 @@
    "title_orig": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "summary_orig": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Baleia do Bitcoin movimenta US$ 23 milhões em BTC após 15 anos de inatividade",
+   "summary_pt": "As moedas valiam pouco mais de US$ 4 mil em 2011. A transferência ocorre em meio a uma onda de atividade entre os primeiros detentores de Bitcoin, mas não há evidências de que a baleia realmente tenha vendido as moedas.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "ceeaf4b381e4",
-   "url": "https://coinpost.jp/?p=752683",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T22:55:11Z",
-   "title_orig": "ソラナ、量子対策の資産保護と巻き戻し防止の導入目標を2027年2月に前倒し",
-   "summary_orig": "仮想通貨ソラナのコア開発者が、量子コンピュータに備える資産保護と、確定済みブロックを巻き戻せなくする仕組みの導入目標を2027年2月に前倒しした。従来より資産保護は1カ月、ブロック確定の安全性は約9カ月早まる。",
-   "lead_orig": "この記事のポイントブロック確定の安全性を約9カ月前倒し確定済みブロックを巻き戻せない層を追加量子耐性を前倒し仮想通貨ソラナ（SOL）のコア開発者が、量子コンピュータに備える資産保護とブロック確定の安全性を、メインネットに導入する目標を2027年2月に前倒しした。ソラナ財団が17日、公式サイトで明らかにした。",
-   "title_pt": "Solana antecipa para fevereiro de 2027 a meta de implementação de proteção de ativos e prevenção de reversões contra computação quântica",
-   "summary_pt": "Os principais desenvolvedores da criptomoeda Solana anteciparam para fevereiro de 2027 a meta de implementar um mecanismo de proteção de ativos contra computadores quânticos e de impedir o reversão de blocos já confirmados. Em comparação com o cronograma anterior, a proteção de ativos será antecipada em um mês e a segurança da confirmação de blocos em cerca de 9 meses.",
-   "lead_pt": "Destaques deste artigo A segurança da finalização de blocos foi antecipada em cerca de 9 meses Adição de uma camada que impede o reversão de blocos já finalizados Antecipação da resistência quântica Os principais desenvolvedores da criptomoeda Solana (SOL) anteciparam para fevereiro de 2027 a meta de implementar na mainnet a proteção de ativos e a segurança da finalização de blocos em preparação para os computadores quânticos. A Fundação Solana anunciou a notícia em seu site oficial no dia 17.",
-   "category": "altcoins",
-   "coin": "SOL"
-  },
-  {
-   "id": "e662493a4196",
-   "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-17T22:41:13Z",
-   "title_orig": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "summary_orig": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-   "lead_orig": "",
-   "title_pt": "A Block de Jack Dorsey vai pagar quase US$ 1 bilhão por falhas no combate à lavagem de dinheiro no Cash App",
-   "summary_pt": "Os promotores afirmam que a empresa criadora do Cash App deliberadamente enfraqueceu seus controles contra lavagem de dinheiro, permitindo que fraudes, produtos de tráfico e fluxos ilícitos de Bitcoin passassem pelo aplicativo durante anos.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
