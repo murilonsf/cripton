@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T03:00:52.695648Z",
+ "updated_at": "2026-12-18T04:00:49.639826Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "916d6e1cb170",
+   "url": "https://coinpost.jp/?p=752736",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T03:35:53Z",
+   "title_orig": "サークル、量子リスクに備えウォレットの所有を事前記録できる仕組みを公開",
+   "summary_orig": "USDC発行のサークルは18日、量子コンピュータでウォレットの署名が破られる事態に備え、ウォレットのアドレスと量子コンピュータに耐える鍵を紐づけて記録する「PQ Registry」を始めた。資産を移さず登録できるが、資金の保護や回復の保証はないという。",
+   "lead_orig": "この記事のポイント資産を移さず鍵を登録、ガス代のみ27のEVMチェーンで利用可能所有の事前記録ステーブルコインUSDCを発行するサークルは18日、既存の仮想通貨ウォレットのアドレスを量子コンピュータに耐える鍵と紐づけ、日時付きで記録できるオンチェーン基盤「PQRegistry」を始めた。",
+   "title_pt": "Circle lança sistema que permite registrar antecipadamente a propriedade de carteiras para se preparar para riscos quânticos",
+   "summary_pt": "No dia 18, a Circle, emissora do USDC, lançou o \"PQ Registry\", que vincula e registra o endereço da carteira a uma chave resistente a computadores quânticos, em preparação para a possibilidade de que a assinatura da carteira seja quebrada por um computador quântico. É possível fazer o registro sem transferir os ativos, mas não há garantia de proteção ou recuperação dos fundos.",
+   "lead_pt": "Os pontos-chave deste artigo são: Registro de chaves sem transferência de ativos. Disponibilidade apenas para o pagamento de gás em 27 redes EVM. Emissão da stablecoin USDC, pré-registrada e de propriedade da Circle. No dia 18, a Circle lançou a plataforma on-chain \"PQRegistry\", que permite vincular endereços de carteiras de criptomoedas existentes a chaves resistentes a computadores quânticos e registrá-los com data e hora.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "e82e3ebfab9b",
+   "url": "https://www.btc-echo.de/news/spd-politiker-steuerfreie-krypto-gewinne-nach-einem-jahr-sind-nicht-ueberzeugend-242698/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-18T03:00:00Z",
+   "title_orig": "SPD-Politiker: Steuerfreie Krypto-Gewinne nach einem Jahr sind “nicht überzeugend“",
+   "summary_orig": "Die Abschaffung der Krypto-Haltefrist wurde erneut verschoben. Im Gespräch mit BTC-ECHO erklärt SPD-Politiker Parsa Marvi, wie seine Partei die Krypto-Besteuerung künftig gestalten will.",
+   "lead_orig": "",
+   "title_pt": "Político do SPD: lucros com criptomoedas isentos de impostos após um ano \"não são convincentes\"",
+   "summary_pt": "O fim do período de detenção de criptomoedas foi adiado mais uma vez. Em entrevista ao BTC-ECHO, o político do SPD Parsa Marvi explica como seu partido pretende estruturar a tributação de criptomoedas no futuro.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "76a92b56d267",
    "url": "https://coinpost.jp/?p=752722",
@@ -812,22 +844,6 @@
    "coin": null
   },
   {
-   "id": "1eb16855a899",
-   "url": "https://coinpost.jp/?p=752608",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-17T13:30:53Z",
-   "title_orig": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
-   "summary_orig": "投資家のダニエル・バッテン氏が、量子コンピューターやAIで暗号が破られた場合のリスクをビットコインと銀行で比較した。5項目中4項目でビットコインが有利とする一方、公開鍵が露出した休眠コインという弱点も指摘した。",
-   "lead_orig": "この記事のポイントバッテン氏がビットコインと銀行の暗号解読リスクを比較5項目中4項目でビットコインが優位、休眠コインが弱点ビットコインと銀行の暗号解読リスクを比較ビットコインの環境・エネルギー分野を研究する投資家のダニエル・バッテン（DanielBatten）氏は15日、量子コンピュータやAI（人工知能）によって現在の暗号技術が破ら…",
-   "title_pt": "Bitcoin é mais forte do que os bancos em termos de computação quântica e IA? Uma comparação em 5 pontos = Relatório",
-   "summary_pt": "O investidor Daniel Batten comparou os riscos do Bitcoin e dos bancos no caso de a criptografia ser quebrada por computadores quânticos ou IA. Embora o Bitcoin tenha vantagem em 4 dos 5 itens, ele também apontou a vulnerabilidade das moedas inativas com chaves públicas expostas.",
-   "lead_pt": "Os pontos-chave deste artigo são: Daniel Batten compara os riscos de decifração do Bitcoin e dos bancos. O Bitcoin sai na frente em 4 dos 5 itens, e as moedas inativas são o ponto fraco. Daniel Batten, um investidor que estuda os aspectos ambientais e energéticos do Bitcoin, comparou os riscos de decifração do Bitcoin e dos bancos. No dia 15, ele afirmou que a tecnologia de criptografia atual pode ser quebrada por computadores quânticos e IA (inteligência artificial)...",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "e86a9f2c6ef0",
    "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -953,22 +969,6 @@
    "summary_pt": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais",
    "lead_pt": "A Open BRL, stablecoin pareada ao real que está sendo desenvolvida pela B3 em parceria com seis grandes instituições financeiras brasileiras, está na reta final de desenvolvimento e deverá operar em múltiplas blockchains, incluindo redes públicas e privadas.",
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "0642cbfca762",
-   "url": "https://www.btc-echo.de/news/krypto-gegner-im-senat-jetzt-leitet-brown-den-cftc-ausschuss-242670/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-17T11:11:00Z",
-   "title_orig": "Krypto-Gegner im Senat: Jetzt leitet Brown den CFTC-Ausschuss",
-   "summary_orig": "Der Demokrat Sherrod Brown leitet im neuen Kongress den Senatsausschuss, der für die CFTC zuständig ist. Warum das für die Krypto-Branche kein Grund zum feiern ist.",
-   "lead_orig": "",
-   "title_pt": "Opositores das criptomoedas no Senado: agora Brown preside à Comissão da CFTC",
-   "summary_pt": "No novo Congresso, o democrata Sherrod Brown preside à comissão do Senado responsável pela CFTC. Por que isso não é motivo de comemoração para o setor de criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
