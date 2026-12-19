@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T15:01:14.070222Z",
+ "updated_at": "2026-12-19T16:01:09.747229Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "494833e9a3a9",
+   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-19T15:00:00Z",
+   "title_orig": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Auditor rebaixou falha de precificação 5 meses antes de ela custar US$ 9,9 milhões aos depositantes da Hylo",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "f3e015c0303f",
+   "url": "https://portaldobitcoin.uol.com.br/cientista-usa-ia-da-openai-para-desenvolver-ataque-a-criptografia-do-bitcoin/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-19T14:54:00Z",
+   "title_orig": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
+   "summary_orig": "Método desenvolvido com IA ainda é teórico, aguarda validação independente e não representa uma ameaça imediata à segurança da criptomoeda",
+   "lead_orig": "Um matemático chinês utilizou o modelo de inteligência artificial mais recente da OpenAI para desenvolver uma nova maneira de atacar a criptografia que sustenta o Bitcoin , o Ethereum e grande parte da internet moderna — e ele não precisou de um computador quântico para isso.",
+   "title_pt": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
+   "summary_pt": "Método desenvolvido com IA ainda é teórico, aguarda validação independente e não representa uma ameaça imediata à segurança da criptomoeda",
+   "lead_pt": "Um matemático chinês utilizou o modelo de inteligência artificial mais recente da OpenAI para desenvolver uma nova maneira de atacar a criptografia que sustenta o Bitcoin , o Ethereum e grande parte da internet moderna — e ele não precisou de um computador quântico para isso.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "165bebf09529",
    "url": "https://livecoins.com.br/anbima-nove-em-cada-dez-gestoras-estao-nos-mais-altos-niveis-de-maturidade-em-governanca-mostra-pesquisa/",
@@ -937,38 +969,6 @@
    "summary_pt": "FBI afirma que a campanha da CITA Lab foi derrubada ainda em outubro, mas hackers podem estar criando novas empresas de fachada",
    "lead_pt": "O FBI revelou nesta quinta-feira (17) que hackers norte-coreanos operavam uma empresa fictícia chamada CITA Lab para oferecer falsas vagas de emprego para funcionários de empresas de criptomoedas. O objetivo seria infectar os computadores dessas pessoas, levando ao roubo de fundos.",
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "7fd35111e922",
-   "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T13:51:47Z",
-   "title_orig": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "summary_orig": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-   "lead_orig": "",
-   "title_pt": "A World Liberty Financial concorda em pagar US$ 36,5 mil em custas judiciais de Justin Sun",
-   "summary_pt": "O fundador da Tron buscou quase US$ 264 mil em sanções depois que a World Liberty Financial não divulgou seus vínculos de propriedade com os Emirados Árabes Unidos.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "a06a42fed293",
-   "url": "https://portaldobitcoin.uol.com.br/cvm-ja-aprovou-8-projetos-para-testes-de-tokenizacao-de-ativos-veja-os-participantes/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T13:36:00Z",
-   "title_orig": "CVM já aprovou 8 projetos para testes de tokenização de ativos; veja os participantes",
-   "summary_orig": "Iniciativas da B3, Anbima, ABcripto e ABToken foram admitidas pela CVM, que prepara a regulamentação definitiva para a tokenização no mercado",
-   "lead_orig": "A Comissão de Valores Mobiliários ( CVM ) anunciou na quarta-feira (16) a aprovação de oito propostas de projetos no Programa Piloto DLT, iniciativa que busca avaliar o uso da tecnologia blockchain no mercado de capitais brasileiro e subsidiar a elaboração de uma regulamentação específica para a tokenização de ativos.",
-   "title_pt": "CVM já aprovou 8 projetos para testes de tokenização de ativos; veja os participantes",
-   "summary_pt": "Iniciativas da B3, Anbima, ABcripto e ABToken foram admitidas pela CVM, que prepara a regulamentação definitiva para a tokenização no mercado",
-   "lead_pt": "A Comissão de Valores Mobiliários ( CVM ) anunciou na quarta-feira (16) a aprovação de oito propostas de projetos no Programa Piloto DLT, iniciativa que busca avaliar o uso da tecnologia blockchain no mercado de capitais brasileiro e subsidiar a elaboração de uma regulamentação específica para a tokenização de ativos.",
-   "category": "regulamentacao",
    "coin": null
   }
  ]
