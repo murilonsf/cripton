@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:00:53.449514Z",
+ "updated_at": "2026-12-19T07:01:07.989598Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -21,9 +21,9 @@
    "title_orig": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
    "summary_orig": "イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。",
    "lead_orig": "この記事のポイントヘゴタの仕様確定、12月29日が目標ヘゴタへのNIST標準署名対応は21日か22日に判断ヘゴタの絞り込み仮想通貨イーサリアムのコア開発者は、次期アップグレード「グラムスターダム」に続く「ヘゴタ（Hegotá）」に、アカウントが将来の量子コンピュータによる攻撃に耐える署名へ移行できる変更を盛り込み、他の20件の提案を…",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "Ethereum \"Hegota\" prioriza a migração de contas para assinaturas resistentes a ataques quânticos",
+   "summary_pt": "Os desenvolvedores da Ethereum incluíram no upgrade \"Hegota\", que sucede ao \"Glamour\", a migração de contas para assinaturas resistentes a futuros computadores quânticos, e descartaram outras 20 propostas. O objetivo é lançar a rede de desenvolvimento no dia 21 e finalizar as especificações no dia 29.",
+   "lead_pt": "O ponto principal deste artigo é a definição das especificações do Hegotá. O objetivo é até 29 de dezembro. A decisão sobre a compatibilidade do Hegotá com a assinatura padrão do NIST será tomada nos dias 21 ou 22. O foco está no Hegotá. Os desenvolvedores principais da criptomoeda Ethereum estão incluindo alterações que permitem a migração das contas para assinaturas resistentes a futuros ataques de computadores quânticos na atualização \"Hegotá\", que sucederá à próxima atualização \"Gramstar\". Além disso, estão sendo consideradas outras 20 propostas...",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -37,8 +37,8 @@
    "title_orig": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
    "summary_orig": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern. Warum Anleger dabei “nichts tun” müssen.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Binance anuncia prazos até março: foco na segurança pós-quântica",
+   "summary_pt": "Até março, a Binance pretende proteger suas cold wallets contra computadores quânticos. Por que os investidores não precisam \"fazer nada\" nesse caso.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -53,9 +53,9 @@
    "title_orig": "英大手銀、売り局面でもアービトラムに強気 収益重視の流れを予想",
    "summary_orig": "英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。",
    "lead_orig": "この記事のポイントアービトラムDAOの第3四半期収益は740万ドルアービトラムにステーブルコイン基盤の5つ目の収益源強気評価を維持英銀スタンダードチャータードの仮想通貨調査責任者、ジェフ・ケンドリック氏は、直近の仮想通貨市場の売り局面にもかかわらず、イーサリアムのレイヤー2ネットワーク、アービトラムへの強気な評価…",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "Grande banco britânico mantém otimismo em relação à Arbitrum mesmo em fase de venda, prevendo uma tendência de foco nos lucros",
+   "summary_pt": "Jeff Kendrick, do Standard Chartered, banco britânico, manteve sua avaliação otimista em relação à Arbitrum, apesar da onda de vendas no mercado de criptomoedas. A receita da Arbitrum DAO no terceiro trimestre foi de US$ 7,4 milhões, mais de três vezes a do trimestre anterior.",
+   "lead_pt": "Destaques deste artigo A receita do terceiro trimestre da Arbitrum DAO foi de US$ 7,4 milhões. A Arbitrum tem uma quinta fonte de receita baseada em stablecoins. Mantém-se a avaliação otimista. Jeff Kendrick, chefe de pesquisa de criptomoedas do Standard Chartered, um banco britânico, mantém uma avaliação otimista da Arbitrum, uma rede de camada 2 da Ethereum, apesar da recente fase de venda no mercado de criptomoedas...",
    "category": "mercado",
    "coin": null
   },
@@ -69,8 +69,8 @@
    "title_orig": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
    "summary_orig": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Peter Schiff critica o Bitcoin: o que Michael Saylor fará se o BTC cair para US$ 10 mil?",
+   "summary_pt": "Quase não passa um dia sem que Peter Schiff critique o Bitcoin, a Strategy e companhia. No entanto, o defensor do ouro não está totalmente errado em uma de suas previsões – e até mesmo recebe apoio da comunidade do Bitcoin.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -229,9 +229,9 @@
    "title_orig": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万7000ドル前後で推移",
    "summary_orig": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万7,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
    "lead_orig": "この記事のポイント織り込み済みの日銀利上げ、円キャリー解消は限定的相場の変動要因は春の追加利上げと160円台半ばの介入日銀利上げとBTC値動き日銀は18日、政策金利を1.25％程度から、1995年以来約31年ぶりの水準となる1.5％程度へ引き上げると決め、21日から実施する。仮想通貨ビットコイン（BTC）は利上げを受け限定的な値動きをみせた。",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "O Banco do Japão aumenta a taxa de juros para 1,5%, o nível mais alto em 31 anos, e o Bitcoin oscila em torno de US$ 47 mil",
+   "summary_pt": "No dia 18, o Banco do Japão decidiu elevar a taxa básica de juros para cerca de 1,5%. O Bitcoin está oscilando em torno de US$ 47 mil, e, embora o aumento da taxa de juros pelo Fed também atue como um fator de pressão, não há evidências de vendas para liquidação de carry trades em ienes.",
+   "lead_pt": "Pontos-chave deste artigo O aumento da taxa de juros do Banco do Japão já foi precificado, e a liquidação do carry trade do iene será limitada. Os fatores que influenciam as flutuações cambiais são o aumento adicional da taxa de juros na primavera e a intervenção na faixa de ¥ 160,50. O aumento da taxa de juros do Banco do Japão e a variação do preço do BTC No dia 18, o Banco do Japão decidiu aumentar a taxa básica de juros de cerca de 1,25% para cerca de 1,5%, o nível mais alto em aproximadamente 31 anos desde 1995, e implementará essa medida a partir do dia 21. A criptomoeda Bitcoin (BTC) apresentou movimentos de preço limitados em resposta ao aumento da taxa de juros.",
    "category": "bitcoin",
    "coin": "BTC"
   },
