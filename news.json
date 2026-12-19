@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:01:00.293000Z",
+ "updated_at": "2026-12-19T00:00:59.187477Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,22 @@
  ],
  "items": [
   {
+   "id": "01017dd11484",
+   "url": "https://coinpost.jp/?p=752830",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-18T23:45:13Z",
+   "title_orig": "11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計",
+   "summary_orig": "米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。",
+   "lead_orig": "この記事のポイント政府系MMFの純流入は5億4,600万ドルトークン化MMFの純資産は前月比20.4％増30億ドル突破米証券取引委員会（SEC）の投資管理局分析室が19日に公表した月次統計で、SECに登録されたトークン化マネー・マーケット・ファンド（MMF）の11月の純資産残高が30億1,100万ドルとなり、SECの集計で初めて30億ドルを超えた。",
+   "title_pt": "Pela primeira vez, o patrimônio líquido dos fundos de mercado monetário (FMMs) tokenizados ultrapassou US$ 3 bilhões em novembro, segundo dados da SEC dos EUA",
+   "summary_pt": "De acordo com estatísticas divulgadas no dia 19 pelo Escritório de Análise da Divisão de Gestão de Investimentos da SEC dos EUA, o saldo líquido de ativos dos fundos mútuos de mercado monetário (MMFs) tokenizados registrados na SEC em novembro totalizou US$ 3,011 bilhões, ultrapassando US$ 3 bilhões pela primeira vez. O fluxo líquido de entrada foi de US$ 510 milhões.",
+   "lead_pt": "Pontos-chave deste artigo Os fluxos líquidos para os fundos do mercado monetário (FMM) do governo totalizaram US$ 546 milhões. O patrimônio líquido dos FMM tokenizados aumentou 20,4% em relação ao mês anterior, ultrapassando US$ 3 bilhões. Segundo as estatísticas mensais divulgadas no dia 19 pelo Departamento de Análise da Divisão de Investimentos da Comissão de Valores Mobiliários dos Estados Unidos (SEC), o patrimônio líquido dos fundos do mercado monetário (FMM) tokenizados registrados na SEC em novembro atingiu US$ 3,011 bilhões, superando US$ 3 bilhões pela primeira vez nos dados compilados pela SEC.",
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
    "id": "6c2db49d43c4",
    "url": "https://coinpost.jp/?p=752831",
    "source": "CoinPost",
@@ -21,9 +37,9 @@
    "title_orig": "イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定",
    "summary_orig": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
    "lead_orig": "この記事のポイントデフォルトアカウントが量子耐性署名を検証機関投資家の保管業者はスマートコントラクトを回避量子耐性アカウント仮想通貨イーサリアム（ETH）の開発者は17日、ベルリンのコア開発者会合で、スマートコントラクトのコードを使わず量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "Desenvolvedores de Ethereum decidem adotar contas resistentes a ataques quânticos que não precisam de smart contracts",
+   "summary_pt": "No dia 17, os desenvolvedores da Ethereum decidiram implementar uma atualização que permitirá o uso de contas resistentes a computadores quânticos sem a necessidade de código de smart contract. O objetivo é evitar o uso de carteiras de smart contracts, que os custodiantes de ativos tendem a evitar.",
+   "lead_pt": "Os pontos principais deste artigo são: A conta padrão. A assinatura resistente a computação quântica. Os custodiantes de investidores institucionais evitam smart contracts. A conta resistente a computação quântica. Os desenvolvedores da criptomoeda Ethereum (ETH) decidiram, no dia 17, durante uma reunião de desenvolvedores principais em Berlim, implementar uma atualização que permitirá o uso de contas resistentes a computação quântica sem a necessidade de código de smart contract.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "3f38fe7156b9",
-   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T07:52:10Z",
-   "title_orig": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Banco do Japão eleva juros para o nível mais alto em 31 anos à medida que o aperto monetário global se intensifica",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
