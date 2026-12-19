@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:01:10.690147Z",
+ "updated_at": "2026-12-19T18:22:02.919676Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "8b2909d948f9",
+   "url": "https://portaldobitcoin.uol.com.br/congelar-os-bitcoins-de-satoshi-nakamoto-entenda-o-debate-que-divide-o-mercado-de-criptomoedas/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-19T18:07:00Z",
+   "title_orig": "Congelar os bitcoins de Satoshi Nakamoto? Entenda o debate que divide o mercado de criptomoedas",
+   "summary_orig": "Avanços da computação quântica reacendem discussão sobre o destino de milhões de bitcoins vulneráveis",
+   "lead_orig": "Durante anos, um dos maiores temores dos investidores de Bitcoin (BTC) foi a possibilidade de Satoshi Nakamoto reaparecer e movimentar sua fortuna. Agora, diante dos recentes avanços da inteligência artificial e da computação quântica , parte da comunidade passou a temer justamente o contrário: que essas moedas nunca sejam movimentadas por seu verdadeiro dono e acabem nas mãos de outra pessoa.",
+   "title_pt": "Congelar os bitcoins de Satoshi Nakamoto? Entenda o debate que divide o mercado de criptomoedas",
+   "summary_pt": "Avanços da computação quântica reacendem discussão sobre o destino de milhões de bitcoins vulneráveis",
+   "lead_pt": "Durante anos, um dos maiores temores dos investidores de Bitcoin (BTC) foi a possibilidade de Satoshi Nakamoto reaparecer e movimentar sua fortuna. Agora, diante dos recentes avanços da inteligência artificial e da computação quântica , parte da comunidade passou a temer justamente o contrário: que essas moedas nunca sejam movimentadas por seu verdadeiro dono e acabem nas mãos de outra pessoa.",
+   "category": "bitcoin",
+   "coin": null
+  },
+  {
+   "id": "b91eb07593d3",
+   "url": "https://www.btc-echo.de/news/inflation-2027-thomas-mayer-warnt-vor-abwaertsspirale-242621/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T18:00:00Z",
+   "title_orig": "Thomas Mayer: Warum die Inflation gekommen ist, um zu bleiben",
+   "summary_orig": "Die wachsenden Staatsschulden schränken den Spielraum der Notenbanken immer stärker ein. Börsenveteran Dr. Thomas Mayer erklärt, welche Folgen das für deutsche Anleger hat.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "dda076a0c52f",
    "url": "https://livecoins.com.br/justica-da-30-dias-para-esposa-venezuelana-do-farao-dos-bitcoins-entregar-senhas-de-criptomoedas-em-troca-da-liberdade/",
@@ -748,22 +780,6 @@
    "coin": null
   },
   {
-   "id": "fc93c8faae60",
-   "url": "https://www.btc-echo.de/news/amazon-tochter-aws-setzt-bei-der-tokenisierung-auf-chainlink-242777/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T15:31:20Z",
-   "title_orig": "Amazon-Tochter AWS setzt bei der Tokenisierung auf Chainlink",
-   "summary_orig": "AWS zeigt am Beispiel des S&P 500, wie Chainlink die Ausgabe digitaler Wertpapiere kontrollieren könnte. Für den Einsatz in der Praxis fehlen allerdings noch einige Voraussetzungen.",
-   "lead_orig": "",
-   "title_pt": "A AWS, subsidiária da Amazon, adota a Chainlink para tokenização",
-   "summary_pt": "Usando o S&P 500 como exemplo, a AWS mostra como a Chainlink poderia controlar a emissão de títulos digitais. No entanto, ainda faltam alguns pré-requisitos para a aplicação prática.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "LINK"
-  },
-  {
    "id": "3896ce00b1a3",
    "url": "https://portaldobitcoin.uol.com.br/quatro-carteiras-de-bitcoin-despertam-apos-mais-de-10-anos-e-movimentam-us-92-milhoes/",
    "source": "Portal do Bitcoin",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "e17515a45e7a",
-   "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-44-mil-enquanto-etfs-superam-us-1-bilhao-em-perdas/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T10:58:18Z",
-   "title_orig": "Bitcoin hoje: BTC cai para US$ 44 mil enquanto ETFs superam US$ 1 bilhão em perdas",
-   "summary_orig": "Bitcoin não consegue sustentar ganhos da véspera, enquanto Japão eleva juros ao maior nível em 31 anos e ETFs acumulam mais saídas",
-   "lead_orig": "O Bitcoin (BTC) volta a operar em queda nesta sexta-feira (18), dando sinais de que a recuperação do mercado de criptomoedas ainda está longe de se consolidar. Após superar os US$ 46 mil na quinta-feira (17), impulsionada pela disparada das ações de tecnologia nos Estados Unidos, a maior criptomoeda do mundo voltou à faixa dos US$ 44 mil. Nesta manhã, o Bitcoin tem queda de 1,1%, cotado a US$ 44.412 em 24 horas.",
-   "title_pt": "Bitcoin hoje: BTC cai para US$ 44 mil enquanto ETFs superam US$ 1 bilhão em perdas",
-   "summary_pt": "Bitcoin não consegue sustentar ganhos da véspera, enquanto Japão eleva juros ao maior nível em 31 anos e ETFs acumulam mais saídas",
-   "lead_pt": "O Bitcoin (BTC) volta a operar em queda nesta sexta-feira (18), dando sinais de que a recuperação do mercado de criptomoedas ainda está longe de se consolidar. Após superar os US$ 46 mil na quinta-feira (17), impulsionada pela disparada das ações de tecnologia nos Estados Unidos, a maior criptomoeda do mundo voltou à faixa dos US$ 44 mil. Nesta manhã, o Bitcoin tem queda de 1,1%, cotado a US$ 44.412 em 24 horas.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
