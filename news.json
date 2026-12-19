@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:00:47.899799Z",
+ "updated_at": "2026-12-19T01:41:08.492324Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fd6d82b70c1e",
+   "url": "https://coinpost.jp/?p=752857",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T01:30:32Z",
+   "title_orig": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
+   "summary_orig": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radiu...",
+   "lead_orig": "この記事のポイント秘密情報は専用機器内で作成から使用まで完結量子対策送金のGPU計算は58分、50ドル未満量子対策の送金実証米連邦規制下の仮想通貨保管企業アンカレッジ・デジタルは4日、量子コンピュータ対策を施した保管庫にビットコインを預け入れて送金する実証を、メインネット（本番ネットワーク）で行った。",
+   "title_pt": "A empresa de custódia de criptomoedas Anchorage demonstra transferência de Bitcoins com medidas de segurança quântica, mantendo as chaves em dispositivos dedicados",
+   "summary_pt": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radius...",
+   "lead_pt": "Os pontos principais deste artigo são: As informações confidenciais são criadas e usadas inteiramente dentro de equipamentos dedicados. O cálculo por GPU para transações de remessas com proteção quântica leva 58 minutos e custa menos de US$ 50. Foi realizada uma demonstração de transações de remessas com proteção quântica. A Anchorage Digital, uma empresa de custódia de criptomoedas regulamentada pelo governo federal dos EUA, realizou em 4 de setembro uma demonstração na mainnet (rede de produção) de depósito e transferência de Bitcoins em um cofre com proteção quântica.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "c878380682e0",
+   "url": "https://coinpost.jp/?p=752829",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T01:00:11Z",
+   "title_orig": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
+   "summary_orig": "セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。",
+   "lead_orig": "この記事のポイント159.0.8154.112より前のクロームが対象秘密鍵は端末内に保存しないよう要請脆弱性5件を修正セキュリティ企業のGoPlusSecurityは18日、Xへの投稿で、グーグルがブラウザ「クローム（Chrome）」の深刻度が高い脆弱性5件を修正したとして、ユーザーに更新を呼びかけた。",
+   "title_pt": "Empresa de segurança GoPlus alerta sobre risco de roubo de criptomoedas devido a 5 vulnerabilidades no Chrome e recomenda atualização",
+   "summary_pt": "No dia 18, a empresa de segurança GoPlus Security recebeu correções para cinco vulnerabilidades de alta gravidade no Chrome e recomendou a atualização para a versão 159.0.8154.112 ou posterior. Há o risco de que isso possa levar ao roubo de criptomoedas.",
+   "lead_pt": "Este artigo aborda as versões do Chrome anteriores à 159.0.8154.112, que são afetadas por cinco vulnerabilidades corrigidas. A empresa de segurança GoPlusSecurity solicitou que as chaves privadas não sejam armazenadas no dispositivo. Em 18 de setembro, a GoPlusSecurity publicou no X que o Google corrigiu cinco vulnerabilidades de alta gravidade no navegador Chrome e pediu aos usuários que atualizassem o navegador.",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "01017dd11484",
    "url": "https://coinpost.jp/?p=752830",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "686ff019cb48",
-   "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T09:54:19Z",
-   "title_orig": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "summary_orig": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-   "lead_orig": "",
-   "title_pt": "Desenvolvedores de Bitcoin revelam o \"Waystone\" para proteger o BTC contra roubos quânticos",
-   "summary_pt": "A proposta revisada daria aos usuários de Bitcoin mais controle sobre como proteger seus fundos contra futuros ataques de computação quântica.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "087370fc6a59",
-   "url": "https://coinpost.jp/?p=752806",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T09:44:26Z",
-   "title_orig": "JCBA、自己保管型ウォレットに民間認証制度を提言 金融庁研究会",
-   "summary_orig": "日本暗号資産ビジネス協会（JCBA）は18日、金融庁の研究会で自己保管型ウォレットを対象とする「適格ウォレット制度」を提案した。DeFiなど仮想通貨のオンチェーン金融の入口となるウォレットを、当面は業法でなく民間認証で規律する構想だ。",
-   "lead_orig": "この記事のポイント業界団体がウォレットの要件適合を確認・公表する制度を提案鍵の書き出しと退出手段の必須化も盛り込む自己保管型ウォレットの規律案日本暗号資産ビジネス協会（JCBA）は18日、金融庁の「デジタル・分散型金融への対応のあり方等に関する研究会」第4回会合で、自己保管型ウォレットを対象とする「適格ウォレット…",
-   "title_pt": "JCBA propõe um sistema de certificação privada para carteiras de autocustódia no grupo de estudo da Agência de Serviços Financeiros",
-   "summary_pt": "No dia 18, a Associação Japonesa de Negócios de Criptomoedas (JCBA) propôs um \"sistema de carteiras qualificadas\" para carteiras de autocustódia em um grupo de estudo da Agência de Serviços Financeiros. A ideia é que, por enquanto, as carteiras que servem como porta de entrada para as finanças on-chain de criptomoedas, como as DeFi, sejam reguladas por certificações privadas e não por leis setoriais.",
-   "lead_pt": "Os pontos principais deste artigo: Proposta de um sistema no qual as associações setoriais verificam e divulgam a conformidade das carteiras com os requisitos. Também inclui a obrigatoriedade de exportação de chaves e de meios de saída. Proposta de regulamentação para carteiras de autocustódia. No dia 18, a Japan Crypto Asset Business Association (JCBA) apresentou, na 4ª reunião do \"Seminário sobre Abordagens para as Finanças Digitais e Descentralizadas\" da Agência de Serviços Financeiros, uma proposta de regulamentação para carteiras de autocustódia, intitulada \"Carteiras Qualificadas\"...",
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
