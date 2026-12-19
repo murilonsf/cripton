@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T03:00:49.560033Z",
+ "updated_at": "2026-12-19T04:00:59.063671Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c424ac5cd120",
+   "url": "https://www.btc-echo.de/news/binance-nennt-termine-bis-maerz-post-quanten-sicherheit-im-fokus-242782/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T03:30:00Z",
+   "title_orig": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
+   "summary_orig": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern. Warum Anleger dabei “nichts tun” müssen.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "525a35f37456",
+   "url": "https://coinpost.jp/?p=752858",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T03:15:54Z",
+   "title_orig": "英大手銀、売り局面でもアービトラムに強気 収益重視の流れを予想",
+   "summary_orig": "英銀スタンダードチャータードのジェフ・ケンドリック氏が、仮想通貨市場の売りにもかかわらずアービトラムへの強気評価を維持した。アービトラムDAOの第3四半期収益は740万ドルで、前四半期の3倍超だった。",
+   "lead_orig": "この記事のポイントアービトラムDAOの第3四半期収益は740万ドルアービトラムにステーブルコイン基盤の5つ目の収益源強気評価を維持英銀スタンダードチャータードの仮想通貨調査責任者、ジェフ・ケンドリック氏は、直近の仮想通貨市場の売り局面にもかかわらず、イーサリアムのレイヤー2ネットワーク、アービトラムへの強気な評価…",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "da1549cc7779",
+   "url": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T03:00:00Z",
+   "title_orig": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
+   "summary_orig": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "fd6d82b70c1e",
    "url": "https://coinpost.jp/?p=752857",
@@ -922,54 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "cb317657199e",
-   "url": "https://www.btc-echo.de/news/bis-zu-725-prozent-rendite-aave-integriert-neuen-tether-stablecoin-242745/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T10:05:16Z",
-   "title_orig": "Bis zu 7,25 Prozent Rendite: Aave integriert neuen Tether-Stablecoin",
-   "summary_orig": "Bis zu 80 Prozent der Spareinlagen sollen künftig in USAT-Kredite auf Avalanche fließen. Rückenwind kommt dabei von der SEC.",
-   "lead_orig": "",
-   "title_pt": "Rendimento de até 7,25%: Aave integra nova stablecoin da Tether",
-   "summary_pt": "No futuro, até 80% das poupanças deverão ser destinadas a empréstimos USAT na Avalanche. A SEC está dando um empurrãozinho nesse sentido.",
-   "lead_pt": null,
-   "category": "defi",
-   "coin": null
-  },
-  {
-   "id": "58c2bce65225",
-   "url": "https://livecoins.com.br/brasil-usa-blockchain-ia-e-gov-br-no-mercado-regulado-de-carbono-que-preve-arrecadar-r-57-bilhoes/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T10:02:07Z",
-   "title_orig": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
-   "summary_orig": "Registro Central do SBCE vai escriturar cotas ambientais em blockchain 24 horas por dia com integração à B3, à CVM e ao Ministério da Fazenda",
-   "lead_orig": "O Serpro vai desenvolver a infraestrutura digital do mercado regulado de carbono no Brasil por meio do Registro Central do Sistema Brasileiro de Comércio de Emissões (SBCE).",
-   "title_pt": "Brasil usa blockchain, IA e gov.br no mercado regulado de carbono que prevê arrecadar R$ 57 bilhões",
-   "summary_pt": "Registro Central do SBCE vai escriturar cotas ambientais em blockchain 24 horas por dia com integração à B3, à CVM e ao Ministério da Fazenda",
-   "lead_pt": "O Serpro vai desenvolver a infraestrutura digital do mercado regulado de carbono no Brasil por meio do Registro Central do Sistema Brasileiro de Comércio de Emissões (SBCE).",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "2acebb4d4fc9",
-   "url": "https://www.btc-echo.de/news/satoshis-bitcoin-bedroht-keine-bekannte-rettung-242671/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T10:00:00Z",
-   "title_orig": "Satoshis 1,1 Millionen Bitcoin akut bedroht? “Keine bekannte Rettung”",
-   "summary_orig": "Vor allem Satoshi Nakamotos 1,1 Millionen Bitcoin könnten durch Quantencomputer gefährdet sein. Trezor-Experte Jan Matějek erklärt, warum eine Rettung schwierig wäre und was Anleger wissen müssen.",
-   "lead_orig": "",
-   "title_pt": "Os 1,1 milhão de Bitcoins de Satoshi estão seriamente ameaçados? \"Não há solução conhecida\"",
-   "summary_pt": "Acima de tudo, os 1,1 milhão de Bitcoins de Satoshi Nakamoto podem estar em risco devido aos computadores quânticos. O especialista da Trezor, Jan Matějek, explica por que seria difícil um resgate e o que os investidores precisam saber.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
