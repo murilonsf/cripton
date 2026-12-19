@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:01:07.989598Z",
+ "updated_at": "2026-12-19T07:49:01.599618Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "073caa0b8962",
+   "url": "https://coinpost.jp/?p=752878",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T07:00:32Z",
+   "title_orig": "米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字 ソラナ下落相場が要因",
+   "summary_orig": "ソラナ財務企業フォワード・インダストリーズが2026年度の暫定決算を発表。通期は純損失5億4,800万ドル、第4四半期は黒字だった。証拠金ローンは借り換えた。",
+   "lead_orig": "この記事のポイント保有量はソラナ流通量の約1.4%にローン借り換えでSOL売却リスクを低減第4四半期は黒字も、通期は赤字に米ナスダック上場のソラナ（SOL）トレジャリー企業、フォワード・インダストリーズは17日、2026年度（9月30日終了）の暫定・未監査決算を発表した。通期の純損失は5億4,800万ドル（約890億円）の赤字となった。",
+   "title_pt": "A Forward Industries, listada nos EUA, terá um prejuízo de ¥ 89 bilhões no ano fiscal de 2026, devido à queda no preço da Solana",
+   "summary_pt": "A empresa financeira da Solana, Forward Industries, anunciou seus resultados financeiros provisórios para o ano fiscal de 2026. O prejuízo líquido para o ano inteiro foi de US$ 548 milhões, mas o quarto trimestre registrou lucro. O empréstimo com garantia foi refinanciado.",
+   "lead_pt": "Pontos-chave deste artigo: A empresa detém cerca de 1,4% do suprimento circulante de Solana. O risco de venda de SOL foi reduzido por meio de refinanciamento de empréstimos. Embora o quarto trimestre tenha registrado lucro, o ano inteiro apresentou prejuízo. A Forward Industries, uma empresa de tesouraria de Solana (SOL) listada na Nasdaq dos EUA, divulgou em 17 de setembro seus resultados financeiros provisórios e não auditados para o ano fiscal de 2026 (encerrado em 30 de setembro). O prejuízo líquido para o ano inteiro foi de US$ 548 milhões (cerca de ¥ 89 bilhões).",
+   "category": "altcoins",
+   "coin": "SOL"
+  },
   {
    "id": "caf67c9a2e3c",
    "url": "https://coinpost.jp/?p=752886",
@@ -952,22 +968,6 @@
    "title_pt": "Bitcoin hoje: BTC cai para US$ 44 mil enquanto ETFs superam US$ 1 bilhão em perdas",
    "summary_pt": "Bitcoin não consegue sustentar ganhos da véspera, enquanto Japão eleva juros ao maior nível em 31 anos e ETFs acumulam mais saídas",
    "lead_pt": "O Bitcoin (BTC) volta a operar em queda nesta sexta-feira (18), dando sinais de que a recuperação do mercado de criptomoedas ainda está longe de se consolidar. Após superar os US$ 46 mil na quinta-feira (17), impulsionada pela disparada das ações de tecnologia nos Estados Unidos, a maior criptomoeda do mundo voltou à faixa dos US$ 44 mil. Nesta manhã, o Bitcoin tem queda de 1,1%, cotado a US$ 44.412 em 24 horas.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "14f9353e756f",
-   "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T10:37:46Z",
-   "title_orig": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: o Bitcoin se recupera dos piores níveis à medida que as ações sobem",
-   "summary_pt": null,
-   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   }
