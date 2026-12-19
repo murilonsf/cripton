@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:00:50.523472Z",
+ "updated_at": "2026-12-19T12:00:53.663931Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1ef172de8f13",
+   "url": "https://www.btc-echo.de/news/bitcoin-boden-bei-40-000-us-dollar-cryptoquant-ceo-haelt-auch-30-000-fuer-moeglich-242793/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T11:30:00Z",
+   "title_orig": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
+   "summary_orig": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "574c9285294c",
+   "url": "https://coinpost.jp/?p=752863",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T11:00:49Z",
+   "title_orig": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
+   "summary_orig": "ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。",
+   "lead_orig": "この記事のポイント1月末までの「耐量子」草案が試金石に30日間の実現損失、少なくとも過去6年で最大ビットコインは5年前の価格水準に米資産運用会社ヴァンエックは17日、暗号資産（仮想通貨）ビットコイン（BTC）の足元の状況を分析し、今後を展望するレポートを発表した。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "b65715c43723",
    "url": "https://www.btc-echo.de/news/so-verschenkst-du-bitcoin-an-weihnachten-242781/",
@@ -936,38 +968,6 @@
    "title_pt": "Por que a zona de US$ 40 mil do Bitcoin é \"um nível a ser observado, e não uma linha a ser defendida\"",
    "summary_pt": "Os grandes compradores estão se posicionando abaixo dos níveis mais baixos recentes do Bitcoin, afirmou a Glassnode, e muito menos detentores estão vendendo moedas com prejuízo do que há duas semanas.",
    "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "e91f0aebeeea",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T12:22:40Z",
-   "title_orig": "Bitcoin’s year in summary: More pain, less gain",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O ano do Bitcoin em resumo: mais dor, menos ganho",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "5eb06a5333a5",
-   "url": "https://portaldobitcoin.uol.com.br/desenvolvedores-do-bitcoin-apresentam-nova-proposta-de-protecao-contra-ataques-quanticos/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T12:14:00Z",
-   "title_orig": "Desenvolvedores do Bitcoin apresentam nova proposta de proteção contra ataques quânticos",
-   "summary_orig": "Batizada de Waystone, proposta prevê novas formas de proteger as transações de Bitcoin e retira mecanismo de bloqueio que gerou divergências",
-   "lead_orig": "Desenvolvedores do Bitcoin (BTC) apresentaram na quinta-feira (17) uma nova proposta para reforçar a segurança da maior criptomoeda do mundo diante dos avanços da computação quântica e da inteligência artificial . Batizada de Waystone, a iniciativa prevê a introdução de novos tipos de endereços que permitiriam aos usuários proteger seus bitcoins com diferentes sistemas criptográficos.",
-   "title_pt": "Desenvolvedores do Bitcoin apresentam nova proposta de proteção contra ataques quânticos",
-   "summary_pt": "Batizada de Waystone, proposta prevê novas formas de proteger as transações de Bitcoin e retira mecanismo de bloqueio que gerou divergências",
-   "lead_pt": "Desenvolvedores do Bitcoin (BTC) apresentaram na quinta-feira (17) uma nova proposta para reforçar a segurança da maior criptomoeda do mundo diante dos avanços da computação quântica e da inteligência artificial . Batizada de Waystone, a iniciativa prevê a introdução de novos tipos de endereços que permitiriam aos usuários proteger seus bitcoins com diferentes sistemas criptográficos.",
    "category": "bitcoin",
    "coin": "BTC"
   }
