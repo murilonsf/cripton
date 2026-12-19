@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:41:08.492324Z",
+ "updated_at": "2026-12-19T03:00:49.560033Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -19,10 +19,10 @@
    "lang": "ja",
    "published": "2026-12-19T01:30:32Z",
    "title_orig": "米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証",
-   "summary_orig": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radiu...",
+   "summary_orig": "米仮想通貨保管企業アンカレッジ・デジタルが、量子コンピュータ対策のビットコイン保管庫への預け入れと送金を実証した。秘密情報はすべて専用機器内で処理し、研究段階の取り組みという。",
    "lead_orig": "この記事のポイント秘密情報は専用機器内で作成から使用まで完結量子対策送金のGPU計算は58分、50ドル未満量子対策の送金実証米連邦規制下の仮想通貨保管企業アンカレッジ・デジタルは4日、量子コンピュータ対策を施した保管庫にビットコインを預け入れて送金する実証を、メインネット（本番ネットワーク）で行った。",
    "title_pt": "A empresa de custódia de criptomoedas Anchorage demonstra transferência de Bitcoins com medidas de segurança quântica, mantendo as chaves em dispositivos dedicados",
-   "summary_pt": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radius...",
+   "summary_pt": "A Anchorage Digital, empresa norte-americana de custódia de criptomoedas, demonstrou o depósito e a transferência de Bitcoins para um cofre protegido contra computadores quânticos. Todas as informações confidenciais são processadas em equipamentos dedicados, e a iniciativa está em fase de pesquisa.",
    "lead_pt": "Os pontos principais deste artigo são: As informações confidenciais são criadas e usadas inteiramente dentro de equipamentos dedicados. O cálculo por GPU para transações de remessas com proteção quântica leva 58 minutos e custa menos de US$ 50. Foi realizada uma demonstração de transações de remessas com proteção quântica. A Anchorage Digital, uma empresa de custódia de criptomoedas regulamentada pelo governo federal dos EUA, realizou em 4 de setembro uma demonstração na mainnet (rede de produção) de depósito e transferência de Bitcoins em um cofre com proteção quântica.",
    "category": "bitcoin",
    "coin": "BTC"
