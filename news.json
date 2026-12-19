@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T04:00:59.063671Z",
+ "updated_at": "2026-12-19T05:00:53.472949Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "caf67c9a2e3c",
+   "url": "https://coinpost.jp/?p=752886",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-19T04:35:33Z",
+   "title_orig": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
+   "summary_orig": "イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。",
+   "lead_orig": "この記事のポイントヘゴタの仕様確定、12月29日が目標ヘゴタへのNIST標準署名対応は21日か22日に判断ヘゴタの絞り込み仮想通貨イーサリアムのコア開発者は、次期アップグレード「グラムスターダム」に続く「ヘゴタ（Hegotá）」に、アカウントが将来の量子コンピュータによる攻撃に耐える署名へ移行できる変更を盛り込み、他の20件の提案を…",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "c424ac5cd120",
    "url": "https://www.btc-echo.de/news/binance-nennt-termine-bis-maerz-post-quanten-sicherheit-im-fokus-242782/",
@@ -210,12 +226,12 @@
    "country": "jp",
    "lang": "ja",
    "published": "2026-12-18T21:35:19Z",
-   "title_orig": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移",
-   "summary_orig": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万5,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
-   "lead_orig": "この記事のポイント日銀の利上げは7対2、2人が据え置き主張米FRBが9日に利上げ、ビットコインの重しに日銀利上げと相場日銀は18日、政策金利を1.25％程度から、1995年以来約31年ぶりの水準となる1.5％程度へ引き上げると決め、21日から実施する。",
-   "title_pt": "O Banco do Japão aumenta a taxa de juros para 1,5%, o nível mais alto em 31 anos, e o Bitcoin oscila em torno de US$ 45 mil",
-   "summary_pt": "No dia 18, o Banco do Japão decidiu elevar a taxa básica de juros para cerca de 1,5%. O Bitcoin está oscilando em torno de US$ 45 mil, e, embora o aumento da taxa de juros pelo Fed também esteja pesando, não há evidências de vendas para liquidação de carry trades com o iene.",
-   "lead_pt": "Pontos-chave deste artigo: O Banco do Japão aumentou a taxa de juros por 7 votos a 2, com 2 membros defendendo a manutenção da taxa. O Federal Reserve dos EUA aumentou a taxa de juros no dia 9, o que atuou como um peso sobre o Bitcoin. O Banco do Japão aumentou a taxa de juros e o preço do Bitcoin. No dia 18, o Banco do Japão decidiu elevar a taxa básica de juros de cerca de 1,25% para aproximadamente 1,5%, o nível mais alto em cerca de 31 anos desde 1995, e a medida entrará em vigor no dia 21.",
+   "title_orig": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万7000ドル前後で推移",
+   "summary_orig": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万7,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
+   "lead_orig": "この記事のポイント日銀の利上げは7対2、2人が据え置き主張米FRBが9日に利上げ、ビットコインの重しに日銀利上げとBTC値動き日銀は18日、政策金利を1.25％程度から、1995年以来約31年ぶりの水準となる1.5％程度へ引き上げると決め、21日から実施する。仮想通貨ビットコイン（BTC）は利上げを受け限定的な値動きをみせた。",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "60fcd7f64405",
-   "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T10:31:02Z",
-   "title_orig": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "summary_orig": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
-   "lead_orig": "",
-   "title_pt": "Lutnick espera uma acusação \"muito em breve\" para Alice Huang, a mulher no centro do escândalo da Nvidia",
-   "summary_pt": "O secretário de Comércio enfrentou a ira de ambos os partidos em uma audiência no Senado sobre o contrabando de chips, enquanto o procurador-geral se distanciou do assunto.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
