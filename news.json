@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T14:00:49.353758Z",
+ "updated_at": "2026-12-19T15:01:14.070222Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -28,6 +28,22 @@
    "coin": null
   },
   {
+   "id": "7f14cd085792",
+   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-19T13:00:00Z",
+   "title_orig": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A Tether afirma que pode colocar mais dinheiro por trás do USDT após as apostas arriscadas em Bitcoin e ouro voltarem a atrair o escrutínio",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "b69a976a881e",
    "url": "https://www.btc-echo.de/news/worldcoin-kurs-springt-um-17-prozent-treibt-der-openai-boersengang-die-wld-rallye-an-242798/",
    "source": "BTC-ECHO",
@@ -42,6 +58,22 @@
    "lead_pt": "Moeda preta da Worldcoin diante de um gráfico de preços verde neon. Em primeiro plano, há uma criptomoeda brilhante e escura com o marcante logotipo da Worldcoin, cercada por moedas desfocadas. Ao fundo, há um gráfico verde brilhante com flutuações de preços, criando uma atmosfera futurista de finanças e trading. Iluminação dramática, pouca profundidade de campo e um visual moderno de alta tecnologia.",
    "category": "mercado",
    "coin": null
+  },
+  {
+   "id": "77590c29fbaa",
+   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-19T12:39:00Z",
+   "title_orig": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin ultrapassa os US$ 47 mil com um salto de 6%, enquanto a alta das criptomoedas elimina US$ 313 milhões em posições vendidas de BTC e ETH",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "BTC"
   },
   {
    "id": "dccfb96792c9",
@@ -937,38 +969,6 @@
    "summary_pt": "Iniciativas da B3, Anbima, ABcripto e ABToken foram admitidas pela CVM, que prepara a regulamentação definitiva para a tokenização no mercado",
    "lead_pt": "A Comissão de Valores Mobiliários ( CVM ) anunciou na quarta-feira (16) a aprovação de oito propostas de projetos no Programa Piloto DLT, iniciativa que busca avaliar o uso da tecnologia blockchain no mercado de capitais brasileiro e subsidiar a elaboração de uma regulamentação específica para a tokenização de ativos.",
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "eeb5952c9a14",
-   "url": "https://coinpost.jp/?p=752794",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T13:30:09Z",
-   "title_orig": "グラスノード、イーサリアムの34％が量子リスクに露出と集計",
-   "summary_orig": "グラスノードは、公開鍵がオンチェーンで確認できるアドレスにあるイーサリアムが4,214万ETHと供給の34.4％に上ると集計した。取引所保有は1,321万ETH。取引所の移管で露出が減るビットコインとは逆に、直近30日で34.3万ETH増えた。",
-   "lead_orig": "この記事のポイント取引所保有は1,321万ETH、露出分の31％直近30日で34.3万ETH増、BTCとは逆の動きETH供給の34.4％が露出オンチェーン分析企業グラスノードは18日、イーサリアム（ETH）の供給量の約3分の1について、公開鍵がブロックチェーン上で確認できる状態にあるとXで公表した。",
-   "title_pt": "Glassnode: 34% do Ethereum está exposto ao risco quântico",
-   "summary_pt": "A Glassnode calculou que o Ethereum em endereços com chaves públicas verificáveis no blockchain totaliza 42,14 milhões de ETH, o que representa 34,4% da oferta. As exchanges detêm 13,21 milhões de ETH. Ao contrário do Bitcoin, cuja exposição diminui com as transferências para as exchanges, o Ethereum registrou um aumento de 343 mil ETH nos últimos 30 dias.",
-   "lead_pt": "O ponto principal deste artigo é que as exchanges detêm 13,21 milhões de ETH, o que representa 31% da exposição. Nos últimos 30 dias, houve um aumento de 343 mil ETH. O ETH está se movendo na direção oposta ao BTC, com 34,4% da oferta de ETH exposta. A empresa de análise on-chain Glassnode anunciou no X no dia 18 que cerca de um terço da oferta de Ethereum (ETH) tem chaves públicas verificáveis na blockchain.",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
-   "id": "0fe753c7b820",
-   "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T13:18:36Z",
-   "title_orig": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "summary_orig": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-   "lead_orig": "",
-   "title_pt": "Hackers norte-coreanos se passaram pela empresa de criptomoedas \"CITA Lab\" para atacar a equipe de DevOps: FBI",
-   "summary_pt": "O FBI afirmou que o grupo TraderTraitor da Coreia do Norte usou anúncios de emprego falsos e \"testes de revisão de código\" para instalar malwares e roubar criptomoedas de empresas.",
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
