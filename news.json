@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T07:49:01.599618Z",
+ "updated_at": "2026-12-19T09:00:49.024344Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fefe8aebcf92",
+   "url": "https://www.btc-echo.de/news/bitcoin-steigt-auf-47-100-us-dollar-das-steckt-dahinter-242794/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T08:14:29Z",
+   "title_orig": "Bitcoin steigt auf 47.000 US-Dollar, Ethereum springt um 10 Prozent: Das steckt dahinter",
+   "summary_orig": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus. Doch eine Gruppe von Anlegern fehlt noch.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin sobe para US$ 47 mil, Ethereum salta 10%: eis o que está por trás disso",
+   "summary_pt": "Após a queda abaixo de US$ 44 mil, o mercado de criptomoedas está registrando um forte crescimento. No entanto, ainda falta um grupo de investidores.",
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "BTC"
+  },
   {
    "id": "073caa0b8962",
    "url": "https://coinpost.jp/?p=752878",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "e17515a45e7a",
-   "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-44-mil-enquanto-etfs-superam-us-1-bilhao-em-perdas/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T10:58:18Z",
-   "title_orig": "Bitcoin hoje: BTC cai para US$ 44 mil enquanto ETFs superam US$ 1 bilhão em perdas",
-   "summary_orig": "Bitcoin não consegue sustentar ganhos da véspera, enquanto Japão eleva juros ao maior nível em 31 anos e ETFs acumulam mais saídas",
-   "lead_orig": "O Bitcoin (BTC) volta a operar em queda nesta sexta-feira (18), dando sinais de que a recuperação do mercado de criptomoedas ainda está longe de se consolidar. Após superar os US$ 46 mil na quinta-feira (17), impulsionada pela disparada das ações de tecnologia nos Estados Unidos, a maior criptomoeda do mundo voltou à faixa dos US$ 44 mil. Nesta manhã, o Bitcoin tem queda de 1,1%, cotado a US$ 44.412 em 24 horas.",
-   "title_pt": "Bitcoin hoje: BTC cai para US$ 44 mil enquanto ETFs superam US$ 1 bilhão em perdas",
-   "summary_pt": "Bitcoin não consegue sustentar ganhos da véspera, enquanto Japão eleva juros ao maior nível em 31 anos e ETFs acumulam mais saídas",
-   "lead_pt": "O Bitcoin (BTC) volta a operar em queda nesta sexta-feira (18), dando sinais de que a recuperação do mercado de criptomoedas ainda está longe de se consolidar. Após superar os US$ 46 mil na quinta-feira (17), impulsionada pela disparada das ações de tecnologia nos Estados Unidos, a maior criptomoeda do mundo voltou à faixa dos US$ 44 mil. Nesta manhã, o Bitcoin tem queda de 1,1%, cotado a US$ 44.412 em 24 horas.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
