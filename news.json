@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:00:59.187477Z",
+ "updated_at": "2026-12-19T01:00:47.899799Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -25,6 +25,22 @@
    "summary_pt": "De acordo com estatísticas divulgadas no dia 19 pelo Escritório de Análise da Divisão de Gestão de Investimentos da SEC dos EUA, o saldo líquido de ativos dos fundos mútuos de mercado monetário (MMFs) tokenizados registrados na SEC em novembro totalizou US$ 3,011 bilhões, ultrapassando US$ 3 bilhões pela primeira vez. O fluxo líquido de entrada foi de US$ 510 milhões.",
    "lead_pt": "Pontos-chave deste artigo Os fluxos líquidos para os fundos do mercado monetário (FMM) do governo totalizaram US$ 546 milhões. O patrimônio líquido dos FMM tokenizados aumentou 20,4% em relação ao mês anterior, ultrapassando US$ 3 bilhões. Segundo as estatísticas mensais divulgadas no dia 19 pelo Departamento de Análise da Divisão de Investimentos da Comissão de Valores Mobiliários dos Estados Unidos (SEC), o patrimônio líquido dos fundos do mercado monetário (FMM) tokenizados registrados na SEC em novembro atingiu US$ 3,011 bilhões, superando US$ 3 bilhões pela primeira vez nos dados compilados pela SEC.",
    "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "ffbc1e2f57bd",
+   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-18T23:42:28Z",
+   "title_orig": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Sargento do Exército que ganhou US$ 400 mil na operação de Maduro na Polymarket foi condenado por fraude eletrônica",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
    "coin": null
   },
   {
@@ -954,22 +970,6 @@
    "lead_pt": "Os pontos principais deste artigo: Proposta de um sistema no qual as associações setoriais verificam e divulgam a conformidade das carteiras com os requisitos. Também inclui a obrigatoriedade de exportação de chaves e de meios de saída. Proposta de regulamentação para carteiras de autocustódia. No dia 18, a Japan Crypto Asset Business Association (JCBA) apresentou, na 4ª reunião do \"Seminário sobre Abordagens para as Finanças Digitais e Descentralizadas\" da Agência de Serviços Financeiros, uma proposta de regulamentação para carteiras de autocustódia, intitulada \"Carteiras Qualificadas\"...",
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "2386b2fb58b5",
-   "url": "https://www.btc-echo.de/news/964-millionen-us-dollar-us-justiz-geht-gegen-bitcoin-konzern-von-jack-dorsey-vor-242741/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T08:12:37Z",
-   "title_orig": "964 Millionen US-Dollar: US-Justiz geht gegen Bitcoin-Konzern von Jack Dorsey vor",
-   "summary_orig": "Block hat bewusst Kontrollmechanismen abgeschaltet, um schneller zu wachsen. Jetzt wird diese Rechnung teuer.",
-   "lead_orig": "",
-   "title_pt": "US$ 964 milhões: o Departamento de Justiça dos EUA toma medidas contra o grupo Bitcoin de Jack Dorsey",
-   "summary_pt": "A Block desativou deliberadamente os mecanismos de controle para crescer mais rapidamente. Agora, essa conta vai sair cara.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
