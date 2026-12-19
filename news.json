@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T16:01:09.747229Z",
+ "updated_at": "2026-12-19T17:00:58.835178Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c4ad1fb1e067",
+   "url": "https://www.btc-echo.de/news/krypto-steuer-in-frankreich-warum-sich-anleger-zu-frueh-freuen-koennten-242791/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T16:00:00Z",
+   "title_orig": "Krypto-Steuer in Frankreich: Warum sich Anleger zu früh freuen könnten",
+   "summary_orig": "Frankreichs Krypto-Anleger atmen auf, aber nur vorerst. Ein neuer Gesetzentwurf geht teils weiter als der gestrichene Plan.",
+   "lead_orig": "",
+   "title_pt": "Imposto sobre criptomoedas na França: por que os investidores podem estar comemorando cedo demais",
+   "summary_pt": "Os investidores em criptomoedas da França podem respirar aliviados, mas apenas por enquanto. Um novo projeto de lei vai, em parte, além do plano cancelado.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "7559e333d6f3",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-19T15:01:03Z",
+   "title_orig": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "summary_orig": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+   "lead_orig": "",
+   "title_pt": "Base e Arbitrum correm para tornar sua carteira de criptomoedas à prova de computação quântica até 2027",
+   "summary_pt": "As redes de escalonamento da Ethereum, Base e Arbitrum, estão pressionando por atualizações resistentes a computação quântica. Veja como as redes estão lidando com isso.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "494833e9a3a9",
    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -936,38 +968,6 @@
    "title_pt": "A Bitget obtém licença de Dubai para trading de criptomoedas spot e com margem",
    "summary_pt": "A Bitget planeja oferecer aos residentes elegíveis dos Emirados Árabes Unidos trading de margem com alavancagem de até 5x assim que receber a aprovação operacional necessária.",
    "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "1ebfe3605ec3",
-   "url": "https://www.btc-echo.de/news/13-jahre-hodl-wie-ein-betrunkener-bitcoin-anleger-krypto-geschichte-schrieb-242770/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T14:30:00Z",
-   "title_orig": "13 Jahre HODL: Wie ein betrunkener Bitcoin-Anleger Krypto-Geschichte schrieb",
-   "summary_orig": "Als 2013 alle verkauften, entschied sich ein User fürs Durchhalten. Sein Tippfehler wurde zum Leitspruch der Szene.",
-   "lead_orig": "",
-   "title_pt": "13 anos de HODL: como um investidor bêbado de Bitcoin fez história no mundo das criptomoedas",
-   "summary_pt": "Quando todos venderam em 2013, um usuário decidiu segurar. Seu erro de digitação se tornou o lema da cena.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "c61e5d1e2b42",
-   "url": "https://livecoins.com.br/fbi-revela-que-hackers-norte-coreanos-usaram-empresa-ficticia-para-oferecer-falsas-vagas-de-emprego-e-roubar-criptomoedas/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T14:01:20Z",
-   "title_orig": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
-   "summary_orig": "FBI afirma que a campanha da CITA Lab foi derrubada ainda em outubro, mas hackers podem estar criando novas empresas de fachada",
-   "lead_orig": "O FBI revelou nesta quinta-feira (17) que hackers norte-coreanos operavam uma empresa fictícia chamada CITA Lab para oferecer falsas vagas de emprego para funcionários de empresas de criptomoedas. O objetivo seria infectar os computadores dessas pessoas, levando ao roubo de fundos.",
-   "title_pt": "FBI revela que hackers norte-coreanos usaram empresa fictícia para oferecer falsas vagas de emprego e roubar criptomoedas",
-   "summary_pt": "FBI afirma que a campanha da CITA Lab foi derrubada ainda em outubro, mas hackers podem estar criando novas empresas de fachada",
-   "lead_pt": "O FBI revelou nesta quinta-feira (17) que hackers norte-coreanos operavam uma empresa fictícia chamada CITA Lab para oferecer falsas vagas de emprego para funcionários de empresas de criptomoedas. O objetivo seria infectar os computadores dessas pessoas, levando ao roubo de fundos.",
    "category": "mercado",
    "coin": null
   }
