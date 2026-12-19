@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:00:49.694674Z",
+ "updated_at": "2026-12-19T11:00:50.523472Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b65715c43723",
+   "url": "https://www.btc-echo.de/news/so-verschenkst-du-bitcoin-an-weihnachten-242781/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T10:00:00Z",
+   "title_orig": "Bitcoin verschenken: Warum BTC dieses Jahr ein besonders günstiges Weihnachtsgeschenk ist",
+   "summary_orig": "Bitcoin kostet so wenig wie lange nicht mehr. Wer zu Weihnachten BTC verschenkt, bekommt dieses Jahr deutlich mehr fürs Geld. So gelingt die Übergabe per Börse, QR-Code oder Hardware Wallet – und das gilt bei der Steuer.",
+   "lead_orig": "",
+   "title_pt": "Dar Bitcoin de presente: por que o BTC é um presente de Natal especialmente vantajoso este ano",
+   "summary_pt": "O Bitcoin não custa tão pouco há muito tempo. Quem presentear com BTC no Natal vai ter um retorno muito maior pelo dinheiro investido este ano. Veja como fazer a transferência por meio de uma corretora, código QR ou carteira de hardware – e o que vale para o imposto.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "e979917f1e16",
    "url": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco/",
@@ -954,22 +970,6 @@
    "lead_pt": "Desenvolvedores do Bitcoin (BTC) apresentaram na quinta-feira (17) uma nova proposta para reforçar a segurança da maior criptomoeda do mundo diante dos avanços da computação quântica e da inteligência artificial . Batizada de Waystone, a iniciativa prevê a introdução de novos tipos de endereços que permitiriam aos usuários proteger seus bitcoins com diferentes sistemas criptográficos.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "2213cd53362c",
-   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T12:00:07Z",
-   "title_orig": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "summary_orig": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-   "lead_orig": "",
-   "title_pt": "A Aave considera uma contribuição de US$ 53 milhões do tesouro para quitar a dívida da Kelp na Ethereum",
-   "summary_pt": "A receita de liquidação proveniente da onda de vendas de dezembro ajudou a Aave a suprir o déficit de financiamento na Ethereum, mas ainda há um déficit de US$ 40 milhões na Arbitrum.",
-   "lead_pt": null,
-   "category": "defi",
-   "coin": "ETH"
   }
  ]
 }
