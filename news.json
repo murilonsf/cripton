@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:00:49.024344Z",
+ "updated_at": "2026-12-19T10:00:49.694674Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e979917f1e16",
+   "url": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-19T09:21:06Z",
+   "title_orig": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
+   "summary_orig": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade",
+   "lead_orig": "A S&P Global Ratings atribuiu nota 1 ao Ethereum em sua avaliação de risco para redes blockchain, a melhor pontuação da escala de um a seis da agência . No relatório de quarta-feira (16), a classificadora analisou as quatro redes que concentram a maior parte dos cofres de empréstimos descentralizados e colocou o Ethereum à frente de Solana e Arbitrum, ambas com nota 2, e da Base, que terminou com nota 3.",
+   "title_pt": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
+   "summary_pt": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade",
+   "lead_pt": "A S&P Global Ratings atribuiu nota 1 ao Ethereum em sua avaliação de risco para redes blockchain, a melhor pontuação da escala de um a seis da agência . No relatório de quarta-feira (16), a classificadora analisou as quatro redes que concentram a maior parte dos cofres de empréstimos descentralizados e colocou o Ethereum à frente de Solana e Arbitrum, ambas com nota 2, e da Base, que terminou com nota 3.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "9f1de29dd4a7",
+   "url": "https://www.btc-echo.de/news/bitcoin-entwickler-streichen-umstrittene-tripwire-regel-aus-quanten-upgrade-242796/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T09:19:27Z",
+   "title_orig": "Bitcoin-Entwickler streichen umstrittene Tripwire-Regel aus Quanten-Upgrade",
+   "summary_orig": "Eine Regel hätte im Ernstfall automatisch Bitcoin-Ausgabewege gesperrt. Nach heftiger Kritik ist sie jetzt vom Tisch.",
+   "lead_orig": "",
+   "title_pt": "Desenvolvedores de Bitcoin removem a controversa regra Tripwire da atualização quântica",
+   "summary_pt": "Em caso de emergência, uma regra teria bloqueado automaticamente os canais de emissão de Bitcoins. Após fortes críticas, ela agora está fora de questão.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "fefe8aebcf92",
    "url": "https://www.btc-echo.de/news/bitcoin-steigt-auf-47-100-us-dollar-das-steckt-dahinter-242794/",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "defi",
    "coin": "ETH"
-  },
-  {
-   "id": "4cf266a36a41",
-   "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T11:40:30Z",
-   "title_orig": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "summary_orig": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-   "lead_orig": "",
-   "title_pt": "Desenvolvedores de Bitcoin lançam o \"Tripwire\" no plano de atualização revisado para a era quântica, apelidado de \"Waystone\"",
-   "summary_pt": "Pieter Wuille disse que a proposta revisada prioriza a fácil adoção de uma criptografia mais forte, após a resistência aos planos de desativá-la no futuro.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "91eb40ac645b",
-   "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T11:03:17Z",
-   "title_orig": "OKX credits regulated derivatives for its European volume surge",
-   "summary_orig": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-   "lead_orig": "",
-   "title_pt": "A OKX atribui o aumento do seu volume na Europa aos derivativos regulamentados",
-   "summary_pt": "A Coinbase e a Kraken também expandiram as ofertas regulamentadas de derivativos de criptomoedas na Europa, à medida que as exchanges competem pelos traders da região.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
