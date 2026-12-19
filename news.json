@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:00:53.663931Z",
+ "updated_at": "2026-12-19T13:00:55.622177Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,38 @@
  ],
  "items": [
   {
+   "id": "dccfb96792c9",
+   "url": "https://www.btc-echo.de/news/400-000-us-dollar-mit-krypto-wette-auf-polymarket-us-soldat-wegen-betrugs-verurteilt-242801/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T12:30:00Z",
+   "title_orig": "400.000 US-Dollar mit Krypto-Wette auf Polymarket: US-Soldat wegen Betrugs verurteilt",
+   "summary_orig": "Er war an der Festnahme Maduros beteiligt und wettete vorher darauf. Jetzt hat eine Jury in New York entschieden.",
+   "lead_orig": "",
+   "title_pt": "US$ 400 mil com apostas em criptomoedas no Polymarket: soldado americano condenado por fraude",
+   "summary_pt": "Ele esteve envolvido na prisão de Maduro e apostou nisso antes. Agora, um júri em Nova York tomou uma decisão.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "40e483dbcf48",
+   "url": "https://portaldobitcoin.uol.com.br/o-alerta-do-governo-dos-eua-derrubou-o-bitcoin-o-que-a-ia-realmente-descobriu/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-19T12:02:00Z",
+   "title_orig": "O alerta do governo dos EUA derrubou o Bitcoin; o que a IA realmente descobriu?",
+   "summary_orig": "Uma ameaça real, mas sem data, encontrou um mercado já pressionado por juros e saída de ETFs. Separar as duas coisas muda a leitura do risco",
+   "lead_orig": "Em novembro, esta coluna descreveu como a invasão da Binance usou uma ferramenta interna de inteligência artificial da própria corretora para chegar aos sistemas de carteiras. Ali, a IA aparecia como acelerador de um ataque comum: engenharia social, credenciais, acesso. Um mês depois, ela voltou ao centro do mercado cripto por outro caminho, mais desconfortável.",
+   "title_pt": "O alerta do governo dos EUA derrubou o Bitcoin; o que a IA realmente descobriu?",
+   "summary_pt": "Uma ameaça real, mas sem data, encontrou um mercado já pressionado por juros e saída de ETFs. Separar as duas coisas muda a leitura do risco",
+   "lead_pt": "Em novembro, esta coluna descreveu como a invasão da Binance usou uma ferramenta interna de inteligência artificial da própria corretora para chegar aos sistemas de carteiras. Ali, a IA aparecia como acelerador de um ataque comum: engenharia social, credenciais, acesso. Um mês depois, ela voltou ao centro do mercado cripto por outro caminho, mais desconfortável.",
+   "category": "regulamentacao",
+   "coin": "BTC"
+  },
+  {
    "id": "1ef172de8f13",
    "url": "https://www.btc-echo.de/news/bitcoin-boden-bei-40-000-us-dollar-cryptoquant-ceo-haelt-auch-30-000-fuer-moeglich-242793/",
    "source": "BTC-ECHO",
@@ -21,8 +53,8 @@
    "title_orig": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
    "summary_orig": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "O Bitcoin vai estabilizar em US$ 40 mil? O CEO da CryptoQuant também considera 30 mil dólares como uma possibilidade",
+   "summary_pt": "O clima no mercado de criptomoedas está tão ruim quanto raramente visto. Duas empresas de análise calcularam onde poderia estar o fundo do poço do Bitcoin.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -37,9 +69,9 @@
    "title_orig": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
    "summary_orig": "ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。",
    "lead_orig": "この記事のポイント1月末までの「耐量子」草案が試金石に30日間の実現損失、少なくとも過去6年で最大ビットコインは5年前の価格水準に米資産運用会社ヴァンエックは17日、暗号資産（仮想通貨）ビットコイン（BTC）の足元の状況を分析し、今後を展望するレポートを発表した。",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "VanEck: A perspectiva de 12 meses para o Bitcoin é \"cautelosamente otimista\", com foco no progresso da resistência quântica",
+   "summary_pt": "A VanEck divulgou que sua perspectiva para o Bitcoin nos próximos 12 meses é \"cautelosamente otimista\". Após analisar o contexto da queda de 37% em 30 dias, a empresa apontou que o projeto de lei de resistência quântica do final de janeiro será um teste decisivo.",
+   "lead_pt": "O ponto principal deste artigo é que o projeto de lei \"Resistência Quântica\", que deve ser apresentado até o final de janeiro, será um teste decisivo. Em 30 dias, houve uma perda realizada, a maior em pelo menos seis anos. O Bitcoin está no nível de preço de cinco anos atrás. No dia 17, a VanEck, uma gestora de ativos dos Estados Unidos, publicou um relatório analisando a situação atual do criptoativo (moeda virtual) Bitcoin (BTC) e apresentando perspectivas para o futuro.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -936,38 +968,6 @@
    "title_pt": "Venda de detentores de Bitcoin de longo prazo, na verdade, é cerca de metade do que parece — Galaxy",
    "summary_pt": "A Galaxy Research analisou que cerca de metade dos indicadores on-chain, que indicam que os detentores de Bitcoin em longo prazo venderam 1,33 milhão de BTC em 16 dias, se deve a transferências de endereços, como as da Binance. O prejuízo realizado de US$ 7,69 bilhões em 16 de dezembro também se mantém em US$ 1,93 bilhão após o ajuste.",
    "lead_pt": "Os pontos principais deste artigo são: Venda de 1,33 milhão de BTC por detentores de longo prazo, cerca de metade foi transferida para outros endereços. Perdas realizadas em 16 de dezembro. Após o ajuste, o valor caiu de US$ 7,69 bilhões para US$ 1,93 bilhão. A proporção da oferta com chaves públicas expostas diminuiu para 28,7%. Venda por detentores de longo prazo, cerca de metade foi transferida. Empresa de criptomoedas Galaxy. O departamento de pesquisa da Galaxy, Galaxy Research, divulgou em 18 de dezembro que os indicadores on-chain, que mostram as vendas e as perdas realizadas por detentores de longo prazo de Bitcoin (BTC), estão...",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "249562d0fa6f",
-   "url": "https://www.btc-echo.de/news/machtkampf-bei-cardano-community-stellt-sich-gegen-hoskinsons-umbauplaene-242762/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T13:00:00Z",
-   "title_orig": "Machtkampf bei Cardano: Community stellt sich gegen Hoskinsons Umbaupläne",
-   "summary_orig": "Die Community stimmt bis Sonntag über ein Millionen-Budget für Konferenzen ab. Die ersten Ergebnisse sind eindeutig.",
-   "lead_orig": "",
-   "title_pt": "Luta pelo poder na Cardano: a comunidade se opõe aos planos de reestruturação de Hoskinson",
-   "summary_pt": "Até domingo, a comunidade votará em um orçamento milionário para conferências. Os primeiros resultados são claros.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "ADA"
-  },
-  {
-   "id": "b5248c7b5e9f",
-   "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T12:55:58Z",
-   "title_orig": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "summary_orig": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-   "lead_orig": "",
-   "title_pt": "Por que a zona de US$ 40 mil do Bitcoin é \"um nível a ser observado, e não uma linha a ser defendida\"",
-   "summary_pt": "Os grandes compradores estão se posicionando abaixo dos níveis mais baixos recentes do Bitcoin, afirmou a Glassnode, e muito menos detentores estão vendendo moedas com prejuízo do que há duas semanas.",
-   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   }
