@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:00:55.622177Z",
+ "updated_at": "2026-12-19T14:00:49.353758Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "165bebf09529",
+   "url": "https://livecoins.com.br/anbima-nove-em-cada-dez-gestoras-estao-nos-mais-altos-niveis-de-maturidade-em-governanca-mostra-pesquisa/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-19T13:12:21Z",
+   "title_orig": "Anbima: nove em cada dez gestoras estão nos mais altos níveis de maturidade em governança, mostra pesquisa",
+   "summary_orig": "Levantamento inédito destaca resultados em conduta, estrutura de governança e governança dos fundos de investimento",
+   "lead_orig": "Nove em cada dez gestoras de recursos (91%) no Brasil apresentam nível avançado de maturidade em governança corporativa, indo além das exigências de regulação e autorregulação do setor. É o que mostra pesquisa inédita da Anbima (Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais).",
+   "title_pt": "Anbima: nove em cada dez gestoras estão nos mais altos níveis de maturidade em governança, mostra pesquisa",
+   "summary_pt": "Levantamento inédito destaca resultados em conduta, estrutura de governança e governança dos fundos de investimento",
+   "lead_pt": "Nove em cada dez gestoras de recursos (91%) no Brasil apresentam nível avançado de maturidade em governança corporativa, indo além das exigências de regulação e autorregulação do setor. É o que mostra pesquisa inédita da Anbima (Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais).",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "b69a976a881e",
+   "url": "https://www.btc-echo.de/news/worldcoin-kurs-springt-um-17-prozent-treibt-der-openai-boersengang-die-wld-rallye-an-242798/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-19T13:00:00Z",
+   "title_orig": "Worldcoin-Kurs springt um 17 Prozent: Treibt der OpenAI-Börsengang die WLD-Rallye an?",
+   "summary_orig": "Worldcoin legt um 17 Prozent zu, denn OpenAI-Börsenpläne rücken WLD ins Rampenlicht. Welche Kursmarken jetzt entscheidend sind.",
+   "lead_orig": "Schwarze Worldcoin-Münze vor einem neon-grünen Kursdiagramm. Im Vordergrund liegt eine glänzende, dunkle Krypto-Münze mit dem markanten Worldcoin-Logo, umgeben von unscharfen Münzen. Im Hintergrund verläuft ein leuchtend grüner Chart mit Kursschwankungen, wodurch eine futuristische Finanz- und Trading-Atmosphäre entsteht. Dramatische Beleuchtung, geringe Tiefenschärfe und ein moderner Hightech-Look.",
+   "title_pt": "O preço do Worldcoin sobe 17%: o IPO da OpenAI está impulsionando a alta do WLD?",
+   "summary_pt": "O Worldcoin sobe 17%, pois os planos da OpenAI de abrir o capital colocam o WLD em destaque. Quais são os níveis de preço cruciais agora.",
+   "lead_pt": "Moeda preta da Worldcoin diante de um gráfico de preços verde neon. Em primeiro plano, há uma criptomoeda brilhante e escura com o marcante logotipo da Worldcoin, cercada por moedas desfocadas. Ao fundo, há um gráfico verde brilhante com flutuações de preços, criando uma atmosfera futurista de finanças e trading. Iluminação dramática, pouca profundidade de campo e um visual moderno de alta tecnologia.",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "dccfb96792c9",
    "url": "https://www.btc-echo.de/news/400-000-us-dollar-mit-krypto-wette-auf-polymarket-us-soldat-wegen-betrugs-verurteilt-242801/",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "719e087891e2",
-   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T13:07:43Z",
-   "title_orig": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "summary_orig": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-   "lead_orig": "",
-   "title_pt": "Morning Minute: A Anthropic oferece US$ 100 milhões para testar as ideias de biologia do Claude",
-   "summary_pt": "As descobertas da IA estão se expandindo para a biologia, mas desta vez ela não vai tirar o emprego dos cientistas — na verdade, é o contrário.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "829377fdadcf",
-   "url": "https://coinpost.jp/?p=752776",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T13:00:17Z",
-   "title_orig": "ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー",
-   "summary_orig": "ギャラクシー・リサーチは、ビットコイン長期保有者が16日間で133万BTCを売ったとするオンチェーン指標の約半分が、バイナンスなどのアドレス移行によるものと分析。12月16日の実現損失76.9億ドルも、補正後は19.3億ドルにとどまる。",
-   "lead_orig": "この記事のポイント長期保有者の売り133万BTC、約半分はアドレス移行12月16日の実現損失、補正後は76.9億ドルから19.3億ドルに公開鍵が露出した供給の比率は28.7％に低下長期保有者の売り、約半分は移行仮想通貨企業ギャラクシーの調査部門ギャラクシー・リサーチは18日、ビットコイン（BTC）の長期保有者の売りや実現損失を示すオンチェーン指標が、取…",
-   "title_pt": "Venda de detentores de Bitcoin de longo prazo, na verdade, é cerca de metade do que parece — Galaxy",
-   "summary_pt": "A Galaxy Research analisou que cerca de metade dos indicadores on-chain, que indicam que os detentores de Bitcoin em longo prazo venderam 1,33 milhão de BTC em 16 dias, se deve a transferências de endereços, como as da Binance. O prejuízo realizado de US$ 7,69 bilhões em 16 de dezembro também se mantém em US$ 1,93 bilhão após o ajuste.",
-   "lead_pt": "Os pontos principais deste artigo são: Venda de 1,33 milhão de BTC por detentores de longo prazo, cerca de metade foi transferida para outros endereços. Perdas realizadas em 16 de dezembro. Após o ajuste, o valor caiu de US$ 7,69 bilhões para US$ 1,93 bilhão. A proporção da oferta com chaves públicas expostas diminuiu para 28,7%. Venda por detentores de longo prazo, cerca de metade foi transferida. Empresa de criptomoedas Galaxy. O departamento de pesquisa da Galaxy, Galaxy Research, divulgou em 18 de dezembro que os indicadores on-chain, que mostram as vendas e as perdas realizadas por detentores de longo prazo de Bitcoin (BTC), estão...",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
