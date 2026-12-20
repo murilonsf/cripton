@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T15:00:53.421690Z",
+ "updated_at": "2026-12-20T16:00:52.782429Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,38 @@
  ],
  "items": [
   {
+   "id": "7dcb6ae62422",
+   "url": "https://portaldobitcoin.uol.com.br/de-leitura-labial-a-senhas-de-celular-novo-chatgpt-esta-cada-vez-mais-assustador/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-20T15:02:00Z",
+   "title_orig": "De leitura labial a senhas de celular: novo ChatGPT está cada vez mais assustador",
+   "summary_orig": "Testes com o GPT-6.3 Astra indicam que a nova IA da OpenAI pode deduzir informações ocultas em vídeos e reconstruir documentos destruídos",
+   "lead_orig": "Aparentemente, esconder a tela do celular de uma câmera, silenciar um vídeo ou passar um documento confidencial por um triturador de papel pode não ser suficiente para manter seus segredos a salvo do ChatGPT .",
+   "title_pt": "De leitura labial a senhas de celular: novo ChatGPT está cada vez mais assustador",
+   "summary_pt": "Testes com o GPT-6.3 Astra indicam que a nova IA da OpenAI pode deduzir informações ocultas em vídeos e reconstruir documentos destruídos",
+   "lead_pt": "Aparentemente, esconder a tela do celular de uma câmera, silenciar um vídeo ou passar um documento confidencial por um triturador de papel pode não ser suficiente para manter seus segredos a salvo do ChatGPT .",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "5c23c34e3191",
+   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T15:01:04Z",
+   "title_orig": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "summary_orig": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+   "lead_orig": "",
+   "title_pt": "A Coreia do Norte pode esvaziar uma exchange de criptomoedas em minutos. O saque ainda leva meses",
+   "summary_pt": "A Chainalysis afirma que a Coreia do Norte agora transfere stablecoins roubadas em questão de minutos usando pontes entre blockchains, misturadores e automação — mas congelamentos mais rápidos bloquearam uma parcela recorde do saque da Binance em outubro.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
    "id": "7b1d48122731",
    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -21,8 +53,8 @@
    "title_orig": "How the fight against financial crime is helping criminals",
    "summary_orig": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Como o combate ao crime financeiro está ajudando os criminosos",
+   "summary_pt": "Um endereço vazado e um saldo de Bitcoin podem tornar alguém alvo de crimes violentos, e as autoridades fiscais do Reino Unido devem explicar como estão lidando com esse risco.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -938,38 +970,6 @@
    "lead_pt": "O Bitcoin está sendo negociado logo acima de uma crescente barreira de ordens de compra, e os detentores parecem menos dispostos a vender com prejuízo, de acordo com a empresa de análise on-chain Glassnode. A principal criptomoeda estava sendo negociada em torno de US$ 44.300 na manhã de sexta-feira, acumulando uma queda de 2,8% nas últimas 24 horas e de 5% na última semana.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "28655c6f3006",
-   "url": "https://livecoins.com.br/binance-proibe-transacoes-com-kucoin-e-outras-17-plataformas-de-criptomoedas-apos-sancoes-da-uniao-europeia/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T18:17:27Z",
-   "title_orig": "Binance proíbe transações com Kucoin e outras 17 plataformas de criptomoedas após sanções da União Europeia",
-   "summary_orig": "Binance já havia bloqueado depósitos e saques da MEXC em novembro, também por questões regulatórias",
-   "lead_orig": "A Binance, maior corretora de criptomoedas do mundo, anunciou nesta sexta-feira (18) que estará deixando de processar transações de criptomoedas com a KuCoin e outras 17 plataformas. A decisão está ligada às sanções anunciadas pela União Europeia nesta quinta-feira (17) . O texto recomenda que usuários não enviem, nem recebam, direta ou indiretamente, criptomoedas das empresas mencionadas.",
-   "title_pt": "Binance proíbe transações com Kucoin e outras 17 plataformas de criptomoedas após sanções da União Europeia",
-   "summary_pt": "Binance já havia bloqueado depósitos e saques da MEXC em novembro, também por questões regulatórias",
-   "lead_pt": "A Binance, maior corretora de criptomoedas do mundo, anunciou nesta sexta-feira (18) que estará deixando de processar transações de criptomoedas com a KuCoin e outras 17 plataformas. A decisão está ligada às sanções anunciadas pela União Europeia nesta quinta-feira (17) . O texto recomenda que usuários não enviem, nem recebam, direta ou indiretamente, criptomoedas das empresas mencionadas.",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "f43bc4e509a3",
-   "url": "https://livecoins.com.br/stj-solta-fundador-da-onilx-da-prisao-fabio-lino-com-tornozeleira-e-veto-a-criptomoedas/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T18:00:01Z",
-   "title_orig": "STJ solta fundador da OnilX da prisão, Fábio Lino, com tornozeleira e veto a criptomoedas",
-   "summary_orig": "Investigado na Operação Iznop por movimentação de mais de R$ 977 milhões terá de entregar passaportes em 24 horas e deixar o comando do grupo",
-   "lead_orig": "O Superior Tribunal de Justiça (STJ) determinou nesta sexta-feira (18) a soltura de Fábio Lino de Almeida, fundador e líder do conglomerado Onil e OnilX , investigado na Operação Iznop por suspeita de pirâmide financeira e lavagem de dinheiro com criptomoedas.",
-   "title_pt": "STJ solta fundador da OnilX da prisão, Fábio Lino, com tornozeleira e veto a criptomoedas",
-   "summary_pt": "Investigado na Operação Iznop por movimentação de mais de R$ 977 milhões terá de entregar passaportes em 24 horas e deixar o comando do grupo",
-   "lead_pt": "O Superior Tribunal de Justiça (STJ) determinou nesta sexta-feira (18) a soltura de Fábio Lino de Almeida, fundador e líder do conglomerado Onil e OnilX , investigado na Operação Iznop por suspeita de pirâmide financeira e lavagem de dinheiro com criptomoedas.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
