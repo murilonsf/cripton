@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:53:08.031325Z",
+ "updated_at": "2026-12-20T03:00:51.173712Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0bb6efb76e7d",
+   "url": "https://coinpost.jp/?p=752710",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-20T02:30:57Z",
+   "title_orig": "ビットコイン、一時700万円割れ マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
+   "summary_orig": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。米ハイテク株安とFRB高官のタカ派発言を背景にBTC円は一時690万円まで下落し、現物ETFからも5営業日連続で資金が純流出。23日発表のPCEデフレーターや米中関係の行方を見極めながら、二番底形成と760万円台回復を目指す展開となるか注目される。",
+   "lead_orig": "今週の週次レポート国内大手取引所bitbankのアナリスト長谷川氏が、今週の暗号資産（仮想通貨）ビットコインチャートを図解し、今後の展望を読み解く。bitbankアナリスト分析（寄稿：長谷川友哉）今週の週次レポート：今週のビットコイン（BTC）対円相場は、米ハイテク株安や米連邦準備制度理事会（FRB）高官のタカ派発言を背景に、一時7…",
+   "title_pt": "Bitcoin cai temporariamente abaixo de ¥ 7 milhões. O foco está nos resultados financeiros da Micron e no anúncio do PCE no dia 23. | Artigo de um analista da bitbank",
+   "summary_pt": "O analista da bitbank, Sr. Hasegawa, comenta sobre o preço do Bitcoin nesta semana. Em meio à queda das ações de empresas de tecnologia dos EUA e às declarações hawkish de autoridades do Fed, o BTC caiu temporariamente para ¥ 6,9 milhões, com saídas líquidas de recursos dos ETFs de ativos físicos por cinco dias úteis consecutivos. Enquanto se avalia o deflator do PCE, divulgado no dia 23, e o rumo das relações entre os Estados Unidos e a China, será interessante observar se o cenário apontará para a formação de um segundo fundo e a recuperação para a faixa de 7,6 milhões de ienes.",
+   "lead_pt": "No relatório semanal desta semana, o analista Hasegawa, da bitbank, uma das principais corretoras do Japão, ilustra o gráfico do Bitcoin (criptomoeda) desta semana e interpreta as perspectivas futuras. Análise do analista da bitbank (contribuição: Tomoya Hasegawa) Relatório semanal desta semana: Nesta semana, o Bitcoin (BTC) em relação ao iene caiu temporariamente para 7... devido à queda das ações de empresas de tecnologia dos EUA e às declarações hawkish de autoridades do Federal Reserve (Fed).",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "c4b7d8b64160",
    "url": "https://coinpost.jp/?p=752743",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "7d3b085c96b0",
-   "url": "https://www.btc-echo.de/news/quantencomputer-mehr-als-41-milliarden-xrp-potenziell-gefaehrdet-242748/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T16:00:00Z",
-   "title_orig": "Quantencomputer: Mehr als 41 Milliarden XRP potenziell gefährdet",
-   "summary_orig": "Mehr als 60 Prozent der XRP-Guthaben könnten künftig zur Zielscheibe von Quantenangriffen werden. Doch die Suche nach einer Sicherheitslösung stößt bislang auf technische Hürden. Ist dieses Gespräch bisher hilfreich?",
-   "lead_orig": "",
-   "title_pt": "Computadores quânticos: mais de 41 bilhões de XRP potencialmente em risco",
-   "summary_pt": "Mais de 60% dos saldos de XRP podem se tornar alvo de ataques quânticos no futuro. No entanto, a busca por uma solução de segurança tem enfrentado obstáculos técnicos até agora. Esta conversa está sendo útil até agora?",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "XRP"
   }
  ]
 }
