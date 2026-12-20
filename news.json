@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:00:49.196623Z",
+ "updated_at": "2026-12-20T23:00:59.584350Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "615f83c7d3fc",
+   "url": "https://coinpost.jp/?p=752912",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-20T22:51:28Z",
+   "title_orig": "超党派のSEC・CFTC委員4人承認 トークン化と予測市場に影響も",
+   "summary_orig": "米上院は20日、SECとCFTCの委員4人を承認した。民主・共和から1人ずつ加わり、CFTCは委員長1人の体制が終わる。SECはトークン化証券のイノベーション免除、CFTCは予測市場をめぐる州との対立を抱える。",
+   "lead_orig": "この記事のポイントSECの民主党委員、1月以来の復帰就任後はトークン化免除や予測市場の判断に参加SECとCFTCに新委員4人米上院は20日（米国時間）の本会議で、トランプ大統領が指名した米証券取引委員会（SEC）と米商品先物取引委員会（CFTC）の委員4人を承認した。",
+   "title_pt": "Aprovação de quatro comissários bipartidários da SEC e da CFTC também afeta a tokenização e os mercados de previsão",
+   "summary_pt": "No dia 20, o Senado dos EUA aprovou quatro comissários para a SEC e a CFTC. Com a adição de um membro do Partido Democrata e um do Partido Republicano, a CFTC deixará de ter apenas um presidente. A SEC enfrenta a isenção de inovação para valores mobiliários tokenizados, e a CFTC enfrenta um conflito com os estados em relação aos mercados de previsão.",
+   "lead_pt": "O ponto principal deste artigo É que, desde janeiro, a comissária democrata da SEC retornou ao cargo e, após sua posse, participou das decisões sobre isenções de tokenização e mercados de previsão. O Senado dos Estados Unidos aprovou, em sessão plenária no dia 20 (horário dos EUA), quatro novos comissários para a Comissão de Valores Mobiliários dos Estados Unidos (SEC) e a Comissão de Negociação de Futuros de Commodities dos Estados Unidos (CFTC), nomeados pelo presidente Trump.",
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "83cd8ea87eeb",
+   "url": "https://coinpost.jp/?p=752909",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-20T22:22:15Z",
+   "title_orig": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷 量子対策の拙速に警鐘",
+   "summary_orig": "ストラテジーのセイラー会長が21日、サトシ・ナカモトの初期採掘報酬が眠る公開鍵2万1,954個は約18年間1つも解読されていないとする論考を公開。古典計算の物理的限界を示し、耐量子署名は任意の選択肢として導入すべきだと主張した。",
+   "lead_orig": "この記事のポイント推定110万BTC、約500億ドル相当が手つかず耐量子署名は任意導入、ハードフォーク不要と主張サトシの保有分を「鎧」と表現ストラテジーのマイケル・セイラー会長は21日、Xに長文の論考を投稿し、ビットコイン（BTC）の楕円曲線暗号は古典コンピューターでは破れないと主張した。",
+   "title_pt": "O Sr. Saylor alerta sobre a pressa em adotar medidas quânticas, destacando que as chaves dos Bitcoins de Satoshi permanecem intactas há 18 anos.",
+   "summary_pt": "No dia 21, o presidente da Strategy, Adam Back, publicou um artigo afirmando que nenhuma das 21.954 chaves públicas que contêm as recompensas de mineração iniciais de Satoshi Nakamoto foi decifrada em cerca de 18 anos. Ele demonstrou os limites físicos da computação clássica e argumentou que as assinaturas resistentes a computação quântica deveriam ser introduzidas como uma opção.",
+   "lead_pt": "O ponto principal deste artigo é que cerca de 1,1 milhão de BTC, equivalentes a aproximadamente US$ 50 bilhões, permanecem intocados. A implementação de assinaturas quânticas resistentes é opcional, e não há necessidade de um hard fork. A participação de Satoshi é descrita como uma \"armadura\". No dia 21, Michael Saylor, presidente da MicroStrategy, publicou um longo artigo no X, argumentando que a criptografia de curva elíptica do Bitcoin (BTC) não pode ser quebrada por computadores clássicos.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "dc71b0cb4356",
    "url": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
@@ -876,22 +908,6 @@
    "coin": null
   },
   {
-   "id": "6504becab9e3",
-   "url": "https://coinpost.jp/?p=752834",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T21:20:21Z",
-   "title_orig": "カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却",
-   "summary_orig": "カナダの投資会社Tony G Corpは18日、購入したビットコインの半分を、購入時の平均価格より約11％低い水準で売却したと発表した。売却代金は約2.5億円で、一部で銅探査企業の株式を取得したとみられる。",
-   "lead_orig": "この記事のポイントビットコイン売却で約222万カナダドルを得た銅探査企業の株式37万5,000株を取得ビットコイン半分売却カナダ上場の投資会社TonyGCorp（旧HYLQストラテジー）は18日、10日に購入した72.12470881BTCのビットコインの半分を売却したと発表した。",
-   "title_pt": "A empresa de investimentos canadense Tony G Corp vendeu metade de seus Bitcoins por um preço abaixo do valor de compra",
-   "summary_pt": "A empresa de investimentos canadense Tony G Corp anunciou no dia 18 que vendeu metade dos Bitcoins que havia comprado por um preço cerca de 11% abaixo do preço médio no momento da compra. O valor da venda foi de aproximadamente 250 milhões de ienes, e acredita-se que parte dele tenha sido usado para adquirir ações de uma empresa de prospecção de cobre.",
-   "lead_pt": "Pontos principais deste artigo Uma empresa de exploração de cobre adquiriu 375 mil ações com cerca de CA$ 2,22 milhões obtidos da venda de Bitcoins Venda de metade dos Bitcoins A empresa de investimentos canadense TonyGCorp (anteriormente HYLQ Strategy), listada na bolsa de valores, anunciou no dia 18 que vendeu metade dos 72,12470881 Bitcoins adquiridos no dia 10.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "1e475403ede5",
    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -906,22 +922,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "ee69ae05a458",
-   "url": "https://coinpost.jp/?p=752835",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T20:55:23Z",
-   "title_orig": "マイクロソフト、量子コンピュータの暗号技術攻撃対策を2027年末に前倒し",
-   "summary_orig": "マイクロソフトが量子コンピュータの暗号攻撃への対策目標を、2029年から2027年末に前倒しした。マイクロソフトの技術責任者は、暗号アルゴリズムの棚卸しや脆弱なシステムの隔離を企業に勧め、詳細な計画を2027年1月下旬に示すと述べた。",
-   "lead_orig": "この記事のポイントマイクロソフト、詳細計画を2027年1月下旬に公表マイクロソフト幹部が脆弱システムの隔離を推奨対策期限を前倒し米国家安全保障局（NSA）が暗号技術の移行を急ぐよう求め、仮想通貨が売られる中、マイクロソフトは米国時間18日、製品とサービスを量子コンピュータによる暗号アルゴリズムへの攻撃から守る目標を、2029年から2…",
-   "title_pt": "Microsoft antecipa para o final de 2027 as medidas de proteção contra ataques de criptografia a computadores quânticos",
-   "summary_pt": "A Microsoft antecipou sua meta de se proteger contra ataques criptográficos de computadores quânticos de 2029 para o final de 2027. O diretor de tecnologia da Microsoft aconselhou as empresas a fazer um inventário de seus algoritmos de criptografia e isolar sistemas vulneráveis, afirmando que apresentará um plano detalhado no final de janeiro de 2027.",
-   "lead_pt": "Pontos-chave deste artigo: A Microsoft anunciará um plano detalhado no final de janeiro de 2027. Executivos da Microsoft recomendam o isolamento de sistemas vulneráveis. O prazo para as medidas foi antecipado. A Agência de Segurança Nacional dos Estados Unidos (NSA) pediu que a transição para tecnologias de criptografia fosse acelerada. Enquanto as criptomoedas estão sendo vendidas, a Microsoft anunciou, no dia 18 (horário dos EUA), que seu objetivo de proteger produtos e serviços contra ataques de computadores quânticos a algoritmos de criptografia será antecipado de 2029 para...",
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "38271a2837b9",
