@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:00:48.788077Z",
+ "updated_at": "2026-12-20T20:00:49.196623Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "dc71b0cb4356",
+   "url": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-20T19:45:03Z",
+   "title_orig": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
+   "summary_orig": "Ebook anual da Sherlock Communications traz ainda dados atualizados sobre quais as redes mais usadas na região e funções principais",
+   "lead_orig": "Mesmo com o mercado cripto enfrentando uma fase de baixa, o famoso “bear market”, o blockchain consegue se expandir e tem, na América Latina, um importante e diverso laboratório de casos de uso dessa tecnologia. Essa é uma das principais conclusões do novo relatório de blockchain da Sherlock Communications, agência de comunicação renomada e uma das principais vozes em blockchain e Web3 na América Latina.",
+   "title_pt": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
+   "summary_pt": "Ebook anual da Sherlock Communications traz ainda dados atualizados sobre quais as redes mais usadas na região e funções principais",
+   "lead_pt": "Mesmo com o mercado cripto enfrentando uma fase de baixa, o famoso “bear market”, o blockchain consegue se expandir e tem, na América Latina, um importante e diverso laboratório de casos de uso dessa tecnologia. Essa é uma das principais conclusões do novo relatório de blockchain da Sherlock Communications, agência de comunicação renomada e uma das principais vozes em blockchain e Web3 na América Latina.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "093007218c03",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T19:00:00Z",
+   "title_orig": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "summary_orig": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+   "lead_orig": "",
+   "title_pt": "Hodler’s Digest 2026: apocalipse da IA, ciclo do Bitcoin confirmado, Trump supera tudo",
+   "summary_pt": "Foi um ano de grandes expectativas e sonhos frustrados, com o Bitcoin e o setor de criptomoedas agora lutando pela própria existência. Retrospectiva do Hodler's Digest de 2026.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "d7be65550f79",
    "url": "https://www.btc-echo.de/news/darf-man-satoshis-bitcoin-einfach-einfrieren-das-sagt-die-btc-echo-redaktion-242699/",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "fd9884512da9",
-   "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T19:09:13Z",
-   "title_orig": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Otimista, a Equiniti planeja tornar as ações tradicionais conversíveis em ações digitais 24 horas por dia",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "014c14f4dab0",
-   "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T19:02:37Z",
-   "title_orig": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A Coinbase convoca o ex-CEO da Deribit, Luuk Strijers, para liderar a reestruturação dos negócios de exchange",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
