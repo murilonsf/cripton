@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:00:50.047050Z",
+ "updated_at": "2026-12-20T11:00:48.673359Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3e4f8502683a",
+   "url": "https://www.btc-echo.de/news/bitcoin-2027-das-ist-die-prognose-von-chatgpt-242751/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T10:00:00Z",
+   "title_orig": "Bitcoin 2027: Dieses Szenario könnte den Krypto-Winter beenden",
+   "summary_orig": "Wird ChatGPT eines Tages Satoshis Bitcoin stehlen? Die KI nennt ihre eigenen Grenzen und erklärt, warum Anleger nicht auf den perfekten Einstiegszeitpunkt warten sollten.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin em 2027: este cenário pode pôr fim ao inverno das criptomoedas",
+   "summary_pt": "Será que o ChatGPT vai roubar o Bitcoin de Satoshi um dia? A IA aponta suas próprias limitações e explica por que os investidores não devem esperar pelo momento perfeito para entrar.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "cfa13141d34f",
    "url": "https://www.btc-echo.de/news/krypto-streit-mit-den-trumps-das-steckt-hinter-dem-ehrlichen-fehler-242800/",
@@ -890,22 +906,6 @@
    "lead_pt": "O Superior Tribunal de Justiça (STJ) determinou nesta sexta-feira (18) a soltura de Fábio Lino de Almeida, fundador e líder do conglomerado Onil e OnilX , investigado na Operação Iznop por suspeita de pirâmide financeira e lavagem de dinheiro com criptomoedas.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "65da7a733a44",
-   "url": "https://www.btc-echo.de/news/jetzt-bitcoin-kaufen-diese-3-gruende-sprechen-dagegen-242687/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T18:00:00Z",
-   "title_orig": "Jetzt Bitcoin kaufen? Diese 3 Gründe sprechen dagegen",
-   "summary_orig": "Ein Bitcoin-Einstieg scheint derzeit so attraktiv wie schon lange nicht mehr. Aber nicht jeder sollte jetzt in die Kryptowährung investieren. Welche drei Gründe gegen einen Kauf sprechen.",
-   "lead_orig": "",
-   "title_pt": "Comprar Bitcoin agora? Estes 3 motivos falam contra isso",
-   "summary_pt": "Atualmente, investir em Bitcoin parece mais atraente do que nunca. Mas nem todo mundo deve investir em criptomoedas agora. Quais são os três motivos que desaconselham a compra?",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "81545e9c95af",
