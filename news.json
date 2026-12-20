@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T14:00:49.633881Z",
+ "updated_at": "2026-12-20T15:00:53.421690Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7b1d48122731",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T14:00:00Z",
+   "title_orig": "How the fight against financial crime is helping criminals",
+   "summary_orig": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "d8aa4c9eb19b",
    "url": "https://livecoins.com.br/binance-research-testa-agentes-de-ia-em-40-reunioes-do-fed-e-mostra-quais-sinais-funcionam-melhor/",
@@ -952,22 +968,6 @@
    "title_pt": "STJ solta fundador da OnilX da prisão, Fábio Lino, com tornozeleira e veto a criptomoedas",
    "summary_pt": "Investigado na Operação Iznop por movimentação de mais de R$ 977 milhões terá de entregar passaportes em 24 horas e deixar o comando do grupo",
    "lead_pt": "O Superior Tribunal de Justiça (STJ) determinou nesta sexta-feira (18) a soltura de Fábio Lino de Almeida, fundador e líder do conglomerado Onil e OnilX , investigado na Operação Iznop por suspeita de pirâmide financeira e lavagem de dinheiro com criptomoedas.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "81545e9c95af",
-   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T17:52:03Z",
-   "title_orig": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "summary_orig": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
-   "lead_orig": "",
-   "title_pt": "A Coinbase dispensa o provedor de verificação de identidade após violação de dados de clientes",
-   "summary_pt": "A Coinbase afirma que os fundos dos clientes permanecem seguros, mas parou de compartilhar informações com a empresa de verificação de identidade após uma violação de segurança ter afetado um número não divulgado de clientes da exchange de criptomoedas.",
-   "lead_pt": null,
    "category": "mercado",
    "coin": null
   }
