@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:00:54.568232Z",
+ "updated_at": "2026-12-20T00:53:08.031325Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c4b7d8b64160",
+   "url": "https://coinpost.jp/?p=752743",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-20T00:25:23Z",
+   "title_orig": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
+   "summary_orig": "今週は、仮想通貨ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。",
+   "lead_orig": "この一週間（12/12〜12/18）に最も注目の集まった暗号資産（仮想通貨）ニュースのまとめをお届けする。今週は、ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。",
+   "title_pt": "Notícias semanais sobre criptomoedas (18/12) | Resumo das medidas contra a computação quântica, do custo de mineração de BTC após o halving e da investigação de transações pela Receita Federal do Japão",
+   "summary_pt": "Esta semana, chamaram a atenção artigos sobre o ressurgimento do padrão de preços da criptomoeda Bitcoin antes do halving, a diminuição do número de Bitcoins com chaves públicas expostas e os custos de mineração de Bitcoin após o halving.",
+   "lead_pt": "Apresentamos um resumo das notícias sobre criptomoedas (moedas virtuais) que mais chamaram a atenção na última semana (de 12/12 a 18/12). Esta semana, chamaram a atenção artigos sobre o ressurgimento do padrão de preços do Bitcoin antes do halving, a diminuição do número de Bitcoins com chaves públicas expostas e os custos de mineração do Bitcoin após o halving.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "8b2909d948f9",
    "url": "https://portaldobitcoin.uol.com.br/congelar-os-bitcoins-de-satoshi-nakamoto-entenda-o-debate-que-divide-o-mercado-de-criptomoedas/",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "altcoins",
    "coin": "XRP"
-  },
-  {
-   "id": "60698cb38c6f",
-   "url": "https://livecoins.com.br/operacao-ciber-noel-cumpre-mandados-por-ataque-de-r-8-milhoes-a-fundos-e-lavagem-com-criptomoedas/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T15:44:55Z",
-   "title_orig": "Operação Ciber Noel cumpre mandados por ataque de R$ 8 milhões a fundos e lavagem com criptomoedas",
-   "summary_orig": "Delegado da Divisão de Crimes Cibernéticos destacou que transações com criptomoedas deixam vestígios sob rastreamento",
-   "lead_orig": "A Polícia Civil de São Paulo deflagrou na quinta-feira (17) a Operação Ciber Noel contra uma organização criminosa suspeita de invadir uma instituição financeira, desviar mais de R$ 8 milhões de fundos de investimento e lavar parte do valor em criptomoedas.",
-   "title_pt": "Operação Ciber Noel cumpre mandados por ataque de R$ 8 milhões a fundos e lavagem com criptomoedas",
-   "summary_pt": "Delegado da Divisão de Crimes Cibernéticos destacou que transações com criptomoedas deixam vestígios sob rastreamento",
-   "lead_pt": "A Polícia Civil de São Paulo deflagrou na quinta-feira (17) a Operação Ciber Noel contra uma organização criminosa suspeita de invadir uma instituição financeira, desviar mais de R$ 8 milhões de fundos de investimento e lavar parte do valor em criptomoedas.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
