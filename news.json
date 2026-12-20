@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:00:52.782429Z",
+ "updated_at": "2026-12-20T17:00:48.756141Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "087920a56427",
+   "url": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T16:00:00Z",
+   "title_orig": "Konsumklima auf Tiefstand: Fehlt Anlegern jetzt das Geld für Bitcoin und Krypto?",
+   "summary_orig": "Die Deutschen sparen beim Einkaufen. Ob ihnen auch das Geld für Bitcoin fehlt, zeigen erste Daten.",
+   "lead_orig": "",
+   "title_pt": "Confiança do consumidor em baixa: os investidores estão sem dinheiro para o Bitcoin e as criptomoedas?",
+   "summary_pt": "Os alemães estão economizando nas compras. Os primeiros dados mostram se eles também não têm dinheiro para comprar Bitcoin.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "7dcb6ae62422",
    "url": "https://portaldobitcoin.uol.com.br/de-leitura-labial-a-senhas-de-celular-novo-chatgpt-esta-cada-vez-mais-assustador/",
@@ -585,22 +601,6 @@
    "summary_pt": "Em caso de emergência, uma regra teria bloqueado automaticamente os canais de emissão de Bitcoins. Após fortes críticas, ela agora está fora de questão.",
    "lead_pt": null,
    "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "fefe8aebcf92",
-   "url": "https://www.btc-echo.de/news/bitcoin-steigt-auf-47-100-us-dollar-das-steckt-dahinter-242794/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T08:14:29Z",
-   "title_orig": "Bitcoin steigt auf 47.000 US-Dollar, Ethereum springt um 10 Prozent: Das steckt dahinter",
-   "summary_orig": "Nach dem Rücksetzer unter 44.000 US-Dollar dreht der Krypto-Markt kräftig ins Plus. Doch eine Gruppe von Anlegern fehlt noch.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin sobe para US$ 47 mil, Ethereum salta 10%: eis o que está por trás disso",
-   "summary_pt": "Após a queda abaixo de US$ 44 mil, o mercado de criptomoedas está registrando um forte crescimento. No entanto, ainda falta um grupo de investidores.",
-   "lead_pt": null,
-   "category": "ethereum",
    "coin": "BTC"
   },
   {
