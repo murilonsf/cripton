@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:00:48.881982Z",
+ "updated_at": "2026-12-20T10:00:50.047050Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "cfa13141d34f",
+   "url": "https://www.btc-echo.de/news/krypto-streit-mit-den-trumps-das-steckt-hinter-dem-ehrlichen-fehler-242800/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T09:19:00Z",
+   "title_orig": "Krypto-Streit mit den Trumps: Das steckt hinter dem “ehrlichen Fehler”",
+   "summary_orig": "Im Streit mit dem Trump-Projekt World Liberty Financial erzielt Justin Sun einen kleinen Erfolg. Vorbei ist der Konflikt aber nicht.",
+   "lead_orig": "",
+   "title_pt": "Disputa sobre criptomoedas com os Trumps: o que está por trás do “erro honesto”",
+   "summary_pt": "Justin Sun alcança um pequeno sucesso na disputa com o projeto World Liberty Financial de Trump. Mas o conflito ainda não acabou.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "a29103c3ed70",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T09:05:00Z",
+   "title_orig": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "summary_orig": "Developers have scheduled two upgrades for the Hegótá fork next year",
+   "lead_orig": "",
+   "title_pt": "As carteiras de Ethereum devem ficar seguras contra ataques quânticos sem a necessidade de movimentar fundos em 2027",
+   "summary_pt": "Os desenvolvedores programaram duas atualizações para o fork Hegótá no próximo ano",
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "7c74eb3890a7",
    "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -924,22 +956,6 @@
    "coin": null
   },
   {
-   "id": "532f37337437",
-   "url": "https://www.btc-echo.de/news/ist-die-erste-blockchain-quantensicher-das-projekt-bittensor-legt-vor-242790/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T17:32:43Z",
-   "title_orig": "Ist die erste Blockchain quantensicher? Das Projekt Bittensor legt vor",
-   "summary_orig": "Bittensor hat seine Blockchain komplett auf Post-Quanten-Signaturen umgestellt. Welche Signalwirkung hat der Schritt im Krypto-Space?",
-   "lead_orig": "",
-   "title_pt": "O primeiro blockchain é resistente a ataques quânticos? O projeto Bittensor apresenta",
-   "summary_pt": "A Bittensor migrou totalmente sua blockchain para assinaturas pós-quânticas. Qual é o efeito sinalizador dessa medida no universo das criptomoedas?",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "b3010038e9e5",
    "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
    "source": "Decrypt",
@@ -952,22 +968,6 @@
    "title_pt": "Baleia do Bitcoin movimenta US$ 23 milhões em BTC após 15 anos de inatividade",
    "summary_pt": "As moedas valiam pouco mais de US$ 4 mil em 2011. A transferência ocorre em meio a uma onda de atividade entre os primeiros detentores de Bitcoin, mas não há evidências de que a baleia realmente tenha vendido as moedas.",
    "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "078f616dadfa",
-   "url": "https://journalducoin.com/actualites/waystone-bitcoin-pieter-wuille-proposition-cryptographique-tripwire/",
-   "source": "Journal du Coin",
-   "country": "fr",
-   "lang": "fr",
-   "published": "2026-12-18T16:45:00Z",
-   "title_orig": "Waystone : Pieter Wuille révise sa proposition cryptographique pour Bitcoin et abandonne le Tripwire",
-   "summary_orig": "Le développeur Bitcoin Pieter Wuille et ses coauteurs ont publié le 17 décembre une version révisée de leur proposition de mise à niveau cryptographique. Elle s’appelle désormais Waystone et renonce au mécanisme le plus…",
-   "lead_orig": "Le développeur Bitcoin Pieter Wuille et ses coauteurs ont publié le 17 décembre une version révisée de leur proposition de mise à niveau cryptographique. Elle s’appelle désormais Waystone et renonce au mécanisme le plus contesté de la première version, le « Tripwire ». Le Tripwire abandonné Le Tripwire prévoyait de désactiver à terme les signatures reposant sur la courbe secp521r1, aussi appelée P-521.",
-   "title_pt": "Waystone: Pieter Wuille revisa sua proposta criptográfica para o Bitcoin e abandona o Tripwire",
-   "summary_pt": "O desenvolvedor do Bitcoin, Pieter Wuille, e seus coautores publicaram em 17 de dezembro uma versão revisada de sua proposta de atualização criptográfica. Agora ela se chama Waystone e dispensa o mecanismo mais...",
-   "lead_pt": "O desenvolvedor do Bitcoin, Pieter Wuille, e seus coautores publicaram em 17 de dezembro uma versão revisada de sua proposta de atualização criptográfica. Ela agora se chama Waystone e dispensa o mecanismo mais controverso da primeira versão, o \"Tripwire\". O Tripwire abandonado O Tripwire planejava desativar eventualmente as assinaturas baseadas na curva secp521r1, também conhecida como P-521.",
    "category": "bitcoin",
    "coin": "BTC"
   }
