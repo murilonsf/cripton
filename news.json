@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:00:42.747946Z",
+ "updated_at": "2026-12-20T19:00:48.788077Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "d7be65550f79",
+   "url": "https://www.btc-echo.de/news/darf-man-satoshis-bitcoin-einfach-einfrieren-das-sagt-die-btc-echo-redaktion-242699/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T18:00:00Z",
+   "title_orig": "Darf man Satoshis Bitcoin einfach einfrieren? Das sagt die BTC-ECHO-Redaktion",
+   "summary_orig": "Um Satoshis 1,1 Millionen Bitcoin vor Quantenangriffen zu schützen, könnten sie eingefroren werden. Notwendige Schutzmaßnahme oder gefährlicher Tabubruch? Die BTC-ECHO-Redaktion ist gespalten.",
+   "lead_orig": "",
+   "title_pt": "É permitido simplesmente congelar os Bitcoins de Satoshi? O que diz a redação do BTC-ECHO",
+   "summary_pt": "Para proteger os 1,1 milhão de Bitcoins de Satoshi contra ataques quânticos, eles poderiam ser congelados. Medida de proteção necessária ou quebra perigosa de um tabu? A equipe editorial do BTC-ECHO está dividida.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "61137bf55d54",
    "url": "https://portaldobitcoin.uol.com.br/ethereum-ganha-nota-maxima-da-sp-em-avaliacao-de-risco-o-que-isso-significa/",
@@ -602,22 +618,6 @@
    "lead_pt": "A S&P Global Ratings atribuiu nota 1 ao Ethereum em sua avaliação de risco para redes blockchain, a melhor pontuação da escala de um a seis da agência . No relatório de quarta-feira (16), a classificadora analisou as quatro redes que concentram a maior parte dos cofres de empréstimos descentralizados e colocou o Ethereum à frente de Solana e Arbitrum, ambas com nota 2, e da Base, que terminou com nota 3.",
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "9f1de29dd4a7",
-   "url": "https://www.btc-echo.de/news/bitcoin-entwickler-streichen-umstrittene-tripwire-regel-aus-quanten-upgrade-242796/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T09:19:27Z",
-   "title_orig": "Bitcoin-Entwickler streichen umstrittene Tripwire-Regel aus Quanten-Upgrade",
-   "summary_orig": "Eine Regel hätte im Ernstfall automatisch Bitcoin-Ausgabewege gesperrt. Nach heftiger Kritik ist sie jetzt vom Tisch.",
-   "lead_orig": "",
-   "title_pt": "Desenvolvedores de Bitcoin removem a controversa regra Tripwire da atualização quântica",
-   "summary_pt": "Em caso de emergência, uma regra teria bloqueado automaticamente os canais de emissão de Bitcoins. Após fortes críticas, ela agora está fora de questão.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "073caa0b8962",
