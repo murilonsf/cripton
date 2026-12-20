@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:51:10.591778Z",
+ "updated_at": "2026-12-20T14:00:49.633881Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "d8aa4c9eb19b",
+   "url": "https://livecoins.com.br/binance-research-testa-agentes-de-ia-em-40-reunioes-do-fed-e-mostra-quais-sinais-funcionam-melhor/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-20T13:32:56Z",
+   "title_orig": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
+   "summary_orig": "No teste com o Astra, disponível no Binance AI Pro, a leitura das projeções de juros rendeu 17,2% em operações simuladas com Bitcoin",
+   "lead_orig": "As decisões do Federal Reserve ( Fed ) e os sinais que o banco central dos Estados Unidos dá sobre inflação, emprego e juros ajudam a moldar as expectativas para a economia. Quando essas expectativas mudam, o apetite dos investidores por risco também pode mudar, com reflexos no preço do Bitcoin e de outras criptomoedas.",
+   "title_pt": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
+   "summary_pt": "No teste com o Astra, disponível no Binance AI Pro, a leitura das projeções de juros rendeu 17,2% em operações simuladas com Bitcoin",
+   "lead_pt": "As decisões do Federal Reserve ( Fed ) e os sinais que o banco central dos Estados Unidos dá sobre inflação, emprego e juros ajudam a moldar as expectativas para a economia. Quando essas expectativas mudam, o apetite dos investidores por risco também pode mudar, com reflexos no preço do Bitcoin e de outras criptomoedas.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "96643e5efd80",
+   "url": "https://www.btc-echo.de/news/xrp-anleger-aufgepasst-dieser-trend-koennte-2027-zum-kurstreiber-werden-242804/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T13:00:00Z",
+   "title_orig": "XRP-Anleger aufgepasst: Dieser Trend könnte 2027 zum Kurstreiber werden",
+   "summary_orig": "XRP erholt sich – und ein Validator sieht 2027 einen unerwarteten Treiber. Der Chart erzählt aber noch eine andere Geschichte.",
+   "lead_orig": "",
+   "title_pt": "Atenção, investidores em XRP: essa tendência pode se tornar um fator de alta do preço em 2027",
+   "summary_pt": "O XRP está se recuperando – e um validador vê um impulsionador inesperado em 2027. No entanto, o gráfico conta uma história diferente.",
+   "lead_pt": null,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -556,22 +588,6 @@
    "coin": "ETH"
   },
   {
-   "id": "c424ac5cd120",
-   "url": "https://www.btc-echo.de/news/binance-nennt-termine-bis-maerz-post-quanten-sicherheit-im-fokus-242782/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T03:30:00Z",
-   "title_orig": "Binance nennt Termine bis März: Post-Quanten-Sicherheit im Fokus",
-   "summary_orig": "Bis März will Binance seine Cold-Wallets gegen Quantencomputer absichern. Warum Anleger dabei “nichts tun” müssen.",
-   "lead_orig": "",
-   "title_pt": "A Binance anuncia prazos até março: foco na segurança pós-quântica",
-   "summary_pt": "Até março, a Binance pretende proteger suas cold wallets contra computadores quânticos. Por que os investidores não precisam \"fazer nada\" nesse caso.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "525a35f37456",
    "url": "https://coinpost.jp/?p=752858",
    "source": "CoinPost",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "69d8e734d905",
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T17:40:44Z",
-   "title_orig": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "summary_orig": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin recupera os US$ 45 mil enquanto o Japão eleva as taxas de juros para o nível mais alto em 31 anos",
-   "summary_pt": "O Bitcoin se recuperou e superou os US$ 45 mil, enquanto o Japão elevou as taxas de juros para o nível mais alto desde 1995.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
