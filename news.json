@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:00:46.931960Z",
+ "updated_at": "2026-12-20T08:00:48.881982Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7c74eb3890a7",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T07:43:00Z",
+   "title_orig": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "summary_orig": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+   "lead_orig": "",
+   "title_pt": "Investidores coreanos em criptomoedas sentem ansiedade quântica à medida que se aproximam da aposentadoria: relatório",
+   "summary_pt": "Os investidores com 40 anos ou mais representam cerca de 80% das participações em criptomoedas na Coreia.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "a8e952637e11",
    "url": "https://www.btc-echo.de/news/diese-16-plattformen-sind-fuer-binance-anleger-jetzt-tabu-242792/",
@@ -954,22 +970,6 @@
    "lead_pt": "O desenvolvedor do Bitcoin, Pieter Wuille, e seus coautores publicaram em 17 de dezembro uma versão revisada de sua proposta de atualização criptográfica. Ela agora se chama Waystone e dispensa o mecanismo mais controverso da primeira versão, o \"Tripwire\". O Tripwire abandonado O Tripwire planejava desativar eventualmente as assinaturas baseadas na curva secp521r1, também conhecida como P-521.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "4d6288aabea0",
-   "url": "https://portaldobitcoin.uol.com.br/zcash-ativa-protecao-contra-computacao-quantica-mas-transacoes-privadas-ainda-ficam-de-fora/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T16:36:08Z",
-   "title_orig": "Zcash ativa proteção contra computação quântica, mas transações privadas ainda ficam de fora",
-   "summary_orig": "Criptomoeda focada em privacidade implementa atualização que protege novos endereços públicos contra potenciais ataques quânticos",
-   "lead_orig": "O Zcash (ZEC) , uma das principais criptomoedas com foco em privacidade do mercado, ativou na quinta-feira (17) uma atualização em sua blockchain que introduz mecanismos de proteção contra potenciais ataques de computadores quânticos , saindo na frente de projetos como Bitcoin (BTC) na implementação desse tipo de tecnologia.",
-   "title_pt": "Zcash ativa proteção contra computação quântica, mas transações privadas ainda ficam de fora",
-   "summary_pt": "Criptomoeda focada em privacidade implementa atualização que protege novos endereços públicos contra potenciais ataques quânticos",
-   "lead_pt": "O Zcash (ZEC) , uma das principais criptomoedas com foco em privacidade do mercado, ativou na quinta-feira (17) uma atualização em sua blockchain que introduz mecanismos de proteção contra potenciais ataques de computadores quânticos , saindo na frente de projetos como Bitcoin (BTC) na implementação desse tipo de tecnologia.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
