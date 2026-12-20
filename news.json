@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:00:48.673359Z",
+ "updated_at": "2026-12-20T12:00:54.453669Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1db84aa4bf54",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T11:53:00Z",
+   "title_orig": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "summary_orig": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+   "lead_orig": "",
+   "title_pt": "Microsoft acelera o desenvolvimento da criptografia pós-quântica: Reuters",
+   "summary_pt": "A Microsoft antecipará sua transição para a criptografia híbrida de 2029 para o final de 2027.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "6a7dd7b8e88f",
+   "url": "https://www.btc-echo.de/news/tether-ceo-paolo-ardoino-die-meisten-token-sind-nutzlos-242803/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T10:55:00Z",
+   "title_orig": "Tether-CEO Paolo Ardoino: “Die meisten Token sind nutzlos”",
+   "summary_orig": "Der Chef des größten Stablecoin-Emittenten hält wenig von den meisten Krypto-Projekten. Zwei Ausnahmen macht er aber.",
+   "lead_orig": "",
+   "title_pt": "CEO da Tether, Paolo Ardoino: \"A maioria dos tokens é inútil\"",
+   "summary_pt": "O CEO da maior emissora de stablecoins não tem muita consideração pela maioria dos projetos de criptomoedas. No entanto, ele faz duas exceções.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "3e4f8502683a",
    "url": "https://www.btc-echo.de/news/bitcoin-2027-das-ist-die-prognose-von-chatgpt-242751/",
@@ -524,22 +556,6 @@
    "coin": null
   },
   {
-   "id": "da1549cc7779",
-   "url": "https://www.btc-echo.de/news/peter-schiff-kritisiert-bitcoin-auf-10-000-usd-242744/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T03:00:00Z",
-   "title_orig": "Peter Schiff kritisiert Bitcoin: Was macht Michael Saylor, wenn BTC auf 10.000 USD fällt?",
-   "summary_orig": "Kaum ein Tag vergeht, an dem Peter Schiff nicht Bitcoin, Strategy und Co. kritisiert. Mit einer Prognose hat der Goldbug jedoch nicht ganz unrecht – und erhält sogar in der Bitcoin-Community Zustimmung.",
-   "lead_orig": "",
-   "title_pt": "Peter Schiff critica o Bitcoin: o que Michael Saylor fará se o BTC cair para US$ 10 mil?",
-   "summary_pt": "Quase não passa um dia sem que Peter Schiff critique o Bitcoin, a Strategy e companhia. No entanto, o defensor do ouro não está totalmente errado em uma de suas previsões – e até mesmo recebe apoio da comunidade do Bitcoin.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "fd6d82b70c1e",
    "url": "https://coinpost.jp/?p=752857",
    "source": "CoinPost",
@@ -954,22 +970,6 @@
    "lead_pt": "O governo americano aplicou uma multa de US$ 964 milhões contra a Block, empresa de Jack Dorsey, nesta quinta-feira (17). Segundo as autoridades, a empresa falhou em implementar e manter um programa eficaz de combate à lavagem de dinheiro no Cash App. As denúncias contra a Block não são novas.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "b3010038e9e5",
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T17:08:44Z",
-   "title_orig": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "summary_orig": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-   "lead_orig": "",
-   "title_pt": "Baleia do Bitcoin movimenta US$ 23 milhões em BTC após 15 anos de inatividade",
-   "summary_pt": "As moedas valiam pouco mais de US$ 4 mil em 2011. A transferência ocorre em meio a uma onda de atividade entre os primeiros detentores de Bitcoin, mas não há evidências de que a baleia realmente tenha vendido as moedas.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
