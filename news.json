@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:00:54.453669Z",
+ "updated_at": "2026-12-20T12:51:10.591778Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T12:15:00Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "4dc6e88db902",
+   "url": "https://portaldobitcoin.uol.com.br/fundacao-ethereum-descobre-novo-ataque-contra-criptografia-que-protege-o-bitcoin/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-20T12:06:00Z",
+   "title_orig": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
+   "summary_orig": "Pesquisadores avaliam consequências e não revelaram se o método poderia comprometer as chaves privadas de carteiras de Bitcoin e Ethereum",
+   "lead_orig": "Pesquisadores da Fundação Ethereum descobriram um “ataque muito mais devastador” à criptografia que sustenta o Bitcoin e o Ethereum do que aquele desenvolvido por um matemático chinês usando o mais recente modelo de inteligência artificial da OpenAI , de acordo com Justin Drake, da Fundação. Drake revelou a descoberta na quarta-feira durante um webinar organizado pela Ethereum Institutional.",
+   "title_pt": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
+   "summary_pt": "Pesquisadores avaliam consequências e não revelaram se o método poderia comprometer as chaves privadas de carteiras de Bitcoin e Ethereum",
+   "lead_pt": "Pesquisadores da Fundação Ethereum descobriram um “ataque muito mais devastador” à criptografia que sustenta o Bitcoin e o Ethereum do que aquele desenvolvido por um matemático chinês usando o mais recente modelo de inteligência artificial da OpenAI , de acordo com Justin Drake, da Fundação. Drake revelou a descoberta na quarta-feira durante um webinar organizado pela Ethereum Institutional.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "1db84aa4bf54",
    "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -652,22 +684,6 @@
    "coin": null
   },
   {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T21:58:56Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "166e96208c54",
    "url": "https://coinpost.jp/?p=752832",
    "source": "CoinPost",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "4396c8b3b775",
-   "url": "https://livecoins.com.br/block-e-multada-em-us-964-milhoes-apos-acusacoes-de-lavagem-de-dinheiro-no-cash-app/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T17:33:17Z",
-   "title_orig": "Block é multada em US$ 964 milhões após acusações de lavagem de dinheiro no Cash App",
-   "summary_orig": "Investigações teriam começado após a publicação de um relatório da Hindenburg Research em 2023",
-   "lead_orig": "O governo americano aplicou uma multa de US$ 964 milhões contra a Block, empresa de Jack Dorsey, nesta quinta-feira (17). Segundo as autoridades, a empresa falhou em implementar e manter um programa eficaz de combate à lavagem de dinheiro no Cash App. As denúncias contra a Block não são novas.",
-   "title_pt": "Block é multada em US$ 964 milhões após acusações de lavagem de dinheiro no Cash App",
-   "summary_pt": "Investigações teriam começado após a publicação de um relatório da Hindenburg Research em 2023",
-   "lead_pt": "O governo americano aplicou uma multa de US$ 964 milhões contra a Block, empresa de Jack Dorsey, nesta quinta-feira (17). Segundo as autoridades, a empresa falhou em implementar e manter um programa eficaz de combate à lavagem de dinheiro no Cash App. As denúncias contra a Block não são novas.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
