@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T17:00:48.756141Z",
+ "updated_at": "2026-12-20T18:00:42.747946Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "61137bf55d54",
+   "url": "https://portaldobitcoin.uol.com.br/ethereum-ganha-nota-maxima-da-sp-em-avaliacao-de-risco-o-que-isso-significa/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-20T17:55:00Z",
+   "title_orig": "Ethereum ganha nota máxima da S&P em avaliação de risco; o que isso significa?",
+   "summary_orig": "S&P colocou o Ethereum à frente em análise que pode ajudar a orientar a entrada de investidores institucionais no mercado DeFi",
+   "lead_orig": "Uma das maiores agências de classificação de risco do mundo, a S&P Global Ratings atribuiu ao Ethereum (ETH) a melhor nota possível em uma avaliação sobre os riscos das redes blockchain utilizadas no mercado de empréstimos de criptomoedas.",
+   "title_pt": "Ethereum ganha nota máxima da S&P em avaliação de risco; o que isso significa?",
+   "summary_pt": "S&P colocou o Ethereum à frente em análise que pode ajudar a orientar a entrada de investidores institucionais no mercado DeFi",
+   "lead_pt": "Uma das maiores agências de classificação de risco do mundo, a S&P Global Ratings atribuiu ao Ethereum (ETH) a melhor nota possível em uma avaliação sobre os riscos das redes blockchain utilizadas no mercado de empréstimos de criptomoedas.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "087920a56427",
    "url": "https://www.btc-echo.de/news/fehlt-anlegern-jetzt-das-geld-fuer-bitcoin-und-krypto-242814/",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "272010a071e4",
-   "url": "https://portaldobitcoin.uol.com.br/por-que-os-us-40-mil-se-tornaram-um-preco-decisivo-para-o-bitcoin/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T18:44:00Z",
-   "title_orig": "Por que os US$ 40 mil se tornaram um preço decisivo para o Bitcoin",
-   "summary_orig": "Dados mostram US$ 278 mi em ordens de compra entre US$ 38 mil e US$ 41 mil e investidores demonstram menos disposição para vender Bitcoin",
-   "lead_orig": "O Bitcoin está sendo negociado logo acima de uma crescente barreira de ordens de compra, e os detentores parecem menos dispostos a vender com prejuízo, de acordo com a empresa de análise on-chain Glassnode. A principal criptomoeda estava sendo negociada em torno de US$ 44.300 na manhã de sexta-feira, acumulando uma queda de 2,8% nas últimas 24 horas e de 5% na última semana.",
-   "title_pt": "Por que os US$ 40 mil se tornaram um preço decisivo para o Bitcoin",
-   "summary_pt": "Dados mostram US$ 278 mi em ordens de compra entre US$ 38 mil e US$ 41 mil e investidores demonstram menos disposição para vender Bitcoin",
-   "lead_pt": "O Bitcoin está sendo negociado logo acima de uma crescente barreira de ordens de compra, e os detentores parecem menos dispostos a vender com prejuízo, de acordo com a empresa de análise on-chain Glassnode. A principal criptomoeda estava sendo negociada em torno de US$ 44.300 na manhã de sexta-feira, acumulando uma queda de 2,8% nas últimas 24 horas e de 5% na última semana.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
