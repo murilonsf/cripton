@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T03:00:51.173712Z",
+ "updated_at": "2026-12-20T04:01:04.293406Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "a8e952637e11",
+   "url": "https://www.btc-echo.de/news/diese-16-plattformen-sind-fuer-binance-anleger-jetzt-tabu-242792/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T03:30:00Z",
+   "title_orig": "Diese 16 Plattformen sind für Binance-Anleger jetzt tabu",
+   "summary_orig": "Binance setzt das neue EU-Sanktionspaket um und blockiert Transaktionen mit KuCoin. Was das für Nutzer beider Börsen bedeutet.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "9f56863fcb2c",
+   "url": "https://www.btc-echo.de/news/strategy-raeumt-fehler-ein-bitpanda-von-ledger-panne-getroffen-242715/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-20T03:00:00Z",
+   "title_orig": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen",
+   "summary_orig": "Strategy hinterfragt seine Bitcoin-Strategie, bei Bitpanda werden Krypto-Assets im Millionenwert abgezogen und ein Datenleck trifft über 114.000 Trezor-Kunden. Das sind die fünf wichtigsten Krypto-News der Woche.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "0bb6efb76e7d",
    "url": "https://coinpost.jp/?p=752710",
@@ -936,38 +968,6 @@
    "title_pt": "Zcash ativa proteção contra computação quântica, mas transações privadas ainda ficam de fora",
    "summary_pt": "Criptomoeda focada em privacidade implementa atualização que protege novos endereços públicos contra potenciais ataques quânticos",
    "lead_pt": "O Zcash (ZEC) , uma das principais criptomoedas com foco em privacidade do mercado, ativou na quinta-feira (17) uma atualização em sua blockchain que introduz mecanismos de proteção contra potenciais ataques de computadores quânticos , saindo na frente de projetos como Bitcoin (BTC) na implementação desse tipo de tecnologia.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "a9f2d0459469",
-   "url": "https://livecoins.com.br/minipay-carteira-de-stablecoins-da-opera-passa-a-oferecer-contas-com-chave-pix-e-saldo-em-dolares-digitais-em-parceria-com-corretora-ripio-no-brasil/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T16:13:23Z",
-   "title_orig": "MiniPay, carteira de stablecoins da Opera, passa a oferecer contas com chave Pix e saldo em dólares digitais em parceria com corretora Ripio no Brasil",
-   "summary_orig": "Usuários do Brasil, Argentina, México e Colômbia passam a contar com uma chave Pix, CVU, CLABE ou Bre-B própria dentro da carteira digital, por meio da infraestrutura da Ripio. Assim, transferências feitas de qualquer…",
-   "lead_orig": "A MiniPay , carteira de stablecoins de autocustódia construída na rede Celo, com mais de 21 milhões de carteiras ativas, foi desenvolvida para atender pessoas com conexões globais: indivíduos que têm suas raízes em um lugar, mas cujo trabalho, família ou clientes podem estar em outro, e que frequentemente precisam lidar com duas moedas.",
-   "title_pt": "MiniPay, carteira de stablecoins da Opera, passa a oferecer contas com chave Pix e saldo em dólares digitais em parceria com corretora Ripio no Brasil",
-   "summary_pt": "Usuários do Brasil, Argentina, México e Colômbia passam a contar com uma chave Pix, CVU, CLABE ou Bre-B própria dentro da carteira digital, por meio da infraestrutura da Ripio. Assim, transferências feitas de qualquer…",
-   "lead_pt": "A MiniPay , carteira de stablecoins de autocustódia construída na rede Celo, com mais de 21 milhões de carteiras ativas, foi desenvolvida para atender pessoas com conexões globais: indivíduos que têm suas raízes em um lugar, mas cujo trabalho, família ou clientes podem estar em outro, e que frequentemente precisam lidar com duas moedas.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "7610db3e5361",
-   "url": "https://www.btc-echo.de/news/micron-aktie-stuerzt-trotz-rekordzahlen-ab-risiko-fuer-den-krypto-markt-242786/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-18T16:11:04Z",
-   "title_orig": "Micron-Aktie stürzt trotz Rekordzahlen ab: Risiko für den Krypto-Markt?",
-   "summary_orig": "Die Micron-Aktie fällt trotz Rekordzahlen um über neun Prozent. Warum das auch die Stimmung am Krypto-Markt und bei Bitcoin belasten kann.",
-   "lead_orig": "",
-   "title_pt": "Ações da Micron caem apesar dos números recordes: risco para o mercado de criptomoedas?",
-   "summary_pt": "Apesar dos números recordes, as ações da Micron caem mais de 9%. Por que isso também pode afetar o clima no mercado de criptomoedas e no Bitcoin.",
-   "lead_pt": null,
    "category": "mercado",
    "coin": null
   }
