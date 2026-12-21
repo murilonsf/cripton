@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:01:06.218246Z",
+ "updated_at": "2026-12-21T23:48:54.151851Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4bbf1802a1a9",
+   "url": "https://coinpost.jp/?p=753036",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T23:15:40Z",
+   "title_orig": "キャピタルB、3110万円超相当のビットコインを追加取得",
+   "summary_orig": "仮想通貨ビットコインの財務企業キャピタルBは、3.88BTCを買い増ししたことを発表。これで保有数は、先週14日時点の3,567BTCから3,571BTCに増加した。",
+   "lead_orig": "この記事のポイント保有数は3,571BTCに増加保有全体の平均取得単価は1BTC＝約1,514万円ビットコインを買い増し暗号資産（仮想通貨）ビットコイン（BTC）の財務企業キャピタルBは21日、3.88BTCを買い増ししたことを発表した。これで合計保有数は、先週14日時点の3,567BTCから3,571BTCに増加（子会社保有分含む）。",
+   "title_pt": "A Capital B adquire mais Bitcoins no valor equivalente a mais de ¥ 31,1 milhões",
+   "summary_pt": "A Capital B, empresa financeira de criptomoedas especializada em Bitcoin, anunciou que comprou mais 3,88 BTC. Com isso, o número de Bitcoins em posse aumentou de 3.567 BTC no dia 14 da semana passada para 3.571 BTC.",
+   "lead_pt": "Pontos importantes deste artigo: O número de Bitcoins mantidos aumentou para 3.571 BTC. O preço médio de aquisição de todos os Bitcoins mantidos é de aproximadamente 15,14 milhões de ienes por 1 BTC. A empresa financeira Capital B, que investe em criptomoedas (moedas virtuais), anunciou no dia 21 que comprou mais 3,88 BTC. Com isso, o número total de Bitcoins em posse aumentou de 3.567 BTC no dia 14 da semana passada para 3.571 BTC (incluindo as participações das subsidiárias).",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "9ed36aadde3b",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T23:08:15Z",
+   "title_orig": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "summary_orig": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "lead_orig": "",
+   "title_pt": "Ciberincidentes bancários dobram na Europa enquanto o BCE alerta para os riscos da IA e das criptomoedas",
+   "summary_pt": "Um funcionário do BCE alertou que os avanços na IA estão tornando os ciberataques mais sofisticados e pediu a criação de uma autoridade de cibersegurança dedicada na UE.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "f1444b13faf3",
+   "url": "https://coinpost.jp/?p=753012",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T23:00:59Z",
+   "title_orig": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
+   "summary_orig": "ビットコインの量子コンピュータ対策案『ハッシュストーン』が19日に登場した。先行案『ウェイストーン』との最大の違いは現行の署名方式を単独で使えるかで、ハッシュストーンは認め、ウェイストーンは認めない。",
+   "lead_orig": "この記事のポイントハッシュストーンは既存ウォレットの移行しやすさを重視ビットコイン量子対策2案、量子耐性署名の採用は任意先行案との違いビットコインの量子コンピュータ対策をめぐり、開発者のジェームズ・オビーン氏（JamesO’Beirne）らが19日、新提案のハッシュストーン（Hashstone）を開発者フォーラムのDelvingBitcoinに投稿した。",
+   "title_pt": "Qual é a diferença entre a nova proposta \"HashStone\" para proteção quântica do Bitcoin e a proposta anterior \"Waystone\"?",
+   "summary_pt": "A proposta de proteção do Bitcoin contra computadores quânticos, chamada \"Hashstone\", foi lançada no dia 19. A maior diferença em relação à proposta anterior, \"Waystone\", é se o método de assinatura atual pode ser usado isoladamente. O Hashstone permite isso, enquanto o Waystone não.",
+   "lead_pt": "Os pontos-chave deste artigo são: Hashstone prioriza a facilidade de migração de carteiras existentes; Duas propostas de medidas quânticas para o Bitcoin; A adoção de assinaturas resistentes a computação quântica é opcional; Diferença em relação à proposta anterior; No dia 19, os desenvolvedores James O’Beirne e outros publicaram a nova proposta, Hashstone, no fórum de desenvolvedores Delving Bitcoin, em relação às medidas de proteção do Bitcoin contra computadores quânticos.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "0d1e05f11d47",
    "url": "https://coinpost.jp/?p=753024",
@@ -828,22 +876,6 @@
    "coin": null
   },
   {
-   "id": "66a521c35170",
-   "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T10:22:30Z",
-   "title_orig": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-   "summary_orig": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
-   "lead_orig": "",
-   "title_pt": "Mãe do falecido fundador da Ondo vence decisão importante na disputa pelo controle: relatório",
-   "summary_pt": "Um tribunal de Delaware confirmou a nomeação de Kathleen Allman como CEO da Ondo Finance, mas Ian De Bode permanece como CEO interino sob uma ordem judicial anterior.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "25a0dd8ba2fb",
    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
    "source": "CoinDesk",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "c3f3633944ab",
-   "url": "https://www.btc-echo.de/news/hacker-zaubert-zwei-quadrillionen-dogecoin-aus-dem-nichts-242829/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-21T08:03:37Z",
-   "title_orig": "Hacker zaubert zwei Quadrillionen Dogecoin aus dem Nichts",
-   "summary_orig": "Eine Zwei mit 24 Nullen: Ein Angreifer hat eine astronomische Menge gefälschter Dogecoin erzeugt. Schon ein winziger Bruchteil davon reichte für eine Millionenbeute.",
-   "lead_orig": "",
-   "title_pt": "Hacker cria dois quatrilhões de Dogecoin do nada",
-   "summary_pt": "Um dois com 24 zeros: um invasor criou uma quantidade astronômica de Dogecoins falsas. Uma fração minúscula disso já foi suficiente para um saque de milhões.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "DOGE"
-  },
-  {
-   "id": "56bc9c4bce64",
-   "url": "https://www.btc-echo.de/news/bitcoin-schwaechelt-gewinnmitnahmen-erreichen-jahreshoch-242827/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-21T07:15:20Z",
-   "title_orig": "Bitcoin schwächelt – Gewinnmitnahmen erreichen Jahreshoch",
-   "summary_orig": "Eine Jahresendrallye lässt am Krypto-Markt auf sich warten. Bitcoin und Co. geben leicht nach – während die Gewinnmitnahmen von Langzeitanlegern auf ein Jahreshoch klettern.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin está enfraquecendo – as retiradas de lucros atingem o nível mais alto do ano",
-   "summary_pt": "O mercado de criptomoedas ainda aguarda uma alta de fim de ano. O Bitcoin e outras criptomoedas recuam ligeiramente, enquanto as retiradas de lucros por parte dos investidores de longo prazo atingem o nível mais alto do ano.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
