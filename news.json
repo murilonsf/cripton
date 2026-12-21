@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:00:51.777888Z",
+ "updated_at": "2026-12-21T03:00:56.289101Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6e38c56ea4cf",
+   "url": "https://coinpost.jp/?p=752945",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T02:09:52Z",
+   "title_orig": "メタプラネット、556億円減資の審議持ち越し 定足数届かず",
+   "summary_orig": "ビットコインを保有するメタプラネットの臨時株主総会が18日に定足数に届かず、減資議案は30日の延会で再審議される。前回のQRコードでの行使は受け付けず、未行使の株主は29日午後6時までに専用サイトか郵送で行使する必要がある。",
+   "lead_orig": "この記事のポイント事前行使の95％超が賛成、行使数が不足前回のQRコード行使は不可、締切は29日18時減資議案を30日に再審議ビットコイン保有企業のメタプラネットは19日、株主向けに配信した案内で、約556億円の減資議案を審議する臨時株主総会の延会を12月30日午前10時からオンラインのみで開くと明らかにした。",
+   "title_pt": "Metaplanet adia deliberação sobre redução de capital de ¥ 55,6 bilhões por falta de quórum",
+   "summary_pt": "A assembleia geral extraordinária de acionistas da Metaplanet, que detém Bitcoins, não atingiu o quórum no dia 18, e a proposta de redução de capital será reconsiderada em uma sessão adiada para o dia 30. O exercício por meio do código QR da última vez não foi aceito, e os acionistas que não o exerceram devem fazê-lo até as 18h do dia 29, por meio do site dedicado ou pelo correio.",
+   "lead_pt": "Os pontos deste artigo: Mais de 95% dos votos antecipados foram favoráveis. Não foi possível exercer o direito de voto com o código QR da última vez devido ao número insuficiente de votos. O prazo é até o dia 29 às 18h. A proposta de redução de capital será deliberada novamente no dia 30. A Metaplanet, empresa detentora de Bitcoins, anunciou no dia 19, em um comunicado enviado aos acionistas, que a assembleia geral extraordinária para deliberar sobre a proposta de redução de capital de aproximadamente ¥ 55,6 bilhões será adiada e realizada exclusivamente online a partir das 10h do dia 30 de dezembro.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "14a7192c63b9",
+   "url": "https://coinpost.jp/?p=752937",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T02:00:31Z",
+   "title_orig": "公開鍵露出のビットコイン、供給の28％に 12月に156万BTC減＝アナリスト",
+   "summary_orig": "ダークフォスト氏の分析で、公開鍵が露出したビットコインは561万BTCと供給の約28％まで減った。量子リスクを背景に12月は156万BTCが露出状態から外れた一方、2026年に動いた露出BTCの95％は移動後も露出したままだった。",
+   "lead_orig": "この記事のポイント2026年に動いた露出BTCの95％は露出のまま最古参のBTCは移動分の97％が非露出に露出BTC、供給の約28％まで減少クリプトクアントの寄稿者ダークフォスト氏は20日、公開鍵がブロックチェーン上で露出しているビットコイン（BTC）が561万2,930BTCになったとXで明らかにした。全供給量の約28％にあたる。",
+   "title_pt": "Bitcoin com chaves públicas expostas representa 28% da oferta, com uma redução de 1,56 milhão de BTC em dezembro, segundo analistas",
+   "summary_pt": "De acordo com a análise de DarkFost, o número de Bitcoins com chaves públicas expostas diminuiu para 5,61 milhões de BTC, o que representa cerca de 28% da oferta. Em dezembro, 1,56 milhão de BTC deixaram o estado de exposição devido ao risco quântico, mas 95% dos BTC expostos que foram movimentados em 2026 permaneceram expostos mesmo após a movimentação.",
+   "lead_pt": "Destaques deste artigo Em 2026, 95% do BTC exposto que foi movimentado permaneceu exposto. Dos BTC mais antigos, 97% dos que foram movimentados passaram a ser não expostos. O BTC exposto diminuiu para cerca de 28% da oferta. No dia 20, Darkfost, colaborador da CryptoQuant, revelou no X que o Bitcoin (BTC) com chaves públicas expostas na blockchain chegou a 5.612.930 BTC. Isso representa cerca de 28% do suprimento total.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "ec7259f08544",
    "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -826,38 +858,6 @@
    "lead_pt": "Os pontos principais deste artigo são: As informações confidenciais são criadas e usadas inteiramente dentro de equipamentos dedicados. O cálculo por GPU para transações de remessas com proteção quântica leva 58 minutos e custa menos de US$ 50. Demonstração de transações de remessas com proteção quântica. A Anchorage Digital, uma empresa de custódia de criptomoedas regulamentada pelo governo federal dos EUA, realizou uma demonstração em 4 de setembro, na Mainnet (rede de produção), de um depósito de Bitcoins em um cofre com proteção quântica e sua posterior transferência.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "c878380682e0",
-   "url": "https://coinpost.jp/?p=752829",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-19T01:00:11Z",
-   "title_orig": "Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す",
-   "summary_orig": "セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。",
-   "lead_orig": "この記事のポイント159.0.8154.112より前のクロームが対象秘密鍵は端末内に保存しないよう要請脆弱性5件を修正セキュリティ企業のGoPlusSecurityは18日、Xへの投稿で、グーグルがブラウザ「クローム（Chrome）」の深刻度が高い脆弱性5件を修正したとして、ユーザーに更新を呼びかけた。",
-   "title_pt": "Empresa de segurança GoPlus alerta para o risco de roubo de criptomoedas devido a 5 vulnerabilidades no Chrome e recomenda atualização",
-   "summary_pt": "No dia 18, a empresa de segurança GoPlus Security recebeu correções para cinco vulnerabilidades de alta gravidade no Chrome e recomendou a atualização para a versão 159.0.8154.112 ou posterior. Há o risco de que isso possa levar ao roubo de criptomoedas.",
-   "lead_pt": "Este artigo aborda as versões do Chrome anteriores à 159.0.8154.112, que são afetadas por cinco vulnerabilidades corrigidas. A empresa de segurança GoPlusSecurity solicitou que as chaves privadas não sejam armazenadas no dispositivo. Em 18 de setembro, a GoPlusSecurity publicou no X que o Google corrigiu cinco vulnerabilidades de alta gravidade no navegador Chrome e pediu aos usuários que fizessem a atualização.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "01017dd11484",
-   "url": "https://coinpost.jp/?p=752830",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T23:45:13Z",
-   "title_orig": "11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計",
-   "summary_orig": "米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。",
-   "lead_orig": "この記事のポイント政府系MMFの純流入は5億4,600万ドルトークン化MMFの純資産は前月比20.4％増30億ドル突破米証券取引委員会（SEC）の投資管理局分析室が19日に公表した月次統計で、SECに登録されたトークン化マネー・マーケット・ファンド（MMF）の11月の純資産残高が30億1,100万ドルとなり、SECの集計で初めて30億ドルを超えた。",
-   "title_pt": "Pela primeira vez, o patrimônio líquido dos fundos de mercado monetário (FMM) tokenizados ultrapassou US$ 3 bilhões em novembro, segundo dados da SEC dos EUA",
-   "summary_pt": "De acordo com estatísticas divulgadas no dia 19 pelo Escritório de Análise da Divisão de Gestão de Investimentos da SEC dos EUA, o saldo líquido de ativos dos fundos mútuos de mercado monetário (MMFs) tokenizados registrados na SEC em novembro totalizou US$ 3,011 bilhões, superando US$ 3 bilhões pela primeira vez. O valor líquido de entrada foi de US$ 510 milhões.",
-   "lead_pt": "Pontos-chave deste artigo: O fluxo líquido para fundos do mercado monetário (FMM) relacionados ao governo foi de US$ 546 milhões. O patrimônio líquido dos FMM tokenizados aumentou 20,4% em relação ao mês anterior, ultrapassando US$ 3 bilhões. Nas estatísticas mensais divulgadas no dia 19 pelo Departamento de Análise da Divisão de Investimentos da Comissão de Valores Mobiliários dos Estados Unidos (SEC), o patrimônio líquido dos fundos do mercado monetário (FMM) tokenizados registrados na SEC em novembro totalizou US$ 3,011 bilhões, superando US$ 3 bilhões pela primeira vez nos dados compilados pela SEC.",
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "ffbc1e2f57bd",
