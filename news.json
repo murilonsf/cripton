@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T07:00:56.104196Z",
+ "updated_at": "2026-12-21T07:12:28.302221Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -44,6 +44,38 @@
    "coin": null
   },
   {
+   "id": "0dd1dc4b5de4",
+   "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T05:56:45Z",
+   "title_orig": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A Binance afirma que a Ucrânia é um mercado importante, mas se resguarda em relação aos planos de abrir uma exchange local em 2027",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "c84e409f827e",
+   "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T05:34:26Z",
+   "title_orig": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Ponte da Dogecoin perde US$ 5 milhões após invasor emitir 2 septilhões de DOGE falsos",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "altcoins",
+   "coin": "DOGE"
+  },
+  {
    "id": "1dee68418380",
    "url": "https://coinpost.jp/?p=752972",
    "source": "CoinPost",
@@ -66,10 +98,10 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-21T05:16:41Z",
-   "title_orig": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+   "title_orig": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
    "summary_orig": "",
    "lead_orig": "",
-   "title_pt": "A oferta de Bitcoin exposta ao risco quântico cai 1,56 milhão de BTC em um mês",
+   "title_pt": "A exposição do Bitcoin a futuros ataques quânticos cai em 1,56 milhão de BTC em um mês",
    "summary_pt": null,
    "lead_pt": null,
    "category": "bitcoin",
@@ -937,38 +969,6 @@
    "summary_pt": "A exchange de criptomoedas alertou que as tentativas de transações envolvendo entidades sancionadas podem desencadear análises de conformidade e restrições de carteira.",
    "lead_pt": null,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "8137b0a71908",
-   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T21:36:02Z",
-   "title_orig": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "summary_orig": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
-   "lead_orig": "",
-   "title_pt": "Os roubos de criptomoedas atingiram um recorde de US$ 10 bilhões em 2026 — com a Coreia do Norte por trás da maioria deles",
-   "summary_pt": "A Chainalysis afirma que mais de US$ 10 bilhões foram roubados este ano, mais do que o dobro de 2023, sendo que a Coreia do Norte está por trás de cerca de 86% desses roubos e os invasores estão cada vez mais visando as carteiras mais ricas.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "1aa78b8ed890",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T21:31:21Z",
-   "title_orig": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-   "summary_orig": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-   "lead_orig": "",
-   "title_pt": "O Bittensor é atualizado para assinaturas resistentes a ataques quânticos com um \"interruptor de emergência\"",
-   "summary_pt": "A rede de IA descentralizada afirma ter protegido sua infraestrutura central contra ameaças quânticas sem exigir que os detentores de TAO migrem suas carteiras.",
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
