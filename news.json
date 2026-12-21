@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:00:58.189459Z",
+ "updated_at": "2026-12-21T00:43:50.775132Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bc1a112e194d",
+   "url": "https://coinpost.jp/?p=752926",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T00:12:04Z",
+   "title_orig": "衛星でビットコインを採掘、米発明家の特許出願が公開",
+   "summary_orig": "米国の発明家ニコラス・モラン氏による、衛星でビットコインを採掘する特許出願が11月26日に公開された。太陽光で約20から25kWを発電し、ASICとBitcoin Coreのフルノードを積む構想で、審査は継続中だ。",
+   "lead_orig": "この記事のポイント太陽光で約20から25kWを発電し、約16kWを採掘に充てる設計衛星上でBitcoinCoreを動かす構想、特許は審査中で未取得衛星マイニングの特許出願が公開米国の発明家ニコラス・モラン氏が出願した「宇宙ベースのブロックチェーン・マイニング・プラットフォーム」の特許出願が、11月26日に米特許商標庁（USPTO）から公開された。",
+   "title_pt": "Pedido de patente de inventor americano para mineração de Bitcoins por satélite é publicado",
+   "summary_pt": "O pedido de patente do inventor norte-americano Nicholas Moran para minerar Bitcoins por meio de satélites foi divulgado em 26 de novembro. O pedido, que está em processo de análise, propõe gerar cerca de 20 a 25 kW de energia solar e instalar ASICs e nós completos do Bitcoin Core.",
+   "lead_pt": "Pontos principais deste artigo: O satélite foi projetado para gerar cerca de 20 a 25 kW de energia solar e usar aproximadamente 16 kW para mineração. A ideia é operar o Bitcoin Core no satélite. A patente está em processo de análise e ainda não foi concedida. O pedido de patente para mineração via satélite foi publicado. O pedido de patente para a \"Plataforma de Mineração de Blockchain Baseada no Espaço\", apresentado pelo inventor americano Nicholas Moran, foi publicado pelo Escritório de Marcas e Patentes dos Estados Unidos (USPTO) em 26 de novembro.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "31fe46cf5fb6",
    "url": "https://coinpost.jp/?p=752916",
@@ -856,22 +872,6 @@
    "title_pt": "A Binance restringe as transações da KuCoin após as sanções da UE",
    "summary_pt": "A exchange de criptomoedas alertou que as tentativas de transações envolvendo entidades sancionadas podem desencadear análises de conformidade e restrições de carteira.",
    "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "166e96208c54",
-   "url": "https://coinpost.jp/?p=752832",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T21:55:17Z",
-   "title_orig": "米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に",
-   "summary_orig": "米財務省と内国歳入庁（IRS）は、外国法人と非居住外国人個人に支払う仮想通貨のステーキング報酬について、支払者が源泉徴収せずに済む暫定措置を公表した。報酬の所得源泉は確定させていない。",
-   "lead_orig": "この記事のポイント米通知は新規発行トークンと手数料報酬が対象通知は報酬の所得源泉を判断していない暫定措置の内容米財務省と米内国歳入庁（IRS）は18日、外国法人と非居住外国人個人に支払われる仮想通貨のステーキング報酬のうち適格なものについて、支払者が源泉徴収を行わなくてよいとする暫定措置を「通知2027-4」で公…",
-   "title_pt": "Medida provisória das autoridades dos EUA dispensa a retenção na fonte sobre as recompensas de staking de investidores estrangeiros",
-   "summary_pt": "O Departamento do Tesouro dos EUA e a Receita Federal dos EUA (IRS) anunciaram medidas provisórias que isentam os pagadores de reter impostos sobre as recompensas de staking de criptomoedas pagas a pessoas jurídicas estrangeiras e pessoas físicas estrangeiras não residentes. A fonte de renda das recompensas ainda não foi determinada.",
-   "lead_pt": "Os pontos principais deste artigo são: A notificação dos EUA se aplica a tokens recém-emitidos e recompensas de taxas. A notificação não determina a fonte de renda das recompensas. O conteúdo da medida provisória. O Departamento do Tesouro dos EUA e o Internal Revenue Service (IRS) dos EUA anunciaram em 18 de novembro, na \"Notificação 2027-4\", uma medida provisória que isenta o pagador de reter impostos na fonte sobre recompensas de staking de criptomoedas elegíveis pagas a pessoas jurídicas estrangeiras e pessoas físicas estrangeiras não residentes...",
    "category": "regulamentacao",
    "coin": null
   },
