@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T07:12:28.302221Z",
+ "updated_at": "2026-12-21T08:00:51.357607Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "56bc9c4bce64",
+   "url": "https://www.btc-echo.de/news/bitcoin-schwaechelt-gewinnmitnahmen-erreichen-jahreshoch-242827/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T07:15:20Z",
+   "title_orig": "Bitcoin schwächelt – Gewinnmitnahmen erreichen Jahreshoch",
+   "summary_orig": "Eine Jahresendrallye lässt am Krypto-Markt auf sich warten. Bitcoin und Co. geben leicht nach – während die Gewinnmitnahmen von Langzeitanlegern auf ein Jahreshoch klettern.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin está enfraquecendo – as retiradas de lucros atingem o nível mais alto do ano",
+   "summary_pt": "O mercado de criptomoedas ainda aguarda uma alta de fim de ano. O Bitcoin e outras criptomoedas recuam ligeiramente, enquanto as retiradas de lucros por parte dos investidores de longo prazo atingem o nível mais alto do ano.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "49ee657e28dc",
    "url": "https://coinpost.jp/?p=752940",
@@ -858,22 +874,6 @@
    "lead_pt": null,
    "category": "ethereum",
    "coin": "BTC"
-  },
-  {
-   "id": "dccfb96792c9",
-   "url": "https://www.btc-echo.de/news/400-000-us-dollar-mit-krypto-wette-auf-polymarket-us-soldat-wegen-betrugs-verurteilt-242801/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T12:30:00Z",
-   "title_orig": "400.000 US-Dollar mit Krypto-Wette auf Polymarket: US-Soldat wegen Betrugs verurteilt",
-   "summary_orig": "Er war an der Festnahme Maduros beteiligt und wettete vorher darauf. Jetzt hat eine Jury in New York entschieden.",
-   "lead_orig": "",
-   "title_pt": "US$ 400 mil com apostas em criptomoedas no Polymarket: soldado americano condenado por fraude",
-   "summary_pt": "Ele esteve envolvido na prisão de Maduro e apostou nisso antes. Agora, um júri em Nova York tomou uma decisão.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "40e483dbcf48",
