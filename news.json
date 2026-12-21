@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:01:14.447738Z",
+ "updated_at": "2026-12-21T21:01:14.185667Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "78ac0c19f7f4",
+   "url": "https://coinpost.jp/?p=753014",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T20:55:05Z",
+   "title_orig": "メタプラネット傘下スーパープラネットが8BTC追加購入、11週連続買い増し",
+   "summary_orig": "メタプラネット傘下で米ナスダック上場のスーパープラネットが14日から18日に8BTCのビットコインを追加購入した。購入の開示は11週連続となる。",
+   "lead_orig": "この記事のポイント保有量は2,176BTCに平均購入価格は約4万4,915.86ドルビットコイン追加購入東証上場のメタプラネット傘下で米ナスダック上場のスーパープラネットは、14日から18日にかけて8ビットコイン（BTC）を1BTCあたり平均約4万4,915.86ドルで追加購入した。21日に米証券取引委員会（SEC）へ提出した臨時報告書で明らかになった。",
+   "title_pt": "A Super Planet, subsidiária da Metaplanet, compra mais 8 BTC, aumentando suas compras por 11 semanas consecutivas",
+   "summary_pt": "A Super Planet, listada na Nasdaq dos EUA e controlada pela Metaplanet, comprou mais 8 BTC entre os dias 14 e 18. A divulgação da compra ocorre pela 11ª semana consecutiva.",
+   "lead_pt": "Pontos-chave deste artigo: O saldo é de 2.176 BTC, com um preço médio de compra de aproximadamente US$ 44.915,86. Compra adicional de Bitcoins. A Super Planet, listada na Nasdaq dos EUA e controlada pela Metaplanet, listada na Bolsa de Valores de Tóquio, comprou mais 8 Bitcoins (BTC) entre os dias 14 e 18, a um preço médio de aproximadamente US$ 44.915,86 por BTC. Isso foi revelado em um relatório extraordinário apresentado à Comissão de Valores Mobiliários dos Estados Unidos (SEC) no dia 21.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "8f183cebcc94",
+   "url": "https://coinpost.jp/?p=753015",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T20:45:07Z",
+   "title_orig": "ストラテジーが1500BTCを追加購入、2位のストライブも買い増し",
+   "summary_orig": "米ストラテジーは21日、14日から20日に1,500BTCのビットコインを買い増したと明らかにした。保有量は855,000BTCとなり、価格4万4,748ドルで計算した含み損は約262億ドル。米ストライブも40BTCを買い増した。",
+   "lead_orig": "この記事のポイントストラテジーの含み損は約4.2兆円ストライブの含み損は約3,000億円8週連続でビットコイン買い増し世界最大のビットコイン保有上場企業である米ストラテジーは21日、米証券取引委員会に提出した報告書で、14日から20日の1週間に1,500BTCの仮想通貨ビットコイン（BTC）を買い増したと明らかにした。",
+   "title_pt": "A Strategy comprou mais 1.500 BTC, e a Strive, que está em segundo lugar, também aumentou suas compras.",
+   "summary_pt": "A empresa norte-americana Strategy anunciou no dia 21 que comprou mais 1.500 BTC entre os dias 14 e 20. O saldo em carteira agora é de 855.000 BTC, e o prejuízo não realizado, calculado com base no preço de US$ 44.748, é de aproximadamente US$ 26,2 bilhões. A empresa norte-americana Strive também comprou mais 40 BTC.",
+   "lead_pt": "O prejuízo não realizado da estratégia deste artigo é de aproximadamente ¥ 4,2 trilhões. O prejuízo não realizado da Stripe é de aproximadamente ¥ 300 bilhões. A MicroStrategy, a maior empresa listada do mundo detentora de Bitcoin, comprou mais Bitcoin por 8 semanas consecutivas. Em um relatório apresentado à Comissão de Valores Mobiliários dos Estados Unidos no dia 21, a empresa revelou que comprou mais 1.500 BTC da criptomoeda Bitcoin (BTC) na semana de 14 a 20 de setembro.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "16d2aef6679a",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T20:38:35Z",
+   "title_orig": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "summary_orig": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+   "lead_orig": "",
+   "title_pt": "O JPMorgan amplia os serviços de depósito em blockchain para credores japoneses",
+   "summary_pt": "A iniciativa amplia o acesso ao Kinexys no Japão, onde o JPMorgan já oferecia pagamentos baseados em blockchain a clientes corporativos.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "71377706aeca",
    "url": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/",
@@ -37,8 +85,8 @@
    "title_orig": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "summary_orig": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Os fundos da BlackRock e da VanEck estão no topo da classificação na avaliação de risco do token Solana",
+   "summary_pt": "Todos os 12 fundos tokenizados receberam classificações de BBB+ ou superiores em uma estrutura que avalia os riscos financeiros, tecnológicos e operacionais da tokenização.",
    "lead_pt": null,
    "category": "altcoins",
    "coin": "SOL"
@@ -53,8 +101,8 @@
    "title_orig": "Top 10 Best-Performing Crypto Assets of 2026",
    "summary_orig": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Os 10 criptoativos com melhor desempenho de 2026",
+   "summary_pt": "O Bitcoin perdeu quase metade do seu valor, e a moeda mediana em nosso recorte caiu 65%, mas alguns tokens vinculados a recompras, IA e privacidade ainda registraram grandes ganhos.",
    "lead_pt": null,
    "category": "mercado",
    "coin": null
@@ -69,8 +117,8 @@
    "title_orig": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "summary_orig": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Bitmine atinge 5% da oferta de Ether, apesar de US$ 11 bilhões em perdas contábeis",
+   "summary_pt": "A Bitmine estendeu sua sequência de compras de Ether para 76 semanas consecutivas, sem se deixar abalar por uma queda de mais de 40% no preço do ETH desde junho de 2025.",
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
@@ -101,8 +149,8 @@
    "title_orig": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
    "summary_orig": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Bitcoin: primeiros sinais positivos, mas (ainda) nenhum salvador à vista",
+   "summary_pt": "As baleias estão comprando novamente, as saídas de ETFs estão diminuindo. No entanto, a alavancagem está aumentando, falta capital novo e as grandes empresas de Bitcoin estão enfrentando seus próprios problemas.",
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -892,22 +940,6 @@
    "coin": "BTC"
   },
   {
-   "id": "0f6e5f614826",
-   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T03:52:03Z",
-   "title_orig": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "summary_orig": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
-   "lead_orig": "",
-   "title_pt": "Michael Saylor não vê \"nenhum motivo\" para forçar os detentores de Bitcoin a migrar",
-   "summary_pt": "Saylor disse que um ataque quântico ao Bitcoin está distante o suficiente para que os bitcoiners tenham tempo de sobra para transferir seus fundos voluntariamente.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "03a72ad4aad0",
    "url": "https://www.btc-echo.de/news/ethereum-wallets-sollen-quantensicher-werden-ohne-dass-nutzer-ihre-coins-verschieben-242811/",
    "source": "BTC-ECHO",
@@ -936,38 +968,6 @@
    "title_pt": "O que será importante para o Bitcoin e as criptomoedas na semana de Natal",
    "summary_pt": "Os dados de inflação do PCE, a estimativa final do PIB para o terceiro trimestre e o vencimento de opções de Bitcoin no valor de bilhões de dólares no primeiro dia de Natal podem ter um impacto significativo no desempenho do preço do Bitcoin na semana de feriado...",
    "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "6e38c56ea4cf",
-   "url": "https://coinpost.jp/?p=752945",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T02:09:52Z",
-   "title_orig": "メタプラネット、556億円減資の審議持ち越し 定足数届かず",
-   "summary_orig": "ビットコインを保有するメタプラネットの臨時株主総会が18日に定足数に届かず、減資議案は30日の延会で再審議される。前回のQRコードでの行使は受け付けず、未行使の株主は29日午後6時までに専用サイトか郵送で行使する必要がある。",
-   "lead_orig": "この記事のポイント事前行使の95％超が賛成、行使数が不足前回のQRコード行使は不可、締切は29日18時減資議案を30日に再審議ビットコイン保有企業のメタプラネットは19日、株主向けに配信した案内で、約556億円の減資議案を審議する臨時株主総会の延会を12月30日午前10時からオンラインのみで開くと明らかにした。",
-   "title_pt": "Metaplanet adia deliberação sobre redução de capital de ¥ 55,6 bilhões por falta de quórum",
-   "summary_pt": "A assembleia geral extraordinária de acionistas da Metaplanet, que detém Bitcoins, não atingiu o quórum no dia 18, e a proposta de redução de capital será reconsiderada em uma sessão adiada para o dia 30. O exercício por meio do código QR da última vez não foi aceito, e os acionistas que não o exerceram devem fazê-lo até as 18h do dia 29, por meio do site dedicado ou pelo correio.",
-   "lead_pt": "Os pontos deste artigo: Mais de 95% dos votos antecipados foram favoráveis. Não foi possível exercer o direito de voto com o código QR da última vez devido ao número insuficiente de votos. O prazo é até o dia 29 às 18h. A proposta de redução de capital será deliberada novamente no dia 30. A Metaplanet, empresa detentora de Bitcoins, anunciou no dia 19, em um comunicado enviado aos acionistas, que a assembleia geral extraordinária para deliberar sobre a proposta de redução de capital de aproximadamente ¥ 55,6 bilhões será adiada e realizada exclusivamente online a partir das 10h do dia 30 de dezembro.",
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "14a7192c63b9",
-   "url": "https://coinpost.jp/?p=752937",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T02:00:31Z",
-   "title_orig": "公開鍵露出のビットコイン、供給の28％に 12月に156万BTC減＝アナリスト",
-   "summary_orig": "ダークフォスト氏の分析で、公開鍵が露出したビットコインは561万BTCと供給の約28％まで減った。量子リスクを背景に12月は156万BTCが露出状態から外れた一方、2026年に動いた露出BTCの95％は移動後も露出したままだった。",
-   "lead_orig": "この記事のポイント2026年に動いた露出BTCの95％は露出のまま最古参のBTCは移動分の97％が非露出に露出BTC、供給の約28％まで減少クリプトクアントの寄稿者ダークフォスト氏は20日、公開鍵がブロックチェーン上で露出しているビットコイン（BTC）が561万2,930BTCになったとXで明らかにした。全供給量の約28％にあたる。",
-   "title_pt": "Bitcoin com chaves públicas expostas representa 28% da oferta, com uma redução de 1,56 milhão de BTC em dezembro, segundo analistas",
-   "summary_pt": "De acordo com a análise de DarkFost, o número de Bitcoins com chaves públicas expostas diminuiu para 5,61 milhões de BTC, o que representa cerca de 28% da oferta. Em dezembro, 1,56 milhão de BTC deixaram o estado de exposição devido ao risco quântico, mas 95% dos BTC expostos que foram movimentados em 2026 permaneceram expostos mesmo após a movimentação.",
-   "lead_pt": "Destaques deste artigo Em 2026, 95% do BTC exposto que foi movimentado permaneceu exposto. Dos BTC mais antigos, 97% dos que foram movimentados passaram a ser não expostos. O BTC exposto diminuiu para cerca de 28% da oferta. No dia 20, Darkfost, colaborador da CryptoQuant, revelou no X que o Bitcoin (BTC) com chaves públicas expostas na blockchain chegou a 5.612.930 BTC. Isso representa cerca de 28% do suprimento total.",
    "category": "bitcoin",
    "coin": "BTC"
   }
