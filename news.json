@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:00:51.357607Z",
+ "updated_at": "2026-12-21T09:00:55.152574Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "5bddc99e2846",
+   "url": "https://www.btc-echo.de/news/kommt-satoshi-nakamoto-wieder-242831/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T08:46:28Z",
+   "title_orig": "Kommt Satoshi Nakamoto wieder?",
+   "summary_orig": "Seit über 15 Jahren fehlt von Satoshi Nakamoto jede Spur. Bitcoin-Pionier Adam Back rechnet dennoch damit, dass der mysteriöse Bitcoin-Schöpfer seine Coins eines Tages bewegen wird. Weiß er mehr, als er zugibt?",
+   "lead_orig": "",
+   "title_pt": "Satoshi Nakamoto vai voltar?",
+   "summary_pt": "Há mais de 15 anos que não há qualquer rastro de Satoshi Nakamoto. No entanto, o pioneiro do Bitcoin, Adam Back, espera que o misterioso criador do Bitcoin movimente suas moedas um dia. Será que ele sabe mais do que admite?",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": null
+  },
+  {
+   "id": "c3f3633944ab",
+   "url": "https://www.btc-echo.de/news/hacker-zaubert-zwei-quadrillionen-dogecoin-aus-dem-nichts-242829/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T08:03:37Z",
+   "title_orig": "Hacker zaubert zwei Quadrillionen Dogecoin aus dem Nichts",
+   "summary_orig": "Eine Zwei mit 24 Nullen: Ein Angreifer hat eine astronomische Menge gefälschter Dogecoin erzeugt. Schon ein winziger Bruchteil davon reichte für eine Millionenbeute.",
+   "lead_orig": "",
+   "title_pt": "Hacker cria dois quatrilhões de Dogecoin do nada",
+   "summary_pt": "Um dois com 24 zeros: um invasor criou uma quantidade astronômica de Dogecoins falsas. Uma fração minúscula disso já foi suficiente para um saque de milhões.",
+   "lead_pt": null,
+   "category": "altcoins",
+   "coin": "DOGE"
+  },
   {
    "id": "56bc9c4bce64",
    "url": "https://www.btc-echo.de/news/bitcoin-schwaechelt-gewinnmitnahmen-erreichen-jahreshoch-242827/",
@@ -748,22 +780,6 @@
    "coin": null
   },
   {
-   "id": "c4ad1fb1e067",
-   "url": "https://www.btc-echo.de/news/krypto-steuer-in-frankreich-warum-sich-anleger-zu-frueh-freuen-koennten-242791/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T16:00:00Z",
-   "title_orig": "Krypto-Steuer in Frankreich: Warum sich Anleger zu früh freuen könnten",
-   "summary_orig": "Frankreichs Krypto-Anleger atmen auf, aber nur vorerst. Ein neuer Gesetzentwurf geht teils weiter als der gestrichene Plan.",
-   "lead_orig": "",
-   "title_pt": "Imposto sobre criptomoedas na França: por que os investidores podem estar comemorando cedo demais",
-   "summary_pt": "Os investidores em criptomoedas da França podem respirar aliviados, mas apenas por enquanto. Um novo projeto de lei vai, em parte, além do plano cancelado.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "7559e333d6f3",
    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "source": "Decrypt",
@@ -842,22 +858,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "b69a976a881e",
-   "url": "https://www.btc-echo.de/news/worldcoin-kurs-springt-um-17-prozent-treibt-der-openai-boersengang-die-wld-rallye-an-242798/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T13:00:00Z",
-   "title_orig": "Worldcoin-Kurs springt um 17 Prozent: Treibt der OpenAI-Börsengang die WLD-Rallye an?",
-   "summary_orig": "Worldcoin legt um 17 Prozent zu, denn OpenAI-Börsenpläne rücken WLD ins Rampenlicht. Welche Kursmarken jetzt entscheidend sind.",
-   "lead_orig": "Schwarze Worldcoin-Münze vor einem neon-grünen Kursdiagramm. Im Vordergrund liegt eine glänzende, dunkle Krypto-Münze mit dem markanten Worldcoin-Logo, umgeben von unscharfen Münzen. Im Hintergrund verläuft ein leuchtend grüner Chart mit Kursschwankungen, wodurch eine futuristische Finanz- und Trading-Atmosphäre entsteht. Dramatische Beleuchtung, geringe Tiefenschärfe und ein moderner Hightech-Look.",
-   "title_pt": "O preço do Worldcoin sobe 17%: o IPO da OpenAI está impulsionando a alta do WLD?",
-   "summary_pt": "O Worldcoin sobe 17%, pois os planos da OpenAI de abrir o capital colocam o WLD em destaque. Quais são os níveis de preço cruciais agora.",
-   "lead_pt": "Moeda preta da Worldcoin diante de um gráfico de preços verde neon. Em primeiro plano, há uma criptomoeda brilhante e escura com o marcante logotipo da Worldcoin, cercada por moedas desfocadas. Ao fundo, há um gráfico verde brilhante com flutuações de preços, criando uma atmosfera futurista de finanças e trading. Iluminação dramática, pouca profundidade de campo e um visual moderno de alta tecnologia.",
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "77590c29fbaa",
