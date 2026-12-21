@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T03:00:56.289101Z",
+ "updated_at": "2026-12-21T04:01:06.820115Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "03a72ad4aad0",
+   "url": "https://www.btc-echo.de/news/ethereum-wallets-sollen-quantensicher-werden-ohne-dass-nutzer-ihre-coins-verschieben-242811/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T03:30:00Z",
+   "title_orig": "Ethereum-Wallets sollen quantensicher werden, ohne dass Nutzer ihre Coins verschieben",
+   "summary_orig": "Ethereum will Wallets gegen Quantencomputer absichern, ohne dass Coins umziehen müssen. Wer jetzt vorprescht, riskiert aber Verluste.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "089d1ec769e4",
+   "url": "https://www.btc-echo.de/news/was-fuer-bitcoin-und-krypto-in-der-weihnachtswoche-wichtig-wird-242676/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T03:00:00Z",
+   "title_orig": "Was für Bitcoin und Krypto in der Weihnachtswoche wichtig wird",
+   "summary_orig": "Die PCE-Inflationsdaten, die finale BIP-Schätzung für das dritte Quartal und der milliardenschwere Bitcoin-Optionsverfall am ersten Weihnachtstag könnten die Kursentwicklung von Bitcoin in der Feiertagswoche maßgeblich…",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "6e38c56ea4cf",
    "url": "https://coinpost.jp/?p=752945",
@@ -72,6 +104,22 @@
    "title_pt": "O artigo da OpenAI sobre curvas elípticas não afeta as chaves do Bitcoin, segundo o fundador da SkyBridge",
    "summary_pt": "Em relação às preocupações com a criptografia do Bitcoin relacionadas ao artigo matemático da OpenAI, Scaramucci afirmou que \"não é uma ameaça\". Ele também negou a teoria da backdoor da NSA no P-521.",
    "lead_pt": "Este artigo destaca que a questão é diferente do problema matemático de proteger as chaves do Bitcoin. Também nega os rumores de uma backdoor da NSA, afirmando que \"não é uma ameaça ao Bitcoin\". No dia 19, a OpenAI publicou um artigo de 896 páginas alegando ter provado o componente de posto da Conjectura de Birch–Swinnerton-Dyer, um dos sete Problemas do Milênio da matemática.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "276bd01a30c5",
+   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T00:22:02Z",
+   "title_orig": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -732,22 +780,6 @@
    "coin": "BTC"
   },
   {
-   "id": "1ef172de8f13",
-   "url": "https://www.btc-echo.de/news/bitcoin-boden-bei-40-000-us-dollar-cryptoquant-ceo-haelt-auch-30-000-fuer-moeglich-242793/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T11:30:00Z",
-   "title_orig": "Bitcoin-Boden bei 40.000 US-Dollar? CryptoQuant-CEO hält auch 30.000 für möglich",
-   "summary_orig": "Die Stimmung am Krypto-Markt ist so schlecht wie selten. Zwei Analysehäuser haben ausgerechnet, wo der Bitcoin-Boden liegen könnte.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin vai estabilizar em US$ 40 mil? O CEO da CryptoQuant também considera 30 mil dólares como uma possibilidade",
-   "summary_pt": "O clima no mercado de criptomoedas está tão ruim quanto raramente visto. Duas empresas de análise calcularam onde poderia estar o fundo do poço do Bitcoin.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "574c9285294c",
    "url": "https://coinpost.jp/?p=752863",
    "source": "CoinPost",
@@ -760,22 +792,6 @@
    "title_pt": "VanEck: A perspectiva de 12 meses para o Bitcoin é \"cautelosamente otimista\", com foco no progresso da resistência quântica",
    "summary_pt": "A VanEck divulgou que sua perspectiva para o Bitcoin nos próximos 12 meses é \"cautelosamente otimista\". Após analisar o contexto da queda de 37% em 30 dias, a empresa apontou que o projeto de lei de resistência quântica, previsto para o final de janeiro, será um teste decisivo.",
    "lead_pt": "O ponto deste artigo é que o projeto de lei \"Resistência Quântica\", que deve ser concluído até o final de janeiro, será o teste decisivo. Em 30 dias, houve uma perda realizada, a maior em pelo menos seis anos. O Bitcoin está no nível de preço de cinco anos atrás. No dia 17, a VanEck, uma gestora de ativos dos EUA, publicou um relatório analisando a situação atual do criptoativo (moeda virtual) Bitcoin (BTC) e apresentando uma perspectiva para o futuro.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "b65715c43723",
-   "url": "https://www.btc-echo.de/news/so-verschenkst-du-bitcoin-an-weihnachten-242781/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-19T10:00:00Z",
-   "title_orig": "Bitcoin verschenken: Warum BTC dieses Jahr ein besonders günstiges Weihnachtsgeschenk ist",
-   "summary_orig": "Bitcoin kostet so wenig wie lange nicht mehr. Wer zu Weihnachten BTC verschenkt, bekommt dieses Jahr deutlich mehr fürs Geld. So gelingt die Übergabe per Börse, QR-Code oder Hardware Wallet – und das gilt bei der Steuer.",
-   "lead_orig": "",
-   "title_pt": "Dar Bitcoin de presente: por que o BTC é um presente de Natal especialmente vantajoso este ano",
-   "summary_pt": "O Bitcoin não custa tão pouco há muito tempo. Quem presentear com BTC no Natal vai ter um retorno muito maior pelo dinheiro investido este ano. Veja como fazer a transferência por meio de uma corretora, código QR ou carteira de hardware – e o que vale para o imposto.",
-   "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "38271a2837b9",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T20:49:01Z",
-   "title_orig": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "summary_orig": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-   "lead_orig": "",
-   "title_pt": "Parlamento francês aprova orçamento de 2027 sem imposto sobre swaps de stablecoins",
-   "summary_pt": "Um projeto de lei separado tributaria os ganhos de swaps em certas stablecoins e exigiria a declaração de carteiras se os ativos sob autocustódia excederem 50 mil euros.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
