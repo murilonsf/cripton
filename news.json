@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T18:00:54.168753Z",
+ "updated_at": "2026-12-21T19:00:46.906600Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0a5b65d0fc3b",
+   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T18:26:41Z",
+   "title_orig": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+   "summary_orig": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "90cc00d06834",
+   "url": "https://portaldobitcoin.uol.com.br/satoshi-nakamoto-vai-movimentar-us-50-bilhoes-em-bitcoin-adam-back-acredita-que-sim/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-21T18:13:00Z",
+   "title_orig": "Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim",
+   "summary_orig": "Declaração do criptógrafo apontado como possível criador do Bitcoin reacende especulações sobre o destino de 1,1 milhão de BTC",
+   "lead_orig": "Em meio às discussões sobre a possibilidade de congelar os bitcoins de Satoshi Nakamoto para protegê-los da ameaça da computação quântica, um dos principais nomes da história da criptomoeda acredita que o próprio criador do Bitcoin dará uma solução para o problema.",
+   "title_pt": "Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim",
+   "summary_pt": "Declaração do criptógrafo apontado como possível criador do Bitcoin reacende especulações sobre o destino de 1,1 milhão de BTC",
+   "lead_pt": "Em meio às discussões sobre a possibilidade de congelar os bitcoins de Satoshi Nakamoto para protegê-los da ameaça da computação quântica, um dos principais nomes da história da criptomoeda acredita que o próprio criador do Bitcoin dará uma solução para o problema.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "c27623a5dd45",
+   "url": "https://www.btc-echo.de/news/bitcoin-erste-gute-zeichen-aber-noch-kein-retter-in-sicht-242846/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T18:00:00Z",
+   "title_orig": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
+   "summary_orig": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "16e2c0323462",
    "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -922,54 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "bc1a112e194d",
-   "url": "https://coinpost.jp/?p=752926",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T00:12:04Z",
-   "title_orig": "衛星でビットコインを採掘、米発明家の特許出願が公開",
-   "summary_orig": "米国の発明家ニコラス・モラン氏による、衛星でビットコインを採掘する特許出願が11月26日に公開された。太陽光で約20から25kWを発電し、ASICとBitcoin Coreのフルノードを積む構想で、審査は継続中だ。",
-   "lead_orig": "この記事のポイント太陽光で約20から25kWを発電し、約16kWを採掘に充てる設計衛星上でBitcoinCoreを動かす構想、特許は審査中で未取得衛星マイニングの特許出願が公開米国の発明家ニコラス・モラン氏が出願した「宇宙ベースのブロックチェーン・マイニング・プラットフォーム」の特許出願が、11月26日に米特許商標庁（USPTO）から公開された。",
-   "title_pt": "Pedido de patente de inventor americano para mineração de Bitcoins por satélite é publicado",
-   "summary_pt": "O pedido de patente do inventor norte-americano Nicholas Moran para minerar Bitcoins por meio de satélites foi divulgado em 26 de novembro. O pedido, que está em processo de análise, propõe gerar cerca de 20 a 25 kW de energia solar e instalar ASICs e nós completos do Bitcoin Core.",
-   "lead_pt": "Pontos principais deste artigo: O satélite foi projetado para gerar cerca de 20 a 25 kW de energia solar e usar aproximadamente 16 kW para mineração. A ideia é operar o Bitcoin Core no satélite. A patente está em processo de análise e ainda não foi concedida. O pedido de patente para mineração via satélite foi publicado. O pedido de patente para a \"Plataforma de Mineração de Blockchain Baseada no Espaço\", apresentado pelo inventor americano Nicholas Moran, foi publicado pelo Escritório de Marcas e Patentes dos Estados Unidos (USPTO) em 26 de novembro.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "31fe46cf5fb6",
-   "url": "https://coinpost.jp/?p=752916",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-20T23:40:14Z",
-   "title_orig": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
-   "summary_orig": "グラスノードによると、ビットコイン保有者の含み損が4,000億ドル（約64兆円）を超え、2022年の弱気相場の約2倍に達した。ストラテジーの含み損や量子リスクを意識した約92万BTCの移動、ETFの年間純流出をあわせて整理する。",
-   "lead_orig": "この記事のポイントストラテジーの含み損は約260億ドル規模量子リスク露出のBTC、10日で約92万BTC減含み損は2022年ピークの約2倍オンチェーン分析企業グラスノードのリードアナリスト、フレデリック・タイセン（FrederikTheissen）氏の話としてブルームバーグが報じたところでは、ビットコイン（BTC）保有者の含み損は4,000億ドル（約64.7兆円、1ドル＝…",
-   "title_pt": "Perdas não realizadas com Bitcoin ultrapassam 64 trilhões de ienes, quase o dobro do valor de 2022 = Notícias",
-   "summary_pt": "De acordo com a Glassnode, as perdas não realizadas dos detentores de Bitcoin ultrapassaram US$ 400 bilhões (cerca de ¥ 64 trilhões), quase o dobro do mercado de baixa de 2022. Apresentamos um resumo das perdas não realizadas da Strategy, da movimentação de cerca de 920 mil BTC em resposta ao risco quântico e da saída líquida anual de ETFs.",
-   "lead_pt": "A perda não realizada da estratégia de pontos deste artigo é de aproximadamente US$ 26 bilhões. A exposição ao risco quântico do BTC é de aproximadamente 920 mil BTC em 10 dias. A perda não realizada é aproximadamente o dobro do pico de 2022. Segundo a Bloomberg, que citou Frederik Theissen, analista-chefe da empresa de análise on-chain Glassnode, a perda não realizada dos detentores de Bitcoin (BTC) é de US$ 400 bilhões (aproximadamente R$ 64,7 trilhões, US$ 1 =...",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "615f83c7d3fc",
-   "url": "https://coinpost.jp/?p=752912",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-20T22:51:28Z",
-   "title_orig": "超党派のSEC・CFTC委員4人承認 トークン化と予測市場に影響も",
-   "summary_orig": "米上院は20日、SECとCFTCの委員4人を承認した。民主・共和から1人ずつ加わり、CFTCは委員長1人の体制が終わる。SECはトークン化証券のイノベーション免除、CFTCは予測市場をめぐる州との対立を抱える。",
-   "lead_orig": "この記事のポイントSECの民主党委員、1月以来の復帰就任後はトークン化免除や予測市場の判断に参加SECとCFTCに新委員4人米上院は20日（米国時間）の本会議で、トランプ大統領が指名した米証券取引委員会（SEC）と米商品先物取引委員会（CFTC）の委員4人を承認した。",
-   "title_pt": "Aprovação de quatro comissários bipartidários da SEC e da CFTC também afeta a tokenização e os mercados de previsão",
-   "summary_pt": "No dia 20, o Senado dos EUA aprovou quatro comissários para a SEC e a CFTC. Com a adição de um membro do Partido Democrata e um do Partido Republicano, a CFTC deixará de ter apenas um presidente. A SEC enfrenta a isenção de inovação para valores mobiliários tokenizados, e a CFTC enfrenta um conflito com os estados em relação aos mercados de previsão.",
-   "lead_pt": "O ponto principal deste artigo É que, desde janeiro, a comissária democrata da SEC retornou ao cargo e, após sua posse, participou das decisões sobre isenções de tokenização e mercados de previsão. O Senado dos Estados Unidos aprovou, em sessão plenária no dia 20 (horário dos EUA), quatro novos comissários para a Comissão de Valores Mobiliários dos Estados Unidos (SEC) e a Comissão de Negociação de Futuros de Commodities dos Estados Unidos (CFTC), nomeados pelo presidente Trump.",
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
