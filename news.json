@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:00:59.584350Z",
+ "updated_at": "2026-12-21T00:00:58.189459Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "31fe46cf5fb6",
+   "url": "https://coinpost.jp/?p=752916",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-20T23:40:14Z",
+   "title_orig": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
+   "summary_orig": "グラスノードによると、ビットコイン保有者の含み損が4,000億ドル（約64兆円）を超え、2022年の弱気相場の約2倍に達した。ストラテジーの含み損や量子リスクを意識した約92万BTCの移動、ETFの年間純流出をあわせて整理する。",
+   "lead_orig": "この記事のポイントストラテジーの含み損は約260億ドル規模量子リスク露出のBTC、10日で約92万BTC減含み損は2022年ピークの約2倍オンチェーン分析企業グラスノードのリードアナリスト、フレデリック・タイセン（FrederikTheissen）氏の話としてブルームバーグが報じたところでは、ビットコイン（BTC）保有者の含み損は4,000億ドル（約64.7兆円、1ドル＝…",
+   "title_pt": "Perdas não realizadas com Bitcoin ultrapassam 64 trilhões de ienes, quase o dobro do valor de 2022 = Notícias",
+   "summary_pt": "De acordo com a Glassnode, as perdas não realizadas dos detentores de Bitcoin ultrapassaram US$ 400 bilhões (cerca de ¥ 64 trilhões), quase o dobro do mercado de baixa de 2022. Apresentamos um resumo das perdas não realizadas da Strategy, da movimentação de cerca de 920 mil BTC em resposta ao risco quântico e da saída líquida anual de ETFs.",
+   "lead_pt": "A perda não realizada da estratégia de pontos deste artigo é de aproximadamente US$ 26 bilhões. A exposição ao risco quântico do BTC é de aproximadamente 920 mil BTC em 10 dias. A perda não realizada é aproximadamente o dobro do pico de 2022. Segundo a Bloomberg, que citou Frederik Theissen, analista-chefe da empresa de análise on-chain Glassnode, a perda não realizada dos detentores de Bitcoin (BTC) é de US$ 400 bilhões (aproximadamente R$ 64,7 trilhões, US$ 1 =...",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "615f83c7d3fc",
    "url": "https://coinpost.jp/?p=752912",
@@ -42,6 +58,22 @@
    "lead_pt": "O ponto principal deste artigo é que cerca de 1,1 milhão de BTC, equivalentes a aproximadamente US$ 50 bilhões, permanecem intocados. A implementação de assinaturas quânticas resistentes é opcional, e não há necessidade de um hard fork. A participação de Satoshi é descrita como uma \"armadura\". No dia 21, Michael Saylor, presidente da MicroStrategy, publicou um longo artigo no X, argumentando que a criptografia de curva elíptica do Bitcoin (BTC) não pode ser quebrada por computadores clássicos.",
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "0b0dc3d0e73c",
+   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-20T22:21:27Z",
+   "title_orig": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O Senado dos EUA confirma os indicados da SEC e da CFTC que terão voz nas regras de criptomoedas",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
   },
   {
    "id": "dc71b0cb4356",
@@ -860,22 +892,6 @@
    "coin": null
   },
   {
-   "id": "e665c74d0969",
-   "url": "https://coinpost.jp/?p=752833",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T21:35:19Z",
-   "title_orig": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万7000ドル前後で推移",
-   "summary_orig": "日銀は18日、政策金利を1.5％程度へ引き上げると決めた。ビットコインは4万7,000ドル前後で推移し、FRBの利上げも重しとなる中、円キャリートレードの返済売りは確認されていない。",
-   "lead_orig": "この記事のポイント織り込み済みの日銀利上げ、円キャリー解消は限定的相場の変動要因は春の追加利上げと160円台半ばの介入日銀利上げとBTC値動き日銀は18日、政策金利を1.25％程度から、1995年以来約31年ぶりの水準となる1.5％程度へ引き上げると決め、21日から実施する。仮想通貨ビットコイン（BTC）は利上げを受け限定的な値動きをみせた。",
-   "title_pt": "O Banco do Japão aumenta a taxa de juros para 1,5%, o nível mais alto em 31 anos, e o Bitcoin oscila em torno de US$ 47 mil",
-   "summary_pt": "No dia 18, o Banco do Japão decidiu elevar a taxa básica de juros para cerca de 1,5%. O Bitcoin está oscilando em torno de US$ 47 mil, e, embora o aumento da taxa de juros pelo Fed também esteja pesando, não há evidências de vendas para liquidação de carry trades com o iene.",
-   "lead_pt": "Pontos-chave deste artigo: O aumento da taxa de juros do Banco do Japão já foi precificado, e o impacto da eliminação do carry trade do iene será limitado. Os fatores que influenciam as flutuações cambiais são um novo aumento da taxa de juros na primavera e uma intervenção na faixa de ¥ 160,50. O aumento da taxa de juros do Banco do Japão e a variação do preço do BTC. No dia 18, o Banco do Japão decidiu aumentar a taxa básica de juros de cerca de 1,25% para aproximadamente 1,5%, o nível mais alto em cerca de 31 anos desde 1995, com implementação a partir do dia 21. A criptomoeda Bitcoin (BTC) apresentou movimentos de preço limitados em resposta ao aumento da taxa de juros.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "1aa78b8ed890",
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "70a2b735fb42",
-   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T19:36:02Z",
-   "title_orig": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "summary_orig": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-   "lead_orig": "",
-   "title_pt": "Há 13 anos, nasceu um meme do Bitcoin: quem ainda está HODLando?",
-   "summary_pt": "Um erro de digitação cometido por uma pessoa bêbada se tornou uma filosofia para os investidores de Bitcoin. Treze anos depois, a estratégia deu um excelente retorno para os primeiros hodlers.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
