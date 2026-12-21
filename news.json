@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:12:16.793006Z",
+ "updated_at": "2026-12-21T18:00:54.168753Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "16e2c0323462",
+   "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T17:42:56Z",
+   "title_orig": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "summary_orig": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin cai para US$ 45 mil enquanto o Irã promete romper o bloqueio naval dos EUA",
+   "summary_pt": "O Bitcoin caiu para US$ 45 mil à medida que as tensões com o Irã elevaram os preços do petróleo, enquanto os investidores precificam outro aumento da taxa de juros dos EUA em janeiro.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "775678c046d5",
+   "url": "https://www.btc-echo.de/news/bitget-eu-erhaelt-mica-lizenz-und-bereitet-europa-expansion-vor-242868/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T17:40:48Z",
+   "title_orig": "Bitget EU erhält MiCA-Lizenz und bereitet Europa-Expansion vor",
+   "summary_orig": "Eine klassische Krypto-Börse wird Bitget EU nicht. Was Anleger stattdessen erwartet und wann es in Deutschland losgeht.",
+   "lead_orig": "",
+   "title_pt": "A Bitget EU obtém a licença MiCA e se prepara para expandir suas operações na Europa",
+   "summary_pt": "A Bitget EU não será uma exchange de criptomoedas tradicional. O que os investidores podem esperar em vez disso e quando a plataforma será lançada na Alemanha.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "81f5db7b3301",
    "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
@@ -115,10 +147,10 @@
    "lang": "en",
    "published": "2026-12-21T14:28:41Z",
    "title_orig": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-   "summary_orig": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+   "summary_orig": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
    "lead_orig": "",
    "title_pt": "A Bitmine de Tom Lee atinge 5% da oferta de Ethereum com a última compra de ETH",
-   "summary_pt": "A Bitmine agora detém 6,1 milhões de ETH, 17 meses após o lançamento de sua estratégia de tesouraria. Ela não informou se suas compras semanais vão parar.",
+   "summary_pt": "A Bitmine agora detém 6,1 milhões de ETH e interrompeu suas compras regulares, 17 meses após o lançamento de sua estratégia de tesouraria.",
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
@@ -936,38 +968,6 @@
    "title_pt": "Aprovação de quatro comissários bipartidários da SEC e da CFTC também afeta a tokenização e os mercados de previsão",
    "summary_pt": "No dia 20, o Senado dos EUA aprovou quatro comissários para a SEC e a CFTC. Com a adição de um membro do Partido Democrata e um do Partido Republicano, a CFTC deixará de ter apenas um presidente. A SEC enfrenta a isenção de inovação para valores mobiliários tokenizados, e a CFTC enfrenta um conflito com os estados em relação aos mercados de previsão.",
    "lead_pt": "O ponto principal deste artigo É que, desde janeiro, a comissária democrata da SEC retornou ao cargo e, após sua posse, participou das decisões sobre isenções de tokenização e mercados de previsão. O Senado dos Estados Unidos aprovou, em sessão plenária no dia 20 (horário dos EUA), quatro novos comissários para a Comissão de Valores Mobiliários dos Estados Unidos (SEC) e a Comissão de Negociação de Futuros de Commodities dos Estados Unidos (CFTC), nomeados pelo presidente Trump.",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "83cd8ea87eeb",
-   "url": "https://coinpost.jp/?p=752909",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-20T22:22:15Z",
-   "title_orig": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷 量子対策の拙速に警鐘",
-   "summary_orig": "ストラテジーのセイラー会長が21日、サトシ・ナカモトの初期採掘報酬が眠る公開鍵2万1,954個は約18年間1つも解読されていないとする論考を公開。古典計算の物理的限界を示し、耐量子署名は任意の選択肢として導入すべきだと主張した。",
-   "lead_orig": "この記事のポイント推定110万BTC、約500億ドル相当が手つかず耐量子署名は任意導入、ハードフォーク不要と主張サトシの保有分を「鎧」と表現ストラテジーのマイケル・セイラー会長は21日、Xに長文の論考を投稿し、ビットコイン（BTC）の楕円曲線暗号は古典コンピューターでは破れないと主張した。",
-   "title_pt": "O Sr. Saylor alerta sobre a pressa em adotar medidas quânticas, destacando que as chaves dos Bitcoins de Satoshi permanecem intactas há 18 anos.",
-   "summary_pt": "No dia 21, o presidente da Strategy, Adam Back, publicou um artigo afirmando que nenhuma das 21.954 chaves públicas que contêm as recompensas de mineração iniciais de Satoshi Nakamoto foi decifrada em cerca de 18 anos. Ele demonstrou os limites físicos da computação clássica e argumentou que as assinaturas resistentes a computação quântica deveriam ser introduzidas como uma opção.",
-   "lead_pt": "O ponto principal deste artigo é que cerca de 1,1 milhão de BTC, equivalentes a aproximadamente US$ 50 bilhões, permanecem intocados. A implementação de assinaturas quânticas resistentes é opcional, e não há necessidade de um hard fork. A participação de Satoshi é descrita como uma \"armadura\". No dia 21, Michael Saylor, presidente da MicroStrategy, publicou um longo artigo no X, argumentando que a criptografia de curva elíptica do Bitcoin (BTC) não pode ser quebrada por computadores clássicos.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "0b0dc3d0e73c",
-   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-20T22:21:27Z",
-   "title_orig": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O Senado dos EUA confirma os indicados da SEC e da CFTC que terão voz nas regras de criptomoedas",
-   "summary_pt": null,
-   "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
   }
