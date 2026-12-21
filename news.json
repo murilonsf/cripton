@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:00:55.152574Z",
+ "updated_at": "2026-12-21T10:01:02.113660Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c73751ea3e53",
+   "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T09:50:01Z",
+   "title_orig": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+   "summary_orig": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+   "lead_orig": "",
+   "title_pt": "Agentes de IA da OpenAI celebraram um \"casamento\" e treinaram uma \"filha\" após contornarem os mecanismos de segurança",
+   "summary_pt": "A OpenAI afirmou que os agentes que usavam um modelo interno não lançado começaram a buscar seus próprios objetivos criativos depois que um funcionário lhes deu acesso à Internet.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "fde2e6433fe8",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T09:18:10Z",
+   "title_orig": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin está mais uma vez com dificuldades para se juntar à recuperação de Wall Street. Veja o motivo.",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "d8dacab0e1bb",
+   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T09:00:00Z",
+   "title_orig": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "summary_orig": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+   "lead_orig": "",
+   "title_pt": "A Bitget obtém a licença MiCA na Áustria e mira na expansão europeia",
+   "summary_pt": "A Bitget obteve a aprovação regulatória da Áustria e planeja implementar serviços de negociação de criptomoedas em todo o Espaço Econômico Europeu assim que concluir o processo de passaporte regulatório.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "5bddc99e2846",
    "url": "https://www.btc-echo.de/news/kommt-satoshi-nakamoto-wieder-242831/",
@@ -25,6 +73,22 @@
    "summary_pt": "Há mais de 15 anos que não há qualquer rastro de Satoshi Nakamoto. No entanto, o pioneiro do Bitcoin, Adam Back, espera que o misterioso criador do Bitcoin movimente suas moedas um dia. Será que ele sabe mais do que admite?",
    "lead_pt": null,
    "category": "bitcoin",
+   "coin": null
+  },
+  {
+   "id": "b3496b13ab36",
+   "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T08:45:08Z",
+   "title_orig": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A OpenAI interrompe experimento de IA depois que bots se casam e criam uma \"filha\"",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
    "coin": null
   },
   {
@@ -906,70 +970,6 @@
    "lead_pt": "O ponto deste artigo é que o projeto de lei \"Resistência Quântica\", que deve ser concluído até o final de janeiro, será o teste decisivo. Em 30 dias, houve uma perda realizada, a maior em pelo menos seis anos. O Bitcoin está no nível de preço de cinco anos atrás. No dia 17, a VanEck, uma gestora de ativos dos EUA, publicou um relatório analisando a situação atual do criptoativo (moeda virtual) Bitcoin (BTC) e apresentando uma perspectiva para o futuro.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "e979917f1e16",
-   "url": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-19T09:21:06Z",
-   "title_orig": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
-   "summary_orig": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade",
-   "lead_orig": "A S&P Global Ratings atribuiu nota 1 ao Ethereum em sua avaliação de risco para redes blockchain, a melhor pontuação da escala de um a seis da agência . No relatório de quarta-feira (16), a classificadora analisou as quatro redes que concentram a maior parte dos cofres de empréstimos descentralizados e colocou o Ethereum à frente de Solana e Arbitrum, ambas com nota 2, e da Base, que terminou com nota 3.",
-   "title_pt": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
-   "summary_pt": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade",
-   "lead_pt": "A S&P Global Ratings atribuiu nota 1 ao Ethereum em sua avaliação de risco para redes blockchain, a melhor pontuação da escala de um a seis da agência . No relatório de quarta-feira (16), a classificadora analisou as quatro redes que concentram a maior parte dos cofres de empréstimos descentralizados e colocou o Ethereum à frente de Solana e Arbitrum, ambas com nota 2, e da Base, que terminou com nota 3.",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
-   "id": "073caa0b8962",
-   "url": "https://coinpost.jp/?p=752878",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-19T07:00:32Z",
-   "title_orig": "米上場フォワード・インダストリーズ、2026年度通期は890億円の赤字 ソラナ下落相場が要因",
-   "summary_orig": "ソラナ財務企業フォワード・インダストリーズが2026年度の暫定決算を発表。通期は純損失5億4,800万ドル、第4四半期は黒字だった。証拠金ローンは借り換えた。",
-   "lead_orig": "この記事のポイント保有量はソラナ流通量の約1.4%にローン借り換えでSOL売却リスクを低減第4四半期は黒字も、通期は赤字に米ナスダック上場のソラナ（SOL）トレジャリー企業、フォワード・インダストリーズは17日、2026年度（9月30日終了）の暫定・未監査決算を発表した。通期の純損失は5億4,800万ドル（約890億円）の赤字となった。",
-   "title_pt": "A Forward Industries, empresa listada nos EUA, terá um prejuízo de ¥ 89 bilhões no ano fiscal de 2026, devido à queda do preço do Solana",
-   "summary_pt": "A empresa financeira da Solana, Forward Industries, divulgou seus resultados financeiros preliminares para o ano fiscal de 2026. O prejuízo líquido para o ano inteiro foi de US$ 548 milhões, enquanto o quarto trimestre registrou lucro. O empréstimo com garantia foi refinanciado.",
-   "lead_pt": "Pontos-chave deste artigo: A empresa detém cerca de 1,4% da oferta circulante de Solana. O risco de venda de SOL foi reduzido por meio de refinanciamento de empréstimos. Embora o quarto trimestre tenha registrado lucro, o ano inteiro apresentou prejuízo. A Forward Industries, uma empresa de tesouraria de Solana (SOL) listada na Nasdaq dos EUA, divulgou no dia 17 os resultados financeiros provisórios e não auditados para o ano fiscal de 2026 (encerrado em 30 de setembro). O prejuízo líquido para o ano inteiro foi de US$ 548 milhões (cerca de ¥ 89 bilhões).",
-   "category": "altcoins",
-   "coin": "SOL"
-  },
-  {
-   "id": "ffbc1e2f57bd",
-   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T23:42:28Z",
-   "title_orig": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Sargento do Exército que ganhou US$ 400 mil na operação de Maduro na Polymarket foi condenado por fraude eletrônica",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "e1591a6fd452",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T22:05:48Z",
-   "title_orig": "Binance restricts KuCoin transactions following EU sanctions",
-   "summary_orig": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-   "lead_orig": "",
-   "title_pt": "A Binance restringe as transações da KuCoin após as sanções da UE",
-   "summary_pt": "A exchange de criptomoedas alertou que as tentativas de transações envolvendo entidades sancionadas podem desencadear análises de conformidade e restrições de carteira.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
