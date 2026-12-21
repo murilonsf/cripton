@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T11:01:07.712314Z",
+ "updated_at": "2026-12-21T12:00:53.413067Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4a542ad7f14e",
+   "url": "https://www.btc-echo.de/news/die-meisten-krypto-token-waren-nur-leeres-gerede-und-spekulation-242833/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-21T11:53:48Z",
+   "title_orig": "“Die meisten Krypto-Token waren nur leeres Gerede und Spekulation”",
+   "summary_orig": "Brian Armstrong bezeichnete die \"meisten Krypto-Token\" als reine Spekulation. Die Aussage hat für Irritationen gesorgt – stammt sie doch vom Chef der Krypto-Börse Coinbase.",
+   "lead_orig": "",
+   "title_pt": "“A maioria dos tokens de criptomoedas eram apenas conversa fiada e especulação”",
+   "summary_pt": "Brian Armstrong descreveu a \"maioria dos criptotokens\" como pura especulação. A declaração causou desconforto, pois partiu do CEO da exchange de criptomoedas Coinbase.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "c430ead1fe87",
+   "url": "https://livecoins.com.br/pf-apreende-ferrari-e-lamborghini-em-sp-de-foragido-suspeito-de-lavar-milhoes-com-criptomoedas/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-21T11:20:55Z",
+   "title_orig": "PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas",
+   "summary_orig": "Investigado na Operação Pleonexia fugiu de prédio em São Paulo ao notar policiais, mas Justiça determinou quebra de carteiras de criptomoedas",
+   "lead_orig": "O Ministério Público Federal (MPF) e a Polícia Federal (PF) apreenderam na quarta-feira (16), em São Paulo, cinco carros de luxo, relógios de alto valor e documentos de um foragido investigado por lavar dinheiro com criptomoedas .",
+   "title_pt": "PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas",
+   "summary_pt": "Investigado na Operação Pleonexia fugiu de prédio em São Paulo ao notar policiais, mas Justiça determinou quebra de carteiras de criptomoedas",
+   "lead_pt": "O Ministério Público Federal (MPF) e a Polícia Federal (PF) apreenderam na quarta-feira (16), em São Paulo, cinco carros de luxo, relógios de alto valor e documentos de um foragido investigado por lavar dinheiro com criptomoedas .",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "7e78f2648d75",
    "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo-inedito-em-17-anos/",
@@ -87,6 +119,22 @@
    "lead_orig": "",
    "title_pt": "O Bitcoin cai abaixo de US$ 46 mil após US$ 900 milhões em saídas semanais de ETFs",
    "summary_pt": "Os ETFs de Ether encerraram uma sequência de 11 semanas de saídas, enquanto os investidores aguardam os dados de inflação dos EUA e o vencimento de opções de Bitcoin no valor de US$ 9,5 bilhões no dia de Natal.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "25a0dd8ba2fb",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T10:02:30Z",
+   "title_orig": "Bitcoin is heading for its first-ever back-to-back annual loss",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin está caminhando para sua primeira perda anual consecutiva",
+   "summary_pt": null,
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
@@ -828,22 +876,6 @@
    "coin": null
   },
   {
-   "id": "9f56863fcb2c",
-   "url": "https://www.btc-echo.de/news/strategy-raeumt-fehler-ein-bitpanda-von-ledger-panne-getroffen-242715/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-20T03:00:00Z",
-   "title_orig": "Strategy räumt Fehler ein – Bitpanda von Ledger-Panne getroffen",
-   "summary_orig": "Strategy hinterfragt seine Bitcoin-Strategie, bei Bitpanda werden Krypto-Assets im Millionenwert abgezogen und ein Datenleck trifft über 114.000 Trezor-Kunden. Das sind die fünf wichtigsten Krypto-News der Woche.",
-   "lead_orig": "",
-   "title_pt": "A Strategy admite erros – A Bitpanda foi afetada pelo problema da Ledger",
-   "summary_pt": "A Strategy questiona sua estratégia de Bitcoin, a Bitpanda retira criptoativos no valor de milhões e um vazamento de dados afeta mais de 114 mil clientes da Trezor. Estas são as cinco principais notícias da semana sobre criptomoedas.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "0bb6efb76e7d",
    "url": "https://coinpost.jp/?p=752710",
    "source": "CoinPost",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "494833e9a3a9",
-   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-19T15:00:00Z",
-   "title_orig": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Auditor rebaixou falha de precificação 5 meses antes de ela custar US$ 9,9 milhões aos depositantes da Hylo",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "f3e015c0303f",
-   "url": "https://portaldobitcoin.uol.com.br/cientista-usa-ia-da-openai-para-desenvolver-ataque-a-criptografia-do-bitcoin/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-19T14:54:00Z",
-   "title_orig": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
-   "summary_orig": "Método desenvolvido com IA ainda é teórico, aguarda validação independente e não representa uma ameaça imediata à segurança da criptomoeda",
-   "lead_orig": "Um matemático chinês utilizou o modelo de inteligência artificial mais recente da OpenAI para desenvolver uma nova maneira de atacar a criptografia que sustenta o Bitcoin , o Ethereum e grande parte da internet moderna — e ele não precisou de um computador quântico para isso.",
-   "title_pt": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
-   "summary_pt": "Método desenvolvido com IA ainda é teórico, aguarda validação independente e não representa uma ameaça imediata à segurança da criptomoeda",
-   "lead_pt": "Um matemático chinês utilizou o modelo de inteligência artificial mais recente da OpenAI para desenvolver uma nova maneira de atacar a criptografia que sustenta o Bitcoin , o Ethereum e grande parte da internet moderna — e ele não precisou de um computador quântico para isso.",
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
