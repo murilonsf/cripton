@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:01:11.800664Z",
+ "updated_at": "2026-12-21T07:00:56.104196Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "49ee657e28dc",
+   "url": "https://coinpost.jp/?p=752940",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T06:00:09Z",
+   "title_orig": "コールドカード盗難5カ月、盗まれたビットコインの行方 73％が未移動",
+   "summary_orig": "ギャラクシーデジタルのアレックス・ソーン氏が、ハードウェアウォレット「コールドカード」から盗まれた1,836.79BTCの行方を公開した。73％は犯人のアドレスから動いておらず、一部はコインジョインを経由した。被害者は約1,560人と推計。",
+   "lead_orig": "この記事のポイント被害者は推計約1,560人、損失報告は253人第2波の45.90BTCは10月末にコインジョインへ盗まれたBTCの行方ギャラクシーデジタルの調査部門責任者アレックス・ソーン氏は20日、ハードウェアウォレット「コールドカード」の脆弱性を突いて盗まれたビットコイン（BTC）の行方をXで公開した。",
+   "title_pt": "Roubo de carteiras frias há 5 meses: 73% dos Bitcoins roubados não foram movimentados",
+   "summary_pt": "Alex Thorn, da Galaxy Digital, revelou o paradeiro dos 1.836,79 BTC roubados da carteira de hardware \"Coldcard\". 73% não foram movimentados do endereço do criminoso, e parte deles passou por um coinjoin. Estima-se que o número de vítimas seja de cerca de 1.560 pessoas.",
+   "lead_pt": "O ponto principal deste artigo é que estima-se que cerca de 1.560 pessoas tenham sido vítimas, com 253 relatos de perdas. Os 45,90 BTC da segunda onda foram roubados e enviados para o CoinJoin no final de outubro. O paradeiro dos BTC roubados: Alex Thorn, chefe do departamento de pesquisa da Galaxy Digital, divulgou no X, no dia 20, o paradeiro dos Bitcoins (BTC) roubados por meio de uma vulnerabilidade na carteira de hardware \"Coldcard\".",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T06:00:00Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "1dee68418380",
    "url": "https://coinpost.jp/?p=752972",
@@ -876,22 +908,6 @@
    "coin": "SOL"
   },
   {
-   "id": "caf67c9a2e3c",
-   "url": "https://coinpost.jp/?p=752886",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-19T04:35:33Z",
-   "title_orig": "イーサリアム『ヘゴタ』、耐量子署名へのアカウント移行を最優先",
-   "summary_orig": "イーサリアムの開発者は「グラムスターダム」に続くアップグレード「ヘゴタ」に、将来の量子コンピュータに耐える署名へのアカウント移行を盛り込み、他の20件の提案を見送った。開発用ネットワークの立ち上げは21日、仕様確定は29日が目標。",
-   "lead_orig": "この記事のポイントヘゴタの仕様確定、12月29日が目標ヘゴタへのNIST標準署名対応は21日か22日に判断ヘゴタの絞り込み仮想通貨イーサリアムのコア開発者は、次期アップグレード「グラムスターダム」に続く「ヘゴタ（Hegotá）」に、アカウントが将来の量子コンピュータによる攻撃に耐える署名へ移行できる変更を盛り込み、他の20件の提案を…",
-   "title_pt": "Ethereum \"Hegota\" prioriza a migração de contas para assinaturas resistentes a ataques quânticos",
-   "summary_pt": "Os desenvolvedores do Ethereum incluíram no upgrade \"Hegota\", que sucede o \"Glamour\", a migração de contas para assinaturas resistentes a futuros computadores quânticos, descartando outras 20 propostas. O objetivo é lançar a rede de desenvolvimento no dia 21 e finalizar as especificações no dia 29.",
-   "lead_pt": "O ponto principal deste artigo é a confirmação das especificações da atualização Hegotá, com o objetivo de ser lançada no dia 29 de dezembro. A decisão sobre a compatibilidade da atualização Hegotá com a assinatura padrão do NIST será tomada nos dias 21 ou 22. A atualização Hegotá inclui alterações que permitem que as contas migrem para assinaturas resistentes a futuros ataques de computadores quânticos, além de outras 20 propostas...",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
    "id": "ffbc1e2f57bd",
    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
    "source": "CoinDesk",
@@ -952,22 +968,6 @@
    "title_pt": "O Bittensor é atualizado para assinaturas resistentes a ataques quânticos com um \"interruptor de emergência\"",
    "summary_pt": "A rede de IA descentralizada afirma ter protegido sua infraestrutura central contra ameaças quânticas sem exigir que os detentores de TAO migrem suas carteiras.",
    "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "23e5de16e1bd",
-   "url": "https://livecoins.com.br/bee4-ultrapassa-a-marca-de-r-10-bilhoes-em-ativos-depositados-em-2026-e-avanca-na-securitizacao/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-18T21:23:05Z",
-   "title_orig": "BEE4 ultrapassa a marca de R$ 10 bilhões em ativos depositados em 2026 e avança na securitização",
-   "summary_orig": "Ao longo de 2026, estreou em renda fixa, recebeu a IFC como investidora, firmou acordo inédito no país para viabilizar a interoperabilidade entre depositárias e lançou a segunda edição do Rota FÁCIL",
-   "lead_orig": "A BEE4, infraestrutura do mercado de capitais autorizada pela CVM a operar como depositária e balcão, encerra 2026 lançando securitização, mais um passo na ampliação da sua atuação no mercado de capitais. Além das ações e dos títulos de dívida de pequenas e médias empresas (PMEs), a infraestrutura começa a receber também operações de companhias de outros portes.",
-   "title_pt": "BEE4 ultrapassa a marca de R$ 10 bilhões em ativos depositados em 2026 e avança na securitização",
-   "summary_pt": "Ao longo de 2026, estreou em renda fixa, recebeu a IFC como investidora, firmou acordo inédito no país para viabilizar a interoperabilidade entre depositárias e lançou a segunda edição do Rota FÁCIL",
-   "lead_pt": "A BEE4, infraestrutura do mercado de capitais autorizada pela CVM a operar como depositária e balcão, encerra 2026 lançando securitização, mais um passo na ampliação da sua atuação no mercado de capitais. Além das ações e dos títulos de dívida de pequenas e médias empresas (PMEs), a infraestrutura começa a receber também operações de companhias de outros portes.",
    "category": "mercado",
    "coin": null
   }
