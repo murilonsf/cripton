@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:43:50.775132Z",
+ "updated_at": "2026-12-21T02:00:51.777888Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "ec7259f08544",
+   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T01:32:03Z",
+   "title_orig": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "summary_orig": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+   "lead_orig": "",
+   "title_pt": "CEO da Microsoft alerta que a IA pode estar inclinando a balança a favor dos hackers",
+   "summary_pt": "Satya Nadella alertou que as empresas podem ser forçadas a gastar mais com cibersegurança sempre que um laboratório de IA lançar um modelo mais poderoso.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "f01eaa33f87e",
+   "url": "https://coinpost.jp/?p=752922",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-21T01:00:49Z",
+   "title_orig": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
+   "summary_orig": "オープンAIの数学論文を巡るビットコイン暗号への懸念について、スカラムッチ氏は「脅威ではない」との見方を示した。P-521のNSAバックドア説も否定した。",
+   "lead_orig": "この記事のポイントビットコインの鍵を守る数学問題とは別だと指摘NSAによるバックドアの噂も否定「ビットコインに対する脅威ではない」と見解オープンAIは19日、数学における7つのミレニアム懸賞問題の一つであるバーチ・スウィンナートン＝ダイアー予想のランク成分を証明したと主張する896ページに及ぶ論文を公開した。",
+   "title_pt": "O artigo da OpenAI sobre curvas elípticas não afeta as chaves do Bitcoin, segundo o fundador da SkyBridge",
+   "summary_pt": "Em relação às preocupações com a criptografia do Bitcoin relacionadas ao artigo matemático da OpenAI, Scaramucci afirmou que \"não é uma ameaça\". Ele também negou a teoria da backdoor da NSA no P-521.",
+   "lead_pt": "Este artigo destaca que a questão é diferente do problema matemático de proteger as chaves do Bitcoin. Também nega os rumores de uma backdoor da NSA, afirmando que \"não é uma ameaça ao Bitcoin\". No dia 19, a OpenAI publicou um artigo de 896 páginas alegando ter provado o componente de posto da Conjectura de Birch–Swinnerton-Dyer, um dos sete Problemas do Milênio da matemática.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "bc1a112e194d",
    "url": "https://coinpost.jp/?p=752926",
@@ -844,22 +876,6 @@
    "coin": null
   },
   {
-   "id": "6c2db49d43c4",
-   "url": "https://coinpost.jp/?p=752831",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-18T22:35:15Z",
-   "title_orig": "イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定",
-   "summary_orig": "イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。",
-   "lead_orig": "この記事のポイントデフォルトアカウントが量子耐性署名を検証機関投資家の保管業者はスマートコントラクトを回避量子耐性アカウント仮想通貨イーサリアム（ETH）の開発者は17日、ベルリンのコア開発者会合で、スマートコントラクトのコードを使わず量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。",
-   "title_pt": "Desenvolvedores de Ethereum decidem adotar contas resistentes a ataques quânticos que não exigem smart contracts",
-   "summary_pt": "No dia 17, os desenvolvedores da Ethereum decidiram implementar uma atualização que permitirá o uso de contas resistentes a computadores quânticos sem a necessidade de código de smart contract. O objetivo é evitar o uso de carteiras de smart contracts, que os prestadores de serviços de custódia de ativos preferem evitar.",
-   "lead_pt": "Os pontos principais deste artigo são: A conta padrão. As instituições de verificação de assinaturas resistentes a computação quântica. Os custodiantes institucionais. A possibilidade de evitar contratos inteligentes. A conta resistente a computação quântica. Os desenvolvedores da criptomoeda Ethereum (ETH) decidiram, no dia 17, durante a reunião de desenvolvedores principais em Berlim, implementar uma atualização que permitirá o uso de contas resistentes a computação quântica sem a necessidade de código de contrato inteligente.",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
    "id": "e1591a6fd452",
    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -951,22 +967,6 @@
    "lead_orig": "",
    "title_pt": "Parlamento francês aprova orçamento de 2027 sem imposto sobre swaps de stablecoins",
    "summary_pt": "Um projeto de lei separado tributaria os ganhos de swaps em certas stablecoins e exigiria a declaração de carteiras se os ativos sob autocustódia excederem 50 mil euros.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "d26ba225bd9a",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T20:42:03Z",
-   "title_orig": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-   "summary_orig": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-   "lead_orig": "",
-   "title_pt": "A equipe da SEC concede isenção para a tokenização de ações da Bullish e da Equiniti",
-   "summary_pt": "A decisão marca o segundo caso de alívio regulatório envolvendo valores mobiliários tokenizados nesta semana, após uma medida semelhante envolvendo a gestora de ativos WisdomTree.",
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
