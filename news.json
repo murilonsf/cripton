@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T04:01:06.820115Z",
+ "updated_at": "2026-12-21T05:01:02.861988Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0f6e5f614826",
+   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T03:52:03Z",
+   "title_orig": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "summary_orig": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "03a72ad4aad0",
    "url": "https://www.btc-echo.de/news/ethereum-wallets-sollen-quantensicher-werden-ohne-dass-nutzer-ihre-coins-verschieben-242811/",
@@ -954,22 +970,6 @@
    "lead_pt": "A BEE4, infraestrutura do mercado de capitais autorizada pela CVM a operar como depositária e balcão, encerra 2026 lançando securitização, mais um passo na ampliação da sua atuação no mercado de capitais. Além das ações e dos títulos de dívida de pequenas e médias empresas (PMEs), a infraestrutura começa a receber também operações de companhias de outros portes.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "1e475403ede5",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-18T21:09:22Z",
-   "title_orig": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "summary_orig": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-   "lead_orig": "",
-   "title_pt": "O Texas adota novas tarifas de rede elétrica para mineradores de Bitcoin e data centers de IA",
-   "summary_pt": "As regras podem aumentar os custos de eletricidade para os grandes consumidores de energia, apesar da oposição da empresa de mineração American Bitcoin, apoiada pela família Trump.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
