@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:00:54.648900Z",
+ "updated_at": "2026-12-21T17:12:16.793006Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "81f5db7b3301",
+   "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T17:01:03Z",
+   "title_orig": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+   "summary_orig": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
+   "lead_orig": "",
+   "title_pt": "Personalidade do Ano de 2026 da Decrypt: Jensen Huang, o homem que o setor de IA não pode se dar ao luxo de perder",
+   "summary_pt": "Desde impulsionar o boom da IA até abalar os mercados globais com sua renúncia, o fundador da Nvidia demonstrou em 2026 o quanto o setor de tecnologia depende de um homem de jaqueta de couro.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "bc100ba888b5",
    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -953,22 +969,6 @@
    "summary_pt": null,
    "lead_pt": null,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "dc71b0cb4356",
-   "url": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-20T19:45:03Z",
-   "title_orig": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
-   "summary_orig": "Ebook anual da Sherlock Communications traz ainda dados atualizados sobre quais as redes mais usadas na região e funções principais",
-   "lead_orig": "Mesmo com o mercado cripto enfrentando uma fase de baixa, o famoso “bear market”, o blockchain consegue se expandir e tem, na América Latina, um importante e diverso laboratório de casos de uso dessa tecnologia. Essa é uma das principais conclusões do novo relatório de blockchain da Sherlock Communications, agência de comunicação renomada e uma das principais vozes em blockchain e Web3 na América Latina.",
-   "title_pt": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
-   "summary_pt": "Ebook anual da Sherlock Communications traz ainda dados atualizados sobre quais as redes mais usadas na região e funções principais",
-   "lead_pt": "Mesmo com o mercado cripto enfrentando uma fase de baixa, o famoso “bear market”, o blockchain consegue se expandir e tem, na América Latina, um importante e diverso laboratório de casos de uso dessa tecnologia. Essa é uma das principais conclusões do novo relatório de blockchain da Sherlock Communications, agência de comunicação renomada e uma das principais vozes em blockchain e Web3 na América Latina.",
-   "category": "mercado",
    "coin": null
   }
  ]
