@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T06:01:00.506831Z",
+ "updated_at": "2026-12-22T06:38:06.367383Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,54 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "03dce126d2ad",
+   "url": "https://coinpost.jp/?p=753093",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T06:30:39Z",
+   "title_orig": "米司法省、仮想通貨投資詐欺に関連する48のウェブドメインを閉鎖",
+   "summary_orig": "米司法省は、仮想通貨のポンジ・スキームに使われたとされる48ドメインを閉鎖した。勧誘の仕組みや約20％の出金手数料など、手口と危険信号を解説する。",
+   "lead_orig": "この記事のポイントポンジスキーム「Vantapeak」など取り締まり米国外の詐欺グループが運営投資詐欺のウェブドメイン閉鎖米司法省の「詐欺センター・ストライクフォース」は21日、「POWealthSharing」および「Vantapeak」と称する、暗号資産（仮想通貨）を利用したポンジスキーム（ネズミ講の一種）に使用されていた48のウェブドメインを閉鎖…",
+   "title_pt": "Departamento de Justiça dos EUA fecha 48 domínios de sites relacionados a golpes de investimento em criptomoedas",
+   "summary_pt": "O Departamento de Justiça dos Estados Unidos fechou 48 domínios supostamente usados em esquemas de pirâmide envolvendo criptomoedas. Explicamos os métodos utilizados e os sinais de alerta, como o esquema de recrutamento e a taxa de saque de aproximadamente 20%.",
+   "lead_pt": "O ponto principal deste artigo é que o Departamento de Justiça dos Estados Unidos fechou os domínios de sites de golpes de investimento operados por grupos fraudulentos fora dos EUA, como o esquema de pirâmide \"Vantapeak\". No dia 21, a \"Força-Tarefa de Combate a Fraudes\" do Departamento de Justiça dos Estados Unidos fechou 48 domínios de sites usados em esquemas de pirâmide envolvendo criptomoedas (moedas virtuais), conhecidos como \"POWealthSharing\" e \"Vantapeak\"...",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "828db61cdf12",
+   "url": "https://coinpost.jp/?p=753142",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T06:00:11Z",
+   "title_orig": "韓国ビットマックス、保有ビットコイン全量売却へ USDTに転換",
+   "summary_orig": "韓国上場のビットマックスが、保有する551.5BTCを全量売却し、USDTに転換すると公示した。売却予定額は約42.4億円で、取得原価の約半分にとどまる。3月の売却観測否定からの経緯と、同時に発表した増資や買収の内容を伝える。",
+   "lead_orig": "この記事のポイント売却予定額は約42.4億円、取得原価の約半分460億ウォン増資と燃料電池企業の買収も発表551.5BTCを年内に売却韓国コスダックに上場するビットコイン保有企業のビットマックス（Bitmax）は21日、保有するビットコイン（BTC）を全量売却し、米ドル連動型ステーブルコインのUSDTに転換すると公示した。対象は551.5BTC。",
+   "title_pt": "A BitMax da Coreia do Sul vende todos os seus Bitcoins e os converte em USDT",
+   "summary_pt": "A BitMax, listada na Bolsa de Valores da Coreia do Sul, anunciou que venderá todos os 551,5 BTC que possui e os converterá em USDT. O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, o que representa cerca de metade do custo de aquisição. Apresentamos o histórico desde a negação das especulações de venda em março, bem como os detalhes do aumento de capital e da aquisição anunciados simultaneamente.",
+   "lead_pt": "Destaques deste artigo: O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, cerca de metade do custo de aquisição; Também foi anunciado um aumento de capital de 46 bilhões de wones e a aquisição de uma empresa de células de combustível; 551,5 BTC serão vendidos até o final do ano. A Bitmax, uma empresa detentora de Bitcoins listada na KOSDAQ da Coreia do Sul, anunciou no dia 21 que venderá todos os seus Bitcoins (BTC) e os converterá em USDT, uma stablecoin atrelada ao dólar americano. O montante em questão é de 551,5 BTC.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T06:00:00Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "60e07f7391a7",
    "url": "https://coinpost.jp/?p=753096",
@@ -284,22 +332,6 @@
    "coin": null
   },
   {
-   "id": "d7fe14a6e874",
-   "url": "https://coinpost.jp/?p=753011",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T22:00:57Z",
-   "title_orig": "アンソロピック、暗号の弱点を段階開示する枠組みを策定中",
-   "summary_orig": "米上場のアンソロピックは21日、未公開のAIモデルの試験で見つかった暗号の弱点を段階的に開示する枠組みを策定中だと明らかにした。暗号解析への懸念が続く中、国家安全保障と暗号研究者の公開要求のバランスを取るという。",
-   "lead_orig": "この記事のポイント暗号の弱点は米政府に数カ月前に報告済み防御目的の研究チームが米政府と密に協議暗号開示の枠組みAIによる暗号解析をめぐり、仮想通貨への影響が懸念される中、米AI企業のアンソロピックは21日、新モデルのClaudeOpus5.6とSonnet5.6を発表した公式ブログで、未公開のAIモデルの試験中に見つかった一部の暗号アルゴリズムの弱点を…",
-   "title_pt": "A Anthropic está desenvolvendo uma estrutura para divulgar gradualmente as vulnerabilidades de criptografia",
-   "summary_pt": "A Anthropic, empresa listada nos EUA, revelou no dia 21 que está desenvolvendo uma estrutura para divulgar gradualmente as vulnerabilidades de criptografia encontradas em testes de modelos de IA não divulgados. Em meio às preocupações contínuas com a criptoanálise, a empresa afirma que buscará encontrar um equilíbrio entre a segurança nacional e as demandas de divulgação dos pesquisadores de criptografia.",
-   "lead_pt": "Os pontos-chave deste artigo são: As vulnerabilidades de criptografia já foram relatadas ao governo dos EUA há alguns meses. Uma equipe de pesquisa com fins de defesa está em estreita consulta com o governo dos EUA. Estrutura para divulgação de criptografia. Em meio a preocupações sobre o impacto da análise de criptografia por IA nas criptomoedas, a empresa de IA dos EUA, Anthropic, anunciou em 21 de novembro os novos modelos Claude Opus 5.6 e Sonnet 5.6 em um post oficial no blog. No post, foram divulgadas algumas vulnerabilidades em algoritmos de criptografia descobertas durante testes de modelos de IA não divulgados...",
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "f7f003258724",
    "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -314,22 +346,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "e580c1fd998f",
-   "url": "https://coinpost.jp/?p=753023",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T21:30:18Z",
-   "title_orig": "アダム・バックがサトシのビットコイン移動を予想、売却懸念で議論に",
-   "summary_orig": "ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏がサトシ・ナカモトのビットコインはいずれ動くと予想した。売却懸念に賛否が分かれており、アーカムが推計する保有量は21日の相場で約8兆円にのぼる。",
-   "lead_orig": "この記事のポイントサトシ移動なら「失われたコイン」の前提が崩れるアーカム推計、サトシ関連は供給量の5.2％強サトシ移動の予想ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏は21日、匿名のビットコイン考案者『サトシ・ナカモト』が保有するとされる約110万BTCのビットコインをいずれ動かすと予想し、Xに投稿した。",
-   "title_pt": "Adam Back prevê movimentação de Bitcoins de Satoshi, gerando debate sobre preocupações com venda",
-   "summary_pt": "Adam Back, CEO da empresa de blockchain Blockstream, previu que os Bitcoins de Satoshi Nakamoto acabarão sendo movimentados. Há opiniões divergentes sobre as preocupações com a venda, e a Arkham estima que o valor dos ativos detidos seja de cerca de ¥ 8 trilhões, com base nos preços do dia 21.",
-   "lead_pt": "Os pontos-chave deste artigo são: Se Satoshi mover suas moedas, a premissa das \"moedas perdidas\" será derrubada. Segundo estimativas da Arkham, as moedas relacionadas a Satoshi representam pouco mais de 5,2% do suprimento. O CEO da empresa de blockchain Blockstream, Adam Back, publicou no X no dia 21 que espera que os cerca de 1,1 milhão de Bitcoins supostamente detidos pelo criador anônimo do Bitcoin, \"Satoshi Nakamoto\", sejam movidos em algum momento.",
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "c1a69f86da9b",
@@ -775,22 +791,6 @@
    "lead_orig": "",
    "title_pt": "Queda da Ondo: luta pelo poder faz o preço da ONDO despencar",
    "summary_pt": "Um tribunal tomou uma decisão na disputa pela liderança da Ondo Finance, mas o conflito ainda não terminou. O preço do ONDO está caindo drasticamente.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "a399056f482b",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T12:53:55Z",
-   "title_orig": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "summary_orig": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-   "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
    "lead_pt": null,
    "category": "mercado",
    "coin": null
