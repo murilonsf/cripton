@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:50:19.332559Z",
+ "updated_at": "2026-12-22T21:01:18.501341Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7fa7f55666b6",
+   "url": "https://coinpost.jp/?p=753206",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T20:45:51Z",
+   "title_orig": "アンソロピックが量子耐性研究でジーキャッシュの暗号技術を評価、ZEC価格が17％急騰",
+   "summary_orig": "プライバシー重視の仮想通貨ジーキャッシュが、アンソロピックの研究ノート公開直後に600ドルから720ドルへ17％急騰した。ノートは量子コンピュータに耐える仕組みへの置き換え方を探る内容で、実際のアップグレード案は示していない。",
+   "lead_orig": "この記事のポイントジーキャッシュを題材に実験用台帳12種を構築アンソロピックはアップグレードを提案せず研究ノート公開プライバシー重視の仮想通貨ジーキャッシュ（ZEC）が、AI開発のアンソロピックによる研究ノートの公開直後に、600ドルから720ドルへ17％超上昇した。",
+   "title_pt": "A Anthropic avalia a tecnologia de criptografia do Zcash em pesquisa de resistência quântica, e o preço do ZEC sobe 17%",
+   "summary_pt": "A criptomoeda Zcash, focada na privacidade, disparou 17%, de US$ 600 para US$ 720, logo após a publicação das notas de pesquisa da Anthropic. O artigo explora maneiras de substituir o sistema por um mecanismo resistente a computadores quânticos, mas não apresenta uma proposta real de atualização.",
+   "lead_pt": "Os pontos principais deste artigo são: A Anthropic desenvolveu 12 tipos de ledgers experimentais com foco no Zcash. A Anthropic não propôs atualizações, mas divulgou notas de pesquisa. O Zcash (ZEC), uma criptomoeda com foco na privacidade, subiu mais de 17%, de US$ 600 para US$ 720, logo após a divulgação das notas de pesquisa pela Anthropic, uma empresa de desenvolvimento de IA.",
+   "roundup": false,
+   "explain_pt": "A empresa de IA Anthropic analisou a criptografia do Zcash para checar se resiste a computadores quânticos. Ela só divulgou notas de pesquisa, sem propor nenhuma atualização. Após isso o preço do ZEC subiu 17%, de US$ 600 para US$ 720. Não há indicação de que a rede será alterada agora.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "c347caf08461",
    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1113,23 +1132,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "56e5e03eca4c",
-   "url": "https://coinpost.jp/?p=753032",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T02:15:17Z",
-   "title_orig": "スタークネット、アドレスを変えずに量子対策が可能に",
-   "summary_orig": "イーサリアムのレイヤー2ネットワーク、スタークネットは21日、仮想通貨ウォレットBrambleで既存アカウントを1回のトランザクションで量子コンピュータ向けの署名方式に切り替えられると明らかにした。アドレスや資産は変わらない。",
-   "lead_orig": "この記事のポイントスタークネットのアカウントが1回の取引で署名を更新量子アカウントは監査未実施で元に戻せない量子耐性の導入イーサリアムのレイヤー2ネットワーク、スタークネットは21日、仮想通貨ウォレットの『Bramble』で、既存のアカウントを1回のトランザクションで量子コンピュータ向けの署名方式（耐量子署名）に切り替えられるように…",
-   "title_pt": "Starknet torna possível a resistência quântica sem alterar endereços",
-   "summary_pt": "A Starknet, rede de camada 2 da Ethereum, anunciou no dia 21 que, na carteira de criptomoedas Bramble, as contas existentes podem ser alteradas para o método de assinatura para computadores quânticos em uma única transação. Os endereços e os ativos permanecem os mesmos.",
-   "lead_pt": "Pontos principais deste artigo A conta da Starknet atualizou sua assinatura em uma única transação A conta quântica não foi auditada e não pode ser revertida Introdução da resistência quântica A rede de camada 2 da Ethereum, Starknet, anunciou no dia 21 que, com a carteira de criptomoedas \"Bramble\", será possível alterar as contas existentes para um método de assinatura compatível com computadores quânticos (assinatura resistente a ataques quânticos) em uma única transação...",
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
