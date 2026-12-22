@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:09:25.504724Z",
+ "updated_at": "2026-12-22T16:01:54.930488Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9c6c5f8ca0c9",
+   "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T15:18:13Z",
+   "title_orig": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "summary_orig": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+   "lead_orig": "",
+   "title_pt": "\"A alavancagem não saiu do mercado\", enquanto o Bitcoin se mantém próximo de US$ 45 mil",
+   "summary_pt": "As posições em futuros e opções estão em máximas históricas em termos de moedas, enquanto a maior parte do Bitcoin agora está sendo mantida com prejuízo, de acordo com a empresa de análises.",
+   "lead_pt": null,
+   "explain_pt": "Os contratos futuros e opções de Bitcoin estão no maior volume já registrado, medido em número de moedas. Ao mesmo tempo, a maior parte dos investidores está com suas posições em perda. Isso mostra que ainda há muita gente usando alavancagem (usar dinheiro emprestado) mesmo quando o preço não sobe.",
+   "explain_v": 2,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "610fa6bb2e1e",
    "url": "https://www.btc-echo.de/news/nur-noch-trump-fehlt-kongress-verbietet-wetten-auf-krieg-und-tod-242897/",
@@ -181,7 +199,7 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
-   "explain_fail": 1,
+   "explain_fail": 2,
    "category": "mercado",
    "coin": null
   },
@@ -844,6 +862,8 @@
    "title_pt": "Remix Point compra mais 10,74 BTC por ¥ 80 milhões",
    "summary_pt": "No dia 22, a Remixpoint anunciou que comprou mais 10,74 BTC por 80 milhões de ienes. O preço médio de aquisição por unidade foi de ¥ 7.452.000. Trata-se de uma aquisição com base no limite de compra de até ¥ 500 milhões aprovado no dia 10. Também foram divulgados o valor total, o saldo e as operações de empréstimo referentes às quatro aquisições realizadas até o dia 17.",
    "lead_pt": "Pontos-chave deste artigo: Preço médio de aquisição de ¥ 7.452.000, cerca de 6% maior do que no dia 17. Com as 4 aquisições até o dia 17, o valor total de aquisição chegou a ¥ 330 milhões. Com um limite de compra de ¥ 500 milhões, a Remix Point anunciou no dia 22 que fez uma aquisição adicional de Bitcoins (BTC) no valor de ¥ 80 milhões. A quantidade adquirida foi de 10,73537310 BTC, com um preço médio de aquisição de ¥ 7.452.000.",
+   "explain_pt": "A Remix Point comprou mais 10,74 bitcoins, pagando cerca de 80 milhões de ienes. Essa compra segue um limite de 500 milhões de ienes que a empresa já tinha aprovado. A operação mostra que a empresa continua investindo em Bitcoin como parte de sua estratégia.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -860,6 +880,8 @@
    "title_pt": "Transferência de 100 mil ETH (Ethereum) após mais de 6 anos inativos, equivalente a cerca de US$ 160 milhões",
    "summary_pt": "Uma carteira, aparentemente pertencente a um participante da ICO do Ethereum, transferiu 100 mil ETH (cerca de ¥ 24,5 bilhões) para 20 novos endereços. Foi a primeira movimentação em mais de 6 anos. O valor de aquisição foi de aproximadamente US$ 31.600, e nenhuma venda foi confirmada. Também compilamos as sucessivas movimentações de criptomoedas inativas ocorridas em dezembro.",
    "lead_pt": "O valor dos pontos adquiridos neste artigo é de aproximadamente US$ 31.600, e o valor avaliado aumentou cerca de 4.900 vezes. A transferência foi feita para 20 novos endereços, e não há confirmação de venda. Uma carteira, considerada pertencente a um dos primeiros investidores em Ethereum (ETH), transferiu 100 mil ETH (aproximadamente US$ 151,7 milhões, cerca de ¥ 24,5 bilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para 20 novos endereços no dia 21, horário do Japão.",
+   "explain_pt": "Uma carteira antiga, ligada a um dos primeiros participantes da ICO do Ethereum, enviou 100 mil ETH (cerca de US$ 160 milhões) para 20 novos endereços, depois de mais de seis anos sem movimentação. Não houve venda confirmada, apenas a transferência. Esse movimento revela que grandes quantidades ainda podem ficar inativas por longos períodos e depois ser movimentadas.",
+   "explain_v": 2,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -876,6 +898,8 @@
    "title_pt": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
    "summary_pt": "A Câmara dos Deputados dos EUA aprovou um projeto de lei que proíbe as apostas em mercados de previsão relacionadas a guerras, assassinatos e mortes de indivíduos. O projeto já foi aprovado pelo Senado, e agora as atenções se voltam para a resposta do presidente. Também explicamos a disputa de jurisdição em torno dos mercados de previsão.",
    "lead_pt": "Este artigo aborda a questão da jurisdição em relação aos mercados de previsão, que foram aprovados em ambas as câmaras e aguardam a assinatura do presidente Trump. O projeto de lei \"Death Bets\" foi aprovado em ambas as câmaras. No dia 21, a Câmara dos Representantes dos Estados Unidos aprovou o projeto de lei conhecido como \"Death Bets Act\" e o enviou ao presidente Trump.",
+   "explain_pt": "A Câmara dos Representantes dos EUA aprovou um projeto que proíbe apostas em mercados de previsão sobre guerras, assassinatos e mortes. Esses mercados são plataformas onde as pessoas apostam em resultados de eventos futuros. A medida pode limitar o uso de criptomoedas nesses tipos de apostas, afetando quem acompanha esse tipo de serviço.",
+   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -892,6 +916,8 @@
    "title_pt": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
    "summary_pt": "As informações expostas incluíam endereços de e-mail e detalhes de assinatura, mas não incluíam informações pessoais confidenciais, como números de telefone e endereços.",
    "lead_pt": null,
+   "explain_pt": "A Casa, empresa que fornece carteiras de Bitcoin, avisou que sofreu um vazamento de dados de clientes, expondo e‑mails e detalhes de assinatura. Não foram divulgados números de telefone ou endereços. Isso alerta os usuários para ficarem atentos a tentativas de phishing, que são golpes que tentam enganar para roubar informações.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -908,6 +934,8 @@
    "title_pt": "BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica",
    "summary_pt": "A BitGo, que oferece serviços de custódia de criptomoedas e infraestrutura de carteiras, anunciou no dia 21 que já implementou medidas de proteção contra computadores quânticos em mais de 87% dos Bitcoins sob sua custódia. A empresa apresentou sua meta de atingir 100% no primeiro trimestre de 2027 e seu plano de implementar assinaturas resistentes a computadores quânticos em ambiente de produção até o final do segundo trimestre.",
    "lead_pt": "Pontos-chave deste artigo: Operação em produção de assinaturas resistentes a computação quântica, com o objetivo de ser concluída até o final do segundo trimestre de 2027. Pesquisa sobre medidas de proteção contra ataques quânticos ao Bitcoin sem atualização do protocolo. Medidas quânticas da BitGo: A BitGo, que oferece armazenamento de criptomoedas e infraestrutura de carteiras, publicou em 21 de outubro um roteiro detalhando o status atual das medidas contra computadores quânticos e os planos futuros.",
+   "explain_pt": "A BitGo informou que já protege mais de 80% dos Bitcoins que guarda contra ataques de computadores quânticos, máquinas superpotentes que poderiam quebrar as chaves atuais. A empresa pretende chegar a 100% até 2027, usando assinaturas resistentes a esses computadores. Isso mostra que a indústria está se preparando para ameaças futuras.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -924,6 +952,8 @@
    "title_pt": "Bancos de Bangladesh começam a retomar os serviços online após temores de ciberataques",
    "summary_pt": "Dezenas de instituições financeiras suspenderam ou restringiram os serviços bancários digitais como medida de precaução, embora o banco central afirme que não foram relatados grandes ciberataques ou perdas financeiras.",
    "lead_pt": null,
+   "explain_pt": "Bancos de Bangladesh começaram a colocar de volta os serviços online depois de suspenderem tudo por medo de ciberataques. O banco central disse que não houve grandes ataques nem perdas de dinheiro. A retomada indica que as instituições estão recuperando a confiança na segurança digital.",
+   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -940,6 +970,8 @@
    "title_pt": "A Capital B adquire mais Bitcoins no valor equivalente a mais de ¥ 31,1 milhões",
    "summary_pt": "A Capital B, empresa financeira de criptomoedas especializada em Bitcoin, anunciou que comprou mais 3,88 BTC. Com isso, o número de Bitcoins em posse aumentou de 3.567 BTC no dia 14 da semana passada para 3.571 BTC.",
    "lead_pt": "Pontos importantes deste artigo: O número de Bitcoins mantidos aumentou para 3.571 BTC. O preço médio de aquisição de todos os Bitcoins mantidos é de aproximadamente 15,14 milhões de ienes por 1 BTC. A empresa financeira Capital B, que investe em criptomoedas (moedas virtuais), anunciou no dia 21 que comprou mais 3,88 BTC. Com isso, o número total de Bitcoins em posse aumentou de 3.567 BTC no dia 14 da semana passada para 3.571 BTC (incluindo as participações das subsidiárias).",
+   "explain_pt": "A Capital B, que trabalha com Bitcoin, comprou mais 3,88 moedas, passando a ter 3.571 BTC. O preço médio de compra ficou em torno de 15,14 milhões de ienes por Bitcoin. Isso mostra que a empresa continua acumulando a moeda, o que pode indicar confiança na valorização futura.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -988,6 +1020,8 @@
    "title_pt": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
    "summary_pt": "Desembargador Marcello Granado afastou exigência de senhas de carteiras no plantão do TRF2 e substituiu prisão por domiciliar sem internet",
    "lead_pt": "A Justiça Federal do Rio de Janeiro soltou Mirelis Yoseline Diaz Zerpa, esposa de Glaidson Acácio dos Santos, o Faraó dos Bitcoins , após decisão em regime de plantão no Tribunal Regional Federal da 2ª Região (TRF2).",
+   "explain_pt": "A Justiça Federal do Rio soltou Mirelis Yoseline Diaz Zerpa, esposa do chamado \"Faraó dos Bitcoins\", e cancelou a exigência de senhas das carteiras. Ela agora cumpre prisão domiciliar sem acesso à internet. A decisão demonstra que as autoridades podem mudar rapidamente as medidas contra suspeitos de crimes envolvendo criptomoedas.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1004,6 +1038,8 @@
    "title_pt": "Os 10 criptoativos com melhor desempenho de 2026",
    "summary_pt": "O Bitcoin perdeu quase metade do seu valor, e a moeda mediana em nosso recorte caiu 65%, mas alguns tokens vinculados a recompras, IA e privacidade ainda registraram grandes ganhos.",
    "lead_pt": null,
+   "explain_pt": "Um levantamento mostrou que, apesar do Bitcoin ter perdido quase metade do valor, dez criptoativos ainda tiveram grande alta, principalmente aqueles ligados a recompra, inteligência artificial e privacidade. Esses resultados indicam que alguns projetos conseguem se destacar mesmo quando a moeda principal está em baixa.",
+   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -1020,22 +1056,8 @@
    "title_pt": "Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim",
    "summary_pt": "Declaração do criptógrafo apontado como possível criador do Bitcoin reacende especulações sobre o destino de 1,1 milhão de BTC",
    "lead_pt": "Em meio às discussões sobre a possibilidade de congelar os bitcoins de Satoshi Nakamoto para protegê-los da ameaça da computação quântica, um dos principais nomes da história da criptomoeda acredita que o próprio criador do Bitcoin dará uma solução para o problema.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "c27623a5dd45",
-   "url": "https://www.btc-echo.de/news/bitcoin-erste-gute-zeichen-aber-noch-kein-retter-in-sicht-242846/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-21T18:00:00Z",
-   "title_orig": "Bitcoin: Erste gute Zeichen, aber (noch) kein Retter in Sicht",
-   "summary_orig": "Die Wale kaufen wieder zu, die ETF-Abflüsse lassen nach. Doch der Hebel steigt, frisches Geld fehlt, und die großen Bitcoin-Firmen kämpfen mit eigenen Problemen.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin: primeiros sinais positivos, mas (ainda) nenhum salvador à vista",
-   "summary_pt": "As baleias estão comprando novamente, as saídas de ETFs estão diminuindo. No entanto, a alavancagem está aumentando, falta capital novo e as grandes empresas de Bitcoin estão enfrentando seus próprios problemas.",
-   "lead_pt": null,
+   "explain_pt": "Adam Back, um dos pioneiros das criptomoedas, acredita que Satoshi Nakamoto, o criador misterioso do Bitcoin, pode movimentar cerca de US$ 50 bilhões em BTC. Essa ideia surge enquanto se discute proteger os bitcoins de Satoshi contra computadores quânticos, máquinas que poderiam quebrar as proteções atuais.",
+   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   }
