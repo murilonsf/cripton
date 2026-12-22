@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:30:51.904311Z",
+ "updated_at": "2026-12-22T20:34:24.725394Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c347caf08461",
+   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T20:29:20Z",
+   "title_orig": "Gemini expands prediction market business as crypto trading slows",
+   "summary_orig": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "lead_orig": "",
+   "title_pt": "A Gemini expande seus negócios no mercado de previsões à medida que o trading de criptomoedas desacelera",
+   "summary_pt": "A câmara de compensação de derivativos da Gemini atenderá sua primeira bolsa externa em janeiro, substituindo um prestador de serviços de compensação de propriedade da Polymarket.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Gemini, que opera uma bolsa de criptomoedas, vai começar a oferecer serviços de compensação de derivativos para outra bolsa em janeiro, substituindo a empresa Polymarket que fazia isso antes. Isso significa que a Gemini passará a garantir a liquidação das apostas nessa bolsa externa. Para quem acompanha cripto, mostra que a Gemini está diversificando sua atuação enquanto o volume de trading diminui.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "b25c0511762e",
    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,9 +118,8 @@
    "title_pt": "Recuperação técnica como oportunidade de venda? Configuração do Bitcoin para traders pessimistas",
    "summary_pt": "O Bitcoin não sai do lugar. Qualquer recuperação de preço é aproveitada pelos investidores para aumentar as vendas no mercado à vista. Uma recuperação intermediária em direção à linha de 20 dias poderia ser uma oportunidade lucrativa de venda a descoberto em direção a novos...",
    "lead_pt": null,
-   "explain_pt": "O Bitcoin está preso numa faixa de preço e, sempre que tenta subir um pouco, investidores aproveitam para vender mais. Se o preço subir até a média dos últimos 20 dias, isso pode ser visto como um sinal para quem quer vender a descoberto, apostando que o preço vai cair novamente.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -477,9 +495,8 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
-   "explain_pt": "A rede NEAR viu seu token cair quase 30%. Mesmo assim, um novo ramo de negócios com pagamentos por inteligência artificial está crescendo na plataforma, e quem tem o token pode ganhar com isso.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -644,9 +661,8 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
-   "explain_pt": "Bancos conseguem restaurar o acesso a contas e, se necessário, devolver dinheiro perdido após um ataque, enquanto quem guarda criptomoedas por conta própria tem poucas opções de recuperação. Isso mostra que, em caso de falhas de IA ou computadores quânticos, o sistema bancário pode ser mais seguro para o usuário.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -839,25 +855,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "9c7d95abb08f",
-   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T09:27:56Z",
-   "title_orig": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "summary_orig": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-   "lead_orig": "",
-   "title_pt": "ETFs de Ether registram sequência de 3 dias de entradas, enquanto as saídas de Bitcoin são retomadas",
-   "summary_pt": "Os ETFs de Ether atraíram US$ 119 milhões em três dias de negociação, após o fim de uma sequência de saídas de 11 semanas, durante a qual os investidores retiraram US$ 3,4 bilhões.",
-   "lead_pt": null,
-   "explain_pt": "Os fundos negociados em bolsa (ETFs) que acompanham o Ether receberam US$ 119 milhões em três dias, depois de 11 semanas de retiradas. Ao mesmo tempo, os investidores voltaram a retirar dinheiro de ETFs de Bitcoin. Isso mostra que o interesse está mudando de Bitcoin para Ether no curto prazo.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   },
   {
    "id": "67730699b6ba",
