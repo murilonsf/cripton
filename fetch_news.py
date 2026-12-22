@@ -53,6 +53,8 @@ GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 EXPLAIN_PER_RUN = 12      # notícias explicadas por execução (o plano grátis do Groq aceita 100 pedidos por dia)
 EXPLAIN_BATCH = 4         # notícias por pedido
+EXPLAIN_VERSION = 2       # mude quando o pedido à IA mudar: os textos antigos são reescritos
+ROUNDUP_RX = re.compile(r"what happened|o que aconteceu|daily (recap|brief)|morning minute|live updates|atualizações em tempo real", re.I)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
 # Tradutor da Microsoft (Azure AI Translator, plano F0 gratuito: 2 milhões de caracteres/mês).
@@ -348,12 +350,15 @@ Regras de linguagem:
 - Pode usar uma comparação do cotidiano quando ajudar (cofre, banco, chave de casa).
 - Não repita o título e não comece com "A notícia" ou "Esta notícia".
 
-Regras de conteúdo:
-- Use só os fatos do título, do resumo e da abertura. Você pode explicar conceitos gerais e bem conhecidos
-  (o que é um computador quântico, o que faz um banco central), mas não acrescente fatos, nomes, datas, preços ou números
-  que não estejam no texto.
+Regras de conteúdo (as mais importantes):
+- Conte só o que o título, o resumo e a abertura dizem, sem mudar o sentido. Na dúvida, fique mais perto do texto.
+- Você pode explicar conceitos gerais e bem conhecidos (o que é um computador quântico, um ETF, uma stablecoin),
+  mas não acrescente fatos, nomes, datas, preços, números nem contas que não estejam no texto.
+- Não diga o que uma empresa faz se o texto não disser. Não adivinhe planos, motivos ou próximos passos de ninguém.
+- "Por que importa" deve ser uma conclusão modesta tirada do próprio texto. Não interprete o mercado
+  (nada de "porto seguro", "mostra confiança", "pode sinalizar") e não fale com o leitor sobre o que ele deve fazer.
 - Não dê recomendação de investimento, não preveja preços e não diga se algo vai subir ou cair.
-- Se o texto da notícia for curto demais para explicar com segurança, explique só o que for possível.
+- Opiniões e previsões que aparecem na notícia devem ser atribuídas a quem as disse ("segundo analistas...").
 
 Exemplo de bom texto, para o título "Stacks antecipa atualização pós-quântica para o primeiro trimestre de 2027":
 "A Stacks, uma rede ligada ao Bitcoin, vai lançar uma espécie de cofre digital em que cada saque precisa de duas assinaturas.
@@ -397,7 +402,15 @@ def explain(items):
     if not (GROQ_KEY or GEMINI_KEY):
         print("Explicações: sem GROQ_API_KEY nem GEMINI_API_KEY; pulando.")
         return
-    todo = [it for it in items if not it.get("explain_pt") and it.get("title_pt") and it.get("explain_fail", 0) < 2][:EXPLAIN_PER_RUN]
+    def needs(it):
+        # sem resumo nem abertura, a IA só teria o título para trabalhar e tenderia a inventar
+        has_text = (it.get("summary_pt") or it["summary_orig"]).strip() or (it.get("lead_pt") or "").strip()
+        return (it.get("title_pt") and has_text and not ROUNDUP_RX.search(it["title_orig"])
+                and it.get("explain_v") != EXPLAIN_VERSION and it.get("explain_fail", 0) < 2)
+    for it in items:                    # texto antigo ou de notícia que não deve ter explicação: sai do site
+        if it.get("explain_v") != EXPLAIN_VERSION:
+            it.pop("explain_pt", None)
+    todo = [it for it in items if needs(it)][:EXPLAIN_PER_RUN]
     done = 0
     for i in range(0, len(todo), EXPLAIN_BATCH):
         batch = todo[i:i + EXPLAIN_BATCH]
@@ -414,14 +427,15 @@ def explain(items):
             answers = {}
         for it, src in zip(batch, news):
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
-            invented = digits(text) - digits(json.dumps(src, ensure_ascii=False))
+            invented = digits(text) - digits(" ".join(v for k, v in src.items() if k != "id"))
             if 60 <= len(text) <= 700 and not invented:
                 it["explain_pt"] = text
+                it["explain_v"] = EXPLAIN_VERSION
                 it.pop("explain_fail", None)
                 done += 1
             else:
                 it["explain_fail"] = it.get("explain_fail", 0) + 1
-        time.sleep(7)                               # respeita o limite por minuto
+        time.sleep(20)                              # plano grátis: 8 mil tokens por minuto
     print(f"Explicações escritas nesta execução: {done} de {len(todo)}.")
 
 
@@ -476,7 +490,7 @@ def main():
             it["summary_pt"] = SOURCE_RX.sub("", old["summary_pt"]) if same and old.get("summary_pt") else None
             it["lead_pt"] = old.get("lead_pt") if old.get("lead_orig") == it.get("lead_orig") else None
         if old.get("title_orig") == it["title_orig"]:
-            for k in ("explain_pt", "explain_fail"):
+            for k in ("explain_pt", "explain_v", "explain_fail"):
                 if k in old:
                     it[k] = old[k]
 
@@ -547,10 +561,13 @@ def merge_saved(ours_path: str):
         other = theirs.get(it["url"])
         if not other or other.get("title_orig") != it.get("title_orig"):
             continue
-        for k in ("title_pt", "summary_pt", "lead_pt", "explain_pt"):
+        for k in ("title_pt", "summary_pt", "lead_pt"):
             if not it.get(k) and other.get(k):
                 it[k] = other[k]
                 filled += 1
+        if not it.get("explain_pt") and other.get("explain_pt") and other.get("explain_v") == EXPLAIN_VERSION:
+            it["explain_pt"], it["explain_v"] = other["explain_pt"], EXPLAIN_VERSION
+            filled += 1
         if it.get("explain_pt"):
             it.pop("explain_fail", None)
     OUTPUT.write_text(json.dumps(ours, ensure_ascii=False, indent=1), encoding="utf-8")
