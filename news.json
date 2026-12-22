@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:52:40.981458Z",
+ "updated_at": "2026-12-22T14:57:23.065192Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,6 +24,7 @@
    "title_pt": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
    "summary_pt": "Decisão de Flávio Dino no STF revelou apreensão de duas carteiras, ordem para extrair senhas de dispositivos e bloqueio contra dissipação de valores",
    "lead_pt": "A Polícia Civil do Distrito Federal ( PCDF ) encontrou frases de recuperação ( seed phrases ) de duas carteiras de criptomoedas, uma delas com saldo aproximado de R$ 2 milhões, durante uma operação contra um esquema de estelionato eletrônico que movimentou R$ 9,83 milhões em falsas doações .",
+   "explain_pt": "A polícia do DF encontrou as frases de recuperação (seed phrases) de duas carteiras de cripto, uma com cerca de R$ 2 milhões. O juiz mandou que as senhas sejam extraídas dos dispositivos e bloqueou qualquer tentativa de movimentar o dinheiro. Isso mostra que as autoridades podem acessar fundos digitais quando há suspeita de golpe.",
    "category": "mercado",
    "coin": null
   },
@@ -40,6 +41,7 @@
    "title_pt": "Justiça concede prisão domiciliar à esposa do Faraó do Bitcoin e proíbe acesso à internet",
    "summary_pt": "Justiça retirou exigência de entrega das chaves de carteiras de criptomoedas para conceder prisão domiciliar a Mirelis Zerpa",
    "lead_pt": "A venezuelana Mirelis Yoseline Diaz Zerpa, esposa de Glaidson Acácio dos Santos , conhecido como Faraó do Bitcoin , deixou a prisão no domingo (20) após conseguir na Justiça Federal o direito de cumprir prisão domiciliar integral.",
+   "explain_pt": "A esposa do \"Faraó do Bitcoin\" conseguiu, na Justiça, trocar a prisão em cela por prisão domiciliar, mas sem poder usar a internet. O juiz também retirou a exigência de entregar as chaves das carteiras de cripto dela. O caso ilustra como o sistema judicial lida com ativos digitais de pessoas investigadas.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -53,9 +55,10 @@
    "title_orig": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
    "summary_orig": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "A Circle, emissora do USDC, compromete US$ 300 milhões com o acordo de derivativos da Arc com a Variational",
+   "summary_pt": "A parceria de derivativos da Circle com a Variational inclui um investimento de US$ 100 milhões na Série B e planos para desenvolver uma plataforma de negociação institucional.",
    "lead_pt": null,
+   "explain_pt": "A Circle, empresa que cria a stablecoin USDC (moeda digital atrelada ao dólar), vai investir US$ 300 milhões em um acordo de derivativos com a Variational. Parte do dinheiro será usado para criar uma plataforma de negociação para grandes investidores. Isso indica que grandes players estão colocando recursos para ampliar produtos financeiros com cripto.",
    "category": "mercado",
    "coin": null
   },
@@ -69,9 +72,10 @@
    "title_orig": "XRP und Solana: Vermögensverwalter verschiebt acht neue Krypto-ETFs auf 2027",
    "summary_orig": "Themes ETF Trust lässt Anleger weiter auf seine gehebelten Krypto ETFs warten. Dabei hat die Konkurrenz längst vorgelegt.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "XRP e Solana: gestora de ativos adia oito novos ETFs de criptomoedas para 2027",
+   "summary_pt": "A Themes ETF Trust continua fazendo os investidores esperarem por seus ETFs de criptomoedas alavancados. A concorrência já apresentou as suas propostas há muito tempo.",
    "lead_pt": null,
+   "explain_pt": "Uma gestora de ativos decidiu adiar a criação de oito novos ETFs (fundos negociados em bolsa) de criptomoedas, incluindo XRP e Solana, para 2027. Os ETFs são como cestas de ações que podem ser compradas na bolsa, facilitando o acesso ao mercado. O atraso deixa os investidores esperando por opções mais fáceis de investir em cripto.",
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -88,6 +92,7 @@
    "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
    "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
    "lead_pt": null,
+   "explain_pt": "Hoje foram divulgadas várias novidades sobre Bitcoin, blockchain, finanças descentralizadas (DeFi), Web3 e regras governamentais. Essas informações mostram que o mercado de cripto está sempre em movimento. Quem acompanha precisa ficar por dentro para entender o que pode mudar o preço das moedas.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -104,6 +109,7 @@
    "title_pt": "A Stacks antecipa o objetivo de atualização pós-quântica para o primeiro trimestre de 2027",
    "summary_pt": "A Stacks Labs está planejando lançar uma mainnet em fevereiro para um vault que exige uma segunda assinatura resistente a ataques quânticos para saques.",
    "lead_pt": null,
+   "explain_pt": "A Stacks Labs vai lançar a versão oficial da rede (mainnet) com um cofre digital que pede duas assinaturas para sacar, sendo uma delas feita para resistir a ataques de computadores quânticos, máquinas superpotentes que podem quebrar proteções. Isso ajuda a proteger os usuários antes que a tecnologia quântica se torne uma ameaça real.",
    "category": "mercado",
    "coin": null
   },
@@ -120,6 +126,7 @@
    "title_pt": "Saída de fundos do Bitcoin no maior ritmo desde 2020 — Glassnode",
    "summary_pt": "A Glassnode informou no dia 21 que o valor de mercado realizado do Bitcoin caiu 6,2% no mês, a redução mais rápida registrada desde o início de 2020. Mesmo com a queda dos preços, as posições em opções aumentaram para cerca de 656.700 BTC. Também foram relatadas saídas de ETFs de ativos físicos e uma redução nas taxas.",
    "lead_pt": "Destaques deste artigo: As posições em opções totalizam cerca de 656.700 BTC, o maior valor desde o início das estatísticas. Os ETFs de ativos físicos dos EUA registraram uma saída líquida semanal de aproximadamente US$ 1 bilhão. O valor de mercado realizado caiu 6,2% no mês. A empresa de análise on-chain Glassnode informou em seu relatório semanal, no dia 21, que o valor de mercado realizado do Bitcoin (BTC) caiu 6,2% no mês. A taxa de queda aumentou em relação aos 4,9% da semana anterior, atingindo o maior nível desde o início das estatísticas em 2020.",
+   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -136,6 +143,7 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
+   "explain_pt": "O token da Near perdeu quase 30% de preço, mas um novo negócio de pagamentos usando inteligência artificial (IA) está crescendo na plataforma, oferecendo oportunidades para quem tem o token. Mesmo com a queda, quem acompanha pode achar interessante observar como a IA pode mudar a demanda por essa criptomoeda.",
    "category": "mercado",
    "coin": null
   },
@@ -152,6 +160,7 @@
    "title_pt": "Morning Minute: A Bitmine de Tom Lee atinge 5% do Ethereum — e agora?",
    "summary_pt": "A Bitmine de Tom Lee finalmente alcançou seu objetivo de acumular 5% da oferta de ETH. Então, qual é o próximo foco dele?",
    "lead_pt": null,
+   "explain_pt": "Tom Lee conseguiu comprar 5% de todo o Ethereum que existe, como se fosse juntar 5% das peças de um quebra‑cabeça. Agora ele vai decidir onde colocar o resto, talvez buscando outras moedas ou projetos. Isso mostra que grandes investidores podem mover muito dinheiro e influenciar o mercado.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -168,6 +177,7 @@
    "title_pt": "O valor de mercado das stablecoins continua em queda, com uma redução de cerca de ¥ 4,8 trilhões em comparação com maio, segundo analistas.",
    "summary_pt": "No dia 22, o analista da CryptoQuant, Dark Frost, observou que o valor de mercado das stablecoins diminuiu de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. Apresentamos as tendências observadas desde maio e as variações no USDT e no USDC, conforme os dados agregados da DefiLlama.",
    "lead_pt": "Pontos-chave deste artigo O USDT caiu 2,56% em 30 dias, passando de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. O USDC subiu 0,88%. O valor de mercado das stablecoins continua em queda. Darkfost, analista da empresa de análise on-chain CryptoQuant, afirmou no dia 22 que o valor de mercado das stablecoins caiu de cerca de US$ 280 bilhões (cerca de ¥ 45,2 trilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para cerca de US$ 250 bilhões (cerca de ¥ 40,4 trilhões)...",
+   "explain_pt": "O total de dinheiro preso em stablecoins (moedas digitais atreladas ao dólar) caiu de US$ 280 bi para US$ 250 bi, quase 30 bi a menos. Essa queda indica que as pessoas estão tirando esses fundos, o que pode sinalizar menos confiança ou menos uso dessas moedas.",
    "category": "mercado",
    "coin": null
   },
@@ -184,6 +194,7 @@
    "title_pt": "O dilema quântico do Bitcoin pode dividir a rede em duas, diz Shaulov",
    "summary_pt": "O CEO da Fireblocks, Michael Shaulov, afirma que os investidores em Bitcoin têm um incentivo financeiro para apoiar uma rede que opte por congelar moedas vulneráveis.",
    "lead_pt": null,
+   "explain_pt": "Michael Shaulov, da Fireblocks, disse que quem tem Bitcoin pode ganhar dinheiro ajudando a proteger moedas que podem ser vulneráveis a computadores quânticos, máquinas superpotentes que podem quebrar as seguranças atuais. Esse incentivo pode levar a rede a criar duas versões: uma protegida e outra não.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -200,6 +211,7 @@
    "title_pt": "Atualizações em tempo real: Bitcoin se mantém perto de US$ 45 mil enquanto o setor de tecnologia tropeça",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "O preço do Bitcoin ficou estável perto de US$ 45 mil, enquanto as ações de empresas de tecnologia caíram. Isso mostra que, mesmo com problemas em outros setores, o Bitcoin continua firme, o que interessa quem acompanha a cripto como um porto seguro.",
    "category": "bitcoin",
    "coin": "BTC"
   },
