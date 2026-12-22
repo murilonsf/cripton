@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:01:19.399665Z",
+ "updated_at": "2026-12-22T18:19:11.411976Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "f37794223928",
+   "url": "https://www.btc-echo.de/news/hyperliquid-wieso-eine-charttechnische-vorentscheidung-droht-242885/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-22T18:00:00Z",
+   "title_orig": "Hyperliquid: Wieso eine charttechnische Vorentscheidung droht",
+   "summary_orig": "Die Kryptowährung Hyperliquid kann sich weiter stabilisieren. Eine erfolgreiche bullishe Kursumkehr würde mit Blick auf den Chart die folgenden Kursziele aktivieren.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "0775eb685f0d",
    "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,8 +40,8 @@
    "title_pt": "O Bitcoin se mantém próximo de US$ 45 mil à medida que as ações de chips caem, e os investidores aguardam os dados de inflação dos EUA",
    "summary_pt": "O Bitcoin teve dificuldade para recuperar o impulso, à medida que as ações de semicondutores caíram e as saídas de ETFs em dezembro se aproximaram de US$ 2 bilhões.",
    "lead_pt": null,
-   "explain_pt": "O Bitcoin ficou quase estável perto de 45 mil dólares enquanto as ações de empresas que fabricam chips caíram. A queda nas ações fez o mercado de criptomoedas perder um empurrãozinho de compra. Agora os investidores esperam os números de inflação dos EUA, que podem mudar a direção dos preços.",
-   "explain_v": 2,
+   "explain_pt": "O preço do Bitcoin ficou em torno de US$ 45 mil enquanto as ações de empresas de chips caíram. Os investidores ainda esperam a divulgação dos números de inflação dos EUA. Isso mostra que o Bitcoin pode ser influenciado por notícias do mercado tradicional, como o desempenho de ações e indicadores econômicos.",
+   "explain_v": 3,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,8 +58,8 @@
    "title_pt": "Acordo recorde fracassado: Galaxy deve pagar US$ 100 milhões à BitGo",
    "summary_pt": "Após quatro anos de litígio, um tribunal dos EUA dá razão à custodiante de criptomoedas BitGo. Isso vai sair caro para a Galaxy Digital.",
    "lead_pt": null,
-   "explain_pt": "Um tribunal dos EUA decidiu que a BitGo, que guarda criptomoedas para outras pessoas, venceu a disputa contra a Galaxy Digital. Por causa disso, a Galaxy terá que pagar 100 milhões de dólares à BitGo. A decisão mostra que questões de custódia (guarda‑moedas) ainda podem gerar grandes perdas.",
-   "explain_v": 2,
+   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital deve pagar US$ 100 milhões à BitGo, que cuida de criptomoedas para clientes. A decisão vem depois de quatro anos de disputa judicial. É importante porque demonstra que acordos envolvendo cripto podem ter consequências financeiras significativas se não forem cumpridos.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -60,8 +76,8 @@
    "title_pt": "Tendência de tecnologia emergente da Decrypt para o ano de 2026: IA agentiva",
    "summary_pt": "A OpenClaw e o Hermes ajudaram a transformar os assistentes de IA autônomos em um fenômeno global em 2026, levando as gigantes da tecnologia a repensar como as pessoas interagem com softwares, com a Internet e até mesmo com o dinheiro digital.",
    "lead_pt": null,
-   "explain_pt": "A OpenClaw e o Hermes criaram assistentes de IA que agem por conta própria, chamados de IA agentiva, e isso virou um fenômeno global em 2026. Essas IAs mudam como as pessoas usam softwares, a internet e até o dinheiro digital. As grandes empresas de tecnologia estão repensando seus produtos por causa dessa tendência.",
-   "explain_v": 2,
+   "explain_pt": "A OpenClaw e o Hermes ajudaram a tornar assistentes de IA que agem por conta própria um fenômeno global em 2026, fazendo grandes empresas repensarem como as pessoas usam softwares, a internet e até o dinheiro digital. Essa mudança pode afetar como interagimos com serviços financeiros online, inclusive com cripto.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -76,10 +92,10 @@
    "summary_orig": "Für Krypto-Anleger mit unversteuerten Gewinnen drängt die Zeit. Krypto-Börsen melden künftig Daten direkt ans Finanzamt, die strafbefreiende Selbstanzeige könnte wegfallen. Steuerberater Maximilian Klein erklärt, worauf…",
    "lead_orig": "",
    "title_pt": "“A gente fica cada vez mais transparente”: consultor tributário fala sobre a declaração voluntária de criptomoedas",
-   "summary_pt": "O tempo está se esgotando para os investidores em criptomoedas com lucros não tributados. No futuro, as bolsas de criptomoedas enviarão os dados diretamente à Receita Federal, e a declaração voluntária com isenção de penalidades poderá ser eliminada. O consultor tributário Maximilian Klein explica o que...",
+   "summary_pt": "O tempo está se esgotando para os investidores em criptomoedas com lucros não tributados. No futuro, as bolsas de criptomoedas enviarão os dados diretamente ao fisco alemão, e a declaração voluntária com isenção de penalidades poderá ser eliminada. O consultor tributário Maximilian Klein explica o que...",
    "lead_pt": null,
-   "explain_pt": "Um consultor tributário avisou que o prazo para declarar ganhos não tributados em criptomoedas está acabando. Em breve, as bolsas de cripto vão enviar automaticamente os dados de negociação para a Receita Federal, o que pode acabar com a opção de declaração voluntária sem multas. Quem ainda não regularizou pode enfrentar problemas com o fisco.",
-   "explain_v": 2,
+   "explain_pt": "O consultor tributário Maximilian Klein explicou que o prazo para declarar ganhos não tributados em criptomoedas está acabando e que, no futuro, as bolsas de cripto vão enviar informações direto ao fisco da Alemanha. Isso pode acabar com a opção de declarar voluntariamente sem multas, exigindo que os investidores cumpram a lei fiscal.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -96,6 +112,8 @@
    "title_pt": "A Circle aposta no comércio de ações e petróleo em estilo cripto em expansão com um acordo de US$ 300 milhões com a Variational",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A Circle, empresa de pagamentos, firmou um acordo de US$ 300 milhões com a Variational para oferecer negociação de ações e petróleo usando tecnologia cripto, ou seja, com moedas digitais como meio de pagamento.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -112,8 +130,8 @@
    "title_pt": "Promotores suecos têm como alvo o cassino de criptomoedas \"compatível com VPN\" Rainbet",
    "summary_pt": "A investigação segue uma apuração do The Guardian e da SVT, que constatou que o cassino parece ter como alvo mercados onde não possui licença.",
    "lead_pt": null,
-   "explain_pt": "Promotores na Suécia abriram investigação contra o cassino online Rainbet, que aceita criptomoedas e permite jogar usando VPN (rede que esconde sua localização). O caso surgiu depois de reportagens apontarem que o site estaria atraindo jogadores de países onde não tem licença. A ação mostra que autoridades podem fiscalizar plataformas de jogos que usam cripto.",
-   "explain_v": 2,
+   "explain_pt": "Promotores da Suécia abriram investigação contra a Rainbet, um cassino online que aceita criptomoedas e facilita o acesso via VPN, ferramenta que permite contornar bloqueios regionais. Eles alegam que o site opera em países onde não tem licença. Isso mostra que autoridades podem perseguir plataformas que ignoram regras locais.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -130,8 +148,8 @@
    "title_pt": "Galaxy Digital terá que pagar US$ 100 milhões por desistir de comprar a BitGo",
    "summary_pt": "Justiça dos EUA deu razão à BitGo em disputa judicial que se arrasta desde 2022, quando a Galaxy desistiu do negócio",
    "lead_pt": "A Galaxy Digital , empresa de investimentos em criptomoedas comandada pelo bilionário Mike Novogratz, foi condenada a pagar US$ 100 milhões em indenização à custodiante de criptoativos BitGo por desistir indevidamente de uma aquisição avaliada em US$ 1,2 bilhão.",
-   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital deve pagar 100 milhões de dólares à BitGo porque cancelou a compra de uma empresa de custódia de cripto que valia 1,2 bilhão. A decisão mostra que desistir de acordos desse tipo pode gerar multas altas, reforçando a seriedade dos contratos no mercado de cripto.",
-   "explain_v": 2,
+   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital, empresa de investimentos em cripto, deve pagar US$ 100 milhões à BitGo porque desistiu de comprar a custodiante de criptoativos, mesmo após acordar o negócio. A decisão serve como alerta de que cancelar acordos pode gerar multas pesadas.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -148,8 +166,8 @@
    "title_pt": "\"A alavancagem não saiu do mercado\", enquanto o Bitcoin se mantém próximo de US$ 45 mil",
    "summary_pt": "As posições em futuros e opções estão em máximas históricas em termos de moedas, enquanto a maior parte do Bitcoin agora está sendo mantida com prejuízo, de acordo com a empresa de análises.",
    "lead_pt": null,
-   "explain_pt": "Os contratos futuros e opções de Bitcoin estão no maior volume já registrado, medido em número de moedas. Ao mesmo tempo, a maior parte dos investidores está com suas posições em perda. Isso mostra que ainda há muita gente usando alavancagem (usar dinheiro emprestado) mesmo quando o preço não sobe.",
-   "explain_v": 2,
+   "explain_pt": "A empresa de análise constatou que as posições de futuros e opções em Bitcoin estão em níveis recordes, indicando que muitos traders ainda usam alavancagem (emprestar dinheiro para ampliar ganhos ou perdas). Ao mesmo tempo, a maior parte do Bitcoin está sendo mantida com prejuízo, o que pode influenciar o comportamento do preço.",
+   "explain_v": 3,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -166,8 +184,8 @@
    "title_pt": "Falta apenas Trump: Congresso proíbe apostas em guerras e mortes",
    "summary_pt": "Assim como o Senado dos EUA, o Congresso também votou a favor da proibição de certas apostas em criptomoedas. Em mercados de previsão como o Polymarket, esses contratos serão proibidos em breve.",
    "lead_pt": null,
-   "explain_pt": "O Congresso dos EUA aprovou proibir apostas que usam criptomoedas para prever guerras e mortes, como as oferecidas em plataformas tipo Polymarket. Essa proibição impede que pessoas façam contratos de aposta sobre eventos violentos usando moedas digitais. Para quem acompanha cripto, mostra que autoridades podem limitar certos tipos de uso das moedas.",
-   "explain_v": 2,
+   "explain_pt": "O Congresso dos EUA aprovou a proibição de apostas em guerras e mortes usando contratos de criptomoedas, como os do Polymarket. Essa medida impede que pessoas façam previsões pagas sobre eventos violentos. Para quem acompanha cripto, significa menos opções de mercado de previsão que utilizam tokens.",
+   "explain_v": 3,
    "category": "regulamentacao",
    "coin": null
   },
@@ -184,8 +202,8 @@
    "title_pt": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
    "summary_pt": "Decisão de Flávio Dino no STF revelou apreensão de duas carteiras, ordem para extrair senhas de dispositivos e bloqueio contra dissipação de valores",
    "lead_pt": "A Polícia Civil do Distrito Federal ( PCDF ) encontrou frases de recuperação ( seed phrases ) de duas carteiras de criptomoedas, uma delas com saldo aproximado de R$ 2 milhões, durante uma operação contra um esquema de estelionato eletrônico que movimentou R$ 9,83 milhões em falsas doações .",
-   "explain_pt": "Um juiz do STF determinou que a polícia extraia as senhas (seed phrases) de duas carteiras de criptomoedas encontradas em operação contra um golpe de falsas doações, uma delas contendo cerca de R$ 2 milhões. A ordem também bloqueia a movimentação desses valores. Isso indica que a justiça pode acessar e bloquear ativos digitais em investigações criminais.",
-   "explain_v": 2,
+   "explain_pt": "A Justiça, seguindo decisão de Flávio Dino, ordenou a extração das senhas (seed phrases) de duas carteiras de criptomoedas apreendidas, bloqueando a movimentação de cerca de R$ 2 milhões. Essa ação visa impedir que os fundos sejam dissipados após um golpe de falsas doações. Para quem acompanha cripto, mostra que autoridades podem forçar o acesso a chaves privadas em investigações.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -202,8 +220,8 @@
    "title_pt": "Justiça concede prisão domiciliar à esposa do Faraó do Bitcoin e proíbe acesso à internet",
    "summary_pt": "Justiça retirou exigência de entrega das chaves de carteiras de criptomoedas para conceder prisão domiciliar a Mirelis Zerpa",
    "lead_pt": "A venezuelana Mirelis Yoseline Diaz Zerpa, esposa de Glaidson Acácio dos Santos , conhecido como Faraó do Bitcoin , deixou a prisão no domingo (20) após conseguir na Justiça Federal o direito de cumprir prisão domiciliar integral.",
-   "explain_pt": "Um juiz concedeu prisão domiciliar à esposa do \"Faraó do Bitcoin\" e retirou a exigência de entregar as chaves das carteiras de criptomoedas, mas proibiu que ela use a internet. A decisão mostra que, mesmo em casos envolvendo cripto, a justiça pode flexibilizar medidas como a entrega de chaves, mas ainda impõe restrições de acesso online.",
-   "explain_v": 2,
+   "explain_pt": "Um juiz federal concedeu prisão domiciliar à Mirelis Zerpa, esposa do chamado \"Faraó do Bitcoin\", e retirou a exigência de entrega das chaves das carteiras de criptomoedas. Ela também ficou proibida de acessar a internet. Isso indica que, mesmo em casos de grande envolvimento com cripto, a justiça pode flexibilizar medidas restritivas.",
+   "explain_v": 3,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -220,8 +238,8 @@
    "title_pt": "A Circle, emissora do USDC, compromete US$ 300 milhões com o acordo de derivativos da Arc com a Variational",
    "summary_pt": "A parceria de derivativos da Circle com a Variational inclui um investimento de US$ 100 milhões na Série B e planos para desenvolver uma plataforma de negociação institucional.",
    "lead_pt": null,
-   "explain_pt": "A Circle, empresa que emite a stablecoin USDC (moeda digital atrelada ao dólar), vai investir US$ 300 milhões em um acordo de derivativos com a Variational, incluindo US$ 100 milhões em uma rodada de investimento Série B. O objetivo é criar uma plataforma de negociação institucional. Essa movimentação traz mais dinheiro institucional para o ecossistema de cripto, ampliando opções de negociação para grandes investidores.",
-   "explain_v": 2,
+   "explain_pt": "A Circle, empresa que emite a stablecoin USDC (moeda digital atrelada ao dólar), prometeu investir US$ 300 milhões em um acordo de derivativos com a Variational, incluindo US$ 100 milhões na Série B. O objetivo é criar uma plataforma de negociação institucional de derivativos. Para quem acompanha cripto, isso pode ampliar opções de investimento institucional usando USDC.",
+   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
@@ -238,8 +256,6 @@
    "title_pt": "XRP e Solana: gestora de ativos adia oito novos ETFs de criptomoedas para 2027",
    "summary_pt": "A Themes ETF Trust continua fazendo os investidores esperarem por seus ETFs de criptomoedas alavancados. A concorrência já apresentou as suas propostas há muito tempo.",
    "lead_pt": null,
-   "explain_pt": "Uma gestora de ativos decidiu adiar a criação de oito novos fundos negociados em bolsa (ETFs) que investiriam em criptomoedas como XRP e Solana, empurrando o lançamento para 2027. Isso significa que quem esperava comprar esses produtos terá que esperar mais tempo para ter acesso a eles.",
-   "explain_v": 2,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -288,8 +304,6 @@
    "title_pt": "A Stacks antecipa o objetivo de atualização pós-quântica para o primeiro trimestre de 2027",
    "summary_pt": "A Stacks Labs está planejando lançar uma mainnet em fevereiro para um vault que exige uma segunda assinatura resistente a ataques quânticos para saques.",
    "lead_pt": null,
-   "explain_pt": "A Stacks Labs vai lançar a versão oficial da rede (mainnet) em fevereiro, com um cofre digital que exige duas assinaturas, sendo uma delas feita para resistir a ataques de computadores quânticos. Essa mudança aumenta a segurança dos usuários contra futuras ameaças tecnológicas.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -356,8 +370,6 @@
    "title_pt": "O valor de mercado das stablecoins continua em queda, com uma redução de cerca de ¥ 4,8 trilhões em comparação com maio, segundo analistas.",
    "summary_pt": "No dia 22, o analista da CryptoQuant, Dark Frost, observou que o valor de mercado das stablecoins diminuiu de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. Apresentamos as tendências observadas desde maio e as variações no USDT e no USDC, conforme os dados agregados da DefiLlama.",
    "lead_pt": "Pontos-chave deste artigo O USDT caiu 2,56% em 30 dias, passando de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. O USDC subiu 0,88%. O valor de mercado das stablecoins continua em queda. Darkfost, analista da empresa de análise on-chain CryptoQuant, afirmou no dia 22 que o valor de mercado das stablecoins caiu de cerca de US$ 280 bilhões (cerca de ¥ 45,2 trilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para cerca de US$ 250 bilhões (cerca de ¥ 40,4 trilhões)...",
-   "explain_pt": "O analista Dark Frost viu que o valor total das stablecoins (moedas digitais atreladas ao dólar) caiu de US$ 280 bi para US$ 250 bi, uma queda de cerca de ¥ 4,8 trilhões desde maio. Essa queda mostra que menos dinheiro está sendo mantido nessas moedas estáveis. Para quem acompanha cripto, indica que o interesse por essas moedas está diminuindo.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -374,8 +386,6 @@
    "title_pt": "O dilema quântico do Bitcoin pode dividir a rede em duas, diz Shaulov",
    "summary_pt": "O CEO da Fireblocks, Michael Shaulov, afirma que os investidores em Bitcoin têm um incentivo financeiro para apoiar uma rede que opte por congelar moedas vulneráveis.",
    "lead_pt": null,
-   "explain_pt": "Michael Shaulov, CEO da Fireblocks, disse que quem investe em Bitcoin tem um motivo financeiro para apoiar uma rede que congele moedas vulneráveis a ataques de computadores quânticos. Ele alerta que isso pode fazer a rede se dividir em duas versões diferentes.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -408,8 +418,6 @@
    "title_pt": "Galaxy Digital deve pagar US$ 100 milhões à BitGo por cancelar fusão de criptomoedas de US$ 1,2 bilhão, determina juiz",
    "summary_pt": "O tribunal também constatou que a Galaxy escondeu uma notificação de fiscalização da SEC da BitGo enquanto as duas empresas renegociavam os termos do seu acordo.",
    "lead_pt": null,
-   "explain_pt": "Um juiz determinou que a Galaxy Digital pague US$ 100 milhões à BitGo porque cancelou a fusão de US$ 1,2 bilhão. O tribunal também constatou que a Galaxy escondeu uma notificação da SEC (agência reguladora) enquanto negociava o acordo.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -426,8 +434,6 @@
    "title_pt": "Executivos contestam CEO da Coinbase e dizem que a especulação com criptomoedas está longe do fim",
    "summary_pt": "Especialistas dizem que investidores estão trocando as memecoins por novas formas de especulação, como mercados de previsão e derivativos",
    "lead_pt": "A declaração do CEO da Coinbase , Brian Armstrong, de que a era dos tokens especulativos chegou ao fim provocou uma reação entre executivos do mercado de criptomoedas. Para parte do setor, a especulação continua tão presente quanto antes, embora os investidores tenham encontrado novas formas de apostar.",
-   "explain_pt": "Executivos do mercado contestaram a afirmação do CEO da Coinbase de que a era dos tokens especulativos acabou. Eles dizem que a especulação continua, só que agora os investidores apostam em mercados de previsão e em derivativos, que são contratos de aposta sobre o preço futuro.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -460,8 +466,6 @@
    "title_pt": "Rússia aprova projeto de lei com até 5 anos de prisão para mineração ilegal de criptomoedas",
    "summary_pt": "Os legisladores russos aprovaram penalidades criminais para a mineração ilegal de criptomoedas, incluindo multas de até US$ 18 mil para operadores não registrados sob o delito básico.",
    "lead_pt": null,
-   "explain_pt": "O parlamento russo aprovou um projeto de lei que pune com até cinco anos de prisão quem minera criptomoedas de forma ilegal. A medida também inclui multas de até US$ 18 mil para quem operar sem registro.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -478,8 +482,6 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
-   "explain_pt": "Segundo analistas, bancos podem restaurar o acesso a contas e até reembolsar perdas após ataques, enquanto quem guarda criptomoedas por conta própria tem poucas opções de recuperação se houver um ataque criptográfico. Isso destaca diferenças de segurança entre usar bancos e manter cripto em autocustódia.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -512,8 +514,6 @@
    "title_pt": "A principal empresa de tesouraria de Bitcoin da Coreia do Sul planeja vender todo o seu Bitcoin",
    "summary_pt": "A Bitmax, da Coreia do Sul, planeja converter todo o seu Bitcoin em USDT, citando a incerteza sobre a recuperação do Bitcoin no curto prazo.",
    "lead_pt": null,
-   "explain_pt": "A Bitmax, empresa sul‑coreana que cuida de grandes reservas de Bitcoin, vai trocar todo o seu Bitcoin por USDT (uma stablecoin). A decisão foi tomada por causa da incerteza sobre a recuperação do preço do Bitcoin no curto prazo. Isso mostra que alguns gestores preferem moedas mais estáveis quando o mercado está volátil.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -530,8 +530,6 @@
    "title_pt": "100% de concordância: a Aptos ativa assinaturas resistentes a ataques quânticos",
    "summary_pt": "Os usuários da Aptos podem escolher livremente se desejam fazer a migração ou permanecer com o método antigo. Qual é o preço da nova proteção?",
    "lead_pt": null,
-   "explain_pt": "A Aptos, rede de blockchain, habilitou assinaturas que são difíceis de quebrar por computadores quânticos. Quem usar pode escolher mudar para o novo método ou ficar com o antigo. Essa proteção ajuda a manter as transações seguras caso a tecnologia quântica evolua.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -548,8 +546,6 @@
    "title_pt": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
    "summary_pt": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
    "lead_pt": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
-   "explain_pt": "O Bitcoin subiu um pouquinho, ficando perto de US$ 45 mil, enquanto as ações de tecnologia na Ásia caíam. Ele conseguiu segurar o valor antes de dados de inflação nos EUA e do vencimento de opções. Analistas lembram que pode haver nova queda no período de Natal.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -566,8 +562,6 @@
    "title_pt": "Eclipse anuncia encerramento 2 anos após o lançamento da mainnet",
    "summary_pt": "Os usuários da Eclipse têm até 15 de fevereiro para iniciar os saques de ETH por meio de sua ponte, antes do encerramento da rede em 31 de março.",
    "lead_pt": null,
-   "explain_pt": "A Eclipse avisou que vai fechar a rede dois anos depois de lançar a versão oficial da rede, com dinheiro de verdade. Os usuários têm até 15 de fevereiro para retirar seus ETH usando a ponte, antes que tudo pare em 31 de março.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -584,8 +578,6 @@
    "title_pt": "Impostos sobre criptomoedas em 2027: como o setor financeiro está se preparando para a nova obrigação de declaração",
    "summary_pt": "Os prestadores de serviços de criptomoedas devem cumprir até 31 de julho de 2027. Quais dados sobre os investidores serão repassados às autoridades fiscais.",
    "lead_pt": null,
-   "explain_pt": "Serviços de criptomoedas precisarão enviar informações sobre seus clientes ao fisco até 31 de julho de 2027. Essa nova obrigação de declaração vai permitir que as autoridades fiscais acompanhem melhor quem investe em moedas digitais.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -602,8 +594,6 @@
    "title_pt": "O Bitcoin se recupera e ultrapassa US$ 45 mil enquanto as ações asiáticas caem devido ao projeto de lei dos EUA sobre chips",
    "summary_pt": "O Bitcoin caiu após os Estados Unidos aprovarem um projeto de lei que limita o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação dos EUA, apesar de interromper uma sequência de 45 dias de vendas por perda.",
    "lead_pt": null,
-   "explain_pt": "O Bitcoin subiu de novo e passou dos 45 mil dólares depois que um projeto de lei dos EUA limitou o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação americana. Essa medida fez as ações asiáticas caírem. Para quem acompanha cripto, mostra que decisões políticas sobre tecnologia podem influenciar o preço do Bitcoin.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -620,8 +610,6 @@
    "title_pt": "O Departamento de Justiça dos EUA apreende 48 domínios por trás do esquema de pirâmide financeira de criptomoedas \"PO Wealth Sharing\"",
    "summary_pt": "A Strike Force do Scam Center afirmou que a PO Wealth Sharing e a Vantapeak cobravam taxas de saque de 20% e pagavam aos primeiros investidores com depósitos mais recentes.",
    "lead_pt": null,
-   "explain_pt": "O Departamento de Justiça dos EUA confiscou 48 domínios usados por um esquema de pirâmide financeira chamado PO Wealth Sharing, que cobrava 20% de taxa ao sacar e pagava os primeiros investidores com o dinheiro dos novos. Isso alerta quem acompanha cripto sobre golpes que prometem retornos altos e usam sites falsos para enganar.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -638,8 +626,6 @@
    "title_pt": "Gerente de Ledger: \"A IA torna todos um alvo de ataque\"",
    "summary_pt": "Quem já fotografou sua seed phrase deve agir, alerta Ian Rogers, da Ledger. Na entrevista, ele cita os erros mais comuns.",
    "lead_pt": null,
-   "explain_pt": "Ian Rogers, da Ledger, avisou que quem já tirou foto da frase de recuperação (seed phrase) das suas carteiras deve agir rapidamente, pois a inteligência artificial pode facilitar ataques. O alerta serve para quem guarda criptomoedas, indicando que proteger a frase é tão importante quanto trancar um cofre.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -672,8 +658,6 @@
    "title_pt": "ETFs de Ether registram sequência de 3 dias de entradas, enquanto as saídas de Bitcoin são retomadas",
    "summary_pt": "Os ETFs de Ether atraíram US$ 119 milhões em três dias de negociação, após o fim de uma sequência de saídas de 11 semanas, durante a qual os investidores retiraram US$ 3,4 bilhões.",
    "lead_pt": null,
-   "explain_pt": "Os fundos negociados em bolsa que investem em Ether receberam 119 milhões de dólares em três dias, encerrando um período de 11 semanas em que investidores retiraram 3,4 bilhões de dólares. Enquanto isso, o Bitcoin voltou a ter saídas de dinheiro. Isso indica que o interesse dos investidores pode mudar rapidamente entre diferentes criptoativos.",
-   "explain_v": 2,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -690,8 +674,6 @@
    "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
    "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
    "lead_pt": null,
-   "explain_pt": "A Bitmine passou a controlar cerca de cinco por cento de todo o Ether existente, ganhando rendimentos ao deixar as moedas travadas (staking) para ajudar a rede. Esse volume de participação mostra como empresas podem acumular grandes quantidades de criptomoedas e gerar renda passiva.",
-   "explain_v": 2,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -724,8 +706,6 @@
    "title_pt": "Mãe do fundador da Ondo planeja contratar novo CEO após vitória judicial",
    "summary_pt": "A presidente interina da Ondo Finance, Kathleen Allman, planeja pedir ao conselho que busque um CEO permanente após uma decisão do tribunal de Delaware sobre o controle societário.",
    "lead_pt": null,
-   "explain_pt": "A mãe do criador da Ondo Finance, que está temporariamente à frente da empresa, quer que o conselho contrate um novo diretor executivo (CEO) permanente. Ela pretende fazer isso depois de ganhar um caso no tribunal de Delaware sobre quem controla a empresa. A mudança pode trazer mais estabilidade na liderança da plataforma.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -758,8 +738,6 @@
    "title_pt": "Wall Street continua se recuperando: por que o Bitcoin não se beneficia da alta de fim de ano",
    "summary_pt": "O aumento do preço do petróleo e os novos dados sobre a inflação estão pressionando o mercado de criptomoedas. Mas o ouro também mal encontra compradores.",
    "lead_pt": null,
-   "explain_pt": "Mesmo com a bolsa de valores dos EUA subindo, o Bitcoin não está acompanhando esse impulso. O preço do petróleo em alta e novos números de inflação estão deixando o mercado de cripto sob pressão, e o ouro também tem dificuldade em encontrar compradores. Isso indica que fatores macroeconômicos ainda pesam mais que o otimismo de fim de ano.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -776,8 +754,6 @@
    "title_pt": "Pantera analisa que as criptomoedas estão próximas do \"pico do medo\" e que há possibilidade de queda adicional",
    "summary_pt": "Em uma carta aos investidores de dezembro, a Pantera Capital afirmou que o mercado de criptomoedas está próximo do \"pico do medo\" em relação às preocupações de que a IA possa quebrar a criptografia. Também foi mencionada a possibilidade de uma queda ainda maior nos preços. A seguir, organizamos os argumentos da empresa sobre as três ameaças e a transição para a criptografia resistente a ataques quânticos.",
    "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
-   "explain_pt": "A Pantera Capital escreveu que o mercado de cripto está perto do \"pico do medo\", principalmente por temer que a IA possa quebrar a segurança das moedas. Eles alertam que ainda não há provas de ataques reais, mas a incerteza pode levar a mais quedas nos preços. Essa preocupação pode influenciar como investidores veem o risco das criptos.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -794,8 +770,6 @@
    "title_pt": "Departamento de Justiça dos EUA fecha 48 domínios de sites relacionados a golpes de investimento em criptomoedas",
    "summary_pt": "O Departamento de Justiça dos Estados Unidos fechou 48 domínios supostamente usados em esquemas de pirâmide envolvendo criptomoedas. Explicamos os métodos utilizados e os sinais de alerta, como o esquema de recrutamento e a taxa de saque de aproximadamente 20%.",
    "lead_pt": "O ponto principal deste artigo é que o Departamento de Justiça dos Estados Unidos fechou os domínios de sites de golpes de investimento operados por grupos fraudulentos fora dos EUA, como o esquema de pirâmide \"Vantapeak\". No dia 21, a \"Força-Tarefa de Combate a Fraudes\" do Departamento de Justiça dos Estados Unidos fechou 48 domínios de sites usados em esquemas de pirâmide envolvendo criptomoedas (moedas virtuais), conhecidos como \"POWealthSharing\" e \"Vantapeak\"...",
-   "explain_pt": "O Departamento de Justiça dos EUA bloqueou 48 sites que eram usados por golpistas que prometiam ganhos fáceis em criptomoedas, como o esquema \"Vantapeak\". Eles operavam como pirâmides, recrutando pessoas e cobrando uma taxa de saque de cerca de 20%. Isso mostra que as autoridades estão combatendo fraudes online que podem enganar investidores iniciantes.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -828,8 +802,6 @@
    "title_pt": "A BitMax da Coreia do Sul vende todos os seus Bitcoins e os converte em USDT",
    "summary_pt": "A BitMax, listada na Bolsa de Valores da Coreia do Sul, anunciou que venderá todos os 551,5 BTC que possui e os converterá em USDT. O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, o que representa cerca de metade do custo de aquisição. Apresentamos o histórico desde a negação das especulações de venda em março, bem como os detalhes do aumento de capital e da aquisição anunciados simultaneamente.",
    "lead_pt": "Destaques deste artigo: O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, cerca de metade do custo de aquisição; Também foi anunciado um aumento de capital de 46 bilhões de wones e a aquisição de uma empresa de células de combustível; 551,5 BTC serão vendidos até o final do ano. A Bitmax, uma empresa detentora de Bitcoins listada na KOSDAQ da Coreia do Sul, anunciou no dia 21 que venderá todos os seus Bitcoins (BTC) e os converterá em USDT, uma stablecoin atrelada ao dólar americano. O montante em questão é de 551,5 BTC.",
-   "explain_pt": "A BitMax, empresa sul‑coreana listada na bolsa, anunciou que vai vender todos os 551,5 Bitcoins que tem e trocar por USDT, uma moeda digital atrelada ao dólar. A venda deve acontecer até o fim do ano e acompanha um aumento de capital e a compra de outra empresa. Essa mudança pode alterar a quantidade de Bitcoin que a empresa mantém em seu balanço.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -878,8 +850,6 @@
    "title_pt": "Laser Digital, subsidiária de criptomoedas da Nomura, suspende a maioria das negociações = Bloomberg",
    "summary_pt": "A Bloomberg informou que a maioria das negociações está paralisada na Laser Digital, empresa de criptomoedas pertencente à Nomura Holdings. Apresentamos um resumo dos quatro trimestres consecutivos de prejuízo da divisão europeia, conforme pode ser visto nos relatórios financeiros, e do status dos registros e aprovações condicionais obtidos no Japão e nos Estados Unidos.",
    "lead_pt": "Pontos-chave deste artigo: A divisão europeia registrou prejuízos por quatro trimestres consecutivos. O resultado financeiro da Laser Digital não foi divulgado. A gestão de fundos e os investimentos continuam. A venda ainda não foi decidida. A Laser Digital, subsidiária de criptomoedas da Nomura Holdings, reduziu suas operações. A Bloomberg informou no dia 22, com base em fontes familiarizadas com o assunto, que a maioria das operações de negociação da Laser Digital está suspensa.",
-   "explain_pt": "A Laser Digital, filial de criptomoedas da Nomura, suspendeu a maior parte das negociações que oferecia na Europa. A decisão vem depois de quatro trimestres consecutivos de prejuízos na divisão. A medida indica que a empresa está reduzindo suas atividades de trading, embora continue gerindo fundos e investimentos.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -896,8 +866,6 @@
    "title_pt": "A BitGo ganha uma decisão de US$ 100 milhões contra a Galaxy Digital por uma fusão fracassada",
    "summary_pt": "Um juiz de Delaware rejeitou o argumento da Galaxy de que as demonstrações financeiras da BitGo não estavam em conformidade com as orientações contábeis da SEC.",
    "lead_pt": null,
-   "explain_pt": "Um juiz de Delaware rejeitou a defesa da Galaxy Digital, que alegava que os relatórios financeiros da BitGo não seguiam as regras da SEC, e manteve a decisão de US$ 100 milhões contra a Galaxy por causa da fusão que não deu certo. A sentença confirma a responsabilidade da Galaxy no caso.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -914,8 +882,6 @@
    "title_pt": "A Canton torna a assinatura quântica resistente \"ML-DSA-65\" disponível para uso na rede principal",
    "summary_pt": "A Canton Network anunciou que agora é possível usar o algoritmo de assinatura resistente a computação quântica ML-DSA-65 na mainnet. As medidas de resistência quântica continuarão até 2027.",
    "lead_pt": "Pontos-chave deste artigo Até 2027, as medidas pós-quânticas continuarão sendo implementadas. Também está previsto o suporte a outros métodos de assinatura. Suporte à assinatura pós-quântica. No dia 19, o projeto da rede Canton (CC, doravante referido como \"Canton\") anunciou, conforme planejado, que o algoritmo de assinatura pós-quântica \"ML-DSA-65\" já pode ser utilizado na rede principal.",
-   "explain_pt": "A rede Canton passou a aceitar o algoritmo de assinatura \"ML-DSA-65\", que protege contra computadores quânticos, na sua mainnet (versão oficial da rede, com dinheiro de verdade). Essa proteção será ampliada até 2027. Para quem acompanha cripto, mostra que projetos estão se preparando para um futuro onde computadores muito poderosos poderiam quebrar as seguranças atuais.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -932,8 +898,6 @@
    "title_pt": "Temporada das altcoins de 2027: será que finalmente virá a virada após a queda?",
    "summary_pt": "As altcoins estão se saindo melhor do que o Bitcoin, e muito capital está sendo aplicado em stablecoins. A próxima altseason será em 2027?",
    "lead_pt": null,
-   "explain_pt": "Algumas altcoins estão rendendo melhor que o Bitcoin e muitos investidores estão colocando dinheiro em stablecoins (moedas digitais atreladas ao dólar). Há quem pense que 2027 pode trazer uma nova fase de alta para essas moedas alternativas. Isso interessa quem segue cripto porque indica que o foco do mercado pode mudar de Bitcoin para outras moedas.",
-   "explain_v": 2,
    "category": "altcoins",
    "coin": null
   },
@@ -950,8 +914,6 @@
    "title_pt": "Mais de 90% dos Bitcoins mantidos pela Coinbase são resistentes a ataques quânticos, e o restante deve ser concluído até 19 de janeiro.",
    "summary_pt": "A Coinbase, uma das maiores corretoras de criptomoedas dos Estados Unidos, garantiu a resistência a ataques quânticos e outros ataques criptográficos conhecidos para 92% dos Bitcoins que mantém sob custódia. Isso representa 76% de todos os ativos sob custódia, e a meta de atingir 85% até o final de fevereiro de 2027 está ao alcance.",
    "lead_pt": "Pontos principais deste artigo 92% dos Bitcoins armazenados são resistentes a ataques quânticos 76% de todos os ativos são resistentes Meta de 85% até o final de fevereiro Resistência a ataques quânticos 92% dos Bitcoins armazenados pela Coinbase, uma das maiores exchanges de criptomoedas dos Estados Unidos, são resistentes a ataques quânticos e outros ataques criptográficos conhecidos, e a empresa pretende concluir a transição do restante até 19 de janeiro de 2027.",
-   "explain_pt": "A Coinbase garantiu que 92% dos Bitcoins que guarda estão protegidos contra ataques de computadores quânticos, e pretende proteger o restante até janeiro de 2027. Essa medida cobre a maior parte dos ativos que a corretora cuida. Para quem acompanha cripto, demonstra que grandes exchanges já estão reforçando a segurança contra tecnologias futuras.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -968,8 +930,6 @@
    "title_pt": "Starknet torna possível a resistência quântica sem alterar endereços",
    "summary_pt": "A Starknet, rede de camada 2 da Ethereum, anunciou no dia 21 que, na carteira de criptomoedas Bramble, as contas existentes podem ser alteradas para o método de assinatura para computadores quânticos em uma única transação. Os endereços e os ativos permanecem os mesmos.",
    "lead_pt": "Pontos principais deste artigo A conta da Starknet atualizou sua assinatura em uma única transação A conta quântica não foi auditada e não pode ser revertida Introdução da resistência quântica A rede de camada 2 da Ethereum, Starknet, anunciou no dia 21 que, com a carteira de criptomoedas \"Bramble\", será possível alterar as contas existentes para um método de assinatura compatível com computadores quânticos (assinatura resistente a ataques quânticos) em uma única transação...",
-   "explain_pt": "A Starknet, camada 2 da Ethereum, lançou a carteira Bramble, que permite mudar a assinatura das contas para um formato resistente a computadores quânticos sem mudar o endereço ou os fundos. A troca acontece em uma única transação. Isso mostra que é possível melhorar a segurança das contas existentes sem complicar o uso para quem tem cripto.",
-   "explain_v": 2,
    "category": "mercado",
    "coin": null
   },
@@ -986,8 +946,6 @@
    "title_pt": "Remix Point compra mais 10,74 BTC por ¥ 80 milhões",
    "summary_pt": "No dia 22, a Remixpoint anunciou que comprou mais 10,74 BTC por 80 milhões de ienes. O preço médio de aquisição por unidade foi de ¥ 7.452.000. Trata-se de uma aquisição com base no limite de compra de até ¥ 500 milhões aprovado no dia 10. Também foram divulgados o valor total, o saldo e as operações de empréstimo referentes às quatro aquisições realizadas até o dia 17.",
    "lead_pt": "Pontos-chave deste artigo: Preço médio de aquisição de ¥ 7.452.000, cerca de 6% maior do que no dia 17. Com as 4 aquisições até o dia 17, o valor total de aquisição chegou a ¥ 330 milhões. Com um limite de compra de ¥ 500 milhões, a Remix Point anunciou no dia 22 que fez uma aquisição adicional de Bitcoins (BTC) no valor de ¥ 80 milhões. A quantidade adquirida foi de 10,73537310 BTC, com um preço médio de aquisição de ¥ 7.452.000.",
-   "explain_pt": "A Remix Point comprou mais 10,74 bitcoins, pagando cerca de 80 milhões de ienes. Essa compra segue um limite de 500 milhões de ienes que a empresa já tinha aprovado. A operação mostra que a empresa continua investindo em Bitcoin como parte de sua estratégia.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1004,8 +962,6 @@
    "title_pt": "Transferência de 100 mil ETH (Ethereum) após mais de 6 anos inativos, equivalente a cerca de US$ 160 milhões",
    "summary_pt": "Uma carteira, aparentemente pertencente a um participante da ICO do Ethereum, transferiu 100 mil ETH (cerca de ¥ 24,5 bilhões) para 20 novos endereços. Foi a primeira movimentação em mais de 6 anos. O valor de aquisição foi de aproximadamente US$ 31.600, e nenhuma venda foi confirmada. Também compilamos as sucessivas movimentações de criptomoedas inativas ocorridas em dezembro.",
    "lead_pt": "O valor dos pontos adquiridos neste artigo é de aproximadamente US$ 31.600, e o valor avaliado aumentou cerca de 4.900 vezes. A transferência foi feita para 20 novos endereços, e não há confirmação de venda. Uma carteira, considerada pertencente a um dos primeiros investidores em Ethereum (ETH), transferiu 100 mil ETH (aproximadamente US$ 151,7 milhões, cerca de ¥ 24,5 bilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para 20 novos endereços no dia 21, horário do Japão.",
-   "explain_pt": "Uma carteira antiga, ligada a um dos primeiros participantes da ICO do Ethereum, enviou 100 mil ETH (cerca de US$ 160 milhões) para 20 novos endereços, depois de mais de seis anos sem movimentação. Não houve venda confirmada, apenas a transferência. Esse movimento revela que grandes quantidades ainda podem ficar inativas por longos períodos e depois ser movimentadas.",
-   "explain_v": 2,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -1022,8 +978,6 @@
    "title_pt": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
    "summary_pt": "A Câmara dos Deputados dos EUA aprovou um projeto de lei que proíbe as apostas em mercados de previsão relacionadas a guerras, assassinatos e mortes de indivíduos. O projeto já foi aprovado pelo Senado, e agora as atenções se voltam para a resposta do presidente. Também explicamos a disputa de jurisdição em torno dos mercados de previsão.",
    "lead_pt": "Este artigo aborda a questão da jurisdição em relação aos mercados de previsão, que foram aprovados em ambas as câmaras e aguardam a assinatura do presidente Trump. O projeto de lei \"Death Bets\" foi aprovado em ambas as câmaras. No dia 21, a Câmara dos Representantes dos Estados Unidos aprovou o projeto de lei conhecido como \"Death Bets Act\" e o enviou ao presidente Trump.",
-   "explain_pt": "A Câmara dos Representantes dos EUA aprovou um projeto que proíbe apostas em mercados de previsão sobre guerras, assassinatos e mortes. Esses mercados são plataformas onde as pessoas apostam em resultados de eventos futuros. A medida pode limitar o uso de criptomoedas nesses tipos de apostas, afetando quem acompanha esse tipo de serviço.",
-   "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1040,26 +994,6 @@
    "title_pt": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
    "summary_pt": "As informações expostas incluíam endereços de e-mail e detalhes de assinatura, mas não incluíam informações pessoais confidenciais, como números de telefone e endereços.",
    "lead_pt": null,
-   "explain_pt": "A Casa, empresa que fornece carteiras de Bitcoin, avisou que sofreu um vazamento de dados de clientes, expondo e‑mails e detalhes de assinatura. Não foram divulgados números de telefone ou endereços. Isso alerta os usuários para ficarem atentos a tentativas de phishing, que são golpes que tentam enganar para roubar informações.",
-   "explain_v": 2,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "4853c074b944",
-   "url": "https://coinpost.jp/?p=753034",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T00:15:23Z",
-   "title_orig": "ビットゴー、保管ビットコイン8割超が量子対策済み",
-   "summary_orig": "仮想通貨の保管やウォレット基盤を提供するビットゴーは21日、保管するビットコインの87％超で量子コンピュータへの対策が済んだと公表した。2027年第1四半期に100％とする目標や、第2四半期末までの耐量子署名の本番運用を目指す計画を示した。",
-   "lead_orig": "この記事のポイント耐量子署名の本番運用、2027年第2四半期末が目標プロトコル更新なしでビットコインの量子攻撃対策を研究ビットゴーの量子対策仮想通貨の保管やウォレット基盤を提供するビットゴーは21日、量子コンピュータへの対策状況と今後の計画を示すロードマップを公表した。",
-   "title_pt": "BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica",
-   "summary_pt": "A BitGo, que oferece serviços de custódia de criptomoedas e infraestrutura de carteiras, anunciou no dia 21 que já implementou medidas de proteção contra computadores quânticos em mais de 87% dos Bitcoins sob sua custódia. A empresa apresentou sua meta de atingir 100% no primeiro trimestre de 2027 e seu plano de implementar assinaturas resistentes a computadores quânticos em ambiente de produção até o final do segundo trimestre.",
-   "lead_pt": "Pontos-chave deste artigo: Operação em produção de assinaturas resistentes a computação quântica, com o objetivo de ser concluída até o final do segundo trimestre de 2027. Pesquisa sobre medidas de proteção contra ataques quânticos ao Bitcoin sem atualização do protocolo. Medidas quânticas da BitGo: A BitGo, que oferece armazenamento de criptomoedas e infraestrutura de carteiras, publicou em 21 de outubro um roteiro detalhando o status atual das medidas contra computadores quânticos e os planos futuros.",
-   "explain_pt": "A BitGo informou que já protege mais de 80% dos Bitcoins que guarda contra ataques de computadores quânticos, máquinas superpotentes que poderiam quebrar as chaves atuais. A empresa pretende chegar a 100% até 2027, usando assinaturas resistentes a esses computadores. Isso mostra que a indústria está se preparando para ameaças futuras.",
-   "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
   }
