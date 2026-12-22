@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:00:56.436306Z",
+ "updated_at": "2026-12-22T13:01:00.343363Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,70 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4c06f282cabf",
+   "url": "https://portaldobitcoin.uol.com.br/executivos-contestam-ceo-da-coinbase-e-dizem-que-a-especulacao-com-criptomoedas-esta-longe-do-fim/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-22T12:27:00Z",
+   "title_orig": "Executivos contestam CEO da Coinbase e dizem que a especulação com criptomoedas está longe do fim",
+   "summary_orig": "Especialistas dizem que investidores estão trocando as memecoins por novas formas de especulação, como mercados de previsão e derivativos",
+   "lead_orig": "A declaração do CEO da Coinbase , Brian Armstrong, de que a era dos tokens especulativos chegou ao fim provocou uma reação entre executivos do mercado de criptomoedas. Para parte do setor, a especulação continua tão presente quanto antes, embora os investidores tenham encontrado novas formas de apostar.",
+   "title_pt": "Executivos contestam CEO da Coinbase e dizem que a especulação com criptomoedas está longe do fim",
+   "summary_pt": "Especialistas dizem que investidores estão trocando as memecoins por novas formas de especulação, como mercados de previsão e derivativos",
+   "lead_pt": "A declaração do CEO da Coinbase , Brian Armstrong, de que a era dos tokens especulativos chegou ao fim provocou uma reação entre executivos do mercado de criptomoedas. Para parte do setor, a especulação continua tão presente quanto antes, embora os investidores tenham encontrado novas formas de apostar.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "e293439dbd77",
+   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T12:21:50Z",
+   "title_orig": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "summary_orig": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+   "lead_orig": "",
+   "title_pt": "Rússia aprova projeto de lei com até 5 anos de prisão para mineração ilegal de criptomoedas",
+   "summary_pt": "Os legisladores russos aprovaram penalidades criminais para a mineração ilegal de criptomoedas, incluindo multas de até US$ 18 mil para operadores não registrados sob o delito básico.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "51e90c6054cc",
+   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T12:01:57Z",
+   "title_orig": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+   "summary_orig": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+   "lead_orig": "",
+   "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
+   "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "1c73c1954290",
+   "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T11:55:12Z",
+   "title_orig": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A BitGo ganha US$ 100 milhões em processo contra a Galaxy Digital",
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "1093943b11f9",
    "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -668,22 +732,6 @@
    "coin": null
   },
   {
-   "id": "16d2aef6679a",
-   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T20:38:35Z",
-   "title_orig": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "summary_orig": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-   "lead_orig": "",
-   "title_pt": "JPMorgan estende serviços de depósito em blockchain a credores japoneses: relatório",
-   "summary_pt": "A iniciativa amplia o acesso ao Kinexys no Japão, onde o JPMorgan já oferecia pagamentos baseados em blockchain a clientes corporativos.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "9cf85d8d36e1",
    "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
    "source": "CoinDesk",
@@ -714,22 +762,6 @@
    "lead_pt": "A Justiça Federal do Rio de Janeiro soltou Mirelis Yoseline Diaz Zerpa, esposa de Glaidson Acácio dos Santos, o Faraó dos Bitcoins , após decisão em regime de plantão no Tribunal Regional Federal da 2ª Região (TRF2).",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "fc610a238982",
-   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T19:25:26Z",
-   "title_orig": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "summary_orig": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-   "lead_orig": "",
-   "title_pt": "Os fundos da BlackRock e da VanEck estão no topo da classificação na avaliação de risco do token Solana",
-   "summary_pt": "Todos os 12 fundos tokenizados receberam classificações de BBB+ ou superiores em uma estrutura que avalia os riscos financeiros, tecnológicos e operacionais da tokenização.",
-   "lead_pt": null,
-   "category": "altcoins",
-   "coin": "SOL"
   },
   {
    "id": "0937d29aa705",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "b9e68d24cae9",
-   "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T13:35:36Z",
-   "title_orig": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "summary_orig": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-   "lead_orig": "",
-   "title_pt": "Morning Minute: os Bitcoins de Satoshi estão se preparando para serem movimentados?",
-   "summary_pt": "Adam Back desencadeou uma enxurrada de especulações e preocupações após comentários no X sobre Satoshi movimentando suas moedas. O que acontece se ele estiver certo?",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "decf6f67ba6b",
-   "url": "https://portaldobitcoin.uol.com.br/ceo-da-coinbase-diz-que-era-da-especulacao-com-criptomoedas-acabou-e-aponta-o-que-deve-sobreviver/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-21T13:29:16Z",
-   "title_orig": "CEO da Coinbase diz que era da especulação com criptomoedas acabou e aponta o que deve sobreviver",
-   "summary_orig": "Brian Armstrong afirma que maioria dos tokens era apenas “ruído e especulação” e aposta em Bitcoin, stablecoins, ações tokenizadas e IA",
-   "lead_orig": "Depois de anos em que milhares de criptomoedas foram lançadas com promessas de grandes valorizações, o CEO da Coinbase , Brian Armstrong, acredita que o mercado de ativos digitais entrou em uma nova fase, na qual a utilidade dos projetos terá um peso cada vez maior. “É uma verdade dura, mas importante de reconhecer: a maioria dos tokens cripto era ruído e especulação.",
-   "title_pt": "CEO da Coinbase diz que era da especulação com criptomoedas acabou e aponta o que deve sobreviver",
-   "summary_pt": "Brian Armstrong afirma que maioria dos tokens era apenas “ruído e especulação” e aposta em Bitcoin, stablecoins, ações tokenizadas e IA",
-   "lead_pt": "Depois de anos em que milhares de criptomoedas foram lançadas com promessas de grandes valorizações, o CEO da Coinbase , Brian Armstrong, acredita que o mercado de ativos digitais entrou em uma nova fase, na qual a utilidade dos projetos terá um peso cada vez maior. “É uma verdade dura, mas importante de reconhecer: a maioria dos tokens cripto era ruído e especulação.",
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
