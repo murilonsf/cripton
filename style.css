@@ -862,3 +862,13 @@ li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
   .col-center > #homeSummary { order: 3; }
   .col-center > #coinPanel { order: 4; }
 }
+
+/* redes sociais em destaque (início e Sobre) */
+.social-big { display: grid; gap: 8px; margin-top: 12px; }
+.social-big a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border-2); color: var(--text); min-height: 44px; }
+.social-big a:hover { border-color: var(--blue); background: var(--card-2); }
+.social-big svg { width: 20px; height: 20px; flex-shrink: 0; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; color: var(--blue-2); }
+.social-big span { display: flex; flex-direction: column; font-weight: 600; font-size: 14px; line-height: 1.25; }
+.social-big small { color: var(--muted); font-weight: 400; font-size: 12px; }
+.follow h2 { font-size: 16px; }
+.follow .small { font-size: 13px; margin-top: 4px; }

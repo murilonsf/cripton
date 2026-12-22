@@ -15,7 +15,7 @@ window.CRIPTON_DATA = {
     repo: 'murilonsf/cripton',      // repositório do GitHub (de onde vem o news.json)
     branch: 'main',
     // Redes sociais: preencha com o @ (sem o @) e os ícones aparecem no rodapé
-    social: { instagram: '', tiktok: '' },
+    social: { instagram: 'criptone.oficial', tiktok: 'Criptone39' },
     email: '',                      // e-mail de contato público (use um só do site, não o pessoal)
     team: ''                        // quem faz o site; preenchido, aparece na página Sobre
   },

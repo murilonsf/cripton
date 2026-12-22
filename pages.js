@@ -920,16 +920,19 @@
 
   /* links das redes sociais no rodapé (preencha em data.js → site.social) */
   function renderSocial() {
-    const el = $('#socialLinks'), soc = (D.site && D.site.social) || {};
-    if (!el) return;
+    const soc = (D.site && D.site.social) || {};
     const ICON = {
       instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>',
       tiktok: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.5 5 4.8"/>'
     };
     const URL = { instagram: h => `https://instagram.com/${h}`, tiktok: h => `https://www.tiktok.com/@${h}` };
-    el.innerHTML = Object.entries(soc).filter(([k, h]) => h && URL[k]).map(([k, h]) =>
-      `<a href="${URL[k](encodeURIComponent(h))}" target="_blank" rel="noopener" aria-label="${k}" title="@${esc(h)}">
-        <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg></a>`).join('');
+    const NAME = { instagram: 'Instagram', tiktok: 'TikTok' };
+    const items = Object.entries(soc).filter(([k, h]) => h && URL[k]);
+    const html = big => items.map(([k, h]) =>
+      `<a href="${URL[k](encodeURIComponent(h))}" target="_blank" rel="noopener" aria-label="${NAME[k]} @${esc(h)}" title="@${esc(h)}">
+        <svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>${big ? `<span>${NAME[k]}<small>@${esc(h)}</small></span>` : ''}</a>`).join('');
+    $$('#socialLinks').forEach(el => { el.innerHTML = html(false); });
+    $$('[data-social]').forEach(el => { el.innerHTML = html(true); el.closest('[data-social-box]')?.toggleAttribute('hidden', !items.length); });
   }
 
   document.addEventListener('DOMContentLoaded', () => {
