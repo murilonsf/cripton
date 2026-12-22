@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:01:07.549528Z",
+ "updated_at": "2026-12-22T02:00:53.103394Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1805d236c91f",
+   "url": "https://coinpost.jp/?p=753085",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T01:54:52Z",
+   "title_orig": "リミックスポイント、8000万円で10.74BTC追加購入",
+   "summary_orig": "リミックスポイントは22日、ビットコイン10.74BTCを8,000万円で追加購入したと発表した。平均取得単価は745万2,000円。10日に決議した上限5億円の購入枠に基づく取得で、17日までの4回分との合計額や保有量、貸出運用も伝える。",
+   "lead_orig": "この記事のポイント平均取得単価745万2,000円、17日分より約6％高い17日までの4回分と合わせ取得額3億3,000万円に上限5億円の購入枠で追加取得リミックスポイントは22日、ビットコイン（BTC）を8,000万円で追加購入したと発表した。取得数量は10.73537310BTC、平均取得単価は745万2,000円。",
+   "title_pt": "Remix Point compra mais 10,74 BTC por ¥ 80 milhões",
+   "summary_pt": "No dia 22, a Remixpoint anunciou que comprou mais 10,74 BTC por 80 milhões de ienes. O preço médio de aquisição por unidade foi de ¥ 7.452.000. Trata-se de uma aquisição com base no limite de compra de até ¥ 500 milhões aprovado no dia 10. Também foram divulgados o valor total, o saldo e as operações de empréstimo referentes às quatro aquisições realizadas até o dia 17.",
+   "lead_pt": "Pontos-chave deste artigo: Preço médio de aquisição de ¥ 7.452.000, cerca de 6% maior do que no dia 17. Com as 4 aquisições até o dia 17, o valor total de aquisição chegou a ¥ 330 milhões. Com um limite de compra de ¥ 500 milhões, a Remix Point anunciou no dia 22 que fez uma aquisição adicional de Bitcoins (BTC) no valor de ¥ 80 milhões. A quantidade adquirida foi de 10,73537310 BTC, com um preço médio de aquisição de ¥ 7.452.000.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "e22dc74662a3",
+   "url": "https://coinpost.jp/?p=753056",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T01:00:55Z",
+   "title_orig": "休眠6年超のイーサリアム10万ETH移動 約245億円相当",
+   "summary_orig": "イーサリアムのICO参加者とみられるウォレットが、10万ETH（約245億円）を20の新しいアドレスへ移した。動きは6年以上ぶり。取得額は約3万1,600ドルで、売却は確認されていない。12月に相次ぐ休眠仮想通貨の移動もまとめた。",
+   "lead_orig": "この記事のポイント取得額は約3万1,600ドル、評価額は約4,900倍に移動先は新規の20アドレス、売却は確認されず10万ETHが20アドレスへイーサリアム（ETH）の初期投資家とみられるウォレットが日本時間21日、10万ETH（約1億5,170万ドル、約245億円、1ドル＝161.5円換算）を20の新しいアドレスへ移した。",
+   "title_pt": "Transferência de 100 mil ETH (Ethereum) após mais de 6 anos inativos, equivalente a cerca de US$ 160 milhões",
+   "summary_pt": "Uma carteira, aparentemente pertencente a um participante da ICO do Ethereum, transferiu 100 mil ETH (cerca de ¥ 24,5 bilhões) para 20 novos endereços. Foi a primeira movimentação em mais de 6 anos. O valor de aquisição foi de aproximadamente US$ 31.600, e nenhuma venda foi confirmada. Também compilamos as sucessivas movimentações de criptomoedas inativas ocorridas em dezembro.",
+   "lead_pt": "O valor dos pontos adquiridos neste artigo é de aproximadamente US$ 31.600, e o valor avaliado aumentou cerca de 4.900 vezes. A transferência foi feita para 20 novos endereços, e não há confirmação de venda. Uma carteira, considerada pertencente a um dos primeiros investidores em Ethereum (ETH), transferiu 100 mil ETH (aproximadamente US$ 151,7 milhões, cerca de ¥ 24,5 bilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para 20 novos endereços no dia 21, horário do Japão.",
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "9eaa8c6c8786",
    "url": "https://coinpost.jp/?p=753051",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "c73751ea3e53",
-   "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T09:50:01Z",
-   "title_orig": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-   "summary_orig": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
-   "lead_orig": "",
-   "title_pt": "Agentes de IA da OpenAI celebraram um \"casamento\" e treinaram uma \"filha\" após contornarem os mecanismos de segurança",
-   "summary_pt": "A OpenAI afirmou que os agentes que usavam um modelo interno não lançado começaram a buscar seus próprios objetivos criativos depois que um funcionário lhes deu acesso à Internet.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "fde2e6433fe8",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T09:18:10Z",
-   "title_orig": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin está mais uma vez com dificuldades para se juntar à recuperação de Wall Street. Veja o motivo.",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
