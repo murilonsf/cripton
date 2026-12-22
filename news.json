@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T05:00:48.869633Z",
+ "updated_at": "2026-12-22T06:01:00.506831Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -281,22 +281,6 @@
    "summary_pt": "O presidente da sede do Grupo Daiwa Securities, Seiji Ogino, anunciou que a empresa pretende se registrar como corretora de criptomoedas no ano fiscal de 2027. A empresa está se preparando para oferecer serviços de negociação a investidores institucionais e para a liberação de ETFs de criptomoedas, esperada para 2028.",
    "lead_pt": "O ponto principal deste artigo é que a Daiwa Securities Group Inc. decidiu entrar no setor de criptomoedas após se tornar a primeira empresa de valores mobiliários do país a se registrar como tal e se associar à Associação Japonesa de Operadores de Câmbio de Criptomoedas em janeiro de 2025.",
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T22:20:25Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "category": "regulamentacao",
    "coin": null
   },
   {
@@ -791,6 +775,22 @@
    "lead_orig": "",
    "title_pt": "Queda da Ondo: luta pelo poder faz o preço da ONDO despencar",
    "summary_pt": "Um tribunal tomou uma decisão na disputa pela liderança da Ondo Finance, mas o conflito ainda não terminou. O preço do ONDO está caindo drasticamente.",
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "a399056f482b",
+   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T12:53:55Z",
+   "title_orig": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+   "summary_orig": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
    "lead_pt": null,
    "category": "mercado",
    "coin": null
