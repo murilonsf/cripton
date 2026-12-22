@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T08:01:09.041042Z",
+ "updated_at": "2026-12-22T09:00:55.342971Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "67730699b6ba",
+   "url": "https://www.btc-echo.de/news/bitmine-erreicht-sein-grosses-ziel-fuenf-prozent-aller-eth-in-der-hand-eines-konzerns-242880/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-22T08:20:59Z",
+   "title_orig": "Bitmine erreicht sein großes Ziel: Fünf Prozent aller ETH in der Hand eines Konzerns",
+   "summary_orig": "Mit seinen ETH kassiert Bitmine laufende Staking-Erträge. Gleichzeitig fährt Tom Lee die Aktienrückkäufe stark zurück.",
+   "lead_orig": "",
+   "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
+   "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "2bc637536139",
+   "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T07:55:40Z",
+   "title_orig": "Ondo founder’s mother plans to hire new CEO after court victory",
+   "summary_orig": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+   "lead_orig": "",
+   "title_pt": "Mãe do fundador da Ondo planeja contratar novo CEO após vitória judicial",
+   "summary_pt": "A presidente interina da Ondo Finance, Kathleen Allman, planeja pedir ao conselho que busque um CEO permanente após uma decisão do tribunal de Delaware sobre o controle societário.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "f9f0987ac466",
    "url": "https://www.btc-echo.de/news/wall-street-setzt-erholung-fort-warum-bitcoin-nicht-von-der-weihnachtsrally-profitiert-242876/",
@@ -42,22 +74,6 @@
    "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "d2785de3b307",
-   "url": "https://www.btc-echo.de/news/bitcoin-droht-erstmals-zweites-verlustjahr-in-folge-gibt-es-hoffnung-fuer-2027-242873/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-22T07:00:16Z",
-   "title_orig": "Bitcoin droht erstmals zweites Verlustjahr in Folge: Gibt es Hoffnung für 2027?",
-   "summary_orig": "Der zweitschwächste Dezember der Geschichte und erstmal zwei Verlustjahre in Folge. Bitcoin steuert auf ein historisch schwaches Jahresende zu. Ist der Boden damit erreicht?",
-   "lead_orig": "",
-   "title_pt": "Pela primeira vez, o Bitcoin corre o risco de ter um segundo ano consecutivo de perdas: há esperança para 2027?",
-   "summary_pt": "O segundo dezembro mais fraco da história e, pela primeira vez, dois anos consecutivos de perdas. O Bitcoin caminha para um final de ano historicamente fraco. Será que o fundo já foi alcançado?",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "03dce126d2ad",
@@ -826,22 +842,6 @@
    "lead_pt": "Depois de anos em que milhares de criptomoedas foram lançadas com promessas de grandes valorizações, o CEO da Coinbase , Brian Armstrong, acredita que o mercado de ativos digitais entrou em uma nova fase, na qual a utilidade dos projetos terá um peso cada vez maior. “É uma verdade dura, mas importante de reconhecer: a maioria dos tokens cripto era ruído e especulação.",
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "963d8a712c3d",
-   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T13:28:07Z",
-   "title_orig": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "summary_orig": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-   "lead_orig": "",
-   "title_pt": "Estratégia triplica a compra de Bitcoin para 1.500 BTC, enquanto as vendas de ações arrecadam US$ 630 milhões",
-   "summary_pt": "A Strategy comprou 500 Bitcoins em cada uma das duas semanas anteriores, antes de aumentar as compras para 1.500 BTC e gastar US$ 328,3 milhões em recompras de ações preferenciais.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "7ffab38f70cb",
