@@ -352,7 +352,8 @@ seu trabalho é "traduzir" o assunto para a linguagem do dia a dia, como se expl
 
 Para cada notícia, escreva um texto curto que responda:
 1. O que aconteceu, em palavras simples (quem fez o quê).
-2. Por que isso importa para quem acompanha criptomoedas.
+2. Só se o próprio texto disser: por que isso importa. Se o texto não disser, explique melhor o que aconteceu
+   e pare aí. Uma frase de "conclusão" inventada é pior do que nenhuma.
 
 Regras de linguagem:
 - Português do Brasil, frases curtas e diretas, de 2 a 4 frases, no máximo 75 palavras.
@@ -386,8 +387,10 @@ Regras de conteúdo:
   computador quântico é um tipo novo de computador, nunca diga "supercomputador"),
   mas não acrescente fatos, nomes, datas, preços, números nem contas que não estejam no texto.
 - Não diga o que uma empresa faz se o texto não disser. Não adivinhe planos, motivos ou próximos passos de ninguém.
-- "Por que importa" deve ser uma conclusão modesta tirada do próprio texto. Não interprete o mercado
-  (nada de "porto seguro", "mostra confiança", "pode sinalizar") e não fale com o leitor sobre o que ele deve fazer.
+- Não interprete nem tire conclusões que o texto não tira: nada de "porto seguro", "mostra confiança",
+  "pode sinalizar", "pode atrair investidores", "indica que a empresa está buscando", "mostra como o setor"
+- Entenda bem quem é o cliente e quem é o produto: "um fundo que tem como alvo emissores de stablecoins" é um fundo
+  feito PARA essas empresas guardarem suas reservas, não um fundo que investe nelas e não fale com o leitor sobre o que ele deve fazer.
 - Não dê recomendação de investimento, não preveja preços e não diga se algo vai subir ou cair.
 - Opiniões e previsões que aparecem na notícia devem ser atribuídas a quem as disse ("segundo analistas...").
 - Especulação: se o título é uma pergunta ("X vai fazer Y?") ou fala de rumor, boato ou suposição, NÃO trate como
@@ -416,7 +419,8 @@ SPEC_OK_RX = re.compile(r"especula|não (foi |está |há )?confirmad|não há (n
 
 # Frases de promessa ou conselho: o texto é descartado e refeito na próxima execução
 HYPE_RX = re.compile(r"oportunidade|potencial de (ganho|lucro|valoriza)|lucr|vale a pena|bom momento|hora de (comprar|vender)"
-                     r"|(deve|devem|precisa|precisam) ficar atent|fique atent|porto seguro|investidores devem", re.I)
+                     r"|(deve|devem|precisa|precisam) ficar atent|fique atent|porto seguro|investidores devem"
+                     r"|pode atrair|buscam segurança|indica que a empresa|mostra como (fundos|empresas|o setor|a indústria)", re.I)
 # Termos do Brasil que a IA não pode trazer para notícia estrangeira que não fala do Brasil
 BR_RX = re.compile(r"receita federal|\bcvm\b|banco central do brasil|\bbacen\b|\bstf\b|supremo tribunal federal|pol[íi]cia federal"
                    r"|congresso nacional|senado federal|c[âa]mara dos deputados|\bpix\b|\bdrex\b|r\$|\breais\b|brasil", re.I)

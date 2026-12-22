@@ -151,7 +151,7 @@
     if (!hasTranslation(n)) return `<button type="button" class="tag-tr orig" data-translate="${esc(n.id)}" title="Traduzir esta notícia para o português">${esc(LANGS[n.lang] || 'Original')} · Traduzir</button>`;
     const tr = isTranslated(n);
     return `<button type="button" class="tag-tr ${tr ? '' : 'orig'}" data-tr="${esc(n.id)}"
-      title="Clique para ver ${tr ? 'o original' : 'a tradução'}">${tr ? 'Traduzido' : 'Original'}</button>`;
+      title="Clique para ver ${tr ? 'o texto original' : 'a tradução'}">${tr ? 'Traduzido' : `${esc(LANGS[n.lang] || 'Original')} · Ver tradução`}</button>`;
   }
 
   /* ==========================================================================

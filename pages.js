@@ -366,7 +366,7 @@
     const terms = termsIn([n.title_pt, n.title_orig, n.summary_pt, n.lead_pt].filter(Boolean).join(' '));
     const c = n.coin && CR.bySymbol(n.coin), more = related(n);
     root.innerHTML = `${back}
-      <div class="article-grid ${c || terms.length ? '' : 'single'}">
+      <div class="article-grid">
         <article class="card article">
           <div class="article-art">${CR.art(n, { shape: 'wide' })}</div>
           <div class="hero-tags"><span class="country-chip">${CR.flag(n.country)} ${esc(CR.country(n).full)}</span><span class="chip">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span>${CR.trTag(n)}</div>
@@ -387,6 +387,12 @@
         <aside class="article-side">
           ${c ? `<button type="button" class="card side-coin" data-coin="${esc(c.id)}">${CR.coinIcon(c)}<span class="grow"><b>${esc(c.name)}</b><small>ver gráfico</small></span>
             <span class="num"><b>${CR.fmtPrice(c.current_price)}</b><small class="${CR.cls(c.price_change_percentage_24h)}">${pct(c.price_change_percentage_24h)} em 24h</small></span></button>` : ''}
+          <section class="card about-news"><h2>Sobre esta notícia</h2><dl>
+            <dt>Fonte</dt><dd>${esc(n.source)}</dd>
+            <dt>País</dt><dd>${CR.flag(n.country)} ${esc(CR.country(n).full)}</dd>
+            <dt>Idioma original</dt><dd>${foreign ? esc(CR.LANGS[n.lang] || n.lang) : 'Português'}${foreign ? (tr ? ' · traduzido automaticamente' : ' · mostrando o original') : ''}</dd>
+            <dt>Publicada</dt><dd>${esc(CR.fmtDate(n.date))}</dd></dl>
+            <a class="link-small" href="${esc(n.url)}" target="_blank" rel="noopener">Abrir no site da fonte ${icon('arrow')}</a></section>
           ${terms.length ? `<section class="card terms"><h2>Para entender</h2><dl>${terms.map(t => `<dt>${esc(t.term)}</dt><dd>${esc(t.text)}</dd>`).join('')}</dl><a class="link-small" href="#/glossario">Glossário completo</a></section>` : ''}
         </aside>
       </div>
