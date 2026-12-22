@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:57:23.065192Z",
+ "updated_at": "2026-12-22T15:00:04.453820Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -80,6 +80,23 @@
    "coin": "XRP"
   },
   {
+   "id": "9366d9a31717",
+   "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T13:42:49Z",
+   "title_orig": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A controladora da Kraken nomeia a Abra e a Virgo como as primeiras empresas a captar capital por meio da plataforma de tokenização",
+   "summary_pt": null,
+   "lead_pt": null,
+   "explain_pt": "A controladora da Kraken indicou que duas empresas, Abra e Virgo, vão usar a nova plataforma de tokenização para captar recursos. Tokenização é como transformar um investimento em um token, tipo um recibo digital. Isso mostra que mais negócios estão usando esse jeito de levantar dinheiro, o que pode ampliar o uso de cripto no mercado tradicional.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -126,7 +143,7 @@
    "title_pt": "Saída de fundos do Bitcoin no maior ritmo desde 2020 — Glassnode",
    "summary_pt": "A Glassnode informou no dia 21 que o valor de mercado realizado do Bitcoin caiu 6,2% no mês, a redução mais rápida registrada desde o início de 2020. Mesmo com a queda dos preços, as posições em opções aumentaram para cerca de 656.700 BTC. Também foram relatadas saídas de ETFs de ativos físicos e uma redução nas taxas.",
    "lead_pt": "Destaques deste artigo: As posições em opções totalizam cerca de 656.700 BTC, o maior valor desde o início das estatísticas. Os ETFs de ativos físicos dos EUA registraram uma saída líquida semanal de aproximadamente US$ 1 bilhão. O valor de mercado realizado caiu 6,2% no mês. A empresa de análise on-chain Glassnode informou em seu relatório semanal, no dia 21, que o valor de mercado realizado do Bitcoin (BTC) caiu 6,2% no mês. A taxa de queda aumentou em relação aos 4,9% da semana anterior, atingindo o maior nível desde o início das estatísticas em 2020.",
-   "explain_fail": 1,
+   "explain_fail": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -228,6 +245,7 @@
    "title_pt": "Galaxy Digital deve pagar US$ 100 milhões à BitGo por cancelar fusão de criptomoedas de US$ 1,2 bilhão, determina juiz",
    "summary_pt": "O tribunal também constatou que a Galaxy escondeu uma notificação de fiscalização da SEC da BitGo enquanto as duas empresas renegociavam os termos do seu acordo.",
    "lead_pt": null,
+   "explain_pt": "Um juiz decidiu que a Galaxy Digital tem que pagar 100 milhões de dólares à BitGo porque cancelou uma fusão de 1,2 bilhão de dólares e escondeu um aviso da SEC (agência reguladora). A decisão mostra que esconder informações de autoridades pode gerar multas enormes e atrapalha acordos no setor cripto.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -244,6 +262,7 @@
    "title_pt": "Executivos contestam CEO da Coinbase e dizem que a especulação com criptomoedas está longe do fim",
    "summary_pt": "Especialistas dizem que investidores estão trocando as memecoins por novas formas de especulação, como mercados de previsão e derivativos",
    "lead_pt": "A declaração do CEO da Coinbase , Brian Armstrong, de que a era dos tokens especulativos chegou ao fim provocou uma reação entre executivos do mercado de criptomoedas. Para parte do setor, a especulação continua tão presente quanto antes, embora os investidores tenham encontrado novas formas de apostar.",
+   "explain_pt": "Executivos do mercado discordaram do CEO da Coinbase, que disse que a fase de especulação com tokens acabou. Eles afirmam que, embora alguns investidores estejam deixando as memecoins, ainda há muita aposta em novos tipos de mercados, como previsões e contratos derivados. Isso indica que a busca por lucro rápido continua viva, só mudando de forma.",
    "category": "mercado",
    "coin": null
   },
@@ -260,6 +279,7 @@
    "title_pt": "A VanEck tem como alvo fintechs e empresas de stablecoin com um novo fundo do mercado monetário tokenizado",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A VanEck lançou um fundo de mercado monetário tokenizado, que funciona como um cofre digital de dinheiro, e está buscando parcerias com fintechs e empresas que criam stablecoins, moedas digitais atreladas ao dólar. Isso pode facilitar o acesso a rendimentos mais rápidos para quem usa esses serviços.",
    "category": "mercado",
    "coin": null
   },
@@ -276,6 +296,7 @@
    "title_pt": "Rússia aprova projeto de lei com até 5 anos de prisão para mineração ilegal de criptomoedas",
    "summary_pt": "Os legisladores russos aprovaram penalidades criminais para a mineração ilegal de criptomoedas, incluindo multas de até US$ 18 mil para operadores não registrados sob o delito básico.",
    "lead_pt": null,
+   "explain_pt": "O parlamento russo aprovou um projeto que pune quem minera criptomoedas sem licença, com multas e até cinco anos de prisão. A medida tenta coibir a mineração ilegal, que consome muita energia e pode ser usada para atividades fora da lei.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -292,6 +313,7 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
+   "explain_pt": "Segundo especialistas, bancos ainda podem recuperar contas e devolver dinheiro se houver um ataque, enquanto quem guarda criptomoedas por conta própria tem menos opções de recuperação. Isso mostra que, em caso de falhas de IA ou computadores quânticos, o risco pode ser maior para quem não usa bancos.",
    "category": "mercado",
    "coin": null
   },
@@ -308,6 +330,7 @@
    "title_pt": "A BitGo ganha US$ 100 milhões em processo contra a Galaxy Digital",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A BitGo ganhou uma disputa judicial e recebeu US$ 100 milhões da Galaxy Digital. O caso demonstra que questões legais envolvendo criptoativos podem resultar em grandes indenizações, afetando a confiança entre empresas do setor.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -324,6 +347,7 @@
    "title_pt": "A principal empresa de tesouraria de Bitcoin da Coreia do Sul planeja vender todo o seu Bitcoin",
    "summary_pt": "A Bitmax, da Coreia do Sul, planeja converter todo o seu Bitcoin em USDT, citando a incerteza sobre a recuperação do Bitcoin no curto prazo.",
    "lead_pt": null,
+   "explain_pt": "A Bitmax, empresa sul‑coreana que guarda Bitcoin para clientes, vai trocar todo o seu Bitcoin por USDT, uma moeda digital atrelada ao dólar. Ela diz que não tem certeza de que o preço do Bitcoin vai subir logo. Isso mostra que até quem tem muito Bitcoin pode ficar preocupado com a volatilidade.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -340,6 +364,7 @@
    "title_pt": "100% de concordância: a Aptos ativa assinaturas resistentes a ataques quânticos",
    "summary_pt": "Os usuários da Aptos podem escolher livremente se desejam fazer a migração ou permanecer com o método antigo. Qual é o preço da nova proteção?",
    "lead_pt": null,
+   "explain_pt": "A rede Aptos agora oferece assinaturas resistentes a ataques de computadores quânticos, máquinas superpotentes que podem quebrar seguranças atuais. Usuários podem escolher usar a nova proteção ou ficar com a antiga. É um passo para manter a segurança das transações no futuro.",
    "category": "mercado",
    "coin": null
   },
@@ -356,6 +381,7 @@
    "title_pt": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
    "summary_pt": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
    "lead_pt": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
+   "explain_pt": "O Bitcoin subiu levemente, voltando a ficar perto de US$ 45 mil, depois de ter caído com as ações de tecnologia na Ásia. Analistas avisam que pode haver outra queda antes do Natal. Isso indica que o preço ainda reage a notícias externas e que investidores devem ficar atentos.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -372,6 +398,7 @@
    "title_pt": "Eclipse anuncia encerramento 2 anos após o lançamento da mainnet",
    "summary_pt": "Os usuários da Eclipse têm até 15 de fevereiro para iniciar os saques de ETH por meio de sua ponte, antes do encerramento da rede em 31 de março.",
    "lead_pt": null,
+   "explain_pt": "A plataforma Eclipse avisou que vai fechar a rede até o fim de março e que os usuários têm até 15 de fevereiro para retirar seus ETH, a moeda da rede, usando a ponte de saque. É importante porque quem deixar o dinheiro lá pode perder o acesso ao ativo.",
    "category": "mercado",
    "coin": null
   },
@@ -965,22 +992,6 @@
    "summary_pt": "A Bitget EU não será uma exchange de criptomoedas tradicional. O que os investidores podem esperar em vez disso e quando a plataforma será lançada na Alemanha.",
    "lead_pt": null,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "81f5db7b3301",
-   "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T17:01:03Z",
-   "title_orig": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-   "summary_orig": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-   "lead_orig": "",
-   "title_pt": "Personalidade do Ano de 2026 da Decrypt: Jensen Huang, o homem que o setor de IA não pode se dar ao luxo de perder",
-   "summary_pt": "Desde impulsionar o boom da IA até abalar os mercados globais com sua renúncia, o fundador da Nvidia demonstrou em 2026 o quanto o setor de tecnologia depende de um homem de jaqueta de couro.",
-   "lead_pt": null,
-   "category": "mercado",
    "coin": null
   }
  ]
