@@ -569,7 +569,8 @@ def merge_saved(ours_path: str):
             if not it.get(k) and other.get(k):
                 it[k] = other[k]
                 filled += 1
-        if not it.get("explain_pt") and other.get("explain_pt") and other.get("explain_v") == EXPLAIN_VERSION:
+        if not it.get("explain_pt") and other.get("explain_pt") and other.get("explain_v") == EXPLAIN_VERSION \
+                and not HYPE_RX.search(other["explain_pt"]):
             it["explain_pt"], it["explain_v"] = other["explain_pt"], EXPLAIN_VERSION
             filled += 1
         if it.get("explain_pt"):
