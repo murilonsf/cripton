@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:19:11.411976Z",
+ "updated_at": "2026-12-22T18:21:38.670009Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -21,9 +21,11 @@
    "title_orig": "Hyperliquid: Wieso eine charttechnische Vorentscheidung droht",
    "summary_orig": "Die Kryptowährung Hyperliquid kann sich weiter stabilisieren. Eine erfolgreiche bullishe Kursumkehr würde mit Blick auf den Chart die folgenden Kursziele aktivieren.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Hyperliquid: Por que uma decisão preliminar de análise gráfica está se aproximando",
+   "summary_pt": "A criptomoeda Hyperliquid pode se estabilizar ainda mais. Uma reversão de alta bem-sucedida ativaria os seguintes alvos de preço em relação ao gráfico.",
    "lead_pt": null,
+   "explain_pt": "A Hyperliquid, uma moeda digital, está perto de um ponto de decisão que depende de um padrão de preço no gráfico. Se o preço subir de novo, isso pode disparar metas de valorização. Isso importa porque indica que a moeda pode ganhar mais estabilidade e atrair quem acompanha esses movimentos.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -40,8 +42,7 @@
    "title_pt": "O Bitcoin se mantém próximo de US$ 45 mil à medida que as ações de chips caem, e os investidores aguardam os dados de inflação dos EUA",
    "summary_pt": "O Bitcoin teve dificuldade para recuperar o impulso, à medida que as ações de semicondutores caíram e as saídas de ETFs em dezembro se aproximaram de US$ 2 bilhões.",
    "lead_pt": null,
-   "explain_pt": "O preço do Bitcoin ficou em torno de US$ 45 mil enquanto as ações de empresas de chips caíram. Os investidores ainda esperam a divulgação dos números de inflação dos EUA. Isso mostra que o Bitcoin pode ser influenciado por notícias do mercado tradicional, como o desempenho de ações e indicadores econômicos.",
-   "explain_v": 3,
+   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -58,8 +59,8 @@
    "title_pt": "Acordo recorde fracassado: Galaxy deve pagar US$ 100 milhões à BitGo",
    "summary_pt": "Após quatro anos de litígio, um tribunal dos EUA dá razão à custodiante de criptomoedas BitGo. Isso vai sair caro para a Galaxy Digital.",
    "lead_pt": null,
-   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital deve pagar US$ 100 milhões à BitGo, que cuida de criptomoedas para clientes. A decisão vem depois de quatro anos de disputa judicial. É importante porque demonstra que acordos envolvendo cripto podem ter consequências financeiras significativas se não forem cumpridos.",
-   "explain_v": 3,
+   "explain_pt": "Um tribunal dos EUA decidiu que a empresa Galaxy Digital deve pagar US$ 100 milhões à BitGo, que cuida de moedas digitais em um cofre online. A decisão vem depois de quatro anos de disputa judicial. Isso mostra que problemas legais podem custar caro e afetam a confiança em serviços que guardam criptomoedas.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -76,8 +77,8 @@
    "title_pt": "Tendência de tecnologia emergente da Decrypt para o ano de 2026: IA agentiva",
    "summary_pt": "A OpenClaw e o Hermes ajudaram a transformar os assistentes de IA autônomos em um fenômeno global em 2026, levando as gigantes da tecnologia a repensar como as pessoas interagem com softwares, com a Internet e até mesmo com o dinheiro digital.",
    "lead_pt": null,
-   "explain_pt": "A OpenClaw e o Hermes ajudaram a tornar assistentes de IA que agem por conta própria um fenômeno global em 2026, fazendo grandes empresas repensarem como as pessoas usam softwares, a internet e até o dinheiro digital. Essa mudança pode afetar como interagimos com serviços financeiros online, inclusive com cripto.",
-   "explain_v": 3,
+   "explain_pt": "A Decrypt apontou que, em 2026, assistentes de inteligência artificial que agem por conta própria (IA agentiva) vão mudar como as pessoas usam softwares, a internet e até o dinheiro digital. Empresas como OpenClaw e Hermes estão liderando essa tendência. Isso importa porque pode transformar a forma como interagimos com cripto e outros serviços online.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -94,8 +95,7 @@
    "title_pt": "“A gente fica cada vez mais transparente”: consultor tributário fala sobre a declaração voluntária de criptomoedas",
    "summary_pt": "O tempo está se esgotando para os investidores em criptomoedas com lucros não tributados. No futuro, as bolsas de criptomoedas enviarão os dados diretamente ao fisco alemão, e a declaração voluntária com isenção de penalidades poderá ser eliminada. O consultor tributário Maximilian Klein explica o que...",
    "lead_pt": null,
-   "explain_pt": "O consultor tributário Maximilian Klein explicou que o prazo para declarar ganhos não tributados em criptomoedas está acabando e que, no futuro, as bolsas de cripto vão enviar informações direto ao fisco da Alemanha. Isso pode acabar com a opção de declarar voluntariamente sem multas, exigindo que os investidores cumpram a lei fiscal.",
-   "explain_v": 3,
+   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -112,8 +112,8 @@
    "title_pt": "A Circle aposta no comércio de ações e petróleo em estilo cripto em expansão com um acordo de US$ 300 milhões com a Variational",
    "summary_pt": null,
    "lead_pt": null,
-   "explain_pt": "A Circle, empresa de pagamentos, firmou um acordo de US$ 300 milhões com a Variational para oferecer negociação de ações e petróleo usando tecnologia cripto, ou seja, com moedas digitais como meio de pagamento.",
-   "explain_v": 3,
+   "explain_pt": "A Circle, empresa de serviços financeiros que trabalha com moedas digitais, fechou um acordo de US$ 300 milhões com a Variational para criar um jeito de negociar ações e petróleo usando tecnologia cripto. Essa parceria indica que o modelo de negociação estilo cripto está se expandindo.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -130,8 +130,8 @@
    "title_pt": "Promotores suecos têm como alvo o cassino de criptomoedas \"compatível com VPN\" Rainbet",
    "summary_pt": "A investigação segue uma apuração do The Guardian e da SVT, que constatou que o cassino parece ter como alvo mercados onde não possui licença.",
    "lead_pt": null,
-   "explain_pt": "Promotores da Suécia abriram investigação contra a Rainbet, um cassino online que aceita criptomoedas e facilita o acesso via VPN, ferramenta que permite contornar bloqueios regionais. Eles alegam que o site opera em países onde não tem licença. Isso mostra que autoridades podem perseguir plataformas que ignoram regras locais.",
-   "explain_v": 3,
+   "explain_pt": "Promotores da Suécia abriram investigação contra o cassino Rainbet, que aceita pagamentos em criptomoedas e permite acesso via VPN, ferramenta que esconde a localização do usuário. Eles acreditam que o site está mirando mercados onde não tem licença para operar. O caso mostra que autoridades podem agir contra plataformas que burlam regras de licenciamento.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -148,8 +148,8 @@
    "title_pt": "Galaxy Digital terá que pagar US$ 100 milhões por desistir de comprar a BitGo",
    "summary_pt": "Justiça dos EUA deu razão à BitGo em disputa judicial que se arrasta desde 2022, quando a Galaxy desistiu do negócio",
    "lead_pt": "A Galaxy Digital , empresa de investimentos em criptomoedas comandada pelo bilionário Mike Novogratz, foi condenada a pagar US$ 100 milhões em indenização à custodiante de criptoativos BitGo por desistir indevidamente de uma aquisição avaliada em US$ 1,2 bilhão.",
-   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital, empresa de investimentos em cripto, deve pagar US$ 100 milhões à BitGo porque desistiu de comprar a custodiante de criptoativos, mesmo após acordar o negócio. A decisão serve como alerta de que cancelar acordos pode gerar multas pesadas.",
-   "explain_v": 3,
+   "explain_pt": "Um tribunal dos EUA decidiu que a Galaxy Digital, empresa de investimentos em cripto liderada por Mike Novogratz, deve pagar US$ 100 milhões à BitGo, que cuida de ativos digitais, por ter desistido de comprar a empresa. A decisão vem de um processo que começou em 2022. Isso serve de alerta para quem tenta cancelar grandes negócios no setor de cripto.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -166,8 +166,8 @@
    "title_pt": "\"A alavancagem não saiu do mercado\", enquanto o Bitcoin se mantém próximo de US$ 45 mil",
    "summary_pt": "As posições em futuros e opções estão em máximas históricas em termos de moedas, enquanto a maior parte do Bitcoin agora está sendo mantida com prejuízo, de acordo com a empresa de análises.",
    "lead_pt": null,
-   "explain_pt": "A empresa de análise constatou que as posições de futuros e opções em Bitcoin estão em níveis recordes, indicando que muitos traders ainda usam alavancagem (emprestar dinheiro para ampliar ganhos ou perdas). Ao mesmo tempo, a maior parte do Bitcoin está sendo mantida com prejuízo, o que pode influenciar o comportamento do preço.",
-   "explain_v": 3,
+   "explain_pt": "As posições de compra e venda em contratos futuros e opções de Bitcoin estão nas maiores já registradas, mas a maioria dos investidores está com prejuízo. O preço do Bitcoin continua perto de US$ 45 mil. Isso indica que ainda há muita gente usando alavancagem (usar dinheiro emprestado para apostar) mesmo com risco de perdas.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -184,8 +184,8 @@
    "title_pt": "Falta apenas Trump: Congresso proíbe apostas em guerras e mortes",
    "summary_pt": "Assim como o Senado dos EUA, o Congresso também votou a favor da proibição de certas apostas em criptomoedas. Em mercados de previsão como o Polymarket, esses contratos serão proibidos em breve.",
    "lead_pt": null,
-   "explain_pt": "O Congresso dos EUA aprovou a proibição de apostas em guerras e mortes usando contratos de criptomoedas, como os do Polymarket. Essa medida impede que pessoas façam previsões pagas sobre eventos violentos. Para quem acompanha cripto, significa menos opções de mercado de previsão que utilizam tokens.",
-   "explain_v": 3,
+   "explain_pt": "O Congresso dos EUA votou para proibir apostas em criptomoedas que preveem guerras e mortes, seguindo a mesma decisão do Senado. Esses contratos de previsão, como os do Polymarket, serão proibidos em breve. A medida pode reduzir a oferta de produtos de aposta de alto risco no mercado cripto.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
@@ -202,8 +202,8 @@
    "title_pt": "Justiça manda extrair chaves de criptomoedas após achar R$ 2 milhões em golpe de falsas doações no DF e STF rejeita pedido de defesa",
    "summary_pt": "Decisão de Flávio Dino no STF revelou apreensão de duas carteiras, ordem para extrair senhas de dispositivos e bloqueio contra dissipação de valores",
    "lead_pt": "A Polícia Civil do Distrito Federal ( PCDF ) encontrou frases de recuperação ( seed phrases ) de duas carteiras de criptomoedas, uma delas com saldo aproximado de R$ 2 milhões, durante uma operação contra um esquema de estelionato eletrônico que movimentou R$ 9,83 milhões em falsas doações .",
-   "explain_pt": "A Justiça, seguindo decisão de Flávio Dino, ordenou a extração das senhas (seed phrases) de duas carteiras de criptomoedas apreendidas, bloqueando a movimentação de cerca de R$ 2 milhões. Essa ação visa impedir que os fundos sejam dissipados após um golpe de falsas doações. Para quem acompanha cripto, mostra que autoridades podem forçar o acesso a chaves privadas em investigações.",
-   "explain_v": 3,
+   "explain_pt": "A Justiça determinou que sejam extraídas as senhas (seed phrases) de duas carteiras de criptomoedas encontradas com cerca de R$ 2 milhões, após um golpe de falsas doações. O STF rejeitou o pedido da defesa para impedir a extração. Essa ação mostra que autoridades podem acessar e bloquear criptoativos ligados a crimes.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -220,8 +220,8 @@
    "title_pt": "Justiça concede prisão domiciliar à esposa do Faraó do Bitcoin e proíbe acesso à internet",
    "summary_pt": "Justiça retirou exigência de entrega das chaves de carteiras de criptomoedas para conceder prisão domiciliar a Mirelis Zerpa",
    "lead_pt": "A venezuelana Mirelis Yoseline Diaz Zerpa, esposa de Glaidson Acácio dos Santos , conhecido como Faraó do Bitcoin , deixou a prisão no domingo (20) após conseguir na Justiça Federal o direito de cumprir prisão domiciliar integral.",
-   "explain_pt": "Um juiz federal concedeu prisão domiciliar à Mirelis Zerpa, esposa do chamado \"Faraó do Bitcoin\", e retirou a exigência de entrega das chaves das carteiras de criptomoedas. Ela também ficou proibida de acessar a internet. Isso indica que, mesmo em casos de grande envolvimento com cripto, a justiça pode flexibilizar medidas restritivas.",
-   "explain_v": 3,
+   "explain_pt": "Um juiz concedeu prisão domiciliar à esposa do \"Faraó do Bitcoin\" e retirou a exigência de entrega das chaves das carteiras de criptomoedas, além de proibir o uso da internet. A decisão demonstra que o sistema judicial pode flexibilizar restrições mesmo em casos envolvendo grandes quantias em cripto.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -238,8 +238,6 @@
    "title_pt": "A Circle, emissora do USDC, compromete US$ 300 milhões com o acordo de derivativos da Arc com a Variational",
    "summary_pt": "A parceria de derivativos da Circle com a Variational inclui um investimento de US$ 100 milhões na Série B e planos para desenvolver uma plataforma de negociação institucional.",
    "lead_pt": null,
-   "explain_pt": "A Circle, empresa que emite a stablecoin USDC (moeda digital atrelada ao dólar), prometeu investir US$ 300 milhões em um acordo de derivativos com a Variational, incluindo US$ 100 milhões na Série B. O objetivo é criar uma plataforma de negociação institucional de derivativos. Para quem acompanha cripto, isso pode ampliar opções de investimento institucional usando USDC.",
-   "explain_v": 3,
    "category": "mercado",
    "coin": null
   },
