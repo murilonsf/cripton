@@ -390,6 +390,12 @@ Regras de conteúdo:
   (nada de "porto seguro", "mostra confiança", "pode sinalizar") e não fale com o leitor sobre o que ele deve fazer.
 - Não dê recomendação de investimento, não preveja preços e não diga se algo vai subir ou cair.
 - Opiniões e previsões que aparecem na notícia devem ser atribuídas a quem as disse ("segundo analistas...").
+- Especulação: se o título é uma pergunta ("X vai fazer Y?") ou fala de rumor, boato ou suposição, NÃO trate como
+  fato. Diga com clareza que é uma especulação ou opinião de quem a fez e que não há confirmação.
+  Errado: "Adam Back acredita que Satoshi pode movimentar US$ 50 bilhões." Certo: "É só uma especulação: Adam Back
+  disse acreditar que Satoshi poderia mover seus bitcoins, mas não há nenhuma confirmação disso."
+- Notícia vaga: se não der para entender o que aconteceu sem chutar, devolva "texto": "" para essa notícia.
+  É melhor ficar sem explicação do que espalhar uma informação errada.
 
 Exemplo de bom texto, para o título "Stacks antecipa atualização pós-quântica para o primeiro trimestre de 2027":
 "A Stacks, uma rede ligada ao Bitcoin, vai lançar uma espécie de cofre digital em que cada saque precisa de duas assinaturas.
@@ -402,6 +408,11 @@ original. Nesse caso devolva também "titulo_pt" e "resumo_pt": traduções fié
 
 Responda apenas com JSON neste formato:
 {"itens": [{"id": "...", "texto": "...", "titulo_pt": "só se traduzir", "resumo_pt": "só se traduzir"}]}"""
+
+# Título em forma de pergunta ou sobre rumor: o texto só vale se deixar claro que é especulação, sem confirmação
+SPEC_RX = re.compile(r"[?？]|rumor|rumour|boato|especula|speculat|supostamente|allegedly|reportedly|噂|憶測", re.I)
+SPEC_OK_RX = re.compile(r"especula|não (foi |está |há )?confirmad|não há (nenhuma )?confirmação|sem confirmação"
+                        r"|não é (um )?fato|hipótese|ainda não se sabe", re.I)
 
 # Frases de promessa ou conselho: o texto é descartado e refeito na próxima execução
 HYPE_RX = re.compile(r"oportunidade|potencial de (ganho|lucro|valoriza)|lucr|vale a pena|bom momento|hora de (comprar|vender)"
@@ -471,7 +482,8 @@ def explain(items):
         return (not ROUNDUP_RX.search(it["title_orig"]) and it.get("explain_fail", 0) < 3
                 and (it.get("explain_v") != EXPLAIN_VERSION or not it.get("title_pt")))
     for it in items:                    # texto antigo ou de notícia que não deve ter explicação: sai do site
-        if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or ""):
+        spec_bad = SPEC_RX.search(it["title_orig"]) and not SPEC_OK_RX.search(it.get("explain_pt") or "")
+        if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or "") or spec_bad:
             it.pop("explain_pt", None)
             it.pop("explain_v", None)
     recent = datetime.now(timezone.utc) - timedelta(hours=EXPLAIN_MAX_AGE_H)
@@ -509,6 +521,11 @@ def explain(items):
                     it["explain_fail"] = it.get("explain_fail", 0) + 1
                     continue
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
+            if it["id"] in answers and not text:          # a IA achou a notícia vaga demais: fica sem explicação
+                it["explain_fail"] = 3
+                continue
+            if SPEC_RX.search(f'{it["title_orig"]} {src["titulo"]}') and not SPEC_OK_RX.search(text):
+                text = ""                                 # especulação contada como fato: descarta
             source = " ".join(str(v) for k, v in src.items() if k not in ("id", "so_titulo", "traduzir"))
             original = " ".join(filter(None, [it["title_orig"], it["summary_orig"], it.get("lead_orig")]))
             invented = digits(text) - digits(source)
@@ -546,7 +563,7 @@ Regras:
 - Títulos costumam ser curtos e chamativos: quando houver resumo, siga o resumo. Não reinterprete expressões como
   "inédito", "recorde" ou "há X anos"; repita o sentido exato ("caminha para" não é "atingiu"). Se uma notícia for
   vaga demais para entender sem chutar, deixe-a de fora.
-- Pergunta no título ("X vai fazer Y?") é especulação: diga quem acha e que não é fato.
+- Não inclua especulações, rumores ou opiniões sobre o que alguém "pode" ou "vai" fazer: só fatos que aconteceram.
 - Computador quântico é um tipo novo de computador, não um "supercomputador".
 - Explique termos técnicos na hora, entre parênteses. Sem jargão.
 - Não dê recomendação de investimento, não preveja preços e não fale com o leitor sobre o que ele deve fazer.
@@ -589,7 +606,9 @@ def make_recap(log: dict):
         rec = {"days": []}
     if any(d["date"] == yesterday for d in rec["days"]):
         return
-    day = sorted((log.get(yesterday) or {}).items(), key=lambda kv: not kv[1]["explain"])
+    day = sorted(((u, v) for u, v in (log.get(yesterday) or {}).items()
+                  if not SPEC_RX.search(v["title"]) and (v["explain"] or v.get("summary"))),
+                 key=lambda kv: not kv[1]["explain"])
     if len(day) < 6:
         print(f"Resumo de ontem: só {len(day)} notícias de {yesterday}; pulando.")
         return
