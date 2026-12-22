@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:01:58.064371Z",
+ "updated_at": "2026-12-22T20:02:20.185730Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,86 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b25c0511762e",
+   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T19:45:13Z",
+   "title_orig": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "summary_orig": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "282a7e39bbd9",
+   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T19:22:24Z",
+   "title_orig": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "summary_orig": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "42d01265ac16",
+   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T19:09:44Z",
+   "title_orig": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "summary_orig": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "1f67bca651cf",
+   "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T19:01:02Z",
+   "title_orig": "Five of the Best-Performing Crypto Stocks of 2026",
+   "summary_orig": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond…",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "0bddc297cddc",
+   "url": "https://www.btc-echo.de/news/technische-erholung-als-short-moeglichkeit-bitcoin-setup-fuer-bearishe-trader-242883/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-22T19:00:00Z",
+   "title_orig": "Technische Erholung als Short-Möglichkeit? Bitcoin-Setup für bearishe Trader",
+   "summary_orig": "Bitcoin kommt nicht vom Fleck. Jegliche Kurserholungen werden von Anlegern für vermehrte Verkäufe am Spot-Markt genutzt. Eine Zwischenerholung in Richtung 20-Tagelinie könnte eine lukrative Short-Idee in Richtung neuer…",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "f37794223928",
    "url": "https://www.btc-echo.de/news/hyperliquid-wieso-eine-charttechnische-vorentscheidung-droht-242885/",
@@ -30,8 +110,8 @@
    "coin": null
   },
   {
-   "id": "0775eb685f0d",
-   "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "id": "189589c5f3de",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "country": "us",
    "lang": "en",
@@ -39,10 +119,9 @@
    "title_orig": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
    "summary_orig": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
    "lead_orig": "",
-   "title_pt": "O Bitcoin se mantém próximo de US$ 45 mil à medida que as ações de chips caem, e os investidores aguardam os dados de inflação dos EUA",
-   "summary_pt": "O Bitcoin teve dificuldade para recuperar o impulso, à medida que as ações de semicondutores caíram e as saídas de ETFs em dezembro se aproximaram de US$ 2 bilhões.",
+   "title_pt": null,
+   "summary_pt": null,
    "lead_pt": null,
-   "explain_fail": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -716,6 +795,8 @@
    "title_pt": "ETFs de Ether registram sequência de 3 dias de entradas, enquanto as saídas de Bitcoin são retomadas",
    "summary_pt": "Os ETFs de Ether atraíram US$ 119 milhões em três dias de negociação, após o fim de uma sequência de saídas de 11 semanas, durante a qual os investidores retiraram US$ 3,4 bilhões.",
    "lead_pt": null,
+   "explain_pt": "Os fundos negociados em bolsa (ETFs) que acompanham o Ether receberam US$ 119 milhões em três dias, depois de 11 semanas de retiradas. Ao mesmo tempo, os investidores voltaram a retirar dinheiro de ETFs de Bitcoin. Isso mostra que o interesse está mudando de Bitcoin para Ether no curto prazo.",
+   "explain_v": 4,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -732,6 +813,8 @@
    "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
    "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
    "lead_pt": null,
+   "explain_pt": "A Bitmine passou a controlar cerca de cinco por cento de todo o Ether existente, ganhando rendimentos ao deixar as moedas travadas (staking) para ajudar a rede. Tom Lee, por sua vez, está cortando drasticamente a recompra de ações da sua empresa. Ambos os movimentos podem influenciar como investidores veem a participação de grandes players no mercado de criptomoedas.",
+   "explain_v": 4,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -748,23 +831,9 @@
    "title_pt": "EUA apreendem 48 domínios ligados ao esquema de pirâmide financeira relacionado a criptomoedas PO Wealth Sharing, Vantapeak",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "Os Estados Unidos apreenderam 48 domínios ligados a um esquema de pirâmide financeira que usava criptomoedas, chamado PO Wealth Sharing e Vantapeak.",
+   "explain_v": 4,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "2bc637536139",
-   "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T07:55:40Z",
-   "title_orig": "Ondo founder’s mother plans to hire new CEO after court victory",
-   "summary_orig": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-   "lead_orig": "",
-   "title_pt": "Mãe do fundador da Ondo planeja contratar novo CEO após vitória judicial",
-   "summary_pt": "A presidente interina da Ondo Finance, Kathleen Allman, planeja pedir ao conselho que busque um CEO permanente após uma decisão do tribunal de Delaware sobre o controle societário.",
-   "lead_pt": null,
-   "category": "regulamentacao",
    "coin": null
   },
   {
@@ -780,6 +849,8 @@
    "title_pt": "A Bitmax da Coreia aproveitou o boom de compras de Bitcoin. Agora, suas ações sobem 30% enquanto ela planeja vender todos os seus BTCs",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A Bitmax, corretora sul-coreana, viu suas ações subirem 30% depois de aproveitar a alta nas compras de Bitcoin. Agora a empresa planeja vender todos os seus Bitcoins, o que pode mudar seu balanço de ativos.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -796,6 +867,8 @@
    "title_pt": "Wall Street continua se recuperando: por que o Bitcoin não se beneficia da alta de fim de ano",
    "summary_pt": "O aumento do preço do petróleo e os novos dados sobre a inflação estão pressionando o mercado de criptomoedas. Mas o ouro também mal encontra compradores.",
    "lead_pt": null,
+   "explain_pt": "Wall Street continua subindo, mas o Bitcoin não acompanha esse impulso. O preço do petróleo e novos dados de inflação deixam o mercado de cripto sob pressão, e até o ouro tem dificuldade para encontrar compradores. Isso mostra que o Bitcoin ainda não reage às mesmas forças que movem as ações tradicionais.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -812,6 +885,8 @@
    "title_pt": "Pantera analisa que as criptomoedas estão próximas do \"pico do medo\" e que há possibilidade de queda adicional",
    "summary_pt": "Em uma carta aos investidores de dezembro, a Pantera Capital afirmou que o mercado de criptomoedas está próximo do \"pico do medo\" em relação às preocupações de que a IA possa quebrar a criptografia. Também foi mencionada a possibilidade de uma queda ainda maior nos preços. A seguir, organizamos os argumentos da empresa sobre as três ameaças e a transição para a criptografia resistente a ataques quânticos.",
    "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
+   "explain_pt": "A Pantera Capital escreveu aos investidores que o mercado de criptomoedas está perto do \"pico do medo\", quando as preocupações sobre IA quebrar a criptografia atingem o máximo. Eles alertam que ainda pode haver queda adicional nos preços. Essa avaliação indica que o sentimento negativo pode influenciar a decisão de quem acompanha o setor.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -828,6 +903,7 @@
    "title_pt": "Departamento de Justiça dos EUA fecha 48 domínios de sites relacionados a golpes de investimento em criptomoedas",
    "summary_pt": "O Departamento de Justiça dos Estados Unidos fechou 48 domínios supostamente usados em esquemas de pirâmide envolvendo criptomoedas. Explicamos os métodos utilizados e os sinais de alerta, como o esquema de recrutamento e a taxa de saque de aproximadamente 20%.",
    "lead_pt": "O ponto principal deste artigo é que o Departamento de Justiça dos Estados Unidos fechou os domínios de sites de golpes de investimento operados por grupos fraudulentos fora dos EUA, como o esquema de pirâmide \"Vantapeak\". No dia 21, a \"Força-Tarefa de Combate a Fraudes\" do Departamento de Justiça dos Estados Unidos fechou 48 domínios de sites usados em esquemas de pirâmide envolvendo criptomoedas (moedas virtuais), conhecidos como \"POWealthSharing\" e \"Vantapeak\"...",
+   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -844,6 +920,7 @@
    "title_pt": "A especulação não está morrendo, está se realocando, dizem executivos de criptomoedas ao CEO da Coinbase, Armstrong",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -860,6 +937,8 @@
    "title_pt": "A BitMax da Coreia do Sul vende todos os seus Bitcoins e os converte em USDT",
    "summary_pt": "A BitMax, listada na Bolsa de Valores da Coreia do Sul, anunciou que venderá todos os 551,5 BTC que possui e os converterá em USDT. O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, o que representa cerca de metade do custo de aquisição. Apresentamos o histórico desde a negação das especulações de venda em março, bem como os detalhes do aumento de capital e da aquisição anunciados simultaneamente.",
    "lead_pt": "Destaques deste artigo: O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, cerca de metade do custo de aquisição; Também foi anunciado um aumento de capital de 46 bilhões de wones e a aquisição de uma empresa de células de combustível; 551,5 BTC serão vendidos até o final do ano. A Bitmax, uma empresa detentora de Bitcoins listada na KOSDAQ da Coreia do Sul, anunciou no dia 21 que venderá todos os seus Bitcoins (BTC) e os converterá em USDT, uma stablecoin atrelada ao dólar americano. O montante em questão é de 551,5 BTC.",
+   "explain_pt": "A BitMax, empresa listada na bolsa da Coreia do Sul, vai vender todos os 551,5 Bitcoins que tem e trocar por USDT, uma stablecoin (moeda digital atrelada ao dólar). A operação deve valer cerca de 4,24 bilhões de ienes. Isso importa porque diminui a quantidade de Bitcoin disponível e indica que a empresa prefere manter valor em moeda estável.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -876,6 +955,8 @@
    "title_pt": "Comprador pioneiro de Ethereum transforma US$ 31.600 em US$ 155 milhões e movimenta ETH após seis anos",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "Um dos primeiros compradores de Ethereum converteu US$ 31.600 em US$ 155 milhões e agora está movimentando ETH depois de seis anos.",
+   "explain_v": 4,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -892,6 +973,8 @@
    "title_pt": "O Bitcoin estagna perto de US$ 45.500 enquanto as ações de empresas de chips asiáticas caem devido às novas restrições da China",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "O preço do Bitcoin ficou estável perto de US$ 45.500, enquanto as ações de empresas de chips asiáticas caíram por causa de novas restrições impostas pela China.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -908,23 +991,8 @@
    "title_pt": "Laser Digital, subsidiária de criptomoedas da Nomura, suspende a maioria das negociações = Bloomberg",
    "summary_pt": "A Bloomberg informou que a maioria das negociações está paralisada na Laser Digital, empresa de criptomoedas pertencente à Nomura Holdings. Apresentamos um resumo dos quatro trimestres consecutivos de prejuízo da divisão europeia, conforme pode ser visto nos relatórios financeiros, e do status dos registros e aprovações condicionais obtidos no Japão e nos Estados Unidos.",
    "lead_pt": "Pontos-chave deste artigo: A divisão europeia registrou prejuízos por quatro trimestres consecutivos. O resultado financeiro da Laser Digital não foi divulgado. A gestão de fundos e os investimentos continuam. A venda ainda não foi decidida. A Laser Digital, subsidiária de criptomoedas da Nomura Holdings, reduziu suas operações. A Bloomberg informou no dia 22, com base em fontes familiarizadas com o assunto, que a maioria das operações de negociação da Laser Digital está suspensa.",
+   "explain_fail": 1,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "2b58cbffbfc5",
-   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T03:36:21Z",
-   "title_orig": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-   "summary_orig": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
-   "lead_orig": "",
-   "title_pt": "A BitGo ganha uma decisão de US$ 100 milhões contra a Galaxy Digital por uma fusão fracassada",
-   "summary_pt": "Um juiz de Delaware rejeitou o argumento da Galaxy de que as demonstrações financeiras da BitGo não estavam em conformidade com as orientações contábeis da SEC.",
-   "lead_pt": null,
-   "category": "regulamentacao",
    "coin": null
   },
   {
@@ -989,54 +1057,6 @@
    "summary_pt": "A Starknet, rede de camada 2 da Ethereum, anunciou no dia 21 que, na carteira de criptomoedas Bramble, as contas existentes podem ser alteradas para o método de assinatura para computadores quânticos em uma única transação. Os endereços e os ativos permanecem os mesmos.",
    "lead_pt": "Pontos principais deste artigo A conta da Starknet atualizou sua assinatura em uma única transação A conta quântica não foi auditada e não pode ser revertida Introdução da resistência quântica A rede de camada 2 da Ethereum, Starknet, anunciou no dia 21 que, com a carteira de criptomoedas \"Bramble\", será possível alterar as contas existentes para um método de assinatura compatível com computadores quânticos (assinatura resistente a ataques quânticos) em uma única transação...",
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "1805d236c91f",
-   "url": "https://coinpost.jp/?p=753085",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T01:54:52Z",
-   "title_orig": "リミックスポイント、8000万円で10.74BTC追加購入",
-   "summary_orig": "リミックスポイントは22日、ビットコイン10.74BTCを8,000万円で追加購入したと発表した。平均取得単価は745万2,000円。10日に決議した上限5億円の購入枠に基づく取得で、17日までの4回分との合計額や保有量、貸出運用も伝える。",
-   "lead_orig": "この記事のポイント平均取得単価745万2,000円、17日分より約6％高い17日までの4回分と合わせ取得額3億3,000万円に上限5億円の購入枠で追加取得リミックスポイントは22日、ビットコイン（BTC）を8,000万円で追加購入したと発表した。取得数量は10.73537310BTC、平均取得単価は745万2,000円。",
-   "title_pt": "Remix Point compra mais 10,74 BTC por ¥ 80 milhões",
-   "summary_pt": "No dia 22, a Remixpoint anunciou que comprou mais 10,74 BTC por 80 milhões de ienes. O preço médio de aquisição por unidade foi de ¥ 7.452.000. Trata-se de uma aquisição com base no limite de compra de até ¥ 500 milhões aprovado no dia 10. Também foram divulgados o valor total, o saldo e as operações de empréstimo referentes às quatro aquisições realizadas até o dia 17.",
-   "lead_pt": "Pontos-chave deste artigo: Preço médio de aquisição de ¥ 7.452.000, cerca de 6% maior do que no dia 17. Com as 4 aquisições até o dia 17, o valor total de aquisição chegou a ¥ 330 milhões. Com um limite de compra de ¥ 500 milhões, a Remix Point anunciou no dia 22 que fez uma aquisição adicional de Bitcoins (BTC) no valor de ¥ 80 milhões. A quantidade adquirida foi de 10,73537310 BTC, com um preço médio de aquisição de ¥ 7.452.000.",
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "e22dc74662a3",
-   "url": "https://coinpost.jp/?p=753056",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T01:00:55Z",
-   "title_orig": "休眠6年超のイーサリアム10万ETH移動 約245億円相当",
-   "summary_orig": "イーサリアムのICO参加者とみられるウォレットが、10万ETH（約245億円）を20の新しいアドレスへ移した。動きは6年以上ぶり。取得額は約3万1,600ドルで、売却は確認されていない。12月に相次ぐ休眠仮想通貨の移動もまとめた。",
-   "lead_orig": "この記事のポイント取得額は約3万1,600ドル、評価額は約4,900倍に移動先は新規の20アドレス、売却は確認されず10万ETHが20アドレスへイーサリアム（ETH）の初期投資家とみられるウォレットが日本時間21日、10万ETH（約1億5,170万ドル、約245億円、1ドル＝161.5円換算）を20の新しいアドレスへ移した。",
-   "title_pt": "Transferência de 100 mil ETH (Ethereum) após mais de 6 anos inativos, equivalente a cerca de US$ 160 milhões",
-   "summary_pt": "Uma carteira, aparentemente pertencente a um participante da ICO do Ethereum, transferiu 100 mil ETH (cerca de ¥ 24,5 bilhões) para 20 novos endereços. Foi a primeira movimentação em mais de 6 anos. O valor de aquisição foi de aproximadamente US$ 31.600, e nenhuma venda foi confirmada. Também compilamos as sucessivas movimentações de criptomoedas inativas ocorridas em dezembro.",
-   "lead_pt": "O valor dos pontos adquiridos neste artigo é de aproximadamente US$ 31.600, e o valor avaliado aumentou cerca de 4.900 vezes. A transferência foi feita para 20 novos endereços, e não há confirmação de venda. Uma carteira, considerada pertencente a um dos primeiros investidores em Ethereum (ETH), transferiu 100 mil ETH (aproximadamente US$ 151,7 milhões, cerca de ¥ 24,5 bilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para 20 novos endereços no dia 21, horário do Japão.",
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
-   "id": "9eaa8c6c8786",
-   "url": "https://coinpost.jp/?p=753051",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T00:40:15Z",
-   "title_orig": "米下院、予測市場でテロや戦争などに関する賭けを禁止する法案可決",
-   "summary_orig": "米下院は、戦争や暗殺、個人の死に関する予測市場の賭けを禁じる法案を可決した。上院は通過済みで、今後は大統領の対応が焦点となる。予測市場めぐる管轄権争いも解説する。",
-   "lead_orig": "この記事のポイント両院で可決しトランプ大統領の署名待つ状態予測市場をめぐる管轄権の問題も存在「デス・ベッツ法案」両院で可決米下院は21日、通称「デス・ベッツ法案（DEATHBETSAct）」を可決し、トランプ大統領に送付した。",
-   "title_pt": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
-   "summary_pt": "A Câmara dos Deputados dos EUA aprovou um projeto de lei que proíbe as apostas em mercados de previsão relacionadas a guerras, assassinatos e mortes de indivíduos. O projeto já foi aprovado pelo Senado, e agora as atenções se voltam para a resposta do presidente. Também explicamos a disputa de jurisdição em torno dos mercados de previsão.",
-   "lead_pt": "Este artigo aborda a questão da jurisdição em relação aos mercados de previsão, que foram aprovados em ambas as câmaras e aguardam a assinatura do presidente Trump. O projeto de lei \"Death Bets\" foi aprovado em ambas as câmaras. No dia 21, a Câmara dos Representantes dos Estados Unidos aprovou o projeto de lei conhecido como \"Death Bets Act\" e o enviou ao presidente Trump.",
-   "category": "regulamentacao",
    "coin": null
   }
  ]
