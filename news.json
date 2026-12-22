@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:00:57.104029Z",
+ "updated_at": "2026-12-22T04:01:17.491723Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,70 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "60e07f7391a7",
+   "url": "https://coinpost.jp/?p=753096",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T04:00:00Z",
+   "title_orig": "野村の仮想通貨子会社レーザー・デジタル、取引の大半を停止＝ブルームバーグ",
+   "summary_orig": "野村ホールディングス傘下の仮想通貨企業レーザー・デジタルで、取引の大半が止まっているとブルームバーグが報じた。決算資料で確認できる欧州部門の4四半期連続赤字と、日米で得た登録・条件付き承認の状況を整理する。",
+   "lead_orig": "この記事のポイント欧州部門は4四半期連続赤字、レーザー単体の損益は非開示ファンド運用と出資は継続、売却は最終決定に至らずレーザー・デジタルの取引縮小野村ホールディングスの仮想通貨子会社レーザー・デジタル（LaserDigital）で、取引業務の大半が止まっていると、米ブルームバーグが22日、事情に詳しい関係者の話として報じた。",
+   "title_pt": "Laser Digital, subsidiária de criptomoedas da Nomura, suspende a maioria das negociações = Bloomberg",
+   "summary_pt": "A Bloomberg informou que a maioria das negociações está paralisada na Laser Digital, empresa de criptomoedas pertencente à Nomura Holdings. Apresentamos um resumo dos quatro trimestres consecutivos de prejuízo da divisão europeia, conforme pode ser visto nos relatórios financeiros, e do status dos registros e aprovações condicionais obtidos no Japão e nos Estados Unidos.",
+   "lead_pt": "Pontos-chave deste artigo: A divisão europeia registrou prejuízos por quatro trimestres consecutivos. O resultado financeiro da Laser Digital não foi divulgado. A gestão de fundos e os investimentos continuam. A venda ainda não foi decidida. A Laser Digital, subsidiária de criptomoedas da Nomura Holdings, reduziu suas operações. A Bloomberg informou no dia 22, com base em fontes familiarizadas com o assunto, que a maioria das operações de negociação da Laser Digital está suspensa.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "2b58cbffbfc5",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T03:36:21Z",
+   "title_orig": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "summary_orig": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+   "lead_orig": "",
+   "title_pt": "A BitGo ganha uma decisão de US$ 100 milhões contra a Galaxy Digital por uma fusão fracassada",
+   "summary_pt": "Um juiz de Delaware rejeitou o argumento da Galaxy de que as demonstrações financeiras da BitGo não estavam em conformidade com as orientações contábeis da SEC.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "a0374546c719",
+   "url": "https://coinpost.jp/?p=753080",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T03:35:17Z",
+   "title_orig": "カントン、耐量子署名「ML-DSA-65」をメインネットで使用可能に",
+   "summary_orig": "カントンネットワークは、メインネットで耐量子署名アルゴリズムML-DSA-65を使用できるようにしたことを発表。今後も耐量子対策は2027年にかけて継続する。",
+   "lead_orig": "この記事のポイント2027年にかけて耐量子対策を継続他の署名方式にも対応予定耐量子署名に対応カントンネットワーク（CC、以下カントン）のプロジェクトは19日、予定通り同日にメインネットで耐量子署名アルゴリズム「ML-DSA-65」を使用できるようにしたことを発表した。",
+   "title_pt": "A Canton torna a assinatura quântica resistente \"ML-DSA-65\" disponível para uso na rede principal",
+   "summary_pt": "A Canton Network anunciou que agora é possível usar o algoritmo de assinatura resistente a computação quântica ML-DSA-65 na mainnet. As medidas de resistência quântica continuarão até 2027.",
+   "lead_pt": "Pontos-chave deste artigo Até 2027, as medidas pós-quânticas continuarão sendo implementadas. Também está previsto o suporte a outros métodos de assinatura. Suporte à assinatura pós-quântica. No dia 19, o projeto da rede Canton (CC, doravante referido como \"Canton\") anunciou, conforme planejado, que o algoritmo de assinatura pós-quântica \"ML-DSA-65\" já pode ser utilizado na rede principal.",
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "43a3d78fad82",
+   "url": "https://www.btc-echo.de/news/altcoin-season-2027-kommt-nach-dem-crash-endlich-die-wende-242857/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-22T03:00:00Z",
+   "title_orig": "Altcoin-Season 2027: Kommt nach dem Crash endlich die Wende?",
+   "summary_orig": "Altcoins halten sich besser als Bitcoin und in Stablecoins parkt viel Kapital. Kommt 2027 die nächste Altseason?",
+   "lead_orig": "",
+   "title_pt": "Temporada das altcoins de 2027: será que finalmente virá a virada após a queda?",
+   "summary_pt": "As altcoins estão se saindo melhor do que o Bitcoin, e muito capital está sendo aplicado em stablecoins. A próxima altseason será em 2027?",
+   "lead_pt": null,
+   "category": "altcoins",
+   "coin": null
+  },
   {
    "id": "415afcd1c3b6",
    "url": "https://coinpost.jp/?p=753033",
@@ -274,30 +338,14 @@
    "country": "jp",
    "lang": "ja",
    "published": "2026-12-21T21:30:18Z",
-   "title_orig": "アダム・バックがサトシのビットコイン移動を予想、売却懸念に賛否",
+   "title_orig": "アダム・バックがサトシのビットコイン移動を予想、8兆円相当の売却懸念も浮上",
    "summary_orig": "ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏がサトシ・ナカモトのビットコインはいずれ動くと予想した。売却懸念に賛否が分かれており、アーカムが推計する保有量は21日の相場で約8兆円にのぼる。",
    "lead_orig": "この記事のポイントサトシのコイン移動、売却懸念に賛否が分かれるサトシのBTC保有量は推計で8兆円に相当サトシ移動の予想ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏は21日、匿名のビットコイン考案者『サトシ・ナカモト』が保有するとされる約110万BTCのビットコインをいずれ動かすと予想し、Xに投稿した。",
-   "title_pt": "Adam Back prevê movimentação de Bitcoins de Satoshi e divide opiniões sobre preocupações com venda",
+   "title_pt": "Adam Back prevê movimentação de Bitcoins de Satoshi, surgindo também preocupações sobre a venda de um valor equivalente a 8 trilhões de ienes",
    "summary_pt": "Adam Back, CEO da empresa de blockchain Blockstream, previu que os Bitcoins de Satoshi Nakamoto acabarão sendo movimentados. Há opiniões divergentes sobre as preocupações com a venda, e a Arkham estima que o valor dos ativos detidos seja de cerca de ¥ 8 trilhões, com base nos preços do dia 21.",
    "lead_pt": "Os pontos principais deste artigo são: A movimentação de moedas de Satoshi. As opiniões estão divididas sobre as preocupações com a venda. Estima-se que os ativos em BTC de Satoshi equivalham a 8 trilhões de ienes. Previsão de movimentação de Satoshi. O CEO da empresa de blockchain Blockstream, Adam Back, publicou no X no dia 21 que ele espera que os cerca de 1,1 milhão de BTC supostamente detidos pelo criador anônimo do Bitcoin, \"Satoshi Nakamoto\", sejam movimentados em algum momento.",
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "39ab491b047b",
-   "url": "https://coinpost.jp/?p=753013",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T21:10:03Z",
-   "title_orig": "ビットマイン、15億円相当のイーサリアム追加購入 「インフレ率はビットコイン並み」＝リー会長",
-   "summary_orig": "米上場のビットマインは21日、過去1週間に6,548ETHのイーサリアムを追加購入した。保有量は611万5,953ETHで、総供給量の5.00％に到達した。同社は76週連続で購入を続けている。",
-   "lead_orig": "この記事のポイント仮想通貨など保有資産は総額98億ドルステーキング中のイーサリアムは79億ドル相当イーサリアム買い増しイーサリアムの買い集めを進める米上場企業のビットマイン・イマージョン・テクノロジーズは21日、過去1週間に6,548イーサリアム（ETH）を追加購入したと発表した。",
-   "title_pt": "Bitmain compra mais Ethereum no valor equivalente a ¥ 1,5 bilhão. \"A taxa de inflação é semelhante à do Bitcoin\", afirma o presidente Li.",
-   "summary_pt": "A Bitmain, listada nos Estados Unidos, comprou mais 6.548 ETH em Ethereum na última semana, no dia 21. O saldo em carteira atingiu 6.115.953 ETH, o equivalente a 5,00% da oferta total. A empresa continua comprando há 76 semanas consecutivas.",
-   "lead_pt": "Os pontos deste artigo são: O valor total dos ativos detidos, incluindo criptomoedas, é de US$ 9,8 bilhões. O valor do Ethereum em staking é de US$ 7,9 bilhões. A Bitmain Technologies, uma empresa listada nos Estados Unidos que está comprando e acumulando Ethereum, anunciou no dia 21 que comprou mais 6.548 Ethereums (ETH) na última semana.",
-   "category": "ethereum",
-   "coin": "ETH"
   },
   {
    "id": "c1a69f86da9b",
@@ -314,22 +362,6 @@
    "lead_pt": null,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "78ac0c19f7f4",
-   "url": "https://coinpost.jp/?p=753014",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T20:55:05Z",
-   "title_orig": "メタプラネット傘下スーパープラネットが8BTC追加購入、11週連続買い増し",
-   "summary_orig": "メタプラネット傘下で米ナスダック上場のスーパープラネットが14日から18日に8BTCのビットコインを追加購入した。購入の開示は11週連続となる。",
-   "lead_orig": "この記事のポイント保有量は2,176BTCに平均購入価格は約4万4,915.86ドルビットコイン追加購入東証上場のメタプラネット傘下で米ナスダック上場のスーパープラネットは、14日から18日にかけて8ビットコイン（BTC）を1BTCあたり平均約4万4,915.86ドルで追加購入した。21日に米証券取引委員会（SEC）へ提出した臨時報告書で明らかになった。",
-   "title_pt": "A Super Planet, subsidiária da Metaplanet, compra mais 8 BTC, aumentando suas compras por 11 semanas consecutivas",
-   "summary_pt": "A Super Planet, listada na Nasdaq dos EUA e controlada pela Metaplanet, comprou mais 8 BTC entre os dias 14 e 18. A divulgação da compra ocorre pela 11ª semana consecutiva.",
-   "lead_pt": "Pontos-chave deste artigo: O saldo é de 2.176 BTC, com um preço médio de compra de aproximadamente US$ 44.915,86. Compra adicional de Bitcoins. A Super Planet, listada na Nasdaq dos EUA e controlada pela Metaplanet, listada na Bolsa de Valores de Tóquio, comprou mais 8 Bitcoins (BTC) entre os dias 14 e 18, a um preço médio de aproximadamente US$ 44.915,86 por BTC. Isso foi revelado em um relatório extraordinário apresentado à Comissão de Valores Mobiliários dos Estados Unidos (SEC) no dia 21.",
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "985296112187",
@@ -764,22 +796,6 @@
    "coin": null
   },
   {
-   "id": "a399056f482b",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T12:53:55Z",
-   "title_orig": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "summary_orig": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-   "lead_orig": "",
-   "title_pt": "Hong Kong ordena que as corretoras de criptomoedas interrompam os saques, a menos que cumpram as medidas de proteção",
-   "summary_pt": "A medida vem na sequência de vários ciberataques que causaram perdas de ativos de clientes em corretoras de criptomoedas licenciadas no ano passado.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "50a1e47bede2",
    "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
    "source": "CoinDesk",
@@ -954,22 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "7f1f46c283fc",
-   "url": "https://www.btc-echo.de/news/ethereum-bis-2027-wann-kommt-die-staerke-zurueck-242772/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-21T10:00:00Z",
-   "title_orig": "Ethereum-Prognose 2027: Wann kehrt ETH zu alter Stärke zurück?",
-   "summary_orig": "Noch nie hat das Ethereum-Netzwerk so viele Transaktionen abgewickelt und doch sinkt der Kurs. Warum Banken mit einer Verdopplung rechnen.",
-   "lead_orig": "",
-   "title_pt": "Previsão do Ethereum para 2027: quando o ETH voltará à sua antiga força?",
-   "summary_pt": "A rede Ethereum nunca processou tantas transações, e, ainda assim, o preço está caindo. Por que os bancos esperam uma duplicação.",
-   "lead_pt": null,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
