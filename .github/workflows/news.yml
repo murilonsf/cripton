@@ -49,6 +49,19 @@ jobs:
             echo "Sem notícias novas."
           else
             git commit -m "Atualiza notícias"
-            git pull --rebase --autostash
-            git push
+            # Se outra execução salvou no meio tempo, junta as duas versões (nunca mistura linhas do JSON)
+            for tentativa in 1 2 3; do
+              git push && exit 0
+              cp news.json /tmp/news.json
+              if [ -f market.json ]; then cp market.json /tmp/market.json; fi
+              git fetch origin "$GITHUB_REF_NAME"
+              git reset --hard FETCH_HEAD
+              python fetch_news.py --merge /tmp/news.json
+              if [ -f /tmp/market.json ]; then cp /tmp/market.json market.json; fi
+              git add news.json market.json 2>/dev/null || git add news.json
+              git diff --cached --quiet && exit 0
+              git commit -m "Atualiza notícias"
+              sleep 5
+            done
+            exit 1
           fi

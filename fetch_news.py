@@ -537,7 +537,30 @@ def main():
     return 0
 
 
+def merge_saved(ours_path: str):
+    """Outra execução salvou antes: junta as duas versões em vez de perder o trabalho.
+    Fica com a nossa lista e completa traduções e explicações com as da outra execução."""
+    ours = json.loads(Path(ours_path).read_text(encoding="utf-8"))
+    theirs = {it["url"]: it for it in json.loads(OUTPUT.read_text(encoding="utf-8")).get("items", [])}
+    filled = 0
+    for it in ours["items"]:
+        other = theirs.get(it["url"])
+        if not other or other.get("title_orig") != it.get("title_orig"):
+            continue
+        for k in ("title_pt", "summary_pt", "lead_pt", "explain_pt"):
+            if not it.get(k) and other.get(k):
+                it[k] = other[k]
+                filled += 1
+        if it.get("explain_pt"):
+            it.pop("explain_fail", None)
+    OUTPUT.write_text(json.dumps(ours, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Versões juntadas: {filled} campos aproveitados da outra execução.")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--merge"]:
+        merge_saved(sys.argv[2])
+        sys.exit(0)
     try:
         update_market()
     except Exception as exc:     # cotação nunca pode impedir as notícias
