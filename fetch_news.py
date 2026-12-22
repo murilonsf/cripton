@@ -390,7 +390,12 @@ Exemplo de bom texto, para o título "Stacks antecipa atualização pós-quânti
 Uma delas é feita para resistir a computadores quânticos, máquinas muito potentes que no futuro poderiam quebrar as proteções
 atuais. É um jeito de se preparar antes que esse risco exista de verdade."
 
-Responda apenas com JSON neste formato: {"itens": [{"id": "...", "texto": "..."}]}"""
+Tradução: quando "traduzir" for true, a notícia ainda não tem versão em português e "titulo" e "resumo" estão no idioma
+original. Nesse caso devolva também "titulo_pt" e "resumo_pt": traduções fiéis e naturais para o português do Brasil
+(tradução, não explicação; mantenha nomes, números e órgãos do país de origem). Se "resumo" estiver vazio, "resumo_pt" é "".
+
+Responda apenas com JSON neste formato:
+{"itens": [{"id": "...", "texto": "...", "titulo_pt": "só se traduzir", "resumo_pt": "só se traduzir"}]}"""
 
 # Frases de promessa ou conselho: o texto é descartado e refeito na próxima execução
 HYPE_RX = re.compile(r"oportunidade|potencial de (ganho|lucro|valoriza)|lucr|vale a pena|bom momento|hora de (comprar|vender)"
@@ -456,31 +461,47 @@ def explain(items):
         return
     def needs(it):
         # notícia sem resumo também ganha texto, mas em modo "só título" (mais curto e mais preso ao título)
-        return (it.get("title_pt") and not ROUNDUP_RX.search(it["title_orig"])
-                and it.get("explain_v") != EXPLAIN_VERSION and it.get("explain_fail", 0) < 2)
+        # sem tradução (cota do MyMemory esgotada) também entra: a IA traduz e explica no mesmo pedido
+        return (not ROUNDUP_RX.search(it["title_orig"]) and it.get("explain_fail", 0) < 3
+                and (it.get("explain_v") != EXPLAIN_VERSION or not it.get("title_pt")))
     for it in items:                    # texto antigo ou de notícia que não deve ter explicação: sai do site
         if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or ""):
             it.pop("explain_pt", None)
             it.pop("explain_v", None)
     todo = [it for it in items if needs(it)][:EXPLAIN_PER_RUN]
-    done = 0
+    done = translated = 0
     for i in range(0, len(todo), EXPLAIN_BATCH):
         batch = todo[i:i + EXPLAIN_BATCH]
         news = [{"id": it["id"], "pais_da_fonte": COUNTRY_PT.get(it["country"], it["country"]), "fonte": it["source"],
                  "so_titulo": not ((it.get("summary_pt") or it["summary_orig"]).strip() or (it.get("lead_pt") or "").strip()),
-                 "titulo": it["title_pt"], "resumo": it.get("summary_pt") or it["summary_orig"],
-                 "abertura": it.get("lead_pt") or "", "titulo_original": it["title_orig"]} for it in batch]
+                 "traduzir": not it.get("title_pt"),
+                 "titulo": it.get("title_pt") or it["title_orig"], "resumo": it.get("summary_pt") or it["summary_orig"],
+                 "abertura": it.get("lead_pt") or it.get("lead_orig") or "", "titulo_original": it["title_orig"]} for it in batch]
         raw = ask_ai([{"role": "system", "content": EXPLAIN_PROMPT},
                       {"role": "user", "content": json.dumps({"noticias": news}, ensure_ascii=False)}])
         if raw is None:
             break                                   # cota ou chave com problema: tenta na próxima execução
         try:
-            answers = {str(a["id"]): str(a["texto"]).strip() for a in json.loads(raw)["itens"]}
+            full = {str(a["id"]): a for a in json.loads(raw)["itens"]}
+            answers = {k: str(a.get("texto") or "").strip() for k, a in full.items()}
         except Exception:
-            answers = {}
+            full, answers = {}, {}
         for it, src in zip(batch, news):
+            if src["traduzir"]:
+                a = full.get(it["id"], {})
+                t_pt, s_pt = str(a.get("titulo_pt") or "").strip(), str(a.get("resumo_pt") or "").strip()
+                ok = lambda pt, orig: pt and len(pt) <= 3 * len(orig) + 40 and not (digits(pt) - digits(orig))
+                if ok(t_pt, it["title_orig"]):
+                    it["title_pt"] = unbrazil(t_pt, it["country"])
+                    if it["summary_orig"] and ok(s_pt, it["summary_orig"]):
+                        it["summary_pt"] = unbrazil(s_pt, it["country"])
+                    translated += 1
+                    src["titulo"], src["resumo"] = it["title_pt"], it.get("summary_pt") or it["summary_orig"]
+                if not it.get("title_pt"):              # sem tradução válida, a explicação também fica para depois
+                    it["explain_fail"] = it.get("explain_fail", 0) + 1
+                    continue
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
-            source = " ".join(str(v) for k, v in src.items() if k not in ("id", "so_titulo"))
+            source = " ".join(str(v) for k, v in src.items() if k not in ("id", "so_titulo", "traduzir"))
             original = " ".join(filter(None, [it["title_orig"], it["summary_orig"], it.get("lead_orig")]))
             invented = digits(text) - digits(source)
             brazil = it["country"] != "br" and BR_RX.search(text) and not BR_RX.search(original)
@@ -496,7 +517,7 @@ def explain(items):
             else:
                 it["explain_fail"] = it.get("explain_fail", 0) + 1
         time.sleep(20)                              # plano grátis: 8 mil tokens por minuto
-    print(f"Explicações escritas nesta execução: {done} de {len(todo)}.")
+    print(f"Explicações escritas nesta execução: {done} de {len(todo)} ({translated} traduzidas pela IA).")
 
 
 def main():
