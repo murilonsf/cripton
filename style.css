@@ -872,3 +872,4 @@ li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
 .social-big small { color: var(--muted); font-weight: 400; font-size: 12px; }
 .follow h2 { font-size: 16px; }
 .follow .small { font-size: 13px; margin-top: 4px; }
+.badge[hidden] { display: none !important; }

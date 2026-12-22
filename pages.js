@@ -137,7 +137,10 @@
 
   /* ---------- Mercado global, Medo & Ganância, bloco do Bitcoin ---------- */
   async function loadGlobal() {
-    try { ext.global = (await getJSON('https://api.coingecko.com/api/v3/global')).data; } catch { /* mantém o anterior */ }
+    try { ext.global = (await getJSON('https://api.coingecko.com/api/v3/global')).data; } catch {
+      // CoinGecko recusou: usa os números salvos pelo robô (de hora em hora), se ainda não houver nenhum
+      if (!ext.global) ext.global = (await CR.loadSnapshot())?.global || null;
+    }
     renderTicker(); renderHomeSummary();
     refreshPage(['mercados', 'analises']);
   }

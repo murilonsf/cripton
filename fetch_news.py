@@ -326,7 +326,14 @@ def update_market():
     except Exception:
         alt = get_json("https://api.frankfurter.dev/v1/latest?base=USD&symbols=BRL", tries=1) or {}
         usdbrl = (alt.get("rates") or {}).get("BRL") or old.get("usdbrl")
-    MARKET.write_text(json.dumps({"updated_at": now_ms, "usdbrl": usdbrl, "coins": coins, "charts": charts},
+    time.sleep(4)
+    g = (get_json(f"{GECKO}/global", tries=2) or {}).get("data") or {}
+    glob = {"total_market_cap": {"usd": (g.get("total_market_cap") or {}).get("usd")},
+            "total_volume": {"usd": (g.get("total_volume") or {}).get("usd")},
+            "market_cap_percentage": {k: v for k, v in (g.get("market_cap_percentage") or {}).items() if k in ("btc", "eth")},
+            "market_cap_change_percentage_24h_usd": g.get("market_cap_change_percentage_24h_usd"),
+            "active_cryptocurrencies": g.get("active_cryptocurrencies")} if g else old.get("global")
+    MARKET.write_text(json.dumps({"updated_at": now_ms, "usdbrl": usdbrl, "coins": coins, "charts": charts, "global": glob},
                                  ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"market.json salvo: {len(coins)} moedas, {len(charts)} gráficos, dólar {usdbrl}.")
 

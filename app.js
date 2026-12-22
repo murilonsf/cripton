@@ -1081,7 +1081,7 @@
 
   window.CR = Object.assign(window.CR || {}, {
     $, $$, esc, icon, hydrateIcons, store, state,
-    fmtPrice, fmtPct, when, findNews, newsHref, art: ART.art, themeOf: ART.themeOf, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
+    fmtPrice, fmtPct, when, loadSnapshot, findNews, newsHref, art: ART.art, themeOf: ART.themeOf, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
     fiatFactor, fiatPrefix, useBRL,
     coinIcon, flag, country, byId, bySymbol,
     getNews: () => news, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,
