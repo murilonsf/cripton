@@ -19,6 +19,7 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import feedparser
@@ -41,6 +42,9 @@ FEEDS = [
 ]
 
 OUTPUT = Path(__file__).with_name("news.json")
+DAYS = Path(__file__).with_name("days.json")     # notícias de cada dia (últimos 4), base do "Resumo de ontem"
+RECAP = Path(__file__).with_name("recap.json")   # "Resumo de ontem", escrito por IA uma vez por dia
+SP = ZoneInfo("America/Sao_Paulo")
 MARKET = Path(__file__).with_name("market.json")   # cópia das cotações, usada quando a CoinGecko falha no navegador
 MAX_ITEMS = 60            # notícias guardadas no news.json
 MAX_PER_SOURCE = 14       # evita que uma fonte domine a lista
@@ -53,6 +57,7 @@ GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 EXPLAIN_PER_RUN = 12      # notícias explicadas por execução (o plano grátis do Groq aceita 100 pedidos por dia)
 EXPLAIN_BATCH = 4         # notícias por pedido
+EXPLAIN_MAX_AGE_H = 12    # só explica notícias recentes; as antigas sem texto ficam sem
 EXPLAIN_VERSION = 4       # mude quando o pedido à IA mudar: os textos antigos são reescritos
 ROUNDUP_RX = re.compile(r"what happened|o que aconteceu|daily (recap|brief)|morning minute|live updates|atualizações em tempo real", re.I)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
@@ -468,7 +473,9 @@ def explain(items):
         if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or ""):
             it.pop("explain_pt", None)
             it.pop("explain_v", None)
-    todo = [it for it in items if needs(it)][:EXPLAIN_PER_RUN]
+    recent = datetime.now(timezone.utc) - timedelta(hours=EXPLAIN_MAX_AGE_H)
+    is_new = lambda it: datetime.fromisoformat(it["published"].replace("Z", "+00:00")) >= recent
+    todo = sorted((it for it in items if needs(it) and is_new(it)), key=lambda it: it["published"], reverse=True)[:EXPLAIN_PER_RUN]
     done = translated = 0
     for i in range(0, len(todo), EXPLAIN_BATCH):
         batch = todo[i:i + EXPLAIN_BATCH]
@@ -518,6 +525,94 @@ def explain(items):
                 it["explain_fail"] = it.get("explain_fail", 0) + 1
         time.sleep(20)                              # plano grátis: 8 mil tokens por minuto
     print(f"Explicações escritas nesta execução: {done} de {len(todo)} ({translated} traduzidas pela IA).")
+
+
+# --------------------------------------------------------------------------
+# "Resumo de ontem" (página Análises)
+# --------------------------------------------------------------------------
+RECAP_PROMPT = """Você escreve o "Resumo de ontem" do cript-one, um site brasileiro de notícias sobre criptomoedas
+lido por iniciantes que nunca investiram. Você recebe as notícias de um dia, cada uma com título e, às vezes, uma explicação.
+
+Escreva em português do Brasil, com frases curtas e palavras do dia a dia:
+- "abertura": 1 ou 2 frases sobre o que marcou o dia, tiradas só das notícias.
+- "itens": de 4 a 6 destaques do dia, do mais importante para o menos. Cada um com 1 ou 2 frases e o "id" da notícia
+  em que se baseia. Junte num só item notícias sobre o mesmo assunto (use o id de uma delas).
+
+Regras:
+- Use só o que as notícias dizem. Não acrescente fatos, nomes, números, datas nem contas.
+- Mantenha o país de cada notícia: nunca troque órgãos ou leis estrangeiros por brasileiros.
+- Mantenha quem fez o quê e em que etapa está (aprovado não é em vigor; planeja não é fez).
+- Explique termos técnicos na hora, entre parênteses. Sem jargão.
+- Não dê recomendação de investimento, não preveja preços e não fale com o leitor sobre o que ele deve fazer.
+
+Responda apenas com JSON: {"abertura": "...", "itens": [{"id": "...", "texto": "..."}]}"""
+
+
+def sp_day(iso: str) -> str:
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(SP).date().isoformat()
+
+
+def update_days(items) -> dict:
+    """Guarda as notícias de cada dia (horário de Brasília), mesmo depois que saem da lista do site."""
+    try:
+        log = json.loads(DAYS.read_text(encoding="utf-8"))
+    except Exception:
+        log = {}
+    for it in items:
+        if it.get("roundup"):
+            continue
+        day = log.setdefault(sp_day(it["published"]), {})
+        old = day.get(it["url"], {})
+        day[it["url"]] = {"id": it["id"], "source": it["source"], "country": it["country"],
+                          "title": it.get("title_pt") or old.get("title") or it["title_orig"],
+                          "explain": it.get("explain_pt") or old.get("explain", "")}
+    log = {k: log[k] for k in sorted(log)[-4:]}
+    DAYS.write_text(json.dumps(log, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return log
+
+
+def make_recap(log: dict):
+    if not (GROQ_KEY or GEMINI_KEY):
+        return
+    yesterday = (datetime.now(SP).date() - timedelta(days=1)).isoformat()
+    try:
+        rec = json.loads(RECAP.read_text(encoding="utf-8"))
+    except Exception:
+        rec = {"days": []}
+    if any(d["date"] == yesterday for d in rec["days"]):
+        return
+    day = sorted((log.get(yesterday) or {}).items(), key=lambda kv: not kv[1]["explain"])
+    if len(day) < 6:
+        print(f"Resumo de ontem: só {len(day)} notícias de {yesterday}; pulando.")
+        return
+    pick = [{"id": v["id"], "pais_da_fonte": COUNTRY_PT.get(v["country"], v["country"]), "fonte": v["source"],
+             "titulo": v["title"], "explicacao": v["explain"][:170]} for _, v in day[:40]]
+    raw = ask_ai([{"role": "system", "content": RECAP_PROMPT},
+                  {"role": "user", "content": json.dumps({"dia": yesterday, "noticias": pick}, ensure_ascii=False)}])
+    if raw is None:
+        return
+    allowed = digits(" ".join(f'{p["titulo"]} {p["explicacao"]}' for p in pick))
+    good = lambda t: 30 <= len(t) <= 420 and not (digits(t) - allowed) and not HYPE_RX.search(t)
+    try:
+        data = json.loads(raw)
+    except Exception:
+        print("Resumo de ontem: resposta inválida da IA.")
+        return
+    urls = {v["id"]: (url, v) for url, v in day}
+    out = []
+    for a in data.get("itens") or []:
+        t, i = re.sub(r"\s+", " ", str(a.get("texto") or "")).strip(), str(a.get("id") or "")
+        if good(t) and i in urls:
+            url, v = urls[i]
+            out.append({"text": t, "id": i, "url": url, "title": v["title"], "source": v["source"]})
+    intro = re.sub(r"\s+", " ", str(data.get("abertura") or "")).strip()
+    if len(out) < 3 or not good(intro):
+        print(f"Resumo de ontem: só {len(out)} destaques passaram nas travas; tenta na próxima execução.")
+        return
+    rec["days"] = ([{"date": yesterday, "intro": intro, "items": out[:6], "count": len(day),
+                     "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}] + rec["days"])[:7]
+    RECAP.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Resumo de ontem ({yesterday}) salvo com {len(out[:6])} destaques.")
 
 
 def main():
@@ -611,7 +706,13 @@ def main():
                 if it.get(k):
                     it[k] = unbrazil(it[k], it["country"])
 
+    for it in items:                    # resumões do dia vão para Análises, não para a lista de notícias
+        it["roundup"] = bool(ROUNDUP_RX.search(it["title_orig"]))
     explain(items)
+    try:
+        make_recap(update_days(items))
+    except Exception as exc:            # o resumo nunca pode impedir as notícias
+        print(f"Resumo de ontem falhou: {type(exc).__name__}: {exc}")
 
     # Classificação usando original + tradução
     for it in items:

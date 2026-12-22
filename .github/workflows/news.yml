@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news.json
-          if [ -f market.json ]; then git add market.json; fi
+          for f in market.json days.json recap.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then
             echo "Sem notícias novas."
           else
@@ -53,12 +53,12 @@ jobs:
             for tentativa in 1 2 3; do
               git push && exit 0
               cp news.json /tmp/news.json
-              if [ -f market.json ]; then cp market.json /tmp/market.json; fi
+              for f in market.json days.json recap.json; do if [ -f "$f" ]; then cp "$f" /tmp/; fi; done
               git fetch origin "$GITHUB_REF_NAME"
               git reset --hard FETCH_HEAD
               python fetch_news.py --merge /tmp/news.json
-              if [ -f /tmp/market.json ]; then cp /tmp/market.json market.json; fi
-              git add news.json market.json 2>/dev/null || git add news.json
+              for f in market.json days.json recap.json; do if [ -f "/tmp/$f" ]; then cp "/tmp/$f" "$f"; git add "$f"; fi; done
+              git add news.json
               git diff --cached --quiet && exit 0
               git commit -m "Atualiza notícias"
               sleep 5

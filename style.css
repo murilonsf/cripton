@@ -873,3 +873,19 @@ li.removable .coin-row { flex: 1; min-width: 0; width: auto; margin-right: 0; }
 .follow h2 { font-size: 16px; }
 .follow .small { font-size: 13px; margin-top: 4px; }
 .badge[hidden] { display: none !important; }
+
+/* ---- Análises: resumo de ontem e resumões ---- */
+.recap-intro { color: #dbe3f1; font-size: 15.5px; line-height: 1.7; margin-bottom: 12px; }
+.recap-list { list-style: decimal; padding-left: 22px; display: grid; gap: 12px; }
+.recap-list li::marker { color: var(--blue-2); font-weight: 700; }
+.recap-list p { color: #c5cee0; line-height: 1.6; font-size: 14.5px; }
+.recap-list a, .round-list a { color: var(--blue-2); font-size: 12.5px; }
+.recap-list a:hover, .round-list a:hover { text-decoration: underline; }
+.recap-note { color: var(--muted); font-size: 12px; margin-top: 14px; }
+.recap-older { margin-top: 14px; border-top: 1px solid var(--border); padding-top: 12px; }
+.recap-older summary { cursor: pointer; color: var(--blue-2); font-size: 13.5px; }
+.recap-older h3 { font-size: 14px; margin: 14px 0 6px; }
+.round-list { display: grid; gap: 10px; }
+.round-list li { display: grid; gap: 2px; }
+.round-list a { font-size: 14px; color: var(--text); display: flex; gap: 8px; align-items: baseline; }
+.round-list small { color: var(--muted); font-size: 12px; padding-left: 28px; }

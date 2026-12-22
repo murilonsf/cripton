@@ -669,6 +669,32 @@
     $('#homeSummaryText').innerHTML = text;
     $('#homeSummaryTime').textContent = CR.state.updatedAt ? `Preços das ${CR.when(CR.state.updatedAt)}` : '';
   }
+  /* "Resumo de ontem" (IA, uma vez por dia) e resumões das fontes */
+  const dayName = iso => { const s = new Date(iso + 'T12:00:00-03:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }); return s[0].toUpperCase() + s.slice(1); };
+  function recapHtml() {
+    const days = ext.recap?.days || [], [y, ...older] = days, rounds = CR.getRoundups().slice(0, 6);
+    const link = it => CR.findNews(it.id) ? `#/noticia/${encodeURIComponent(it.id)}` : it.url;
+    const ext_ = it => CR.findNews(it.id) ? '' : ' target="_blank" rel="noopener"';
+    const list = d => `<ol class="recap-list">${d.items.map(it => `<li><p>${esc(it.text)}</p>
+        <a href="${esc(link(it))}"${ext_(it)}>${esc(it.source)}: ${esc(it.title)}</a></li>`).join('')}</ol>`;
+    const recap = y ? `<section class="card recap">
+        <div class="card-head"><h2>Resumo de ontem</h2><span class="upd-tag">${esc(dayName(y.date))}</span></div>
+        <p class="recap-intro">${esc(y.intro)}</p>${list(y)}
+        <p class="recap-note">Escrito por IA a partir das ${y.count} notícias do dia. Pode conter erros: confira cada notícia na fonte.</p>
+        ${older.length ? `<details class="recap-older"><summary>Dias anteriores</summary>${older.map(d => `<h3>${esc(dayName(d.date))}</h3><p class="recap-intro">${esc(d.intro)}</p>${list(d)}`).join('')}</details>` : ''}
+      </section>` : `<section class="card recap"><div class="card-head"><h2>Resumo de ontem</h2></div>
+        <p class="muted">${ext.recapLoaded ? 'O resumo de ontem fica pronto na primeira atualização depois da meia-noite.' : 'Carregando…'}</p></section>`;
+    const src = rounds.length ? `<section class="card"><div class="card-head"><h2>Resumões das fontes</h2><span class="upd-tag">o dia segundo cada site</span></div>
+        <ul class="round-list">${rounds.map(n => `<li><a href="#/noticia/${encodeURIComponent(n.id)}">${CR.flag(n.country)} <b>${esc(CR.nTitle(n))}</b></a>
+          <small>${esc(n.source)} · ${CR.timeAgo(n.date)}</small></li>`).join('')}</ul></section>` : '';
+    return recap + src;
+  }
+  async function loadRecap() {
+    ext.recap = await CR.loadData('recap.json');
+    ext.recapLoaded = true;
+    refreshPage(['analises']);
+  }
+
   function renderAnalises() {
     const root = $('#pageAnalises');
     const coins = CR.state.coins, g = ext.global, f = ext.fng;
@@ -697,6 +723,7 @@
     root.innerHTML = `
       <header class="page-head"><div><h1>Análises</h1><p>Leituras automáticas do mercado, calculadas com as cotações mais recentes. Não são recomendação de investimento.</p></div></header>
       <section class="card summary-card"><div class="card-head"><h2>Resumo do mercado agora</h2><span class="upd-tag">Gerado automaticamente</span></div><p>${summary}</p></section>
+      ${recapHtml()}
 
       <div class="an-grid">
         <section class="card"><div class="card-head"><h2>Medo &amp; Ganância</h2><a class="link-small" href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Fonte</a></div>
@@ -874,6 +901,7 @@
   CR.onNews = () => {
     if (CR.currentRoute() === 'noticias') updateNoticias();
     if (CR.currentRoute() === 'noticia') renderNoticia();
+    if (CR.currentRoute() === 'analises') renderAnalises();
   };
   CR.onMarkets = () => {
     renderTicker(); renderHomeSummary();
@@ -941,7 +969,8 @@
   document.addEventListener('DOMContentLoaded', () => {
     renderSocial();
     renderHomeEvents();
-    loadFX(); loadGlobal(); loadFng(); loadTip();
+    loadFX(); loadGlobal(); loadFng(); loadTip(); loadRecap();
+    setInterval(loadRecap, 30 * 60e3);
     setInterval(loadFX, 2 * 60e3);
     setInterval(loadGlobal, 5 * 60e3);
     setInterval(loadFng, 30 * 60e3);

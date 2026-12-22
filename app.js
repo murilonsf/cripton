@@ -92,6 +92,7 @@
   let news = [];
   let newsUpdatedAt = null;
   let newsLoaded = false;
+  let roundups = [];   // resumões do dia das fontes: aparecem em Análises
 
   const state = {
     coins: [],
@@ -144,7 +145,7 @@
   // texto simples do "Entenda a notícia" (escrito por IA) no lugar do resumo técnico, quando existe
   const hasPlain = n => !!n.explain_pt && (n.lang === 'pt' || isTranslated(n));
   const nPlain = n => hasPlain(n) ? n.explain_pt : nSummary(n);
-  const findNews = id => news.find(x => String(x.id) === String(id));
+  const findNews = id => [...news, ...roundups].find(x => String(x.id) === String(id));
   function trTag(n) {
     if (n.lang === 'pt') return '';
     if (!hasTranslation(n)) return `<button type="button" class="tag-tr orig" data-translate="${esc(n.id)}" title="Traduzir esta notícia para o português">${esc(LANGS[n.lang] || 'Original')} · Traduzir</button>`;
@@ -556,6 +557,17 @@
     return urls;
   }
 
+  /* lê um arquivo de dados do robô (recap.json etc.) */
+  async function loadData(file) {
+    for (const url of dataUrls(file)) {
+      try {
+        const res = await getFast(`${url}?t=${Date.now()}`);
+        if (res.ok) return await res.json();
+      } catch { /* tenta o próximo endereço */ }
+    }
+    return null;
+  }
+
   async function loadNews() {
     for (const url of dataUrls('news.json')) {
       try {
@@ -563,10 +575,12 @@
         if (!res.ok) continue;
         const data = await res.json();
         if (!Array.isArray(data.items)) continue;
-        news = data.items
+        const all = data.items
           .map(n => ({ ...n, date: new Date(n.published) }))
-          .filter(n => !isNaN(n.date) && n.title_orig && n.url)
-          .sort((a, b) => b.date - a.date);
+          .filter(n => !isNaN(n.date) && n.title_orig && n.url);
+        const isRoundup = n => n.roundup || ROUNDUP.test(n.title_orig);
+        news = all.filter(n => !isRoundup(n)).sort((a, b) => b.date - a.date);   // sempre da mais recente
+        roundups = all.filter(isRoundup).sort((a, b) => b.date - a.date);
         newsUpdatedAt = data.updated_at ? new Date(data.updated_at) : null;
         applyTrCache();
         break;
@@ -589,10 +603,10 @@
 
   // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
   // resumões diários ("o que aconteceu hoje") não viram manchete
-  const ROUNDUP = /what happened|o que aconteceu|daily (recap|brief)/i;
+  const ROUNDUP = /what happened|o que aconteceu|daily (recap|brief)|morning minute|live updates|atualizações em tempo real/i;
   const heroOk = x => x.lang !== 'pt' && x.title_pt && !ROUNDUP.test(x.title_orig);
   // prefere, entre as 6 mais recentes, uma que já tenha o texto simples
-  const heroNews = () => news.slice(0, 6).find(x => heroOk(x) && x.explain_pt) || news.find(heroOk) || news[0];
+  const heroNews = () => news.find(x => heroOk(x) && x.explain_pt) || news.find(heroOk) || news[0];
   function renderHero() {
     const n = heroNews();
     const read = $('#heroRead');
@@ -1084,7 +1098,7 @@
     fmtPrice, fmtPct, when, loadSnapshot, findNews, newsHref, art: ART.art, themeOf: ART.themeOf, fmtCompact, fmtDate, timeAgo, fmtNum, cls, nf2, nf4, nfCompact,
     fiatFactor, fiatPrefix, useBRL,
     coinIcon, flag, country, byId, bySymbol,
-    getNews: () => news, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,
+    getNews: () => news, getRoundups: () => roundups, loadData, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,
     nTitle, nSummary, nPlain, hasPlain, trTag, isTranslated, hasTranslation, coinChangeHtml, setLanguage,
     openNews, openModal, closeModal, toast, selectCoin, toggleFavorite,
     currentRoute, setUsdBrl, LANGS
