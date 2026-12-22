@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:34:24.725394Z",
+ "updated_at": "2026-12-22T20:39:57.724769Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "A Gemini expande seus negócios no mercado de previsões à medida que o trading de criptomoedas desacelera",
    "summary_pt": "A câmara de compensação de derivativos da Gemini atenderá sua primeira bolsa externa em janeiro, substituindo um prestador de serviços de compensação de propriedade da Polymarket.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Gemini, que opera uma bolsa de criptomoedas, vai começar a oferecer serviços de compensação de derivativos para outra bolsa em janeiro, substituindo a empresa Polymarket que fazia isso antes. Isso significa que a Gemini passará a garantir a liquidação das apostas nessa bolsa externa. Para quem acompanha cripto, mostra que a Gemini está diversificando sua atuação enquanto o volume de trading diminui.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -63,6 +63,8 @@
    "summary_pt": "O veículo de notícias sobre criptomoedas cortou vagas e está de olho nas assinaturas pagas, enquanto a Bullish avança com sua aquisição da Equiniti por US$ 4,2 bilhões, o que lhe impõe mais de US$ 1,8 bilhão em dívidas adicionais.",
    "lead_pt": null,
    "roundup": false,
+   "explain_pt": "A Bullish está comprando a Equiniti por US$ 4,2 bi, o que gera mais de US$ 1,8 bi em dívidas. Enquanto isso, a CoinDesk cortou vagas e está focando nas assinaturas pagas. A conversa sobre vender a CoinDesk surge três anos depois da compra da Bullish.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -80,6 +82,8 @@
    "summary_pt": "O fundo do mercado monetário tem como alvo os emissores de stablecoins e limita suas participações a ativos elegíveis de acordo com os novos requisitos de reserva dos EUA.",
    "lead_pt": null,
    "roundup": false,
+   "explain_pt": "A VanEck criou um fundo de mercado monetário que vai investir nos emissores de stablecoins. O fundo só pode comprar ativos que atendam aos novos requisitos de reserva dos EUA, definidos pela Lei GENIUS que ainda vai ser lançada.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
@@ -114,8 +118,8 @@
    "title_pt": "Recuperação técnica como oportunidade de venda? Configuração do Bitcoin para traders pessimistas",
    "summary_pt": "O Bitcoin não sai do lugar. Qualquer recuperação de preço é aproveitada pelos investidores para aumentar as vendas no mercado à vista. Uma recuperação intermediária em direção à linha de 20 dias poderia ser uma oportunidade lucrativa de venda a descoberto em direção a novos...",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -491,8 +495,8 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -657,8 +661,8 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -998,8 +1002,6 @@
    "title_pt": "A BitMax da Coreia do Sul vende todos os seus Bitcoins e os converte em USDT",
    "summary_pt": "A BitMax, listada na Bolsa de Valores da Coreia do Sul, anunciou que venderá todos os 551,5 BTC que possui e os converterá em USDT. O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, o que representa cerca de metade do custo de aquisição. Apresentamos o histórico desde a negação das especulações de venda em março, bem como os detalhes do aumento de capital e da aquisição anunciados simultaneamente.",
    "lead_pt": "Destaques deste artigo: O valor planejado para a venda é de aproximadamente 4,24 bilhões de ienes, cerca de metade do custo de aquisição; Também foi anunciado um aumento de capital de 46 bilhões de wones e a aquisição de uma empresa de células de combustível; 551,5 BTC serão vendidos até o final do ano. A Bitmax, uma empresa detentora de Bitcoins listada na KOSDAQ da Coreia do Sul, anunciou no dia 21 que venderá todos os seus Bitcoins (BTC) e os converterá em USDT, uma stablecoin atrelada ao dólar americano. O montante em questão é de 551,5 BTC.",
-   "explain_pt": "A BitMax, empresa listada na bolsa da Coreia do Sul, vai vender todos os 551,5 Bitcoins que tem e trocar por USDT, uma stablecoin (moeda digital atrelada ao dólar). A operação deve valer cerca de 4,24 bilhões de ienes. Isso importa porque diminui a quantidade de Bitcoin disponível e indica que a empresa prefere manter valor em moeda estável.",
-   "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
