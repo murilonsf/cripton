@@ -411,8 +411,9 @@ def explain(items):
         return (it.get("title_pt") and has_text and not ROUNDUP_RX.search(it["title_orig"])
                 and it.get("explain_v") != EXPLAIN_VERSION and it.get("explain_fail", 0) < 2)
     for it in items:                    # texto antigo ou de notícia que não deve ter explicação: sai do site
-        if it.get("explain_v") != EXPLAIN_VERSION:
+        if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or ""):
             it.pop("explain_pt", None)
+            it.pop("explain_v", None)
     todo = [it for it in items if needs(it)][:EXPLAIN_PER_RUN]
     done = 0
     for i in range(0, len(todo), EXPLAIN_BATCH):
