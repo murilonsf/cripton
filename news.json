@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:32:29.827430Z",
+ "updated_at": "2026-12-22T19:01:58.064371Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -96,6 +96,24 @@
    "summary_pt": "O tempo está se esgotando para os investidores em criptomoedas com lucros não tributados. No futuro, as bolsas de criptomoedas enviarão os dados diretamente ao fisco alemão, e a declaração voluntária com isenção de penalidades poderá ser eliminada. O consultor tributário Maximilian Klein explica o que...",
    "lead_pt": null,
    "explain_fail": 2,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "2e5710d34345",
+   "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T16:39:20Z",
+   "title_orig": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A CFTC processa a Califórnia por causa da ação judicial da Kalshi, aumentando a lista de estados contra os quais está lutando",
+   "summary_pt": null,
+   "lead_pt": null,
+   "explain_pt": "A CFTC (agência reguladora de futuros dos EUA) está processando o estado da Califórnia porque a Kalshi, plataforma de negociação de eventos, entrou com ação judicial contra o estado. É mais um caso em que a CFTC disputa decisões de governos estaduais.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -500,6 +518,8 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
+   "explain_pt": "Bancos conseguem restaurar o acesso a contas e, se necessário, devolver dinheiro perdido após um ataque, enquanto quem guarda criptomoedas por conta própria tem poucas opções de recuperação. Isso mostra que, em caso de falhas de IA ou computadores quânticos, o sistema bancário pode ser mais seguro para o usuário.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -516,6 +536,8 @@
    "title_pt": "A BitGo ganha US$ 100 milhões em processo contra a Galaxy Digital",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "BitGo, empresa que oferece serviços de custódia de cripto, ganhou um processo contra a Galaxy Digital, outra empresa do setor, e recebeu US$ 100 milhões. O caso demonstra que disputas judiciais envolvendo grandes quantias são comuns no mercado cripto.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
@@ -532,6 +554,8 @@
    "title_pt": "A principal empresa de tesouraria de Bitcoin da Coreia do Sul planeja vender todo o seu Bitcoin",
    "summary_pt": "A Bitmax, da Coreia do Sul, planeja converter todo o seu Bitcoin em USDT, citando a incerteza sobre a recuperação do Bitcoin no curto prazo.",
    "lead_pt": null,
+   "explain_pt": "A Bitmax, principal gestora de tesouraria de Bitcoin da Coreia do Sul, decidiu vender todo o Bitcoin que possui e trocar por USDT (stablecoin atrelada ao dólar) por causa da incerteza na recuperação do preço da moeda no curto prazo. Essa venda em massa pode influenciar o preço do Bitcoin e mostra cautela de grandes investidores institucionais.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -548,6 +572,8 @@
    "title_pt": "100% de concordância: a Aptos ativa assinaturas resistentes a ataques quânticos",
    "summary_pt": "Os usuários da Aptos podem escolher livremente se desejam fazer a migração ou permanecer com o método antigo. Qual é o preço da nova proteção?",
    "lead_pt": null,
+   "explain_pt": "A Aptos, rede de criptomoedas, ativou assinaturas resistentes a ataques de computadores quânticos, mas quem usa pode escolher entre a nova proteção ou o método antigo. Essa mudança serve para impedir que máquinas muito poderosas quebrem a segurança das transações no futuro.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -564,6 +590,8 @@
    "title_pt": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
    "summary_pt": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
    "lead_pt": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
+   "explain_pt": "O Bitcoin subiu ligeiramente, cotado em torno de US$ 45 mil, mas analistas avisam que pode cair novamente perto do Natal. Isso mostra que o preço da moeda ainda pode oscilar bastante, mesmo quando parece estável.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -580,6 +608,8 @@
    "title_pt": "Eclipse anuncia encerramento 2 anos após o lançamento da mainnet",
    "summary_pt": "Os usuários da Eclipse têm até 15 de fevereiro para iniciar os saques de ETH por meio de sua ponte, antes do encerramento da rede em 31 de março.",
    "lead_pt": null,
+   "explain_pt": "A Eclipse informou que vai encerrar sua rede duas anos após lançar a versão oficial (mainnet). Os usuários têm até 15 de fevereiro para sacar seus ETH pela ponte, antes que a rede feche em 31 de março. Quem não retirar pode perder o dinheiro.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -596,6 +626,8 @@
    "title_pt": "Impostos sobre criptomoedas em 2027: como o setor financeiro está se preparando para a nova obrigação de declaração",
    "summary_pt": "Os prestadores de serviços de criptomoedas devem cumprir até 31 de julho de 2027. Quais dados sobre os investidores serão repassados às autoridades fiscais.",
    "lead_pt": null,
+   "explain_pt": "Na Alemanha, prestadores de serviços de criptomoedas precisam enviar informações sobre investidores ao fisco até 31 de julho de 2027. Essa nova obrigação de declaração vai mudar como as empresas coletam e repassam dados fiscais.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
@@ -612,6 +644,8 @@
    "title_pt": "O Bitcoin se recupera e ultrapassa US$ 45 mil enquanto as ações asiáticas caem devido ao projeto de lei dos EUA sobre chips",
    "summary_pt": "O Bitcoin caiu após os Estados Unidos aprovarem um projeto de lei que limita o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação dos EUA, apesar de interromper uma sequência de 45 dias de vendas por perda.",
    "lead_pt": null,
+   "explain_pt": "O Bitcoin subiu de novo e passou de US$ 45 mil, enquanto as bolsas da Ásia caíram porque o Congresso dos EUA aprovou um projeto de lei que restringe o acesso da China a chips de inteligência artificial e ao aluguel de poder de computação americano. Isso mostra que decisões políticas nos EUA podem mexer no humor dos investidores de criptomoedas.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -628,6 +662,8 @@
    "title_pt": "O Departamento de Justiça dos EUA apreende 48 domínios por trás do esquema de pirâmide financeira de criptomoedas \"PO Wealth Sharing\"",
    "summary_pt": "A Strike Force do Scam Center afirmou que a PO Wealth Sharing e a Vantapeak cobravam taxas de saque de 20% e pagavam aos primeiros investidores com depósitos mais recentes.",
    "lead_pt": null,
+   "explain_pt": "O Departamento de Justiça dos EUA confiscou 48 domínios usados pela suposta pirâmide financeira de criptomoedas chamada PO Wealth Sharing, que operava junto com a Vantapeak. O órgão disse que o esquema cobrava 20 % de taxa de saque e pagava os primeiros investidores com o dinheiro dos novos, típico de um esquema Ponzi. A ação demonstra que as autoridades americanas estão perseguindo fraudes no mercado cripto.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -644,6 +680,8 @@
    "title_pt": "Gerente de Ledger: \"A IA torna todos um alvo de ataque\"",
    "summary_pt": "Quem já fotografou sua seed phrase deve agir, alerta Ian Rogers, da Ledger. Na entrevista, ele cita os erros mais comuns.",
    "lead_pt": null,
+   "explain_pt": "Ian Rogers, gerente da Ledger, alertou que a inteligência artificial pode transformar qualquer pessoa em alvo de ataques, especialmente quem já fotografou a frase‑semente (a lista de palavras que abre o cofre digital das criptomoedas). Ele explicou que esse erro comum facilita o roubo das moedas. O aviso serve para quem guarda cripto lembrar de proteger bem a frase‑semente.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -660,6 +698,8 @@
    "title_pt": "A Binance responde a Armstrong, da Coinbase: o que parecia ser um ruído era, na verdade, um avanço tecnológico",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "Binance, uma exchange de criptomoedas, respondeu a Mike Armstrong, executivo da Coinbase, afirmando que o que parecia ser apenas um ruído na imprensa era, na verdade, um avanço tecnológico.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -998,22 +1038,6 @@
    "lead_pt": "Este artigo aborda a questão da jurisdição em relação aos mercados de previsão, que foram aprovados em ambas as câmaras e aguardam a assinatura do presidente Trump. O projeto de lei \"Death Bets\" foi aprovado em ambas as câmaras. No dia 21, a Câmara dos Representantes dos Estados Unidos aprovou o projeto de lei conhecido como \"Death Bets Act\" e o enviou ao presidente Trump.",
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "40805418a925",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T00:25:54Z",
-   "title_orig": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "summary_orig": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-   "lead_orig": "",
-   "title_pt": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
-   "summary_pt": "As informações expostas incluíam endereços de e-mail e detalhes de assinatura, mas não incluíam informações pessoais confidenciais, como números de telefone e endereços.",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
