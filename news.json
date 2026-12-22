@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T04:01:17.491723Z",
+ "updated_at": "2026-12-22T05:00:48.869633Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -338,12 +338,12 @@
    "country": "jp",
    "lang": "ja",
    "published": "2026-12-21T21:30:18Z",
-   "title_orig": "アダム・バックがサトシのビットコイン移動を予想、8兆円相当の売却懸念も浮上",
+   "title_orig": "アダム・バックがサトシのビットコイン移動を予想、売却懸念で議論に",
    "summary_orig": "ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏がサトシ・ナカモトのビットコインはいずれ動くと予想した。売却懸念に賛否が分かれており、アーカムが推計する保有量は21日の相場で約8兆円にのぼる。",
-   "lead_orig": "この記事のポイントサトシのコイン移動、売却懸念に賛否が分かれるサトシのBTC保有量は推計で8兆円に相当サトシ移動の予想ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏は21日、匿名のビットコイン考案者『サトシ・ナカモト』が保有するとされる約110万BTCのビットコインをいずれ動かすと予想し、Xに投稿した。",
-   "title_pt": "Adam Back prevê movimentação de Bitcoins de Satoshi, surgindo também preocupações sobre a venda de um valor equivalente a 8 trilhões de ienes",
+   "lead_orig": "この記事のポイントサトシ移動なら「失われたコイン」の前提が崩れるアーカム推計、サトシ関連は供給量の5.2％強サトシ移動の予想ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏は21日、匿名のビットコイン考案者『サトシ・ナカモト』が保有するとされる約110万BTCのビットコインをいずれ動かすと予想し、Xに投稿した。",
+   "title_pt": "Adam Back prevê movimentação de Bitcoins de Satoshi, gerando debate sobre preocupações com venda",
    "summary_pt": "Adam Back, CEO da empresa de blockchain Blockstream, previu que os Bitcoins de Satoshi Nakamoto acabarão sendo movimentados. Há opiniões divergentes sobre as preocupações com a venda, e a Arkham estima que o valor dos ativos detidos seja de cerca de ¥ 8 trilhões, com base nos preços do dia 21.",
-   "lead_pt": "Os pontos principais deste artigo são: A movimentação de moedas de Satoshi. As opiniões estão divididas sobre as preocupações com a venda. Estima-se que os ativos em BTC de Satoshi equivalham a 8 trilhões de ienes. Previsão de movimentação de Satoshi. O CEO da empresa de blockchain Blockstream, Adam Back, publicou no X no dia 21 que ele espera que os cerca de 1,1 milhão de BTC supostamente detidos pelo criador anônimo do Bitcoin, \"Satoshi Nakamoto\", sejam movimentados em algum momento.",
+   "lead_pt": "Os pontos-chave deste artigo são: Se Satoshi mover suas moedas, a premissa das \"moedas perdidas\" será derrubada. Segundo estimativas da Arkham, as moedas relacionadas a Satoshi representam pouco mais de 5,2% do suprimento. O CEO da empresa de blockchain Blockstream, Adam Back, publicou no X no dia 21 que espera que os cerca de 1,1 milhão de Bitcoins supostamente detidos pelo criador anônimo do Bitcoin, \"Satoshi Nakamoto\", sejam movidos em algum momento.",
    "category": "bitcoin",
    "coin": "BTC"
   },
