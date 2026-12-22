@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:48:54.151851Z",
+ "updated_at": "2026-12-22T01:01:07.549528Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,70 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9eaa8c6c8786",
+   "url": "https://coinpost.jp/?p=753051",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T00:40:15Z",
+   "title_orig": "米下院、予測市場でテロや戦争などに関する賭けを禁止する法案可決",
+   "summary_orig": "米下院は、戦争や暗殺、個人の死に関する予測市場の賭けを禁じる法案を可決した。上院は通過済みで、今後は大統領の対応が焦点となる。予測市場めぐる管轄権争いも解説する。",
+   "lead_orig": "この記事のポイント両院で可決しトランプ大統領の署名待つ状態予測市場をめぐる管轄権の問題も存在「デス・ベッツ法案」両院で可決米下院は21日、通称「デス・ベッツ法案（DEATHBETSAct）」を可決し、トランプ大統領に送付した。",
+   "title_pt": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
+   "summary_pt": "A Câmara dos Deputados dos EUA aprovou um projeto de lei que proíbe as apostas em mercados de previsão relacionadas a guerras, assassinatos e mortes de indivíduos. O projeto já foi aprovado pelo Senado, e agora as atenções se voltam para a resposta do presidente. Também explicamos a disputa de jurisdição em torno dos mercados de previsão.",
+   "lead_pt": "Este artigo aborda a questão da jurisdição em relação aos mercados de previsão, que foram aprovados em ambas as câmaras e aguardam a assinatura do presidente Trump. O projeto de lei \"Death Bets\" foi aprovado em ambas as câmaras. No dia 21, a Câmara dos Representantes dos Estados Unidos aprovou o projeto de lei conhecido como \"Death Bets Act\" e o enviou ao presidente Trump.",
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "40805418a925",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T00:25:54Z",
+   "title_orig": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "summary_orig": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "lead_orig": "",
+   "title_pt": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
+   "summary_pt": "As informações expostas incluíam endereços de e-mail e detalhes de assinatura, mas não incluíam informações pessoais confidenciais, como números de telefone e endereços.",
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "4853c074b944",
+   "url": "https://coinpost.jp/?p=753034",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T00:15:23Z",
+   "title_orig": "ビットゴー、保管ビットコイン8割超が量子対策済み",
+   "summary_orig": "仮想通貨の保管やウォレット基盤を提供するビットゴーは21日、保管するビットコインの87％超で量子コンピュータへの対策が済んだと公表した。2027年第1四半期に100％とする目標や、第2四半期末までの耐量子署名の本番運用を目指す計画を示した。",
+   "lead_orig": "この記事のポイント耐量子署名の本番運用、2027年第2四半期末が目標プロトコル更新なしでビットコインの量子攻撃対策を研究ビットゴーの量子対策仮想通貨の保管やウォレット基盤を提供するビットゴーは21日、量子コンピュータへの対策状況と今後の計画を示すロードマップを公表した。",
+   "title_pt": "BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica",
+   "summary_pt": "A BitGo, que oferece serviços de custódia de criptomoedas e infraestrutura de carteiras, anunciou no dia 21 que já implementou medidas de proteção contra computadores quânticos em mais de 87% dos Bitcoins sob sua custódia. A empresa apresentou sua meta de atingir 100% no primeiro trimestre de 2027 e seu plano de implementar assinaturas resistentes a computadores quânticos em ambiente de produção até o final do segundo trimestre.",
+   "lead_pt": "Pontos-chave deste artigo: Operação em produção de assinaturas resistentes a computação quântica, com o objetivo de ser concluída até o final do segundo trimestre de 2027. Pesquisa sobre medidas de proteção contra ataques quânticos ao Bitcoin sem atualização do protocolo. Medidas quânticas da BitGo: A BitGo, que oferece armazenamento de criptomoedas e infraestrutura de carteiras, publicou em 21 de outubro um roteiro detalhando o status atual das medidas contra computadores quânticos e os planos futuros.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "75e5a062b7dd",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-21T23:56:36Z",
+   "title_orig": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "summary_orig": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "lead_orig": "",
+   "title_pt": "Bancos de Bangladesh começam a retomar os serviços online após temores de ciberataques",
+   "summary_pt": "Dezenas de instituições financeiras suspenderam ou restringiram os serviços bancários digitais como medida de precaução, embora o banco central afirme que não foram relatados grandes ciberataques ou perdas financeiras.",
+   "lead_pt": null,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "4bbf1802a1a9",
    "url": "https://coinpost.jp/?p=753036",
@@ -748,22 +812,6 @@
    "coin": "BTC"
   },
   {
-   "id": "f5e564d75b8c",
-   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T12:14:52Z",
-   "title_orig": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "summary_orig": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-   "lead_orig": "",
-   "title_pt": "Coinbase e Kakao Pay firmam parceria para negócio de stablecoin em won coreano",
-   "summary_pt": "A Coinbase e a fintech sul-coreana Kakao Pay estão estudando uma stablecoin lastreada em won e formas de expandir seu alcance nos mercados globais.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "40fc3e995e2e",
    "url": "https://livecoins.com.br/governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes-com-regras-para-criptomoedas-e-acoes/",
    "source": "Livecoins",
@@ -860,22 +908,6 @@
    "coin": null
   },
   {
-   "id": "2182a48e5773",
-   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T10:32:11Z",
-   "title_orig": "US Senate confirms four new SEC, CFTC commissioners",
-   "summary_orig": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
-   "lead_orig": "",
-   "title_pt": "O Senado dos EUA confirma quatro novos comissários da SEC e da CFTC",
-   "summary_pt": "O Senado dos Estados Unidos confirmou quatro novas nomeações para a SEC e a CFTC, encerrando um período em que o presidente da CFTC, Michael Selig, era o único comissário em exercício da agência.",
-   "lead_pt": null,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "25a0dd8ba2fb",
    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
    "source": "CoinDesk",
@@ -938,38 +970,6 @@
    "lead_pt": null,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "5bddc99e2846",
-   "url": "https://www.btc-echo.de/news/kommt-satoshi-nakamoto-wieder-242831/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-21T08:46:28Z",
-   "title_orig": "Kommt Satoshi Nakamoto wieder?",
-   "summary_orig": "Seit über 15 Jahren fehlt von Satoshi Nakamoto jede Spur. Bitcoin-Pionier Adam Back rechnet dennoch damit, dass der mysteriöse Bitcoin-Schöpfer seine Coins eines Tages bewegen wird. Weiß er mehr, als er zugibt?",
-   "lead_orig": "",
-   "title_pt": "Satoshi Nakamoto vai voltar?",
-   "summary_pt": "Há mais de 15 anos que não há qualquer rastro de Satoshi Nakamoto. No entanto, o pioneiro do Bitcoin, Adam Back, espera que o misterioso criador do Bitcoin movimente suas moedas um dia. Será que ele sabe mais do que admite?",
-   "lead_pt": null,
-   "category": "bitcoin",
-   "coin": null
-  },
-  {
-   "id": "b3496b13ab36",
-   "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T08:45:08Z",
-   "title_orig": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A OpenAI interrompe experimento de IA depois que bots se casam e criam uma \"filha\"",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
