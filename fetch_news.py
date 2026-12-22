@@ -367,6 +367,9 @@ atuais. É um jeito de se preparar antes que esse risco exista de verdade."
 
 Responda apenas com JSON neste formato: {"itens": [{"id": "...", "texto": "..."}]}"""
 
+# Frases de promessa ou conselho: o texto é descartado e refeito na próxima execução
+HYPE_RX = re.compile(r"oportunidade|potencial de (ganho|lucro|valoriza)|lucr|vale a pena|bom momento|hora de (comprar|vender)"
+                     r"|(deve|devem|precisa|precisam) ficar atent|fique atent|porto seguro|investidores devem", re.I)
 NUM_RX = re.compile(r"\d+(?:[.,]\d+)*")
 
 
@@ -428,7 +431,7 @@ def explain(items):
         for it, src in zip(batch, news):
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
             invented = digits(text) - digits(" ".join(v for k, v in src.items() if k != "id"))
-            if 60 <= len(text) <= 700 and not invented:
+            if 60 <= len(text) <= 700 and not invented and not HYPE_RX.search(text):
                 it["explain_pt"] = text
                 it["explain_v"] = EXPLAIN_VERSION
                 it.pop("explain_fail", None)
