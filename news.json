@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:39:57.724769Z",
+ "updated_at": "2026-12-22T20:50:19.332559Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -62,9 +62,9 @@
    "title_pt": "Conversas sobre a venda da CoinDesk surgem 3 anos após a aquisição pela Bullish",
    "summary_pt": "O veículo de notícias sobre criptomoedas cortou vagas e está de olho nas assinaturas pagas, enquanto a Bullish avança com sua aquisição da Equiniti por US$ 4,2 bilhões, o que lhe impõe mais de US$ 1,8 bilhão em dívidas adicionais.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Bullish está comprando a Equiniti por US$ 4,2 bi, o que gera mais de US$ 1,8 bi em dívidas. Enquanto isso, a CoinDesk cortou vagas e está focando nas assinaturas pagas. A conversa sobre vender a CoinDesk surge três anos depois da compra da Bullish.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,9 +81,9 @@
    "title_pt": "A VanEck entra na disputa pelas reservas de stablecoins antes do lançamento da Lei GENIUS",
    "summary_pt": "O fundo do mercado monetário tem como alvo os emissores de stablecoins e limita suas participações a ativos elegíveis de acordo com os novos requisitos de reserva dos EUA.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A VanEck, gestora de fundos, criou um fundo do tipo \"mercado monetário\" pensado para as empresas que emitem stablecoins guardarem suas reservas, o dinheiro que garante cada moeda. O fundo só compra ativos aceitos pelas novas regras de reserva dos EUA, feitas pela Lei GENIUS, que estão começando a ser aplicadas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -118,7 +118,7 @@
    "title_pt": "Recuperação técnica como oportunidade de venda? Configuração do Bitcoin para traders pessimistas",
    "summary_pt": "O Bitcoin não sai do lugar. Qualquer recuperação de preço é aproveitada pelos investidores para aumentar as vendas no mercado à vista. Uma recuperação intermediária em direção à linha de 20 dias poderia ser uma oportunidade lucrativa de venda a descoberto em direção a novos...",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -495,7 +495,7 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
@@ -661,7 +661,7 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
