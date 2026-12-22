@@ -317,7 +317,7 @@
      PÁGINA: NOTÍCIAS
      ========================================================================== */
   function newsCard(n) {
-    const c = n.coin && CR.bySymbol(n.coin), sum = CR.nSummary(n);
+    const c = n.coin && CR.bySymbol(n.coin), sum = CR.nPlain(n);
     return `<article class="ncard" data-news="${esc(n.id)}" tabindex="0">
       <div class="ncard-img">${CR.art(n, { shape: 'card' })}${c ? CR.coinIcon(c, 'sm') : ''}<span class="ncard-cat">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span></div>
       <div class="ncard-body">
@@ -369,7 +369,7 @@
           <div class="hero-tags"><span class="country-chip">${CR.flag(n.country)} ${esc(CR.country(n).full)}</span><span class="chip">${esc(CATEGORY_LABEL[n.category] || 'Mercado')}</span>${CR.trTag(n)}</div>
           <h1>${esc(CR.nTitle(n))}</h1>
           <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(CR.fmtDate(n.date))}</p>
-          ${paras.length ? paras.map(p => `<p class="article-text">${esc(p)}</p>`).join('') : `<p class="article-text muted">${foreign && n.summary_orig ? 'O resumo em português está sendo preparado.' : `${esc(n.source)} não liberou um resumo desta matéria.`}</p>`}
+          ${paras.length ? paras.map(p => `<p class="article-text">${esc(p)}</p>`).join('') : n.explain_pt ? '' : `<p class="article-text muted">${foreign && n.summary_orig ? 'O resumo em português está sendo preparado.' : `${esc(n.source)} não liberou um resumo desta matéria.`}</p>`}
           ${n.explain_pt ? `<section class="explain" aria-labelledby="explainTitle">
             <h2 id="explainTitle">${icon('info')} Entenda a notícia</h2>
             <p>${esc(n.explain_pt)}</p>

@@ -141,6 +141,9 @@
   const nTitle = n => isTranslated(n) ? n.title_pt : n.title_orig;
   // com tradução ligada, não mostra resumo em outro idioma enquanto ele não for traduzido
   const nSummary = n => isTranslated(n) ? (n.summary_pt || '') : n.summary_orig;
+  // texto simples do "Entenda a notícia" (escrito por IA) no lugar do resumo técnico, quando existe
+  const hasPlain = n => !!n.explain_pt && (n.lang === 'pt' || isTranslated(n));
+  const nPlain = n => hasPlain(n) ? n.explain_pt : nSummary(n);
   const findNews = id => news.find(x => String(x.id) === String(id));
   function trTag(n) {
     if (n.lang === 'pt') return '';
@@ -587,7 +590,9 @@
   // Destaque: a notícia traduzível mais recente (ou a mais recente de todas)
   // resumões diários ("o que aconteceu hoje") não viram manchete
   const ROUNDUP = /what happened|o que aconteceu|daily (recap|brief)/i;
-  const heroNews = () => news.find(x => x.lang !== 'pt' && x.title_pt && !ROUNDUP.test(x.title_orig)) || news[0];
+  const heroOk = x => x.lang !== 'pt' && x.title_pt && !ROUNDUP.test(x.title_orig);
+  // prefere, entre as 6 mais recentes, uma que já tenha o texto simples
+  const heroNews = () => news.slice(0, 6).find(x => heroOk(x) && x.explain_pt) || news.find(heroOk) || news[0];
   function renderHero() {
     const n = heroNews();
     const read = $('#heroRead');
@@ -612,7 +617,9 @@
     $('#heroTags').innerHTML = `<span class="country-chip">${flag(n.country)} ${esc(ct.full)}</span>${tag}`;
     $('#heroTitle').textContent = nTitle(n);
     $('#heroMeta').innerHTML = `Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(fmtDate(n.date))}`;
-    $('#heroSummary').textContent = nSummary(n);
+    $('#heroSummary').textContent = nPlain(n);
+    $('#heroSummary').classList.toggle('plain', hasPlain(n));
+    $('#heroAi').hidden = !hasPlain(n);
     read.hidden = false;
     read.href = newsHref(n);
     $('#langOrigLabel').textContent = `Original (${langName})`;
@@ -1078,7 +1085,7 @@
     fiatFactor, fiatPrefix, useBRL,
     coinIcon, flag, country, byId, bySymbol,
     getNews: () => news, newsUpdatedAt: () => newsUpdatedAt, newsLoaded: () => newsLoaded,
-    nTitle, nSummary, trTag, isTranslated, hasTranslation, coinChangeHtml, setLanguage,
+    nTitle, nSummary, nPlain, hasPlain, trTag, isTranslated, hasTranslation, coinChangeHtml, setLanguage,
     openNews, openModal, closeModal, toast, selectCoin, toggleFavorite,
     currentRoute, setUsdBrl, LANGS
   });

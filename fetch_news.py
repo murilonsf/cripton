@@ -53,7 +53,7 @@ GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 EXPLAIN_PER_RUN = 12      # notícias explicadas por execução (o plano grátis do Groq aceita 100 pedidos por dia)
 EXPLAIN_BATCH = 4         # notícias por pedido
-EXPLAIN_VERSION = 2       # mude quando o pedido à IA mudar: os textos antigos são reescritos
+EXPLAIN_VERSION = 3       # mude quando o pedido à IA mudar: os textos antigos são reescritos
 ROUNDUP_RX = re.compile(r"what happened|o que aconteceu|daily (recap|brief)|morning minute|live updates|atualizações em tempo real", re.I)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
@@ -350,7 +350,20 @@ Regras de linguagem:
 - Pode usar uma comparação do cotidiano quando ajudar (cofre, banco, chave de casa).
 - Não repita o título e não comece com "A notícia" ou "Esta notícia".
 
-Regras de conteúdo (as mais importantes):
+Regras de fidelidade (as mais importantes):
+- País: cada notícia traz "pais_da_fonte", o país do site que publicou. O assunto pode ser desse país ou de outro,
+  mas NUNCA do Brasil, a menos que o texto fale do Brasil. Mantenha os órgãos, leis, moedas e prazos de lá:
+  o fisco alemão é "o fisco da Alemanha", nunca "a Receita Federal"; o Senado americano é "o Senado dos EUA".
+  Não use órgãos brasileiros (Receita Federal, CVM, Banco Central do Brasil, STF, Polícia Federal) nem valores em reais
+  se o texto não os citar. Quando a regra for de outro país, deixe claro de qual.
+- Quem fez o quê: mantenha exatamente quem decidiu, pediu, aprovou, rejeitou ou disse cada coisa. Se o título traz
+  duas ações de autores diferentes ("a Justiça mandou X e o STF rejeitou Y"), não junte numa só nem troque os autores.
+- Etapa: mantenha em que ponto as coisas estão. Aprovado não é o mesmo que em vigor; proposta não é lei; "planeja"
+  não é "fez". Se algo ainda depende de outra etapa (sanção, votação, prazo), diga isso com palavras simples.
+- Quando "so_titulo" for true, a notícia não tem resumo: escreva só 1 ou 2 frases explicando os termos e quem são
+  as partes citadas no título, sem acrescentar nada sobre o que aconteceu além do que o título diz.
+
+Regras de conteúdo:
 - Conte só o que o título, o resumo e a abertura dizem, sem mudar o sentido. Na dúvida, fique mais perto do texto.
 - Você pode explicar conceitos gerais e bem conhecidos (o que é um computador quântico, um ETF, uma stablecoin),
   mas não acrescente fatos, nomes, datas, preços, números nem contas que não estejam no texto.
@@ -370,6 +383,25 @@ Responda apenas com JSON neste formato: {"itens": [{"id": "...", "texto": "..."}
 # Frases de promessa ou conselho: o texto é descartado e refeito na próxima execução
 HYPE_RX = re.compile(r"oportunidade|potencial de (ganho|lucro|valoriza)|lucr|vale a pena|bom momento|hora de (comprar|vender)"
                      r"|(deve|devem|precisa|precisam) ficar atent|fique atent|porto seguro|investidores devem", re.I)
+# Termos do Brasil que a IA não pode trazer para notícia estrangeira que não fala do Brasil
+BR_RX = re.compile(r"receita federal|\bcvm\b|banco central do brasil|\bbacen\b|\bstf\b|supremo tribunal federal|pol[íi]cia federal"
+                   r"|congresso nacional|senado federal|c[âa]mara dos deputados|\bpix\b|\bdrex\b|r\$|\breais\b|brasil", re.I)
+COUNTRY_PT = {"us": "Estados Unidos", "br": "Brasil", "de": "Alemanha", "fr": "França", "jp": "Japão",
+              "gb": "Reino Unido", "es": "Espanha", "it": "Itália", "kr": "Coreia do Sul", "pt": "Portugal"}
+COUNTRY_ADJ = {"us": "americano", "de": "alemão", "fr": "francês", "jp": "japonês", "gb": "britânico", "es": "espanhol",
+               "it": "italiano", "kr": "sul-coreano", "pt": "português"}
+# O tradutor às vezes "abrasileira" órgãos estrangeiros (Finanzamt -> Receita Federal). Corrige para o termo neutro.
+FISCO_RX = re.compile(r"\b(à|a|da|na|pela)\s+Receita\s+Federal\b|\bReceita\s+Federal\b", re.I)
+
+
+def unbrazil(text: str, country: str) -> str:
+    if not text or country == "br":
+        return text
+    adj = COUNTRY_ADJ.get(country, "local")
+    prep = {"à": "ao", "a": "o", "da": "do", "na": "no", "pela": "pelo"}
+    return FISCO_RX.sub(lambda m: f"{prep.get((m.group(1) or '').lower(), '')} fisco {adj}".strip(), text)
+
+
 NUM_RX = re.compile(r"\d+(?:[.,]\d+)*")
 
 
@@ -406,9 +438,8 @@ def explain(items):
         print("Explicações: sem GROQ_API_KEY nem GEMINI_API_KEY; pulando.")
         return
     def needs(it):
-        # sem resumo nem abertura, a IA só teria o título para trabalhar e tenderia a inventar
-        has_text = (it.get("summary_pt") or it["summary_orig"]).strip() or (it.get("lead_pt") or "").strip()
-        return (it.get("title_pt") and has_text and not ROUNDUP_RX.search(it["title_orig"])
+        # notícia sem resumo também ganha texto, mas em modo "só título" (mais curto e mais preso ao título)
+        return (it.get("title_pt") and not ROUNDUP_RX.search(it["title_orig"])
                 and it.get("explain_v") != EXPLAIN_VERSION and it.get("explain_fail", 0) < 2)
     for it in items:                    # texto antigo ou de notícia que não deve ter explicação: sai do site
         if it.get("explain_v") != EXPLAIN_VERSION or HYPE_RX.search(it.get("explain_pt") or ""):
@@ -418,7 +449,8 @@ def explain(items):
     done = 0
     for i in range(0, len(todo), EXPLAIN_BATCH):
         batch = todo[i:i + EXPLAIN_BATCH]
-        news = [{"id": it["id"], "pais": it["country"], "fonte": it["source"],
+        news = [{"id": it["id"], "pais_da_fonte": COUNTRY_PT.get(it["country"], it["country"]), "fonte": it["source"],
+                 "so_titulo": not ((it.get("summary_pt") or it["summary_orig"]).strip() or (it.get("lead_pt") or "").strip()),
                  "titulo": it["title_pt"], "resumo": it.get("summary_pt") or it["summary_orig"],
                  "abertura": it.get("lead_pt") or "", "titulo_original": it["title_orig"]} for it in batch]
         raw = ask_ai([{"role": "system", "content": EXPLAIN_PROMPT},
@@ -431,8 +463,13 @@ def explain(items):
             answers = {}
         for it, src in zip(batch, news):
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
-            invented = digits(text) - digits(" ".join(v for k, v in src.items() if k != "id"))
-            if 60 <= len(text) <= 700 and not invented and not HYPE_RX.search(text):
+            source = " ".join(str(v) for k, v in src.items() if k not in ("id", "so_titulo"))
+            original = " ".join(filter(None, [it["title_orig"], it["summary_orig"], it.get("lead_orig")]))
+            invented = digits(text) - digits(source)
+            brazil = it["country"] != "br" and BR_RX.search(text) and not BR_RX.search(original)
+            if src["so_titulo"] and len(text) > 320:      # sem resumo: texto curto, para não inventar
+                invented = True
+            if 60 <= len(text) <= 700 and not invented and not brazil and not HYPE_RX.search(text):
                 it["explain_pt"] = text
                 it["explain_v"] = EXPLAIN_VERSION
                 it.pop("explain_fail", None)
@@ -528,6 +565,11 @@ def main():
         if it["lang"] != "pt" and not it.get("lead_pt") and it.get("lead_orig"):
             it["lead_pt"] = translate(it["lead_orig"], it["lang"])
     print(f"Traduzidos {translate.used} caracteres nesta execução.")
+    for it in items:                    # inclusive traduções antigas
+        if it["lang"] != "pt":
+            for k in ("title_pt", "summary_pt", "lead_pt"):
+                if it.get(k):
+                    it[k] = unbrazil(it[k], it["country"])
 
     explain(items)
 
