@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:00:04.453820Z",
+ "updated_at": "2026-12-22T15:01:33.300226Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -415,6 +415,7 @@
    "title_pt": "Impostos sobre criptomoedas em 2027: como o setor financeiro está se preparando para a nova obrigação de declaração",
    "summary_pt": "Os prestadores de serviços de criptomoedas devem cumprir até 31 de julho de 2027. Quais dados sobre os investidores serão repassados às autoridades fiscais.",
    "lead_pt": null,
+   "explain_pt": "Os serviços que lidam com criptomoedas terão que enviar informações sobre quem investe até o fim de julho de 2027. Isso significa que o governo vai saber quem comprou ou vendeu moedas digitais. Quem acompanha cripto precisa ficar de olho nas novas exigências para não ter problemas com a Receita.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -431,6 +432,7 @@
    "title_pt": "O Bitcoin se recupera e ultrapassa US$ 45 mil enquanto as ações asiáticas caem devido ao projeto de lei dos EUA sobre chips",
    "summary_pt": "O Bitcoin caiu após os Estados Unidos aprovarem um projeto de lei que limita o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação dos EUA, apesar de interromper uma sequência de 45 dias de vendas por perda.",
    "lead_pt": null,
+   "explain_pt": "O Bitcoin voltou a subir e passou dos 45 mil dólares, enquanto as bolsas da Ásia caíram porque os EUA aprovaram uma lei que restringe a China a usar chips de inteligência artificial e a alugar poder de computação americano. Isso mostra como decisões políticas podem mexer no humor dos investidores de cripto.",
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -447,6 +449,7 @@
    "title_pt": "O Departamento de Justiça dos EUA apreende 48 domínios por trás do esquema de pirâmide financeira de criptomoedas \"PO Wealth Sharing\"",
    "summary_pt": "A Strike Force do Scam Center afirmou que a PO Wealth Sharing e a Vantapeak cobravam taxas de saque de 20% e pagavam aos primeiros investidores com depósitos mais recentes.",
    "lead_pt": null,
+   "explain_pt": "A polícia dos EUA confiscou 48 sites usados por um esquema que prometia altos retornos em criptomoedas, mas que na prática pagava os primeiros investidores com o dinheiro dos novos. É um alerta de que promessas de lucro rápido podem ser armadilhas, e que autoridades estão atentas a esses golpes.",
    "category": "mercado",
    "coin": null
   },
@@ -463,6 +466,7 @@
    "title_pt": "Gerente de Ledger: \"A IA torna todos um alvo de ataque\"",
    "summary_pt": "Quem já fotografou sua seed phrase deve agir, alerta Ian Rogers, da Ledger. Na entrevista, ele cita os erros mais comuns.",
    "lead_pt": null,
+   "explain_pt": "Ian Rogers, da Ledger (fabricante de carteiras digitais), avisou que quem fotografou a frase‑secreta que abre a carteira está vulnerável a ataques, porque a inteligência artificial facilita a busca por essas informações. Quem guarda cripto deve proteger a frase‑secreta como se fosse a chave da casa, sem deixá‑la exposta.",
    "category": "mercado",
    "coin": null
   },
@@ -479,6 +483,7 @@
    "title_pt": "A Binance responde a Armstrong, da Coinbase: o que parecia ser um ruído era, na verdade, um avanço tecnológico",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A Binance respondeu a um comentário da Coinbase dizendo que o que parecia só barulho na rede era, na verdade, uma melhoria tecnológica que deixa as transações mais rápidas e seguras.",
    "category": "mercado",
    "coin": null
   },
@@ -495,6 +500,7 @@
    "title_pt": "ETFs de Ether registram sequência de 3 dias de entradas, enquanto as saídas de Bitcoin são retomadas",
    "summary_pt": "Os ETFs de Ether atraíram US$ 119 milhões em três dias de negociação, após o fim de uma sequência de saídas de 11 semanas, durante a qual os investidores retiraram US$ 3,4 bilhões.",
    "lead_pt": null,
+   "explain_pt": "Os fundos que investem em Ether (a moeda da Ethereum) receberam dinheiro novo por três dias seguidos, enquanto os fundos de Bitcoin viram mais gente tirando dinheiro. Isso mostra que o interesse dos investidores está mudando entre as duas criptomoedas.",
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -511,6 +517,7 @@
    "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
    "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
    "lead_pt": null,
+   "explain_fail": 1,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -527,6 +534,7 @@
    "title_pt": "EUA apreendem 48 domínios ligados ao esquema de pirâmide financeira relacionado a criptomoedas PO Wealth Sharing, Vantapeak",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "Autoridades americanas bloquearam 48 sites ligados a um esquema de pirâmide que usava criptomoedas para enganar investidores, evitando que mais pessoas fossem vítimas.",
    "category": "mercado",
    "coin": null
   },
@@ -543,6 +551,7 @@
    "title_pt": "Mãe do fundador da Ondo planeja contratar novo CEO após vitória judicial",
    "summary_pt": "A presidente interina da Ondo Finance, Kathleen Allman, planeja pedir ao conselho que busque um CEO permanente após uma decisão do tribunal de Delaware sobre o controle societário.",
    "lead_pt": null,
+   "explain_pt": "A presidente interina da Ondo Finance, Kathleen Allman, quer que o conselho escolha um novo CEO permanente depois que um tribunal de Delaware decidiu quem controla a empresa. Isso importa porque a liderança de uma plataforma de cripto pode mudar sua estratégia e a confiança dos usuários.",
    "category": "regulamentacao",
    "coin": null
   },
@@ -559,6 +568,7 @@
    "title_pt": "A Bitmax da Coreia aproveitou o boom de compras de Bitcoin. Agora, suas ações sobem 30% enquanto ela planeja vender todos os seus BTCs",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A corretora sul‑coreana Bitmax ganhou muito dinheiro vendendo Bitcoin durante a alta e agora suas ações subiram 30%. A empresa anunciou que pretende vender todo o Bitcoin que tem. Isso chama atenção porque a venda em massa pode afetar o preço da moeda e mostra como exchanges podem influenciar o mercado.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -575,6 +585,7 @@
    "title_pt": "Wall Street continua se recuperando: por que o Bitcoin não se beneficia da alta de fim de ano",
    "summary_pt": "O aumento do preço do petróleo e os novos dados sobre a inflação estão pressionando o mercado de criptomoedas. Mas o ouro também mal encontra compradores.",
    "lead_pt": null,
+   "explain_pt": "Mesmo com a bolsa de valores dos EUA se recuperando, o Bitcoin não acompanhou a alta de fim de ano porque o preço do petróleo subiu e novos números de inflação deixaram os investidores cautelosos. Também o ouro, outro ativo de proteção, está sem compradores. Isso mostra que o cripto ainda reage a fatores macroeconômicos diferentes dos mercados tradicionais.",
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -591,6 +602,7 @@
    "title_pt": "Pantera analisa que as criptomoedas estão próximas do \"pico do medo\" e que há possibilidade de queda adicional",
    "summary_pt": "Em uma carta aos investidores de dezembro, a Pantera Capital afirmou que o mercado de criptomoedas está próximo do \"pico do medo\" em relação às preocupações de que a IA possa quebrar a criptografia. Também foi mencionada a possibilidade de uma queda ainda maior nos preços. A seguir, organizamos os argumentos da empresa sobre as três ameaças e a transição para a criptografia resistente a ataques quânticos.",
    "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
+   "explain_pt": "A Pantera Capital escreveu que o medo no mercado de cripto está quase no ponto máximo, principalmente por temores de que a inteligência artificial quebre a segurança das moedas. Eles dizem que ainda não há ataques reais, mas a incerteza pode levar a mais quedas. Isso alerta quem acompanha cripto a ficar de olho nas discussões sobre segurança quântica.",
    "category": "mercado",
    "coin": null
   },
