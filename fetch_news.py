@@ -48,6 +48,11 @@ MAX_AGE_DAYS = 3          # descarta notícias mais velhas que isso
 SUMMARY_CHARS = 220       # tamanho máximo do resumo (só um trecho, com link para o original)
 LEAD_CHARS = 420          # trecho de abertura mostrado na página da notícia (nunca a matéria inteira)
 LEAD_BUDGET = 1500        # caracteres de aberturas traduzidos por execução
+# Explicação curta por IA ("Entenda a notícia"). Gratuito no Groq (sem cartão) ou no Gemini.
+GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+EXPLAIN_PER_RUN = 12      # notícias explicadas por execução (o plano grátis do Groq aceita 100 pedidos por dia)
+EXPLAIN_BATCH = 4         # notícias por pedido
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
 # Tradutor da Microsoft (Azure AI Translator, plano F0 gratuito: 2 milhões de caracteres/mês).
@@ -324,6 +329,102 @@ def update_market():
     print(f"market.json salvo: {len(coins)} moedas, {len(charts)} gráficos, dólar {usdbrl}.")
 
 
+# --------------------------------------------------------------------------
+# "Entenda a notícia": mini texto explicativo escrito por IA
+# --------------------------------------------------------------------------
+EXPLAIN_PROMPT = """Você escreve para o cript-one, um site brasileiro de notícias sobre criptomoedas.
+O leitor é alguém curioso que NUNCA investiu e não conhece os termos do mercado. O resumo da notícia costuma ser técnico;
+seu trabalho é "traduzir" o assunto para a linguagem do dia a dia, como se explicasse para um amigo.
+
+Para cada notícia, escreva um texto curto que responda:
+1. O que aconteceu, em palavras simples (quem fez o quê).
+2. Por que isso importa para quem acompanha criptomoedas.
+
+Regras de linguagem:
+- Português do Brasil, frases curtas e diretas, de 2 a 4 frases, no máximo 75 palavras.
+- Evite jargão. Se um termo técnico for indispensável, explique-o na hora, entre vírgulas ou parênteses.
+  Exemplos: mainnet = "a versão oficial da rede, com dinheiro de verdade"; staking = "deixar moedas travadas para ajudar
+  a rede e ganhar uma recompensa"; vault = "um cofre digital"; stablecoin = "moeda digital atrelada ao dólar".
+- Pode usar uma comparação do cotidiano quando ajudar (cofre, banco, chave de casa).
+- Não repita o título e não comece com "A notícia" ou "Esta notícia".
+
+Regras de conteúdo:
+- Use só os fatos do título, do resumo e da abertura. Você pode explicar conceitos gerais e bem conhecidos
+  (o que é um computador quântico, o que faz um banco central), mas não acrescente fatos, nomes, datas, preços ou números
+  que não estejam no texto.
+- Não dê recomendação de investimento, não preveja preços e não diga se algo vai subir ou cair.
+- Se o texto da notícia for curto demais para explicar com segurança, explique só o que for possível.
+
+Exemplo de bom texto, para o título "Stacks antecipa atualização pós-quântica para o primeiro trimestre de 2027":
+"A Stacks, uma rede ligada ao Bitcoin, vai lançar uma espécie de cofre digital em que cada saque precisa de duas assinaturas.
+Uma delas é feita para resistir a computadores quânticos, máquinas muito potentes que no futuro poderiam quebrar as proteções
+atuais. É um jeito de se preparar antes que esse risco exista de verdade."
+
+Responda apenas com JSON neste formato: {"itens": [{"id": "...", "texto": "..."}]}"""
+
+NUM_RX = re.compile(r"\d+(?:[.,]\d+)*")
+
+
+def digits(text: str) -> set:
+    return {re.sub(r"\D", "", n) for n in NUM_RX.findall(text)}
+
+
+def ask_ai(messages):
+    """Chama o Groq (ou o Gemini) pela API no formato da OpenAI. Devolve o texto ou None."""
+    if GROQ_KEY:
+        url, key, models = "https://api.groq.com/openai/v1/chat/completions", GROQ_KEY, ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+    elif GEMINI_KEY:
+        url, key = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", GEMINI_KEY
+        models = [os.environ.get("GEMINI_MODEL", "gemini-flash-latest")]
+    else:
+        return None
+    for model in models:
+        body = {"model": model, "messages": messages, "temperature": 0.3, "response_format": {"type": "json_object"}}
+        if "gpt-oss" in model:
+            body.update(reasoning_effort="low", max_completion_tokens=2500)
+        try:
+            r = requests.post(url, json=body, timeout=60, headers={"Authorization": f"Bearer {key}"})
+        except Exception as exc:
+            print(f"  ! IA: {type(exc).__name__}")
+            continue
+        if r.status_code == 200:
+            return r.json()["choices"][0]["message"]["content"]
+        print(f"  ! IA ({model}) respondeu {r.status_code}")   # nunca imprime a chave
+    return None
+
+
+def explain(items):
+    if not (GROQ_KEY or GEMINI_KEY):
+        print("Explicações: sem GROQ_API_KEY nem GEMINI_API_KEY; pulando.")
+        return
+    todo = [it for it in items if not it.get("explain_pt") and it.get("title_pt") and it.get("explain_fail", 0) < 2][:EXPLAIN_PER_RUN]
+    done = 0
+    for i in range(0, len(todo), EXPLAIN_BATCH):
+        batch = todo[i:i + EXPLAIN_BATCH]
+        news = [{"id": it["id"], "pais": it["country"], "fonte": it["source"],
+                 "titulo": it["title_pt"], "resumo": it.get("summary_pt") or it["summary_orig"],
+                 "abertura": it.get("lead_pt") or "", "titulo_original": it["title_orig"]} for it in batch]
+        raw = ask_ai([{"role": "system", "content": EXPLAIN_PROMPT},
+                      {"role": "user", "content": json.dumps({"noticias": news}, ensure_ascii=False)}])
+        if raw is None:
+            break                                   # cota ou chave com problema: tenta na próxima execução
+        try:
+            answers = {str(a["id"]): str(a["texto"]).strip() for a in json.loads(raw)["itens"]}
+        except Exception:
+            answers = {}
+        for it, src in zip(batch, news):
+            text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
+            invented = digits(text) - digits(json.dumps(src, ensure_ascii=False))
+            if 60 <= len(text) <= 700 and not invented:
+                it["explain_pt"] = text
+                it.pop("explain_fail", None)
+                done += 1
+            else:
+                it["explain_fail"] = it.get("explain_fail", 0) + 1
+        time.sleep(7)                               # respeita o limite por minuto
+    print(f"Explicações escritas nesta execução: {done} de {len(todo)}.")
+
+
 def main():
     previous = {}
     if OUTPUT.exists():
@@ -374,6 +475,10 @@ def main():
             same = it["summary_orig"] in (old.get("summary_orig"), SOURCE_RX.sub("", old.get("summary_orig") or ""))
             it["summary_pt"] = SOURCE_RX.sub("", old["summary_pt"]) if same and old.get("summary_pt") else None
             it["lead_pt"] = old.get("lead_pt") if old.get("lead_orig") == it.get("lead_orig") else None
+        if old.get("title_orig") == it["title_orig"]:
+            for k in ("explain_pt", "explain_fail"):
+                if k in old:
+                    it[k] = old[k]
 
     # 1) Tradutor da Microsoft, se configurado: traduz tudo o que falta de uma vez, por idioma
     if AZURE_KEY:
@@ -405,6 +510,8 @@ def main():
         if it["lang"] != "pt" and not it.get("lead_pt") and it.get("lead_orig"):
             it["lead_pt"] = translate(it["lead_orig"], it["lang"])
     print(f"Traduzidos {translate.used} caracteres nesta execução.")
+
+    explain(items)
 
     # Classificação usando original + tradução
     for it in items:

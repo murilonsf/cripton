@@ -370,6 +370,11 @@
           <h1>${esc(CR.nTitle(n))}</h1>
           <p class="meta">Fonte: ${esc(n.source)}<span class="sep">|</span>${esc(CR.fmtDate(n.date))}</p>
           ${paras.length ? paras.map(p => `<p class="article-text">${esc(p)}</p>`).join('') : `<p class="article-text muted">${foreign && n.summary_orig ? 'O resumo em português está sendo preparado.' : `${esc(n.source)} não liberou um resumo desta matéria.`}</p>`}
+          ${n.explain_pt ? `<section class="explain" aria-labelledby="explainTitle">
+            <h2 id="explainTitle">${icon('info')} Entenda a notícia</h2>
+            <p>${esc(n.explain_pt)}</p>
+            <small>Texto explicativo escrito por IA a partir do título e do resumo. Pode conter erros: confira os detalhes na fonte.</small>
+          </section>` : ''}
           <div class="article-cta">
             <a class="btn-primary link-btn" href="${esc(n.url)}" target="_blank" rel="noopener">${foreign ? `Ler original em ${esc(lang)}` : 'Ler matéria completa'} ${icon('arrow')}</a>
             <p>${foreign ? `A matéria completa está em ${esc(lang)}, no site ${esc(n.source)}. No Chrome ou no Edge, use a opção “Traduzir” do menu do navegador para ler em português.` : `A matéria completa está no site ${esc(n.source)}, em português.`}</p>
