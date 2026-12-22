@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T09:00:55.342971Z",
+ "updated_at": "2026-12-22T10:00:56.616278Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,22 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9c7d95abb08f",
+   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T09:27:56Z",
+   "title_orig": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+   "summary_orig": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "67730699b6ba",
    "url": "https://www.btc-echo.de/news/bitmine-erreicht-sein-grosses-ziel-fuenf-prozent-aller-eth-in-der-hand-eines-konzerns-242880/",
@@ -28,6 +44,22 @@
    "coin": "ETH"
   },
   {
+   "id": "b668987a7077",
+   "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T08:10:47Z",
+   "title_orig": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "mercado",
+   "coin": null
+  },
+  {
    "id": "2bc637536139",
    "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -42,6 +74,22 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
+  },
+  {
+   "id": "752e6b67bdea",
+   "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-22T07:55:26Z",
+   "title_orig": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "f9f0987ac466",
@@ -796,22 +844,6 @@
    "coin": "BTC"
   },
   {
-   "id": "cea46e6eb061",
-   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T13:51:00Z",
-   "title_orig": "Aptos community approves post-quantum signatures with 100% support",
-   "summary_orig": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
-   "lead_orig": "",
-   "title_pt": "A comunidade Aptos aprova as assinaturas pós-quânticas com 100% de apoio",
-   "summary_pt": "A AIP-137 propõe um esquema de assinatura baseado em hash que permite aos usuários optar pela autenticação de conta segura contra computação quântica, mantendo seus endereços de carteira existentes.",
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "b9e68d24cae9",
    "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
    "source": "Decrypt",
@@ -938,38 +970,6 @@
    "lead_pt": "A Comissão de Valores Mobiliários ( CVM ) determinou a suspensão imediata das ofertas públicas de serviços de intermediação de valores mobiliários pela Ebinex LLC, empresa que opera uma plataforma de negociação de opções de Bitcoin (BTC) e outras criptomoedas. A decisão consta no Ato Declaratório nº 26.312, de 17 de dezembro, publicado nesta segunda-feira (21) no Diário Oficial da União (DOU).",
    "category": "regulamentacao",
    "coin": "BTC"
-  },
-  {
-   "id": "40fc3e995e2e",
-   "url": "https://livecoins.com.br/governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes-com-regras-para-criptomoedas-e-acoes/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-21T12:03:34Z",
-   "title_orig": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
-   "summary_orig": "Projeto da governadora Mailza Assis reduz teto do ITCMD de 8% para 6% em doações e detalha cobrança sobre criptomoedas, ações e bens no exterior",
-   "lead_orig": "A governadora do Acre , Mailza Assis Cameli, encaminhou à Assembleia Legislativa do Acre (Aleac) um projeto de lei complementar que reduz o teto do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre doações e estabelece regras para a tributação de criptomoedas .",
-   "title_pt": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
-   "summary_pt": "Projeto da governadora Mailza Assis reduz teto do ITCMD de 8% para 6% em doações e detalha cobrança sobre criptomoedas, ações e bens no exterior",
-   "lead_pt": "A governadora do Acre , Mailza Assis Cameli, encaminhou à Assembleia Legislativa do Acre (Aleac) um projeto de lei complementar que reduz o teto do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD) sobre doações e estabelece regras para a tributação de criptomoedas .",
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "693a2173b0ae",
-   "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-21T12:02:08Z",
-   "title_orig": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O CEO da Coinbase afirma que a era dos tokens especulativos das criptomoedas chegou ao fim. Os líderes do setor concordam amplamente.",
-   "summary_pt": null,
-   "lead_pt": null,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
