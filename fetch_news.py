@@ -382,7 +382,8 @@ Regras de fidelidade (as mais importantes):
 
 Regras de conteúdo:
 - Conte só o que o título, o resumo e a abertura dizem, sem mudar o sentido. Na dúvida, fique mais perto do texto.
-- Você pode explicar conceitos gerais e bem conhecidos (o que é um computador quântico, um ETF, uma stablecoin),
+- Você pode explicar conceitos gerais e bem conhecidos (o que é um computador quântico, um ETF, uma stablecoin;
+  computador quântico é um tipo novo de computador, nunca diga "supercomputador"),
   mas não acrescente fatos, nomes, datas, preços, números nem contas que não estejam no texto.
 - Não diga o que uma empresa faz se o texto não disser. Não adivinhe planos, motivos ou próximos passos de ninguém.
 - "Por que importa" deve ser uma conclusão modesta tirada do próprio texto. Não interprete o mercado
@@ -531,7 +532,7 @@ def explain(items):
 # "Resumo de ontem" (página Análises)
 # --------------------------------------------------------------------------
 RECAP_PROMPT = """Você escreve o "Resumo de ontem" do cript-one, um site brasileiro de notícias sobre criptomoedas
-lido por iniciantes que nunca investiram. Você recebe as notícias de um dia, cada uma com título e, às vezes, uma explicação.
+lido por iniciantes que nunca investiram. Você recebe as notícias de um dia, cada uma com título e, às vezes, uma explicação ou um resumo da fonte.
 
 Escreva em português do Brasil, com frases curtas e palavras do dia a dia:
 - "abertura": 1 ou 2 frases sobre o que marcou o dia, tiradas só das notícias.
@@ -542,6 +543,11 @@ Regras:
 - Use só o que as notícias dizem. Não acrescente fatos, nomes, números, datas nem contas.
 - Mantenha o país de cada notícia: nunca troque órgãos ou leis estrangeiros por brasileiros.
 - Mantenha quem fez o quê e em que etapa está (aprovado não é em vigor; planeja não é fez).
+- Títulos costumam ser curtos e chamativos: quando houver resumo, siga o resumo. Não reinterprete expressões como
+  "inédito", "recorde" ou "há X anos"; repita o sentido exato ("caminha para" não é "atingiu"). Se uma notícia for
+  vaga demais para entender sem chutar, deixe-a de fora.
+- Pergunta no título ("X vai fazer Y?") é especulação: diga quem acha e que não é fato.
+- Computador quântico é um tipo novo de computador, não um "supercomputador".
 - Explique termos técnicos na hora, entre parênteses. Sem jargão.
 - Não dê recomendação de investimento, não preveja preços e não fale com o leitor sobre o que ele deve fazer.
 
@@ -565,7 +571,9 @@ def update_days(items) -> dict:
         old = day.get(it["url"], {})
         day[it["url"]] = {"id": it["id"], "source": it["source"], "country": it["country"],
                           "title": it.get("title_pt") or old.get("title") or it["title_orig"],
-                          "explain": it.get("explain_pt") or old.get("explain", "")}
+                          "explain": it.get("explain_pt") or old.get("explain", ""),
+                          "summary": (it.get("summary_pt") or (it["summary_orig"] if it.get("lang") == "pt" else "")
+                                      or old.get("summary", ""))[:300]}
     log = {k: log[k] for k in sorted(log)[-4:]}
     DAYS.write_text(json.dumps(log, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return log
@@ -586,7 +594,8 @@ def make_recap(log: dict):
         print(f"Resumo de ontem: só {len(day)} notícias de {yesterday}; pulando.")
         return
     pick = [{"id": v["id"], "pais_da_fonte": COUNTRY_PT.get(v["country"], v["country"]), "fonte": v["source"],
-             "titulo": v["title"], "explicacao": v["explain"][:170]} for _, v in day[:40]]
+             "titulo": v["title"], "explicacao": v["explain"][:170],
+             "resumo": "" if v["explain"] else v.get("summary", "")[:250]} for _, v in day[:40]]
     raw = ask_ai([{"role": "system", "content": RECAP_PROMPT},
                   {"role": "user", "content": json.dumps({"dia": yesterday, "noticias": pick}, ensure_ascii=False)}])
     if raw is None:
