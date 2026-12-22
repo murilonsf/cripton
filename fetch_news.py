@@ -53,7 +53,7 @@ GROQ_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 EXPLAIN_PER_RUN = 12      # notícias explicadas por execução (o plano grátis do Groq aceita 100 pedidos por dia)
 EXPLAIN_BATCH = 4         # notícias por pedido
-EXPLAIN_VERSION = 3       # mude quando o pedido à IA mudar: os textos antigos são reescritos
+EXPLAIN_VERSION = 4       # mude quando o pedido à IA mudar: os textos antigos são reescritos
 ROUNDUP_RX = re.compile(r"what happened|o que aconteceu|daily (recap|brief)|morning minute|live updates|atualizações em tempo real", re.I)
 EMAIL = os.environ.get("MYMEMORY_EMAIL", "").strip()
 TRANSLATE_BUDGET = 12000 if EMAIL else 3000  # caracteres por execução (cota grátis: 50 mil/dia com e-mail, 5 mil sem)
@@ -357,9 +357,14 @@ Regras de fidelidade (as mais importantes):
   Não use órgãos brasileiros (Receita Federal, CVM, Banco Central do Brasil, STF, Polícia Federal) nem valores em reais
   se o texto não os citar. Quando a regra for de outro país, deixe claro de qual.
 - Quem fez o quê: mantenha exatamente quem decidiu, pediu, aprovou, rejeitou ou disse cada coisa. Se o título traz
-  duas ações de autores diferentes ("a Justiça mandou X e o STF rejeitou Y"), não junte numa só nem troque os autores.
+  duas ações de autores diferentes, cite as duas, cada uma com seu autor.
+  Errado: "Um juiz do STF determinou a extração das chaves." Certo: "A Justiça mandou extrair as chaves. Depois,
+  o STF rejeitou um pedido da defesa."
 - Etapa: mantenha em que ponto as coisas estão. Aprovado não é o mesmo que em vigor; proposta não é lei; "planeja"
   não é "fez". Se algo ainda depende de outra etapa (sanção, votação, prazo), diga isso com palavras simples.
+  Palavras como "falta", "aguarda", "ainda precisa", "será", "em breve" mostram que a coisa ainda não vale.
+  Errado: "O Congresso aprovou a proibição. A medida impede as apostas." Certo: "O Congresso aprovou a proibição,
+  mas ela só passa a valer se o presidente Trump assinar."
 - Quando "so_titulo" for true, a notícia não tem resumo: escreva só 1 ou 2 frases explicando os termos e quem são
   as partes citadas no título, sem acrescentar nada sobre o que aconteceu além do que o título diz.
 
@@ -402,6 +407,11 @@ def unbrazil(text: str, country: str) -> str:
     return FISCO_RX.sub(lambda m: f"{prep.get((m.group(1) or '').lower(), '')} fisco {adj}".strip(), text)
 
 
+# Notícia de algo que ainda não vale: o texto precisa deixar isso claro (futuro, condição ou etapa pendente)
+PENDING_RX = re.compile(r"\bfalta(m)? (apenas|só|somente)\b|\baguarda|ainda precisa|ainda depende|\bem breve\b|\bserá\b|\bserão\b"
+                        r"|\bawait|still needs|pending|\bwill\b|\bsoon\b|\bwird\b|\bwerden\b|\bbald\b", re.I)
+FUTURE_RX = re.compile(r"\b(vai|vão|deve|devem|deverá|deverão|será|serão|ainda|só|quando|caso|depois|após|depende|precisa|precisam"
+                       r"|futuro|em breve|pode passar|passará|entrará|entra em vigor quando|se o|se a)\b", re.I)
 NUM_RX = re.compile(r"\d+(?:[.,]\d+)*")
 
 
@@ -468,6 +478,8 @@ def explain(items):
             invented = digits(text) - digits(source)
             brazil = it["country"] != "br" and BR_RX.search(text) and not BR_RX.search(original)
             if src["so_titulo"] and len(text) > 320:      # sem resumo: texto curto, para não inventar
+                invented = True
+            if PENDING_RX.search(f'{it["title_orig"]} {src["titulo"]}') and not FUTURE_RX.search(text):
                 invented = True
             if 60 <= len(text) <= 700 and not invented and not brazil and not HYPE_RX.search(text):
                 it["explain_pt"] = text
