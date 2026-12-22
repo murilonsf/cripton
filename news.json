@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T02:00:53.103394Z",
+ "updated_at": "2026-12-22T03:00:57.104029Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,38 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "415afcd1c3b6",
+   "url": "https://coinpost.jp/?p=753033",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T02:30:21Z",
+   "title_orig": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性 残りも1月19日まで完了予定",
+   "summary_orig": "米仮想通貨取引所大手コインベースが、保管するビットコインの92％で量子攻撃やその他の既知の暗号攻撃への耐性を確保した。保管する全資産では76％に達し、2027年2月末までに85％とする目標が射程に入っている。",
+   "lead_orig": "この記事のポイント保管ビットコインの92％が量子攻撃に耐性全資産の76％が耐性、2月末に85％目標量子攻撃への耐性米仮想通貨取引所大手コインベースが保管するビットコインの92％が、量子攻撃やその他の既知の暗号攻撃への耐性を備え、残りも2027年1月19日までの移行完了を目指している。",
+   "title_pt": "Mais de 90% dos Bitcoins mantidos pela Coinbase são resistentes a ataques quânticos, e o restante deve ser concluído até 19 de janeiro.",
+   "summary_pt": "A Coinbase, uma das maiores corretoras de criptomoedas dos Estados Unidos, garantiu a resistência a ataques quânticos e outros ataques criptográficos conhecidos para 92% dos Bitcoins que mantém sob custódia. Isso representa 76% de todos os ativos sob custódia, e a meta de atingir 85% até o final de fevereiro de 2027 está ao alcance.",
+   "lead_pt": "Pontos principais deste artigo 92% dos Bitcoins armazenados são resistentes a ataques quânticos 76% de todos os ativos são resistentes Meta de 85% até o final de fevereiro Resistência a ataques quânticos 92% dos Bitcoins armazenados pela Coinbase, uma das maiores exchanges de criptomoedas dos Estados Unidos, são resistentes a ataques quânticos e outros ataques criptográficos conhecidos, e a empresa pretende concluir a transição do restante até 19 de janeiro de 2027.",
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "56e5e03eca4c",
+   "url": "https://coinpost.jp/?p=753032",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-22T02:15:17Z",
+   "title_orig": "スタークネット、アドレスを変えずに量子対策が可能に",
+   "summary_orig": "イーサリアムのレイヤー2ネットワーク、スタークネットは21日、仮想通貨ウォレットBrambleで既存アカウントを1回のトランザクションで量子コンピュータ向けの署名方式に切り替えられると明らかにした。アドレスや資産は変わらない。",
+   "lead_orig": "この記事のポイントスタークネットのアカウントが1回の取引で署名を更新量子アカウントは監査未実施で元に戻せない量子耐性の導入イーサリアムのレイヤー2ネットワーク、スタークネットは21日、仮想通貨ウォレットの『Bramble』で、既存のアカウントを1回のトランザクションで量子コンピュータ向けの署名方式（耐量子署名）に切り替えられるように…",
+   "title_pt": "Starknet torna possível a resistência quântica sem alterar endereços",
+   "summary_pt": "A Starknet, rede de camada 2 da Ethereum, anunciou no dia 21 que, na carteira de criptomoedas Bramble, as contas existentes podem ser alteradas para o método de assinatura para computadores quânticos em uma única transação. Os endereços e os ativos permanecem os mesmos.",
+   "lead_pt": "Pontos principais deste artigo A conta da Starknet atualizou sua assinatura em uma única transação A conta quântica não foi auditada e não pode ser revertida Introdução da resistência quântica A rede de camada 2 da Ethereum, Starknet, anunciou no dia 21 que, com a carteira de criptomoedas \"Bramble\", será possível alterar as contas existentes para um método de assinatura compatível com computadores quânticos (assinatura resistente a ataques quânticos) em uma única transação...",
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "1805d236c91f",
    "url": "https://coinpost.jp/?p=753085",
@@ -314,22 +346,6 @@
    "lead_pt": null,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "8f183cebcc94",
-   "url": "https://coinpost.jp/?p=753015",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T20:45:07Z",
-   "title_orig": "ストラテジーが1500BTCを追加購入、2位のストライブも買い増し",
-   "summary_orig": "米ストラテジーは21日、14日から20日に1,500BTCのビットコインを買い増したと明らかにした。保有量は855,000BTCとなり、価格4万4,748ドルで計算した含み損は約262億ドル。米ストライブも40BTCを買い増した。",
-   "lead_orig": "この記事のポイントストラテジーの含み損は約4.2兆円ストライブの含み損は約3,000億円8週連続でビットコイン買い増し世界最大のビットコイン保有上場企業である米ストラテジーは21日、米証券取引委員会に提出した報告書で、14日から20日の1週間に1,500BTCの仮想通貨ビットコイン（BTC）を買い増したと明らかにした。",
-   "title_pt": "A Strategy comprou mais 1.500 BTC, e a Strive, que está em segundo lugar, também aumentou suas compras.",
-   "summary_pt": "A empresa norte-americana Strategy anunciou no dia 21 que comprou mais 1.500 BTC entre os dias 14 e 20. O saldo em carteira agora é de 855.000 BTC, e o prejuízo não realizado, calculado com base no preço de US$ 44.748, é de aproximadamente US$ 26,2 bilhões. A empresa norte-americana Strive também comprou mais 40 BTC.",
-   "lead_pt": "O prejuízo não realizado da estratégia deste artigo é de aproximadamente ¥ 4,2 trilhões. O prejuízo não realizado da Stripe é de aproximadamente ¥ 300 bilhões. A MicroStrategy, a maior empresa listada do mundo detentora de Bitcoin, comprou mais Bitcoin por 8 semanas consecutivas. Em um relatório apresentado à Comissão de Valores Mobiliários dos Estados Unidos no dia 21, a empresa revelou que comprou mais 1.500 BTC da criptomoeda Bitcoin (BTC) na semana de 14 a 20 de setembro.",
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "16d2aef6679a",
@@ -744,22 +760,6 @@
    "title_pt": "Queda da Ondo: luta pelo poder faz o preço da ONDO despencar",
    "summary_pt": "Um tribunal tomou uma decisão na disputa pela liderança da Ondo Finance, mas o conflito ainda não terminou. O preço do ONDO está caindo drasticamente.",
    "lead_pt": null,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "aafca27d5294",
-   "url": "https://coinpost.jp/?p=752980",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-21T13:00:00Z",
-   "title_orig": "米上場の仮想通貨関連株20社、年初来下落率は中央値で約45%＝報道",
-   "summary_orig": "米上場の仮想通貨関連株上位20社の2026年初来下落率は12月18日時点で中央値約45%だ。ブルームバーグが指摘した。AI・量子への懸念やハッキング、政治リスクが背景に挙がる。",
-   "lead_orig": "この記事のポイントS&P500やナスダック100に大きく出遅れマイナー「ハット8」はAI転換で年初来プラスを維持株価不調の背景に様々な要因米国上場の暗号資産（仮想通貨）関連株の時価総額上位20社は、2026年初来、12月18日終値時点の中央値で約45%下落している。S&P500（+6.7%）、ナスダック100（10%）と比べて大きく出遅れている。",
-   "title_pt": "Cerca de 45% das 20 ações listadas nos EUA relacionadas a criptomoedas caíram em média desde o início do ano = Notícias",
-   "summary_pt": "A queda acumulada no ano de 2026 das 20 principais ações listadas nos EUA relacionadas a criptomoedas era de cerca de 45% em 18 de dezembro, segundo a mediana. A Bloomberg apontou. As preocupações com a IA e a computação quântica, os ataques de hackers e os riscos políticos estão entre os motivos.",
-   "lead_pt": "Destaques deste artigo O \"Hat 8\" menor, que está muito atrás do S&P 500 e do Nasdaq 100, mantém um desempenho positivo desde o início do ano graças à transição para a IA Vários fatores estão por trás do fraco desempenho das ações As 20 maiores empresas listadas nos EUA relacionadas a criptomoedas (moedas virtuais) em termos de valor de mercado caíram cerca de 45% desde o início de 2024, com base na mediana dos preços de fechamento em 18 de dezembro. Elas estão muito atrás do S&P 500 (+6,7%) e do Nasdaq 100 (10%).",
    "category": "mercado",
    "coin": null
   },
