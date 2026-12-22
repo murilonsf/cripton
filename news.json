@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:21:38.670009Z",
+ "updated_at": "2026-12-22T18:32:29.827430Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -42,7 +42,7 @@
    "title_pt": "O Bitcoin se mantém próximo de US$ 45 mil à medida que as ações de chips caem, e os investidores aguardam os dados de inflação dos EUA",
    "summary_pt": "O Bitcoin teve dificuldade para recuperar o impulso, à medida que as ações de semicondutores caíram e as saídas de ETFs em dezembro se aproximaram de US$ 2 bilhões.",
    "lead_pt": null,
-   "explain_fail": 1,
+   "explain_fail": 2,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -95,7 +95,7 @@
    "title_pt": "“A gente fica cada vez mais transparente”: consultor tributário fala sobre a declaração voluntária de criptomoedas",
    "summary_pt": "O tempo está se esgotando para os investidores em criptomoedas com lucros não tributados. No futuro, as bolsas de criptomoedas enviarão os dados diretamente ao fisco alemão, e a declaração voluntária com isenção de penalidades poderá ser eliminada. O consultor tributário Maximilian Klein explica o que...",
    "lead_pt": null,
-   "explain_fail": 1,
+   "explain_fail": 2,
    "category": "mercado",
    "coin": null
   },
@@ -238,6 +238,8 @@
    "title_pt": "A Circle, emissora do USDC, compromete US$ 300 milhões com o acordo de derivativos da Arc com a Variational",
    "summary_pt": "A parceria de derivativos da Circle com a Variational inclui um investimento de US$ 100 milhões na Série B e planos para desenvolver uma plataforma de negociação institucional.",
    "lead_pt": null,
+   "explain_pt": "A Circle, empresa que emite a stablecoin USDC (moeda digital atrelada ao dólar), vai investir US$ 100 milhões na Série B da Variational e, no total, compromete US$ 300 milhões em um acordo de derivativos com a Arc. O objetivo é criar uma plataforma de negociação institucional, ou seja, um espaço onde grandes investidores podem comprar e vender USDC de forma mais profissional. Essa parceria pode ampliar o uso do USDC em operações de grande porte.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -254,6 +256,8 @@
    "title_pt": "XRP e Solana: gestora de ativos adia oito novos ETFs de criptomoedas para 2027",
    "summary_pt": "A Themes ETF Trust continua fazendo os investidores esperarem por seus ETFs de criptomoedas alavancados. A concorrência já apresentou as suas propostas há muito tempo.",
    "lead_pt": null,
+   "explain_pt": "A gestora Themes ETF Trust decidiu adiar a criação de oito novos ETFs (fundos negociados em bolsa, que funcionam como cestas de ativos) de criptomoedas, incluindo XRP e Solana, para 2027. O atraso ocorre porque outras empresas já apresentaram suas propostas há muito tempo, deixando os investidores esperando. Esse adiamento indica que a oferta de produtos financeiros ligados a cripto ainda está em desenvolvimento e pode demorar mais para chegar ao mercado.",
+   "explain_v": 4,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -270,6 +274,8 @@
    "title_pt": "A controladora da Kraken nomeia a Abra e a Virgo como as primeiras empresas a captar capital por meio da plataforma de tokenização",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A controladora da Kraken, que é a empresa-mãe da exchange, indicou a Abra e a Virgo como as primeiras companhias a levantar recursos usando uma plataforma que converte ativos em tokens digitais para captar dinheiro.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -302,6 +308,8 @@
    "title_pt": "A Stacks antecipa o objetivo de atualização pós-quântica para o primeiro trimestre de 2027",
    "summary_pt": "A Stacks Labs está planejando lançar uma mainnet em fevereiro para um vault que exige uma segunda assinatura resistente a ataques quânticos para saques.",
    "lead_pt": null,
+   "explain_pt": "A Stacks Labs vai lançar a versão oficial da rede (mainnet) em fevereiro, trazendo um cofre digital que exige duas assinaturas para sacar, sendo uma delas resistente a ataques de computadores quânticos. Essa atualização, planejada para o primeiro trimestre de 2027, visa proteger os usuários contra futuras ameaças tecnológicas. É importante porque aumenta a segurança dos fundos armazenados na rede.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -368,6 +376,8 @@
    "title_pt": "O valor de mercado das stablecoins continua em queda, com uma redução de cerca de ¥ 4,8 trilhões em comparação com maio, segundo analistas.",
    "summary_pt": "No dia 22, o analista da CryptoQuant, Dark Frost, observou que o valor de mercado das stablecoins diminuiu de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. Apresentamos as tendências observadas desde maio e as variações no USDT e no USDC, conforme os dados agregados da DefiLlama.",
    "lead_pt": "Pontos-chave deste artigo O USDT caiu 2,56% em 30 dias, passando de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. O USDC subiu 0,88%. O valor de mercado das stablecoins continua em queda. Darkfost, analista da empresa de análise on-chain CryptoQuant, afirmou no dia 22 que o valor de mercado das stablecoins caiu de cerca de US$ 280 bilhões (cerca de ¥ 45,2 trilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para cerca de US$ 250 bilhões (cerca de ¥ 40,4 trilhões)...",
+   "explain_pt": "Analistas observaram que o valor total das stablecoins – moedas digitais atreladas ao dólar – caiu de cerca de US$ 280 bi para US$ 250 bi, uma queda de aproximadamente ¥ 4,8 trihões desde maio. O USDT perdeu 2,56 % nesse período, enquanto o USDC subiu 0,88 %. Essa diminuição mostra que menos dinheiro está sendo mantido nessas moedas, o que pode indicar menos confiança ou migração para outros ativos.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -384,6 +394,8 @@
    "title_pt": "O dilema quântico do Bitcoin pode dividir a rede em duas, diz Shaulov",
    "summary_pt": "O CEO da Fireblocks, Michael Shaulov, afirma que os investidores em Bitcoin têm um incentivo financeiro para apoiar uma rede que opte por congelar moedas vulneráveis.",
    "lead_pt": null,
+   "explain_pt": "Michael Shaulov, CEO da Fireblocks, disse que investidores em Bitcoin têm um motivo financeiro para apoiar uma versão da rede que congele moedas vulneráveis a ataques quânticos. Ele alerta que isso pode dividir a rede em duas cadeias distintas. Essa divisão seria relevante porque poderia criar duas versões do Bitcoin, cada uma com regras diferentes de segurança.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -416,6 +428,8 @@
    "title_pt": "Galaxy Digital deve pagar US$ 100 milhões à BitGo por cancelar fusão de criptomoedas de US$ 1,2 bilhão, determina juiz",
    "summary_pt": "O tribunal também constatou que a Galaxy escondeu uma notificação de fiscalização da SEC da BitGo enquanto as duas empresas renegociavam os termos do seu acordo.",
    "lead_pt": null,
+   "explain_pt": "Um juiz determinou que a Galaxy Digital pague US$ 100 milhões à BitGo porque cancelou a fusão de US$ 1,2 bilhão e escondeu da BitGo uma notificação da SEC (agência reguladora dos EUA). Isso mostra que decisões de negócios podem gerar multas pesadas se houver falta de transparência.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
@@ -432,6 +446,8 @@
    "title_pt": "Executivos contestam CEO da Coinbase e dizem que a especulação com criptomoedas está longe do fim",
    "summary_pt": "Especialistas dizem que investidores estão trocando as memecoins por novas formas de especulação, como mercados de previsão e derivativos",
    "lead_pt": "A declaração do CEO da Coinbase , Brian Armstrong, de que a era dos tokens especulativos chegou ao fim provocou uma reação entre executivos do mercado de criptomoedas. Para parte do setor, a especulação continua tão presente quanto antes, embora os investidores tenham encontrado novas formas de apostar.",
+   "explain_pt": "Executivos do mercado de cripto contestaram o CEO da Coinbase, que disse que a era dos tokens especulativos acabou, afirmando que a especulação continua, agora em formas como mercados de previsão e derivativos. O ponto é que o interesse por apostas em cripto ainda está vivo, só mudou de formato.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -448,6 +464,8 @@
    "title_pt": "A VanEck tem como alvo fintechs e empresas de stablecoin com um novo fundo do mercado monetário tokenizado",
    "summary_pt": null,
    "lead_pt": null,
+   "explain_pt": "A VanEck, gestora de investimentos, lançou um fundo do mercado monetário tokenizado, ou seja, um fundo que investe em ativos de curto prazo e tem suas cotas representadas digitalmente. O objetivo é atender fintechs e empresas que emitem stablecoins (moedas digitais atreladas ao dólar).",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -464,6 +482,8 @@
    "title_pt": "Rússia aprova projeto de lei com até 5 anos de prisão para mineração ilegal de criptomoedas",
    "summary_pt": "Os legisladores russos aprovaram penalidades criminais para a mineração ilegal de criptomoedas, incluindo multas de até US$ 18 mil para operadores não registrados sob o delito básico.",
    "lead_pt": null,
+   "explain_pt": "O parlamento da Rússia aprovou um projeto de lei que prevê até 5 anos de prisão e multas de até US$ 18 mil para quem fizer mineração de criptomoedas de forma ilegal, sem registro. Essa medida indica que o país está endurecendo a fiscalização sobre atividades de mineração.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": null
   },
