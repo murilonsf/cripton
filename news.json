@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:05:33.387848Z",
+ "updated_at": "2026-12-22T15:07:21.151526Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -181,10 +181,10 @@
    "title_pt": "O NEAR perde quase 30%: os pagamentos por IA vão reverter a tendência?",
    "summary_pt": "Apesar da queda no preço, um novo setor de negócios em torno dos agentes de IA está crescendo na NEAR. Os investidores do token também podem se beneficiar disso.",
    "lead_pt": null,
-   "explain_pt": "O token NEAR caiu quase 30% de preço, mas a empresa está desenvolvendo um novo negócio de pagamentos usando agentes de inteligência artificial, que pode gerar oportunidades para quem possui o token. Mesmo com a queda, há um potencial de ganho ligado a esse novo uso.",
-   "explain_v": 2,
    "category": "mercado",
-   "coin": null
+   "coin": null,
+   "explain_pt": "O token NEAR caiu quase 30% de preço, mas a empresa está desenvolvendo um novo negócio de pagamentos usando agentes de inteligência artificial, que pode gerar oportunidades para quem possui o token. Mesmo com a queda, há um potencial de ganho ligado a esse novo uso.",
+   "explain_v": 2
   },
   {
    "id": "f6d348bde0e4",
@@ -215,10 +215,10 @@
    "title_pt": "O valor de mercado das stablecoins continua em queda, com uma redução de cerca de ¥ 4,8 trilhões em comparação com maio, segundo analistas.",
    "summary_pt": "No dia 22, o analista da CryptoQuant, Dark Frost, observou que o valor de mercado das stablecoins diminuiu de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. Apresentamos as tendências observadas desde maio e as variações no USDT e no USDC, conforme os dados agregados da DefiLlama.",
    "lead_pt": "Pontos-chave deste artigo O USDT caiu 2,56% em 30 dias, passando de cerca de US$ 280 bilhões para cerca de US$ 250 bilhões. O USDC subiu 0,88%. O valor de mercado das stablecoins continua em queda. Darkfost, analista da empresa de análise on-chain CryptoQuant, afirmou no dia 22 que o valor de mercado das stablecoins caiu de cerca de US$ 280 bilhões (cerca de ¥ 45,2 trilhões, com base na taxa de câmbio de US$ 1 = ¥ 161,5) para cerca de US$ 250 bilhões (cerca de ¥ 40,4 trilhões)...",
-   "explain_pt": "O analista Dark Frost viu que o valor total das stablecoins (moedas digitais atreladas ao dólar) caiu de US$ 280 bi para US$ 250 bi, uma queda de cerca de ¥ 4,8 trilhões desde maio. Essa queda mostra que menos dinheiro está sendo mantido nessas moedas estáveis. Para quem acompanha cripto, indica que o interesse por essas moedas está diminuindo.",
-   "explain_v": 2,
    "category": "mercado",
-   "coin": null
+   "coin": null,
+   "explain_pt": "O analista Dark Frost viu que o valor total das stablecoins (moedas digitais atreladas ao dólar) caiu de US$ 280 bi para US$ 250 bi, uma queda de cerca de ¥ 4,8 trilhões desde maio. Essa queda mostra que menos dinheiro está sendo mantido nessas moedas estáveis. Para quem acompanha cripto, indica que o interesse por essas moedas está diminuindo.",
+   "explain_v": 2
   },
   {
    "id": "53bbc2dfef62",
@@ -337,7 +337,7 @@
    "title_pt": "Bancos vs. criptomoedas: quem é mais resiliente às ameaças da IA e da computação quântica?",
    "summary_pt": "Os bancos podem restaurar o acesso à conta e, potencialmente, reembolsar as perdas, enquanto a autocustódia oferece menos opções de recuperação após um ataque criptográfico.",
    "lead_pt": null,
-   "explain_pt": "A comparação aponta que bancos ainda podem reabrir contas e, se necessário, devolver dinheiro perdido, enquanto quem guarda cripto por conta própria tem poucas opções se houver um ataque. Isso importa porque mostra que, em caso de problemas de segurança, o sistema bancário ainda oferece mais mecanismos de recuperação.",
+   "explain_pt": "Segundo analistas, bancos podem restaurar o acesso a contas e até reembolsar perdas após ataques, enquanto quem guarda criptomoedas por conta própria tem poucas opções de recuperação se houver um ataque criptográfico. Isso destaca diferenças de segurança entre usar bancos e manter cripto em autocustódia.",
    "explain_v": 2,
    "category": "mercado",
    "coin": null
@@ -371,7 +371,7 @@
    "title_pt": "A principal empresa de tesouraria de Bitcoin da Coreia do Sul planeja vender todo o seu Bitcoin",
    "summary_pt": "A Bitmax, da Coreia do Sul, planeja converter todo o seu Bitcoin em USDT, citando a incerteza sobre a recuperação do Bitcoin no curto prazo.",
    "lead_pt": null,
-   "explain_pt": "A Bitmax, empresa sul‑coreana que cuida da tesouraria de Bitcoin, decidiu trocar todo o seu Bitcoin por USDT (uma stablecoin). Ela disse que a decisão foi tomada por causa da incerteza sobre a valorização do Bitcoin no curto prazo. Essa mudança pode sinalizar cautela entre quem administra grandes reservas de cripto.",
+   "explain_pt": "A Bitmax, empresa sul‑coreana que cuida de grandes reservas de Bitcoin, vai trocar todo o seu Bitcoin por USDT (uma stablecoin). A decisão foi tomada por causa da incerteza sobre a recuperação do preço do Bitcoin no curto prazo. Isso mostra que alguns gestores preferem moedas mais estáveis quando o mercado está volátil.",
    "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
@@ -389,7 +389,7 @@
    "title_pt": "100% de concordância: a Aptos ativa assinaturas resistentes a ataques quânticos",
    "summary_pt": "Os usuários da Aptos podem escolher livremente se desejam fazer a migração ou permanecer com o método antigo. Qual é o preço da nova proteção?",
    "lead_pt": null,
-   "explain_pt": "A rede Aptos ativou assinaturas resistentes a ataques de computadores quânticos, permitindo que os usuários escolham usar a nova proteção ou manter o método antigo. Essa atualização traz uma camada extra de segurança contra futuras máquinas muito poderosas. Para quem usa Aptos, é uma forma de proteger suas transações agora.",
+   "explain_pt": "A Aptos, rede de blockchain, habilitou assinaturas que são difíceis de quebrar por computadores quânticos. Quem usar pode escolher mudar para o novo método ou ficar com o antigo. Essa proteção ajuda a manter as transações seguras caso a tecnologia quântica evolua.",
    "explain_v": 2,
    "category": "mercado",
    "coin": null
@@ -407,7 +407,7 @@
    "title_pt": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
    "summary_pt": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
    "lead_pt": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
-   "explain_pt": "O Bitcoin subiu um pouquinho, ficando em torno de US$ 45 mil, depois de recobrar parte da queda de ontem. Ele ainda resistiu à queda das ações de tecnologia na Ásia, que foi provocada por novas restrições dos EUA às exportações de chips de IA para a China. Isso mostra que a moeda pode se mover mesmo quando outros mercados estão em baixa, mas analistas lembram que pode haver outra queda perto do Natal.",
+   "explain_pt": "O Bitcoin subiu um pouquinho, ficando perto de US$ 45 mil, enquanto as ações de tecnologia na Ásia caíam. Ele conseguiu segurar o valor antes de dados de inflação nos EUA e do vencimento de opções. Analistas lembram que pode haver nova queda no período de Natal.",
    "explain_v": 2,
    "category": "bitcoin",
    "coin": "BTC"
@@ -425,7 +425,7 @@
    "title_pt": "Eclipse anuncia encerramento 2 anos após o lançamento da mainnet",
    "summary_pt": "Os usuários da Eclipse têm até 15 de fevereiro para iniciar os saques de ETH por meio de sua ponte, antes do encerramento da rede em 31 de março.",
    "lead_pt": null,
-   "explain_pt": "A Eclipse vai fechar a rede que lançou há dois anos; quem tem ETH na ponte da plataforma tem até 15 de fevereiro para sacar antes que tudo pare em 31 de março. É como fechar a conta de um cofre digital: se não retirar o dinheiro a tempo, ele fica inacessível. Essa data obriga os usuários a agir rapidamente para não perderem seus fundos.",
+   "explain_pt": "A Eclipse avisou que vai fechar a rede dois anos depois de lançar a versão oficial da rede, com dinheiro de verdade. Os usuários têm até 15 de fevereiro para retirar seus ETH usando a ponte, antes que tudo pare em 31 de março.",
    "explain_v": 2,
    "category": "mercado",
    "coin": null
@@ -443,7 +443,7 @@
    "title_pt": "Impostos sobre criptomoedas em 2027: como o setor financeiro está se preparando para a nova obrigação de declaração",
    "summary_pt": "Os prestadores de serviços de criptomoedas devem cumprir até 31 de julho de 2027. Quais dados sobre os investidores serão repassados às autoridades fiscais.",
    "lead_pt": null,
-   "explain_pt": "A partir de 31 de julho de 2027, empresas que oferecem serviços de criptomoedas precisarão enviar informações sobre seus clientes para a Receita Federal. Elas vão repassar dados como identidade e movimentação das contas, como se fosse um relatório de banco. Essa obrigação pode mudar a forma como as pessoas usam esses serviços, já que haverá mais fiscalização.",
+   "explain_pt": "Serviços de criptomoedas precisarão enviar informações sobre seus clientes ao fisco até 31 de julho de 2027. Essa nova obrigação de declaração vai permitir que as autoridades fiscais acompanhem melhor quem investe em moedas digitais.",
    "explain_v": 2,
    "category": "regulamentacao",
    "coin": null
@@ -461,7 +461,7 @@
    "title_pt": "O Bitcoin se recupera e ultrapassa US$ 45 mil enquanto as ações asiáticas caem devido ao projeto de lei dos EUA sobre chips",
    "summary_pt": "O Bitcoin caiu após os Estados Unidos aprovarem um projeto de lei que limita o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação dos EUA, apesar de interromper uma sequência de 45 dias de vendas por perda.",
    "lead_pt": null,
-   "explain_pt": "O Bitcoin voltou a subir e passou de US$ 45 mil, enquanto as bolsas asiáticas caíram depois que os EUA aprovaram um projeto de lei que limita o acesso da China a chips de IA e ao aluguel de poder de computação americano. A moeda subiu apesar da pressão nos mercados de ações, indicando que pode reagir de forma independente a notícias de política externa.",
+   "explain_pt": "O Bitcoin subiu de novo e passou dos 45 mil dólares depois que um projeto de lei dos EUA limitou o acesso da China a chips de IA avançados e ao aluguel de capacidade de computação americana. Essa medida fez as ações asiáticas caírem. Para quem acompanha cripto, mostra que decisões políticas sobre tecnologia podem influenciar o preço do Bitcoin.",
    "explain_v": 2,
    "category": "regulamentacao",
    "coin": "BTC"
@@ -479,7 +479,7 @@
    "title_pt": "O Departamento de Justiça dos EUA apreende 48 domínios por trás do esquema de pirâmide financeira de criptomoedas \"PO Wealth Sharing\"",
    "summary_pt": "A Strike Force do Scam Center afirmou que a PO Wealth Sharing e a Vantapeak cobravam taxas de saque de 20% e pagavam aos primeiros investidores com depósitos mais recentes.",
    "lead_pt": null,
-   "explain_pt": "O Departamento de Justiça dos EUA confiscou 48 sites usados por um esquema de pirâmide de criptomoedas chamado PO Wealth Sharing, que cobrava 20% de taxa ao sacar e pagava os primeiros investidores com o dinheiro dos novos. Isso mostra que autoridades estão rastreando e fechando plataformas fraudulentas que prometem ganhos fáceis.",
+   "explain_pt": "O Departamento de Justiça dos EUA confiscou 48 domínios usados por um esquema de pirâmide financeira chamado PO Wealth Sharing, que cobrava 20% de taxa ao sacar e pagava os primeiros investidores com o dinheiro dos novos. Isso alerta quem acompanha cripto sobre golpes que prometem retornos altos e usam sites falsos para enganar.",
    "explain_v": 2,
    "category": "mercado",
    "coin": null
@@ -497,7 +497,7 @@
    "title_pt": "Gerente de Ledger: \"A IA torna todos um alvo de ataque\"",
    "summary_pt": "Quem já fotografou sua seed phrase deve agir, alerta Ian Rogers, da Ledger. Na entrevista, ele cita os erros mais comuns.",
    "lead_pt": null,
-   "explain_pt": "Ian Rogers, da Ledger, alertou que quem fotografou a frase‑semente (senha de recuperação) das carteiras está vulnerável, pois a inteligência artificial pode usar essas imagens para atacar. O aviso serve para quem guarda a frase em papel ou foto, lembrando que ela deve ficar totalmente fora da internet.",
+   "explain_pt": "Ian Rogers, da Ledger, avisou que quem já tirou foto da frase de recuperação (seed phrase) das suas carteiras deve agir rapidamente, pois a inteligência artificial pode facilitar ataques. O alerta serve para quem guarda criptomoedas, indicando que proteger a frase é tão importante quanto trancar um cofre.",
    "explain_v": 2,
    "category": "mercado",
    "coin": null
@@ -531,7 +531,7 @@
    "title_pt": "ETFs de Ether registram sequência de 3 dias de entradas, enquanto as saídas de Bitcoin são retomadas",
    "summary_pt": "Os ETFs de Ether atraíram US$ 119 milhões em três dias de negociação, após o fim de uma sequência de saídas de 11 semanas, durante a qual os investidores retiraram US$ 3,4 bilhões.",
    "lead_pt": null,
-   "explain_pt": "Os fundos negociados em bolsa (ETFs) que investem em Ether receberam US$ 119 milhões em três dias, depois de um período de 11 semanas em que investidores retiraram US$ 3,4 bilhões de Bitcoin. Esse fluxo indica que o interesse está mudando de Bitcoin para Ether nos produtos de investimento.",
+   "explain_pt": "Os fundos negociados em bolsa que investem em Ether receberam 119 milhões de dólares em três dias, encerrando um período de 11 semanas em que investidores retiraram 3,4 bilhões de dólares. Enquanto isso, o Bitcoin voltou a ter saídas de dinheiro. Isso indica que o interesse dos investidores pode mudar rapidamente entre diferentes criptoativos.",
    "explain_v": 2,
    "category": "ethereum",
    "coin": "ETH"
@@ -549,10 +549,10 @@
    "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
    "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
    "lead_pt": null,
-   "explain_pt": "A Bitmine passou a controlar cerca de cinco por cento de todo o Ether existente, ganhando rendimentos ao deixar as moedas travadas (staking) para ajudar a rede. Esse volume de participação mostra como empresas podem acumular grandes quantidades de criptomoedas e gerar renda passiva.",
-   "explain_v": 2,
    "category": "ethereum",
-   "coin": "ETH"
+   "coin": "ETH",
+   "explain_pt": "A Bitmine passou a controlar cerca de cinco por cento de todo o Ether existente, ganhando rendimentos ao deixar as moedas travadas (staking) para ajudar a rede. Esse volume de participação mostra como empresas podem acumular grandes quantidades de criptomoedas e gerar renda passiva.",
+   "explain_v": 2
   },
   {
    "id": "b668987a7077",
