@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:01:18.263051Z",
+ "updated_at": "2026-12-23T06:01:08.206687Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bb5db466255a",
+   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-23T05:21:39Z",
+   "title_orig": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O Zcash superou o Bitcoin na última recuperação das criptomoedas. Mas essa é apenas metade da história.",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Zcash, uma moeda digital que esconde quem paga e recebe, bateu o Bitcoin, a primeira criptomoeda, na última alta do mercado. O título avisa que essa vitória mostra só parte do que está acontecendo.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "7bef41de87a9",
    "url": "https://coinpost.jp/?p=753204",
@@ -24,9 +43,9 @@
    "title_pt": "\"Uma tarefa urgente que não admite falhas\": grupo bipartidário da Câmara dos Representantes dos EUA pede que o setor financeiro, incluindo o de criptomoedas, adote imediatamente medidas contra a computação quântica",
    "summary_pt": "Quatro congressistas dos EUA, de ambos os partidos, pediram ao setor financeiro que fizesse a transição imediata para tecnologias de criptografia preparadas para computadores quânticos. A carta também foi enviada a quatro entidades do setor de criptomoedas. Apresentamos o contexto que torna urgente a resposta ao rápido avanço da IA, além de informações sobre as medidas tomadas em relação ao Bitcoin e outros ativos.",
    "lead_pt": "Pontos-chave deste artigo Quatro membros da Câmara dos Representantes dos EUA enviaram uma carta a quatro organizações de criptomoedas. A transição para a tecnologia de criptografia foi descrita como uma \"missão sem margem para erros\". O setor financeiro foi solicitado a adotar medidas contra a computação quântica. No dia 22, quatro membros bipartidários da Câmara dos Representantes dos EUA, que lideram o Comitê de Serviços Financeiros e o Comitê Seletivo de Inteligência, enviaram uma carta ao setor financeiro solicitando a transição imediata para a \"criptografia pós-quântica\", que é difícil de ser decifrada mesmo por computadores quânticos.",
-   "roundup": false,
    "explain_pt": "Quatro congressistas dos EUA, de partidos diferentes, enviaram uma carta a quatro empresas de criptomoedas pedindo que mudem imediatamente para sistemas de criptografia que resistam a computadores quânticos. Eles chamaram a ação de \"missão sem margem para erros\".",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "Governos colocam serviços offline enquanto hackers de IA ameaçam o Natal",
    "summary_pt": "As autoridades da Austrália, da Suíça e do Japão estão restringindo o acesso a serviços online devido à preocupação de que hackers possam se aproveitar da redução do número de funcionários durante as festas de fim de ano.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Autoridades da Austrália, Suíça e Japão decidiram limitar o acesso a serviços online porque temem que hackers usando IA aproveitem a menor equipe de suporte durante o Natal.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,7 +100,7 @@
    "title_pt": "A filial irlandesa da Binance terá lucro antes de impostos de mais de ¥ 480 bilhões em 2025, cerca de duas vezes o da Coinbase",
    "summary_pt": "A Binance, exchange de criptomoedas, apresentou seu relatório anual de imposto de renda corporativo para 2025. O lucro antes dos impostos da empresa irlandesa foi de aproximadamente 484,7 bilhões de ienes, o que equivale a cerca do dobro do lucro da Coinbase.",
    "lead_pt": "Destaques deste artigo Divulgação de informações devido às novas obrigações de relatório da UE Número de funcionários também será divulgado Divulgação de informações da Binance A Binance, que opera uma das maiores exchanges de criptomoedas (moedas virtuais), apresentou no dia 18 seu relatório anual de imposto de renda jurídico para 2025. A controladora final é a \"Binance (Services) Holdings\", cujo país de registro é indicado como a Irlanda.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
@@ -99,7 +118,7 @@
    "title_pt": "Previsão do Bitcoin para 2027: até quanto o preço do BTC vai subir? O que dizem os especialistas",
    "summary_pt": "O Bitcoin finalmente conseguirá se recuperar no novo ano? Três especialistas apontam as oportunidades e os riscos para as criptomoedas em 2027. Suas previsões provavelmente surpreenderão muitos investidores.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -1114,25 +1133,6 @@
    "summary_pt": "Quem já fotografou sua seed phrase deve agir, alerta Ian Rogers, da Ledger. Na entrevista, ele cita os erros mais comuns.",
    "lead_pt": null,
    "explain_pt": "Ian Rogers, gerente da Ledger, alertou que a inteligência artificial pode transformar qualquer pessoa em alvo de ataques, especialmente quem já fotografou a frase‑semente (a lista de palavras que abre o cofre digital das criptomoedas). Ele explicou que esse erro comum facilita o roubo das moedas. O aviso serve para quem guarda cripto lembrar de proteger bem a frase‑semente.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "67c53a28575c",
-   "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T09:32:09Z",
-   "title_orig": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A Binance responde a Armstrong, da Coinbase: o que parecia ser um ruído era, na verdade, um avanço tecnológico",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Binance, uma exchange de criptomoedas, respondeu a Mike Armstrong, executivo da Coinbase, afirmando que o que parecia ser apenas um ruído na imprensa era, na verdade, um avanço tecnológico.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
