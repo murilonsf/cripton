@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:01:27.267120Z",
+ "updated_at": "2026-12-23T01:18:43.391477Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Legisladores dos EUA pedem que as criptomoedas e os bancos adotem a tecnologia pós-quântica em uma \"missão imperativa\"",
    "summary_pt": "A carta bipartidária foi enviada a 48 organizações do setor financeiro, incluindo quatro grupos de criptomoedas, em meio a crescentes preocupações com os avanços na criptoanálise baseada em IA.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Legisladores dos EUA enviaram uma carta bipartidária a 48 organizações financeiras, incluindo quatro grupos de criptomoedas, pedindo que adotem tecnologia pós‑quântica, ou seja, que resista a ataques de computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -43,9 +43,9 @@
    "title_pt": "Nove empresas, incluindo Bitmain e Coinbase, vão colaborar em medidas de proteção quântica para o Ethereum",
    "summary_pt": "No dia 22, a Bitmain formou uma aliança pós-quântica com oito empresas, incluindo a Coinbase e a Kraken. Os provedores de custódia para investidores institucionais se preparam para fazer a transição para chaves Ethereum resistentes a ataques de computadores quânticos.",
    "lead_pt": "Destaques deste artigo: Custódia para investidores institucionais, Transição para chaves resistentes a computação quântica, Detenção de Ethereum pela Bitmain, 5% do suprimento, Medidas contra computação quântica, Aliança institucional. A Bitmain, uma empresa listada nos EUA que detém uma grande quantidade de Ethereum (ETH), anunciou no dia 22 a formação da Aliança Institucional Pós-Quântica (Post-Quantum Institutional Alliance) com oito empresas, incluindo a Coinbase e a Kraken.",
-   "roundup": false,
    "explain_pt": "A Bitmain criou a Aliança Institucional Pós‑Quântica com oito empresas, entre elas Coinbase e Kraken, para preparar chaves do Ethereum que sejam seguras contra computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -62,8 +62,8 @@
    "title_pt": "O Bitcoin vai se recuperar e chegar a US$ 50 mil? Opções no valor de cerca de US$ 9,4 bilhões expiram no Natal | Virtual NISHI",
    "summary_pt": "A criptomoeda Bitcoin caiu temporariamente para a faixa dos US$ 44 mil no dia 22, mas se recuperou acentuadamente nas primeiras horas do dia 23, voltando à faixa dos US$ 49 mil pela primeira vez em cerca de duas semanas. No momento em que este artigo foi escrito, o valor estava em torno de US$ 48 mil. Acredita-se que a alta desta vez tenha sido bem recebida devido à publicação de um artigo de pesquisa pela empresa americana de desenvolvimento de IA Anthropic sobre o fortalecimento da resistência quântica do Bitcoin.",
    "lead_pt": "*Este relatório é um artigo que o analista de criptomoedas Virtual NISHI (@Nishi8maru) escreveu para o CoinPost. Relatório do mercado de criptomoedas (escrito em 23/12 às 9h) Colaborador: NISHI Virtual, analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e os Bastidores das Criptomoedas\".",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -188,10 +188,10 @@
    "published": "2026-12-22T21:55:38Z",
    "title_orig": "ビットコイン価格9%急騰し一時4万9000ドルに、アンソロピックの耐量子暗号技術の分析を受け",
    "summary_orig": "アンソロピックがビットコインの量子対策案を分析した研究ノートを公開した。日常用の署名を無効にすると決済チャネルの資金を凍結される恐れがある一方、回避する設計と、分けて受け取った資金をまとめて使う取引を約90％縮小する案も示した。",
-   "lead_orig": "この記事のポイントアンソロピックが資金凍結を防ぐ設計を提案署名を1つにまとめ、複数資金の支払いを縮小量子対策案の分析アンソロピックは23日、ビットコインの量子コンピュータ対策案を分析した研究ノートを公開した。",
+   "lead_orig": "この記事のポイントアンソロピックが量子対策案の安全性を一部証明資金凍結を防ぐ設計と取引データの縮小案も提示量子対策案の分析アンソロピックは23日、ビットコインの量子コンピュータ対策案を分析した研究ノートを公開した。",
    "title_pt": "O preço do Bitcoin disparou 9%, chegando a US$ 49 mil, após a análise da tecnologia de criptografia resistente a computação quântica da Anthropic.",
    "summary_pt": "A Anthropic publicou uma nota de pesquisa analisando propostas de medidas quânticas para o Bitcoin. Embora exista o risco de congelamento dos fundos do canal de pagamento se as assinaturas de uso diário forem desativadas, também foram apresentadas propostas para um design que evite isso e para reduzir em cerca de 90% as transações que usam conjuntamente fundos recebidos separadamente.",
-   "lead_pt": "Pontos-chave deste artigo A Anthropic propõe um design para evitar o congelamento de fundos e sugere a unificação de assinaturas para reduzir pagamentos múltiplos. Análise de propostas de medidas contra computadores quânticos No dia 23, a Anthropic publicou uma nota de pesquisa analisando propostas de medidas contra computadores quânticos para o Bitcoin.",
+   "lead_pt": "Pontos-chave deste artigo A Anthropic comprovou parcialmente a segurança da proposta de medidas de proteção contra computadores quânticos. Também apresentou um design para evitar o congelamento de fundos e uma proposta de redução dos dados de transações. Análise da proposta de medidas de proteção contra computadores quânticos No dia 23, a Anthropic publicou uma nota de pesquisa analisando a proposta de medidas de proteção contra computadores quânticos para o Bitcoin.",
    "explain_pt": "O preço do Bitcoin subiu 9%, atingindo US$ 49 mil, depois que a Anthropic divulgou uma análise sobre tecnologias de criptografia que resistem a computadores quânticos. A empresa propôs um novo design para evitar que fundos fiquem bloqueados e sugeriu unificar assinaturas, reduzindo em cerca de 90% pagamentos múltiplos.",
    "explain_v": 4,
    "roundup": false,
