@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T04:01:55.306603Z",
+ "updated_at": "2026-12-23T05:01:18.263051Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7bef41de87a9",
+   "url": "https://coinpost.jp/?p=753204",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-23T04:34:45Z",
+   "title_orig": "「失敗許されぬ急務」、米下院超党派が仮想通貨含む金融業界に量子対策の即時着手を要請",
+   "summary_orig": "米下院の超党派4議員が、量子コンピュータに備えた暗号技術への即時移行を金融業界に求めた。書簡は仮想通貨の4団体にも送られた。AIの急速な進歩で対応が急がれる背景と、ビットコインなどの対策状況を伝える。",
+   "lead_orig": "この記事のポイント米下院4議員の書簡、仮想通貨4団体にも送付暗号技術の移行「失敗許されぬ任務」と位置づけ金融界に量子対策要請米下院の金融サービス委員会と情報特別委員会を率いる超党派の4議員は22日、金融業界に書簡を送り、量子コンピュータでも破られにくい「耐量子暗号技術（post-quantumcryptography）」へ直ちに移行するよう求めた。",
+   "title_pt": "\"Uma tarefa urgente que não admite falhas\": grupo bipartidário da Câmara dos Representantes dos EUA pede que o setor financeiro, incluindo o de criptomoedas, adote imediatamente medidas contra a computação quântica",
+   "summary_pt": "Quatro congressistas dos EUA, de ambos os partidos, pediram ao setor financeiro que fizesse a transição imediata para tecnologias de criptografia preparadas para computadores quânticos. A carta também foi enviada a quatro entidades do setor de criptomoedas. Apresentamos o contexto que torna urgente a resposta ao rápido avanço da IA, além de informações sobre as medidas tomadas em relação ao Bitcoin e outros ativos.",
+   "lead_pt": "Pontos-chave deste artigo Quatro membros da Câmara dos Representantes dos EUA enviaram uma carta a quatro organizações de criptomoedas. A transição para a tecnologia de criptografia foi descrita como uma \"missão sem margem para erros\". O setor financeiro foi solicitado a adotar medidas contra a computação quântica. No dia 22, quatro membros bipartidários da Câmara dos Representantes dos EUA, que lideram o Comitê de Serviços Financeiros e o Comitê Seletivo de Inteligência, enviaram uma carta ao setor financeiro solicitando a transição imediata para a \"criptografia pós-quântica\", que é difícil de ser decifrada mesmo por computadores quânticos.",
+   "roundup": false,
+   "explain_pt": "Quatro congressistas dos EUA, de partidos diferentes, enviaram uma carta a quatro empresas de criptomoedas pedindo que mudem imediatamente para sistemas de criptografia que resistam a computadores quânticos. Eles chamaram a ação de \"missão sem margem para erros\".",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "1797243922d2",
+   "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-23T04:07:23Z",
+   "title_orig": "Governments take services offline as AI hackers threaten Christmas",
+   "summary_orig": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+   "lead_orig": "",
+   "title_pt": "Governos colocam serviços offline enquanto hackers de IA ameaçam o Natal",
+   "summary_pt": "As autoridades da Austrália, da Suíça e do Japão estão restringindo o acesso a serviços online devido à preocupação de que hackers possam se aproveitar da redução do número de funcionários durante as festas de fim de ano.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Autoridades da Austrália, Suíça e Japão decidiram limitar o acesso a serviços online porque temem que hackers usando IA aproveitem a menor equipe de suporte durante o Natal.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "ea547a116898",
    "url": "https://coinpost.jp/?p=753317",
@@ -24,9 +62,9 @@
    "title_pt": "Remix Point compra mais 8,09 BTC por 60 milhões de ienes",
    "summary_pt": "No dia 23, a Remixpoint anunciou que comprou mais 8,09 BTC por 60 milhões de ienes. O preço médio de aquisição por unidade foi de 7.414.600 ienes. A aquisição foi realizada com base no limite de compra de 500 milhões de ienes, elevando o valor acumulado para 390 milhões de ienes. Também foram informados o saldo restante do limite e a operação de empréstimo dos Bitcoins mantidos.",
    "lead_pt": "Pontos-chave deste artigo: Valor de aquisição dentro do limite de 500 milhões de ienes, totalizando 390 milhões de ienes, com um preço médio de aquisição de 7.414.600 ienes; limite de compra de 500 milhões de ienes, cerca de 0,5% menor do que no dia anterior, com 78% utilizado. A Remix Point anunciou no dia 23 que comprou mais 60 milhões de ienes em Bitcoin (BTC). A quantidade adquirida foi de 8,09214252 BTC, com um preço médio de aquisição de 7.414.600 ienes. A divulgação da compra adicional ocorreu pelo segundo dia consecutivo, após a do dia 22.",
-   "roundup": false,
    "explain_pt": "A Remix Point comprou 8,09 bitcoins gastando 60 milhões de ienes, dentro de um limite de compra de 500 milhões de ienes. O preço médio pago foi de 7.414.600 ienes por bitcoin. A compra aumentou o total gasto para 390 milhões de ienes e ainda resta parte do limite disponível.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +81,8 @@
    "title_pt": "A filial irlandesa da Binance terá lucro antes de impostos de mais de ¥ 480 bilhões em 2025, cerca de duas vezes o da Coinbase",
    "summary_pt": "A Binance, exchange de criptomoedas, apresentou seu relatório anual de imposto de renda corporativo para 2025. O lucro antes dos impostos da empresa irlandesa foi de aproximadamente 484,7 bilhões de ienes, o que equivale a cerca do dobro do lucro da Coinbase.",
    "lead_pt": "Destaques deste artigo Divulgação de informações devido às novas obrigações de relatório da UE Número de funcionários também será divulgado Divulgação de informações da Binance A Binance, que opera uma das maiores exchanges de criptomoedas (moedas virtuais), apresentou no dia 18 seu relatório anual de imposto de renda jurídico para 2025. A controladora final é a \"Binance (Services) Holdings\", cujo país de registro é indicado como a Irlanda.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -61,8 +99,8 @@
    "title_pt": "Previsão do Bitcoin para 2027: até quanto o preço do BTC vai subir? O que dizem os especialistas",
    "summary_pt": "O Bitcoin finalmente conseguirá se recuperar no novo ano? Três especialistas apontam as oportunidades e os riscos para as criptomoedas em 2027. Suas previsões provavelmente surpreenderão muitos investidores.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -79,9 +117,9 @@
    "title_pt": "Um ano após a posse do presidente Selig da CFTC dos EUA, esforços em relação às regras para futuros perpétuos, mercados de previsão e criptomoedas",
    "summary_pt": "O presidente da CFTC dos EUA, Rostin Behnam, explicou seus esforços até o momento para promover a inovação, incluindo futuros perpétuos, mercados de previsão e o desenvolvimento de um quadro regulatório para criptomoedas, antes de completar um ano no cargo.",
    "lead_pt": "Os pontos principais deste artigo são: A política de estabelecer regulamentações que promovam a inovação. Enquanto a Lei de Clarificação ainda não foi aprovada, o presidente Selig está trabalhando no estabelecimento de regras para as criptomoedas. O presidente Michael Selig da Comissão de Negociação de Futuros de Commodities dos EUA (CFTC) completou um ano em seu cargo no dia 22 e escreveu um artigo para o jornal americano Washington Examiner, afirmando que, para proteger a força dos mercados financeiros dos EUA, é necessário manter as abordagens tradicionais...",
-   "roundup": false,
    "explain_pt": "Rostin Behnam, presidente da CFTC dos EUA, contou que está trabalhando para criar regras que incentivem a inovação em futuros perpétuos, mercados de previsão e criptomoedas, embora a Lei de Clarificação ainda não tenha sido aprovada.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -987,25 +1025,6 @@
    "coin": null
   },
   {
-   "id": "1093943b11f9",
-   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-22T11:40:44Z",
-   "title_orig": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "summary_orig": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
-   "lead_orig": "",
-   "title_pt": "A principal empresa de tesouraria de Bitcoin da Coreia do Sul planeja vender todo o seu Bitcoin",
-   "summary_pt": "A Bitmax, da Coreia do Sul, planeja converter todo o seu Bitcoin em USDT, citando a incerteza sobre a recuperação do Bitcoin no curto prazo.",
-   "lead_pt": null,
-   "explain_pt": "A Bitmax, principal gestora de tesouraria de Bitcoin da Coreia do Sul, decidiu vender todo o Bitcoin que possui e trocar por USDT (stablecoin atrelada ao dólar) por causa da incerteza na recuperação do preço da moeda no curto prazo. Essa venda em massa pode influenciar o preço do Bitcoin e mostra cautela de grandes investidores institucionais.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "a4eb25abdaa4",
    "url": "https://www.btc-echo.de/news/100-prozent-zustimmung-aptos-aktiviert-quantenresistente-signaturen-242893/",
    "source": "BTC-ECHO",
@@ -1118,25 +1137,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "67730699b6ba",
-   "url": "https://www.btc-echo.de/news/bitmine-erreicht-sein-grosses-ziel-fuenf-prozent-aller-eth-in-der-hand-eines-konzerns-242880/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-22T08:20:59Z",
-   "title_orig": "Bitmine erreicht sein großes Ziel: Fünf Prozent aller ETH in der Hand eines Konzerns",
-   "summary_orig": "Mit seinen ETH kassiert Bitmine laufende Staking-Erträge. Gleichzeitig fährt Tom Lee die Aktienrückkäufe stark zurück.",
-   "lead_orig": "",
-   "title_pt": "A Bitmine alcança seu grande objetivo: cinco por cento de todos os ETH nas mãos de uma empresa",
-   "summary_pt": "Com seus ETHs, a Bitmine recebe rendimentos contínuos de staking. Ao mesmo tempo, Tom Lee está reduzindo drasticamente os recompras de ações.",
-   "lead_pt": null,
-   "explain_pt": "A Bitmine passou a controlar cerca de cinco por cento de todo o Ether existente, ganhando rendimentos ao deixar as moedas travadas (staking) para ajudar a rede. Tom Lee, por sua vez, está cortando drasticamente a recompra de ações da sua empresa. Ambos os movimentos podem influenciar como investidores veem a participação de grandes players no mercado de criptomoedas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
