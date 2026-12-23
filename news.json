@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:18:43.391477Z",
+ "updated_at": "2026-12-23T02:01:34.084146Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "617cd331974b",
+   "url": "https://coinpost.jp/?p=753284",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-23T01:28:30Z",
+   "title_orig": "JPYC、シリーズB累計約66億円に 米ペガサス・テックが新規出資",
+   "summary_orig": "JPYC株式会社がシリーズBの追加調達を発表し、累計額は約66億円となった。米ペガサス・テック・ベンチャーズが新たに出資。円建てステーブルコインJPYCの累計発行額は130億円を超え、海外取引所や訪日客の免税還付にも用途が広がる。",
+   "lead_orig": "この記事のポイントピッチ大会での「ALHD賞」受賞が出資のきっかけ累計発行額は5月の25億円超から130億円超に拡大シリーズBの累計調達額は約66億円電子決済手段型ステーブルコイン「JPYC」を発行するJPYC株式会社は23日、シリーズBラウンドで追加の資金調達を実施したと発表した。同ラウンドの累計調達額は約66億円となった。",
+   "title_pt": "JPYC completa rodada Série B com cerca de 66 bilhões de ienes após novo investimento da Pegasus Tech dos EUA",
+   "summary_pt": "JPYC anunciou a captação adicional na Série B, totalizando cerca de 66 bilhões de ienes. A Pegasus Tech Ventures dos EUA investiu. A stablecoin JPYC já tem emissão acima de 130 bilhões de ienes, ampliando seu uso em exchanges internacionais e reembolso de impostos para visitantes.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A JPYC, empresa que emite a stablecoin JPYC (moeda digital atrelada ao dólar), recebeu um novo investimento da Pegasus Tech Ventures, dos EUA, completando a rodada Série B com cerca de 66 bilhões de ienes arrecadados no total. A emissão da stablecoin já ultrapassa 130 bilhões de ienes, o que amplia seu uso em bolsas estrangeiras e no reembolso de impostos para turistas no Japão.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "01164735b5d8",
    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -62,7 +81,7 @@
    "title_pt": "O Bitcoin vai se recuperar e chegar a US$ 50 mil? Opções no valor de cerca de US$ 9,4 bilhões expiram no Natal | Virtual NISHI",
    "summary_pt": "A criptomoeda Bitcoin caiu temporariamente para a faixa dos US$ 44 mil no dia 22, mas se recuperou acentuadamente nas primeiras horas do dia 23, voltando à faixa dos US$ 49 mil pela primeira vez em cerca de duas semanas. No momento em que este artigo foi escrito, o valor estava em torno de US$ 48 mil. Acredita-se que a alta desta vez tenha sido bem recebida devido à publicação de um artigo de pesquisa pela empresa americana de desenvolvimento de IA Anthropic sobre o fortalecimento da resistência quântica do Bitcoin.",
    "lead_pt": "*Este relatório é um artigo que o analista de criptomoedas Virtual NISHI (@Nishi8maru) escreveu para o CoinPost. Relatório do mercado de criptomoedas (escrito em 23/12 às 9h) Colaborador: NISHI Virtual, analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e os Bastidores das Criptomoedas\".",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -1115,25 +1134,6 @@
    "title_pt": "Pantera analisa que o mercado de criptomoedas está próximo do \"pico do medo\" e que há possibilidade de queda adicional",
    "summary_pt": "Em uma carta aos investidores de dezembro, a Pantera Capital afirmou que o mercado de criptomoedas está próximo do \"pico do medo\" em relação às preocupações de que a IA possa quebrar a criptografia. Também foi mencionada a possibilidade de uma queda ainda maior nos preços. A seguir, organizamos os argumentos da empresa sobre as três ameaças e a transição para a criptografia resistente a ataques quânticos.",
    "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "03dce126d2ad",
-   "url": "https://coinpost.jp/?p=753093",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T06:30:39Z",
-   "title_orig": "米司法省、仮想通貨投資詐欺に関連する48のウェブドメインを閉鎖",
-   "summary_orig": "米司法省は、仮想通貨のポンジ・スキームに使われたとされる48ドメインを閉鎖した。勧誘の仕組みや約20％の出金手数料など、手口と危険信号を解説する。",
-   "lead_orig": "この記事のポイントポンジスキーム「Vantapeak」など取り締まり米国外の詐欺グループが運営投資詐欺のウェブドメイン閉鎖米司法省の「詐欺センター・ストライクフォース」は21日、「POWealthSharing」および「Vantapeak」と称する、暗号資産（仮想通貨）を利用したポンジスキーム（ネズミ講の一種）に使用されていた48のウェブドメインを閉鎖…",
-   "title_pt": "Departamento de Justiça dos EUA fecha 48 domínios de sites relacionados a golpes de investimento em criptomoedas",
-   "summary_pt": "O Departamento de Justiça dos Estados Unidos fechou 48 domínios supostamente usados em esquemas de pirâmide envolvendo criptomoedas. Explicamos os métodos utilizados e os sinais de alerta, como o esquema de recrutamento e a taxa de saque de aproximadamente 20%.",
-   "lead_pt": "O ponto principal deste artigo é que o Departamento de Justiça dos Estados Unidos fechou os domínios de sites de golpes de investimento operados por grupos fraudulentos fora dos EUA, como o esquema de pirâmide \"Vantapeak\". No dia 21, a \"Força-Tarefa de Combate a Fraudes\" do Departamento de Justiça dos Estados Unidos fechou 48 domínios de sites usados em esquemas de pirâmide envolvendo criptomoedas (moedas virtuais), conhecidos como \"POWealthSharing\" e \"Vantapeak\"...",
-   "explain_pt": "O Departamento de Justiça dos EUA fechou 48 domínios usados em esquemas de pirâmide que prometiam ganhos em criptomoedas. O fechamento impede que esses sites continuem enganando investidores.",
-   "explain_v": 4,
    "roundup": false,
    "category": "mercado",
    "coin": null
