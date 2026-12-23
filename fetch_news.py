@@ -359,7 +359,8 @@ Regras de linguagem:
 - Português do Brasil, frases curtas e diretas, de 2 a 4 frases, no máximo 75 palavras.
 - Evite jargão. Se um termo técnico for indispensável, explique-o na hora, entre vírgulas ou parênteses.
   Exemplos: mainnet = "a versão oficial da rede, com dinheiro de verdade"; staking = "deixar moedas travadas para ajudar
-  a rede e ganhar uma recompensa"; vault = "um cofre digital"; stablecoin = "moeda digital atrelada ao dólar".
+  a rede e ganhar uma recompensa"; vault = "um cofre digital"; stablecoin = "moeda digital que acompanha o valor de uma
+  moeda comum" (diga qual só se o texto disser: pode ser o dólar, o iene, o euro...).
 - Pode usar uma comparação do cotidiano quando ajudar (cofre, banco, chave de casa).
 - Não repita o título e não comece com "A notícia" ou "Esta notícia".
 
@@ -378,6 +379,12 @@ Regras de fidelidade (as mais importantes):
   Palavras como "falta", "aguarda", "ainda precisa", "será", "em breve" mostram que a coisa ainda não vale.
   Errado: "O Congresso aprovou a proibição. A medida impede as apostas." Certo: "O Congresso aprovou a proibição,
   mas ela só passa a valer se o presidente Trump assinar."
+- Tradução com erro: "titulo", "resumo" e "abertura" foram traduzidos por máquina. Se eles se contradisserem em um nome,
+  número ou empresa, siga "titulo_original" e "resumo_original". Em japonês, 億 = 100 milhões (66億 = 6,6 bilhões).
+- Para quem é o conselho ou pedido: "as pessoas devem ter dinheiro em casa" não é "os bancos devem ter reservas".
+  Uma carta enviada a várias entidades, incluindo quatro de cripto, não foi enviada só a essas quatro.
+- Datas: ligue cada data ao seu próprio evento. Fim da votação, prazo e início da medida são coisas diferentes.
+- Dólares digitais são stablecoins, feitas por empresas; não são moedas digitais de bancos centrais.
 - Quando "so_titulo" for true, a notícia não tem resumo: escreva só 1 ou 2 frases explicando os termos e quem são
   as partes citadas no título, sem acrescentar nada sobre o que aconteceu além do que o título diz.
 
@@ -440,6 +447,56 @@ def unbrazil(text: str, country: str) -> str:
     return FISCO_RX.sub(lambda m: f"{prep.get((m.group(1) or '').lower(), '')} fisco {adj}".strip(), text)
 
 
+# Em japonês, 億 vale 100 milhões. O tradutor às vezes lê como "bilhão" e o valor sai 10 vezes maior (66億 = 6,6 bilhões).
+OKU_RX = re.compile(r"(?<![\d,.兆])(\d[\d,]*(?:\.\d+)?)\s*億(?!\d)")
+# Nomes que o tradutor costuma trocar: (como está no original, o que sai errado, o certo). Para incluir outro, copie uma linha.
+NAME_FIXES = [
+    (r"ビットマイン", r"\bBitmain\b", "Bitmine"),                     # a Bitmain (fabricante) se escreve ビットメイン
+    (r"セリグ|\bSelig\b", r"\b(?:Rostin\s+)?Behnam\b", "Michael Selig"),   # presidente da CFTC; Behnam é o anterior
+]
+
+
+def pt_amount(value: float) -> str:
+    n, one, many = (value / 1e9, "bilhão", "bilhões") if value >= 1e9 else (value / 1e6, "milhão", "milhões")
+    return f"{n:.10g}".replace(".", ",") + f" {one if n < 2 else many}"
+
+
+def fix_translation(text: str, original: str) -> str:
+    """Corrige erros conhecidos do tradutor, comparando com o texto original."""
+    if not text or not original:
+        return text
+    amounts = [float(n.replace(",", "")) for n in OKU_RX.findall(original)]
+    right = {round(n / 10, 6) for n in amounts}        # valores corretos, em bilhões
+    for n in sorted(set(amounts), reverse=True):
+        if n in right:                                 # o mesmo número também aparece certo: não dá para saber qual é
+            continue
+        plain = f"{n:.10g}"
+        forms = {plain.replace(".", ",")}
+        if n >= 1000 and n == int(n):
+            forms.add(f"{int(n):,}".replace(",", "."))
+        rx = r"(?<![\d.,])(?:" + "|".join(map(re.escape, forms)) + r")\s+(?:bilhões|bilhão)\b"
+        text = re.sub(rx, pt_amount(n * 1e8), text)
+    for orig_rx, wrong_rx, name in NAME_FIXES:
+        if re.search(orig_rx, original) and not re.search(rf"{wrong_rx}", original):
+            text = re.sub(wrong_rx, name, text)
+    return text
+
+
+def original_text(it) -> str:
+    return " ".join(filter(None, [it["title_orig"], it["summary_orig"], it.get("lead_orig")]))
+
+
+def contradicts(text: str, source: str) -> bool:
+    """Erros de sentido que a IA já cometeu: moeda atrelada ao dólar quando é ao iene, e "moeda de banco central"
+    quando a notícia fala de dólares digitais (stablecoins)."""
+    if re.search(r"円建て|円連動|日本円ステーブル|\byen[- ](?:pegged|backed|denominated)", source, re.I) \
+            and re.search(r"(?:atrelad|vinculad|lastread)\w*\s+ao\s+dólar", text, re.I):
+        return True
+    return bool(re.search(r"(?:moedas?|dinheiro) digita(?:l|is) (?:de|dos|do) bancos? centra", text, re.I)
+                and not re.search(r"bancos? centra|central bank|\bCBDCs?\b|zentralbank|banques? centrale|中央銀行"
+                                  r"|euro digital|digital euro|digitale[rn]? euro|euro numérique|デジタルユーロ", source, re.I))
+
+
 # Notícia de algo que ainda não vale: o texto precisa deixar isso claro (futuro, condição ou etapa pendente)
 PENDING_RX = re.compile(r"\bfalta(m)? (apenas|só|somente)\b|\baguarda|ainda precisa|ainda depende|\bem breve\b|\bserá\b|\bserão\b"
                         r"|\bawait|still needs|pending|\bwill\b|\bsoon\b|\bwird\b|\bwerden\b|\bbald\b", re.I)
@@ -500,7 +557,8 @@ def explain(items):
                  "so_titulo": not ((it.get("summary_pt") or it["summary_orig"]).strip() or (it.get("lead_pt") or "").strip()),
                  "traduzir": not it.get("title_pt"),
                  "titulo": it.get("title_pt") or it["title_orig"], "resumo": it.get("summary_pt") or it["summary_orig"],
-                 "abertura": it.get("lead_pt") or it.get("lead_orig") or "", "titulo_original": it["title_orig"]} for it in batch]
+                 "abertura": it.get("lead_pt") or it.get("lead_orig") or "", "titulo_original": it["title_orig"],
+                 "resumo_original": "" if it["lang"] == "pt" else it["summary_orig"]} for it in batch]
         raw = ask_ai([{"role": "system", "content": EXPLAIN_PROMPT},
                       {"role": "user", "content": json.dumps({"noticias": news}, ensure_ascii=False)}])
         if raw is None:
@@ -516,23 +574,26 @@ def explain(items):
                 t_pt, s_pt = str(a.get("titulo_pt") or "").strip(), str(a.get("resumo_pt") or "").strip()
                 ok = lambda pt, orig: pt and len(pt) <= 3 * len(orig) + 40 and not (digits(pt) - digits(orig))
                 if ok(t_pt, it["title_orig"]):
-                    it["title_pt"] = unbrazil(t_pt, it["country"])
+                    it["title_pt"] = fix_translation(unbrazil(t_pt, it["country"]), original_text(it))
                     if it["summary_orig"] and ok(s_pt, it["summary_orig"]):
-                        it["summary_pt"] = unbrazil(s_pt, it["country"])
+                        it["summary_pt"] = fix_translation(unbrazil(s_pt, it["country"]), original_text(it))
                     translated += 1
                     src["titulo"], src["resumo"] = it["title_pt"], it.get("summary_pt") or it["summary_orig"]
                 if not it.get("title_pt"):              # sem tradução válida, a explicação também fica para depois
                     it["explain_fail"] = it.get("explain_fail", 0) + 1
                     continue
             text = re.sub(r"\s+", " ", answers.get(it["id"], "")).strip()
+            text = fix_translation(text, original_text(it))
             if it["id"] in answers and not text:          # a IA achou a notícia vaga demais: fica sem explicação
                 it["explain_fail"] = 3
                 continue
             if SPEC_RX.search(f'{it["title_orig"]} {src["titulo"]}') and not SPEC_OK_RX.search(text):
                 text = ""                                 # especulação contada como fato: descarta
             source = " ".join(str(v) for k, v in src.items() if k not in ("id", "so_titulo", "traduzir"))
-            original = " ".join(filter(None, [it["title_orig"], it["summary_orig"], it.get("lead_orig")]))
+            original = original_text(it)
             invented = digits(text) - digits(source)
+            if contradicts(text, f"{source} {original}"):
+                invented = True
             brazil = it["country"] != "br" and BR_RX.search(text) and not BR_RX.search(original)
             if src["so_titulo"] and len(text) > 320:      # sem resumo: texto curto, para não inventar
                 invented = True
@@ -736,7 +797,7 @@ def main():
         if it["lang"] != "pt":
             for k in ("title_pt", "summary_pt", "lead_pt"):
                 if it.get(k):
-                    it[k] = unbrazil(it[k], it["country"])
+                    it[k] = fix_translation(unbrazil(it[k], it["country"]), original_text(it))
 
     for it in items:                    # resumões do dia vão para Análises, não para a lista de notícias
         it["roundup"] = bool(ROUNDUP_RX.search(it["title_orig"]))
