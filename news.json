@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:50:23.565770Z",
+ "updated_at": "2026-12-23T09:01:18.529617Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "52d4ea10a814",
+   "url": "https://coinpost.jp/?p=753369",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-23T08:13:35Z",
+   "title_orig": "アセマネOne、日本のETFトークン化を検討 米オンドと覚書",
+   "summary_orig": "アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。",
+   "lead_orig": "この記事のポイント日米の居住者は対象外、海外投資家への提供を目指す日経は2027年中の販売予定と報道、発表に時期の記載なし日本のETFをブロックチェーンへアセットマネジメントOne（以下、アセマネOne）は23日、米オンド・ファイナンス（OndoFinance、以下オンド）と、ETF（上場投資信託）等のトークン化に向けた協業の覚書を結んだと発表した。",
+   "title_pt": "Asset Management One considera tokenizar ETFs japoneses e assina memorando de entendimento com a Ondo dos EUA",
+   "summary_pt": "A Asset Management One assinou um memorando de entendimento com a Ondo Finance dos EUA e está considerando a tokenização de ETFs e outros ativos que gerencia. O objetivo é usar uma blockchain pública para oferecer ETFs japoneses a residentes fora do Japão e dos Estados Unidos. Os ativos-alvo e a data de início ainda não foram divulgados.",
+   "lead_pt": "Pontos-chave deste artigo Os residentes no Japão e nos Estados Unidos não são elegíveis. O Nikkei, que visa oferecer o produto a investidores estrangeiros, informou que planeja lançá-lo em 2027. Não há menção à data do lançamento no comunicado. A Asset Management One (doravante denominada \"Asset Management One\"), que está trabalhando para integrar ETFs japoneses à blockchain, anunciou no dia 23 que assinou um memorando de entendimento com a Ondo Finance (doravante denominada \"Ondo\") para colaborar na tokenização de ETFs (fundos de investimento negociados em bolsa) e outros produtos.",
+   "roundup": false,
+   "explain_pt": "A Asset Management One assinou um memorando de entendimento com a Ondo Finance, dos EUA, para estudar a tokenização de ETFs japoneses e outros ativos que administra. Eles querem usar uma blockchain pública e oferecer esses ETFs a investidores que moram fora do Japão e dos Estados Unidos. Ainda não foram divulgados quais ativos serão incluídos nem a data de início.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "dc4915e271c6",
+   "url": "https://www.btc-echo.de/news/ethereum-quantensicher-machen-diese-neun-unternehmen-schliessen-sich-zusammen-242936/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-23T08:00:00Z",
+   "title_orig": "Ethereum quantensicher machen: Diese neun Unternehmen schließen sich zusammen",
+   "summary_orig": "Wie viel Zeit bleibt Ethereum noch, um sich gegen Quantencomputer zu wappnen? Bitmine-Chef Tom Lee zeigt sich zuversichtlich und kündigt eine neue Allianz an.",
+   "lead_orig": "",
+   "title_pt": "Tornar o Ethereum resistente a ataques quânticos: estas nove empresas estão se unindo",
+   "summary_pt": "Quanto tempo ainda resta para o Ethereum se preparar contra os computadores quânticos? O CEO da Bitmine, Tom Lee, mostra-se confiante e anuncia uma nova aliança.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Nove empresas se juntaram para criar soluções que deixem o Ethereum resistente a ataques de computadores quânticos. O CEO da Bitmine, Tom Lee, disse que a aliança está avançando nessa direção.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "32ea2dc0f146",
    "url": "https://www.btc-echo.de/news/claude-laesst-bitcoin-explodieren-dieser-altcoin-legt-noch-staerker-zu-242938/",
@@ -24,9 +62,9 @@
    "title_pt": "O Bitcoin sobe após as notas de Claude: esta altcoin está subindo ainda mais",
    "summary_pt": "Durante semanas, os avanços na pesquisa de IA causaram incerteza no mercado de criptomoedas. Agora, novas publicações da Anthropic estão fazendo os preços subirem.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Anthropic divulgou novas notas sobre a IA Claude, e isso fez o preço do Bitcoin subir. Uma outra criptomoeda (altcoin) subiu ainda mais. O mercado reagiu porque as novidades de IA geram expectativa sobre seu impacto nas moedas digitais.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +81,9 @@
    "title_pt": "A Zcash Foundation e outros propõem o congelamento temporário do antigo pool \"Sapling\"",
    "summary_pt": "Dez organizações, incluindo a Fundação Zcash, anunciaram uma proposta para suspender todas as transações do antigo shielded pool \"Sapling\" a partir de 12 de janeiro de 2027. O escopo abrange menos de 1,5% do volume em circulação da criptomoeda ZEC. Informamos o motivo da suspensão, as medidas que os detentores devem tomar e a data da votação.",
    "lead_pt": "O foco deste artigo é menos de 1,5% do volume de circulação do ZEC. A votação para recomendar a transferência de fundos antes do prazo final vai até 5 de janeiro. A implementação também requer o consentimento dos mineradores. Foi proposta a suspensão de todas as transações do Sapling. Dez organizações, incluindo a Zcash Foundation, que apoia o desenvolvimento da criptomoeda Zcash (ZEC), anunciaram em 23 de dezembro, em um fórum oficial, uma proposta para suspender todas as transações do pool de blindagem desatualizado \"Sapling\" a partir de 12 de janeiro de 2027.",
-   "roundup": false,
    "explain_pt": "Dez organizações, entre elas a Zcash Foundation, propuseram congelar temporariamente o antigo pool \"Sapling\" a partir de 12 jan 2027. O objetivo é suspender todas as transações desse pool, que representa menos de 1,5 % do ZEC em circulação. Quem tem fundos lá precisa mover os tokens antes da data de votação, que vai até 5 jan.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -62,9 +100,9 @@
    "title_pt": "Por dentro da análise do Claude sobre as defesas quânticas do Bitcoin e as lacunas que ele encontrou",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Claude é uma inteligência artificial da Anthropic; o texto fala sobre sua análise das defesas quânticas do Bitcoin, que são proteções contra computadores quânticos, e dos pontos fracos que ele encontrou.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -100,9 +138,9 @@
    "title_pt": "O plano do Ethereum para sobreviver aos computadores quânticos favorece seus maiores stakers de ETH",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O plano do Ethereum para se proteger de computadores quânticos favorece quem tem mais ETH travado (stakers), que são usuários que deixam suas moedas bloqueadas para apoiar a rede e ganhar recompensas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -457,25 +495,6 @@
    "summary_pt": "A Anthropic publicou uma nota de pesquisa analisando propostas de medidas quânticas para o Bitcoin. Embora exista o risco de congelamento dos fundos do canal de pagamento se as assinaturas de uso diário forem desativadas, também foram apresentadas propostas para um design que evite isso e para reduzir em cerca de 90% as transações que usam conjuntamente fundos recebidos separadamente.",
    "lead_pt": "Pontos-chave deste artigo A Anthropic comprovou parcialmente a segurança da proposta de medidas de proteção contra computadores quânticos. Também apresentou um design para evitar o congelamento de fundos e uma proposta de redução dos dados de transações. Análise da proposta de medidas de proteção contra computadores quânticos No dia 23, a Anthropic publicou uma nota de pesquisa analisando a proposta de medidas de proteção contra computadores quânticos para o Bitcoin.",
    "explain_pt": "O preço do Bitcoin subiu 9%, atingindo US$ 49 mil, depois que a Anthropic divulgou uma análise sobre tecnologias de criptografia que resistem a computadores quânticos. A empresa propôs um novo design para evitar que fundos fiquem bloqueados e sugeriu unificar assinaturas, reduzindo em cerca de 90% pagamentos múltiplos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "32e2a52bd565",
-   "url": "https://coinpost.jp/?p=753201",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T21:20:34Z",
-   "title_orig": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
-   "summary_orig": "オンチェーン分析企業のグラスノードは、ビットコインが年末年始も4万1,000ドルから5万1,000ドルのレンジで推移するとみている。急落後に上抜けた過去例の半数は3カ月以内にレンジの下限を割り込んでおり、同社は焦らず待つ姿勢が適切だと述べた。",
-   "lead_orig": "この記事のポイントビットコインが4.1万ドルから5.1万ドルなら中立姿勢ステーブルコイン供給は30日で約40億ドル減年末年始のレンジ仮想通貨のビットコイン（BTC）は、12月5日に安値を付けた急落後、4万1,000ドルから5万1,000ドルのレンジで横ばいが続いている。",
-   "title_pt": "Preço do Bitcoin deve permanecer entre US$ 41 mil e US$ 51 mil durante o final e o início do ano – Relatório",
-   "summary_pt": "A Glassnode, empresa de análise on-chain, acredita que o Bitcoin continuará oscilando entre US$ 41 mil e US$ 51 mil no final do ano e no início do próximo. Metade dos casos anteriores em que o Bitcoin superou o limite superior após uma queda acentuada acabou caindo abaixo do limite inferior da faixa em até três meses. Por isso, a empresa afirmou que é aconselhável adotar uma postura de espera sem pressa.",
-   "lead_pt": "Pontos-chave deste artigo: Se o Bitcoin estiver entre US$ 41 mil e US$ 51 mil, a postura é neutra. A oferta de stablecoins diminuiu em cerca de US$ 4 bilhões em 30 dias. Faixa de preço do Bitcoin (BTC) no final do ano e início do ano seguinte. Após uma queda acentuada, o Bitcoin (BTC) atingiu seu preço mais baixo em 5 de dezembro e continua estável na faixa de US$ 41 mil a US$ 51 mil.",
-   "explain_pt": "A Glassnode, empresa de análise on‑chain, previu que o preço do Bitcoin deve ficar entre US$ 41 mil e US$ 51 mil no final deste ano e no início do próximo. A recomendação da empresa é manter uma postura neutra, sem pressa para comprar ou vender.",
    "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
@@ -1118,25 +1137,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "3110947fd2e2",
-   "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-para-us-45-mil-mas-analistas-alertam-para-risco-de-nova-queda-no-natal/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-22T10:55:36Z",
-   "title_orig": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
-   "summary_orig": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
-   "lead_orig": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
-   "title_pt": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
-   "summary_pt": "Criptomoeda resiste à queda das ações de tecnologia na Ásia, antes de dados de inflação nos EUA e vencimento de opções",
-   "lead_pt": "O Bitcoin (BTC) opera em leve alta nesta terça-feira (22), recuperando parte das perdas da véspera e resistindo à queda das ações de empresas de tecnologia na Ásia após a aprovação de novas restrições dos Estados Unidos às exportações de chips de inteligência artificial para a China. Nesta manhã, o Bitcoin tem alta de 0,1%, cotado a US$ 45.601 em 24 horas.",
-   "explain_pt": "O Bitcoin subiu ligeiramente, cotado em torno de US$ 45 mil, mas analistas avisam que pode cair novamente perto do Natal. Isso mostra que o preço da moeda ainda pode oscilar bastante, mesmo quando parece estável.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
