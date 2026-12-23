@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T02:01:34.084146Z",
+ "updated_at": "2026-12-23T03:01:49.184582Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1ed2fb7e0777",
+   "url": "https://coinpost.jp/?p=753269",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-23T02:45:35Z",
+   "title_orig": "米CFTCセリグ委員長就任1年、無期限先物・予測市場・仮想通貨ルールで取り組み",
+   "summary_orig": "米CFTCのセリグ委員長が就任1年を前に、無期限先物、予測市場、仮想通貨の制度整備など、イノベーション促進に関するこれまでの取り組みを説明した。",
+   "lead_orig": "この記事のポイントイノベーション促進する規制を整備する方針クラリティ法未成立のなか、仮想通貨ルールを整備へセリグ委員長が取り組みを説明米商品先物取引委員会（CFTC）のマイケル・セリグ委員長は22日、就任から1年を迎え、米メディアのワシントン・エグザミナーに寄稿し、米国の金融市場の強みを守るには従来の手法の維持だ…",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "617cd331974b",
    "url": "https://coinpost.jp/?p=753284",
@@ -24,9 +42,9 @@
    "title_pt": "JPYC completa rodada Série B com cerca de 66 bilhões de ienes após novo investimento da Pegasus Tech dos EUA",
    "summary_pt": "JPYC anunciou a captação adicional na Série B, totalizando cerca de 66 bilhões de ienes. A Pegasus Tech Ventures dos EUA investiu. A stablecoin JPYC já tem emissão acima de 130 bilhões de ienes, ampliando seu uso em exchanges internacionais e reembolso de impostos para visitantes.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A JPYC, empresa que emite a stablecoin JPYC (moeda digital atrelada ao dólar), recebeu um novo investimento da Pegasus Tech Ventures, dos EUA, completando a rodada Série B com cerca de 66 bilhões de ienes arrecadados no total. A emissão da stablecoin já ultrapassa 130 bilhões de ienes, o que amplia seu uso em bolsas estrangeiras e no reembolso de impostos para turistas no Japão.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1120,23 +1138,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "90ccc9f011e0",
-   "url": "https://coinpost.jp/?p=753159",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-22T07:00:36Z",
-   "title_orig": "パンテラ、仮想通貨相場が「恐怖のピーク」に近いと分析 一段安の可能性も",
-   "summary_orig": "パンテラ・キャピタルは12月の投資家向けレターで、AIが暗号技術を破るとの懸念について仮想通貨市場は「恐怖のピーク」に近いとの見方を示した。価格がさらに悪化する可能性にも言及。3つの脅威と耐量子暗号への移行を巡る同社の主張を整理する。",
-   "lead_orig": "この記事のポイントパンテラ、主要銘柄の署名への実用的な攻撃は未確認と説明最大の不確実性は脅威の到来と移行速度の差と指摘「恐怖のピーク」に近いと分析米仮想通貨投資会社パンテラ・キャピタル（PanteraCapital）は19日、12月の投資家向けレターをXで公開した。",
-   "title_pt": "Pantera analisa que o mercado de criptomoedas está próximo do \"pico do medo\" e que há possibilidade de queda adicional",
-   "summary_pt": "Em uma carta aos investidores de dezembro, a Pantera Capital afirmou que o mercado de criptomoedas está próximo do \"pico do medo\" em relação às preocupações de que a IA possa quebrar a criptografia. Também foi mencionada a possibilidade de uma queda ainda maior nos preços. A seguir, organizamos os argumentos da empresa sobre as três ameaças e a transição para a criptografia resistente a ataques quânticos.",
-   "lead_pt": "Os pontos-chave deste artigo são: A Pantera afirma que os ataques práticos às assinaturas de ativos importantes não foram confirmados. Ela aponta que a maior incerteza reside na diferença entre o surgimento da ameaça e a velocidade de transição. A Pantera analisa que estamos próximos do \"pico do medo\". A empresa de investimento em criptomoedas dos EUA, Pantera Capital, publicou no dia 19 sua carta aos investidores de dezembro no X.",
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }

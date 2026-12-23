@@ -1,1 +1,97 @@
-{"days":[{"date":"2026-12-21","intro":"O Bitcoin caiu para US$ 45 mil e caminha para fechar dois anos seguidos de queda pela primeira vez. Também foram notícia a soltura da esposa do \"Faraó dos Bitcoins\" e um vazamento de dados na Casa.","items":[{"text":"O preço do Bitcoin caiu para US$ 45 mil. A moeda perde quase 50% em 2026 e, se o ano fechar assim, terá dois anos seguidos de queda pela primeira vez na sua história.","id":"7e78f2648d75","url":"https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo-inedito-em-17-anos/","title":"Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos","source":"Portal do Bitcoin"},{"text":"A Justiça Federal do Rio soltou Mirelis Yoseline Diaz Zerpa, esposa do chamado \"Faraó dos Bitcoins\", e cancelou a exigência de entrega de senhas das carteiras.","id":"71377706aeca","url":"https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/","title":"Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin","source":"Livecoins"},{"text":"A Casa, provedora de carteiras de Bitcoin, alertou sobre risco de phishing após vazamento de e‑mails e detalhes de assinatura de clientes.","id":"40805418a925","url":"https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound","title":"A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes","source":"Cointelegraph"},{"text":"A BitGo, empresa que guarda Bitcoins para clientes, informou que mais de 80% deles já têm proteção contra computadores quânticos (um tipo novo de computador que no futuro poderia quebrar as chaves atuais).","id":"4853c074b944","url":"https://coinpost.jp/?p=753034","title":"BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica","source":"CoinPost"},{"text":"A Câmara dos Representantes dos EUA aprovou um projeto que proíbe apostas em mercados de previsão sobre guerras, assassinatos e mortes de pessoas. O Senado já tinha aprovado, e agora falta a decisão do presidente.","id":"9eaa8c6c8786","url":"https://coinpost.jp/?p=753051","title":"Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos","source":"CoinPost"}],"count":81,"generated_at":"2026-12-22T20:27:23+00:00"}]}
+{
+ "days": [
+  {
+   "date": "2026-12-22",
+   "intro": "O dia foi marcado por decisões judiciais de grande valor e por movimentos de grandes players no mercado de cripto.",
+   "items": [
+    {
+     "text": "Um juiz de Delaware manteve a decisão de US$ 100 milhões contra a Galaxy Digital no caso da BitGo.",
+     "id": "2b58cbffbfc5",
+     "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "A BitGo ganha uma decisão de US$ 100 milhões contra a Galaxy Digital por uma fusão fracassada",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A Laser Digital, subsidiária de criptomoedas da Nomura, suspendeu a maior parte das negociações devido a prejuízos consecutivos.",
+     "id": "60e07f7391a7",
+     "url": "https://coinpost.jp/?p=753096",
+     "title": "Laser Digital, subsidiária de criptomoedas da Nomura, suspende a maioria das negociações = Bloomberg",
+     "source": "CoinPost"
+    },
+    {
+     "text": "A rede Canton passou a aceitar o algoritmo de assinatura \"ML-DSA-65\", resistente a ataques de computadores quânticos, em sua mainnet.",
+     "id": "a0374546c719",
+     "url": "https://coinpost.jp/?p=753080",
+     "title": "A Canton torna a assinatura quântica resistente \"ML-DSA-65\" disponível para uso na rede principal",
+     "source": "CoinPost"
+    },
+    {
+     "text": "O Departamento de Justiça dos EUA fechou 48 domínios usados em esquemas de pirâmide que prometiam ganhos em criptomoedas.",
+     "id": "03dce126d2ad",
+     "url": "https://coinpost.jp/?p=753093",
+     "title": "Departamento de Justiça dos EUA fecha 48 domínios de sites relacionados a golpes de investimento em criptomoedas",
+     "source": "CoinPost"
+    },
+    {
+     "text": "A BitMax, corretora sul‑coreana, anunciou que venderá todos os seus 551,5 Bitcoins e os converterá em USDT.",
+     "id": "828db61cdf12",
+     "url": "https://coinpost.jp/?p=753142",
+     "title": "A BitMax da Coreia do Sul vende todos os seus Bitcoins e os converte em USDT",
+     "source": "CoinPost"
+    },
+    {
+     "text": "O Bitcoin subiu novamente, ultrapassando US$ 45 mil, enquanto bolsas asiáticas caíram após aprovação de lei americana sobre chips.",
+     "id": "a9ae26d17c9e",
+     "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O Bitcoin se recupera e ultrapassa US$ 45 mil enquanto as ações asiáticas caem devido ao projeto de lei dos EUA sobre chips",
+     "source": "Cointelegraph"
+    }
+   ],
+   "count": 63,
+   "generated_at": "2026-12-23T03:01:49+00:00"
+  },
+  {
+   "date": "2026-12-21",
+   "intro": "O Bitcoin caiu para US$ 45 mil e caminha para fechar dois anos seguidos de queda pela primeira vez. Também foram notícia a soltura da esposa do \"Faraó dos Bitcoins\" e um vazamento de dados na Casa.",
+   "items": [
+    {
+     "text": "O preço do Bitcoin caiu para US$ 45 mil. A moeda perde quase 50% em 2026 e, se o ano fechar assim, terá dois anos seguidos de queda pela primeira vez na sua história.",
+     "id": "7e78f2648d75",
+     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo-inedito-em-17-anos/",
+     "title": "Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos",
+     "source": "Portal do Bitcoin"
+    },
+    {
+     "text": "A Justiça Federal do Rio soltou Mirelis Yoseline Diaz Zerpa, esposa do chamado \"Faraó dos Bitcoins\", e cancelou a exigência de entrega de senhas das carteiras.",
+     "id": "71377706aeca",
+     "url": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/",
+     "title": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
+     "source": "Livecoins"
+    },
+    {
+     "text": "A Casa, provedora de carteiras de Bitcoin, alertou sobre risco de phishing após vazamento de e‑mails e detalhes de assinatura de clientes.",
+     "id": "40805418a925",
+     "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A BitGo, empresa que guarda Bitcoins para clientes, informou que mais de 80% deles já têm proteção contra computadores quânticos (um tipo novo de computador que no futuro poderia quebrar as chaves atuais).",
+     "id": "4853c074b944",
+     "url": "https://coinpost.jp/?p=753034",
+     "title": "BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica",
+     "source": "CoinPost"
+    },
+    {
+     "text": "A Câmara dos Representantes dos EUA aprovou um projeto que proíbe apostas em mercados de previsão sobre guerras, assassinatos e mortes de pessoas. O Senado já tinha aprovado, e agora falta a decisão do presidente.",
+     "id": "9eaa8c6c8786",
+     "url": "https://coinpost.jp/?p=753051",
+     "title": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
+     "source": "CoinPost"
+    }
+   ],
+   "count": 81,
+   "generated_at": "2026-12-22T20:27:23+00:00"
+  }
+ ]
+}
