@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:45:50.087961Z",
+ "updated_at": "2026-12-23T16:01:28.890710Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "12a1e341106c",
+   "url": "https://www.btc-echo.de/news/michael-saylor-die-sonne-wuerde-vergluehen-bevor-der-bitcoin-schluessel-nachgibt-242877/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-23T16:00:00Z",
+   "title_orig": "Michael Saylor: “Die Sonne würde verglühen, bevor der Bitcoin-Schlüssel nachgibt”",
+   "summary_orig": "Michael Saylor meldet sich in der Quanten-Debatte zu Wort. Mit seiner Rechnung will der Strategy-Gründer zeigen, warum Bitcoin-Anleger ruhig schlafen können.",
+   "lead_orig": "",
+   "title_pt": "Michael Saylor: “A luz do sol teria que acabar antes que a chave do Bitcoin cedesse”",
+   "summary_pt": "Michael Saylor entrou no debate sobre computadores quânticos. Com seus cálculos, o fundador da Strategy quer mostrar por que os investidores em Bitcoin podem ficar tranquilos.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Michael Saylor, fundador da Strategy, afirmou que mesmo se a energia do sol acabar, as chaves que protegem o Bitcoin ainda não seriam quebradas por computadores quânticos. Ele fez cálculos para mostrar que a criptomoeda continua segura contra essa tecnologia. Assim, ele quer tranquilizar quem tem Bitcoin, dizendo que não precisam se preocupar com esse risco agora.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "712ba6021948",
    "url": "https://livecoins.com.br/pagamentos-com-criptomoedas-saltam-24-em-2026-e-america-latina-lidera-o-avanco-segundo-binance-research/",
@@ -24,9 +43,9 @@
    "title_pt": "Pagamentos com criptomoedas saltam 24% em 2026, e América Latina lidera o avanço, segundo Binance Research",
    "summary_pt": "Binance Pay realiza 36 milhões de transações entre janeiro e novembro, 24% a mais do que no mesmo período do ano passado. América Latina cresce 69% e Brasil 113%",
    "lead_pt": "O Binance Pay processou mais de 36 milhões de pagamentos entre janeiro e novembro de 2026, um aumento de 24% na comparação com o mesmo período do ano passado. No mesmo período, o volume de pagamentos cresceu a um ritmo ainda mais acelerado de 56%. A América Latina impulsionou a alta com um salto de 69% em número de pagamentos, enquanto o Brasil registrou aumento de 113%.",
-   "roundup": false,
    "explain_pt": "A Binance Pay processou mais de 36 milhões de pagamentos entre janeiro e novembro de 2026, 24 % a mais que no mesmo período do ano passado. Na América Latina o número de pagamentos subiu 69 %, e no Brasil cresceu 113 %. O aumento mostra que mais gente está usando criptomoedas para pagar por bens e serviços.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "Sob ordem de Flávio Dino no STF, CVM e Banco Central unem forças para regular tokenização e criptomoedas",
    "summary_pt": "Ministro determinou prazo até 15 de janeiro de 2027 para fórum conjunto, enquanto Piloto DLT da CVM já testa oito redes com B3 e ABCripto",
    "lead_pt": "A Comissão de Valores Mobiliários ( CVM ) informou na terça-feira (22) que o Banco Central do Brasil (BCB) vai colaborar com o Grupo de Trabalho de Tokenização (GTT) da autarquia.",
-   "roundup": false,
    "explain_pt": "O ministro Flávio Dino pediu ao STF que a CVM e o Banco Central trabalhassem juntos para criar regras sobre tokenização e criptomoedas. Eles têm até 15 de janeiro de 2027 para montar um fórum conjunto. Já existe um piloto da CVM testando oito redes com a B3 e a ABCripto.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -62,9 +81,9 @@
    "title_pt": "O Bitcoin cai: a inflação nos EUA está em 3,8%",
    "summary_pt": "A inflação nos EUA permanece alta, em 3,8%, e o preço do Bitcoin cai ligeiramente. O que os novos dados do PCE significam para as taxas de juros?",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Nos Estados Unidos a inflação ficou em 3,8 %, um número ainda alto. Por causa disso, o preço do Bitcoin caiu um pouco. A notícia indica que a alta dos preços pode estar ligada ao medo de que o banco central aumente os juros para conter a inflação.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1115,25 +1134,6 @@
    "summary_pt": "A criptomoeda Hyperliquid pode se estabilizar ainda mais. Uma reversão de alta bem-sucedida ativaria os seguintes alvos de preço em relação ao gráfico.",
    "lead_pt": null,
    "explain_pt": "A Hyperliquid, uma moeda digital, está perto de um ponto de decisão que depende de um padrão de preço no gráfico. Se o preço subir de novo, isso pode disparar metas de valorização. Isso importa porque indica que a moeda pode ganhar mais estabilidade e atrair quem acompanha esses movimentos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "1416c29fba6f",
-   "url": "https://www.btc-echo.de/news/geplatzter-rekord-deal-galaxy-muss-100-millionen-us-dollar-an-bitgo-zahlen-242923/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-22T17:14:00Z",
-   "title_orig": "Geplatzter Rekord-Deal: Galaxy muss 100 Millionen US-Dollar an BitGo zahlen",
-   "summary_orig": "Nach vier Jahren Rechtsstreit gibt ein US-Gericht dem Krypto-Verwahrer BitGo recht. Für Galaxy Digital wird das teuer.",
-   "lead_orig": "",
-   "title_pt": "Acordo recorde fracassado: Galaxy deve pagar US$ 100 milhões à BitGo",
-   "summary_pt": "Após quatro anos de litígio, um tribunal dos EUA dá razão à custodiante de criptomoedas BitGo. Isso vai sair caro para a Galaxy Digital.",
-   "lead_pt": null,
-   "explain_pt": "Um tribunal dos EUA decidiu que a empresa Galaxy Digital deve pagar US$ 100 milhões à BitGo, que cuida de moedas digitais em um cofre online. A decisão vem depois de quatro anos de disputa judicial. Isso mostra que problemas legais podem custar caro e afetam a confiança em serviços que guardam criptomoedas.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
