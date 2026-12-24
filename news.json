@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:01:17.432042Z",
+ "updated_at": "2026-12-24T16:26:21.182802Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "81c3651b0fc6",
+   "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T16:01:02Z",
+   "title_orig": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "summary_orig": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+   "lead_orig": "",
+   "title_pt": "Os 10 principais momentos \"WTF\" da Decrypt no mundo das criptomoedas e da tecnologia em 2026",
+   "summary_pt": "De um escândalo de caso extraconjugal internacional que abalou Wall Street a agentes de IA que encontraram a religião e uma distribuição de Bitcoins no valor de US$ 43 bilhões, 2026 foi tudo menos um ano normal no setor de tecnologia.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Decrypt, site de notícias sobre cripto, reuniu os dez episódios mais inesperados que marcaram 2026, como escândalos e uma distribuição de bitcoins de US$ 43 bi. É só um resumo dos fatos mais curiosos do ano, sem indicar consequências.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "8278c12f343f",
+   "url": "https://www.btc-echo.de/news/ist-der-xrp-ledger-juenger-als-gedacht-validator-untersucht-die-netzwerkgeschichte-243040/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-24T16:00:00Z",
+   "title_orig": "Ist der XRP Ledger jünger als gedacht? Validator untersucht die Netzwerkgeschichte",
+   "summary_orig": "Ripple-Mitgründer Arthur Britto warnte im Quellcode davor, bestimmte Zahlen zu ändern. Einen Tag später tat er es selbst.",
+   "lead_orig": "",
+   "title_pt": "O XRP Ledger é mais novo do que se pensava? Um validador investiga o histórico da rede",
+   "summary_pt": "O cofundador da Ripple, Arthur Britto, alertou no código-fonte contra a alteração de determinados números. Um dia depois, ele mesmo o fez.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "7d531776e761",
    "url": "https://www.btc-echo.de/news/koennen-ki-agenten-ethereum-programmieren-experten-starten-den-grossen-haertetest-243028/",
@@ -24,7 +61,7 @@
    "title_pt": "Os agentes de IA conseguem programar em Ethereum? Especialistas iniciam o grande teste de resistência",
    "summary_pt": "A Fundação Ethereum testou 17 modelos de IA. No entanto, para o teste, os desenvolvedores tiveram que pensar em algo.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
@@ -1082,25 +1119,6 @@
    "coin": null
   },
   {
-   "id": "933e4bf57198",
-   "url": "https://www.btc-echo.de/news/49-prozent-gespendet-scheich-verlaesst-trumps-krypto-firma-242992/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-23T14:10:00Z",
-   "title_orig": "49 Prozent gespendet: Scheich verlässt Trumps Krypto-Firma",
-   "summary_orig": "Ein Scheich aus den Emiraten gibt seine 49 Prozent an World Liberty Financial ab. Wer bekommt die Anteile und was steckt dahinter?",
-   "lead_orig": "",
-   "title_pt": "49% doados: xeique deixa empresa de criptomoedas de Trump",
-   "summary_pt": "Um xeique dos Emirados Árabes Unidos cede seus 49% à World Liberty Financial. Quem fica com as ações e o que está por trás disso?",
-   "lead_pt": null,
-   "explain_pt": "Um xeique dos Emirados Árabes Unidos entregou 49% das ações que tinha numa empresa de criptomoedas de Trump à World Liberty Financial. Quem recebe essas ações agora é a World Liberty Financial. O texto não explica o motivo da mudança.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "5c276d20e5d3",
    "url": "https://portaldobitcoin.uol.com.br/banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e-ativos-tokenizados/",
    "source": "Portal do Bitcoin",
@@ -1117,23 +1135,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "4f743fc3ef83",
-   "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T13:16:26Z",
-   "title_orig": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-   "summary_orig": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-   "lead_orig": "",
-   "title_pt": "Morning Minute: Claude chama o Zcash de \"a criptografia mais sofisticada de todos os tempos\"",
-   "summary_pt": "Como era de se esperar, o ZEC disparou com essa notícia, registrando um aumento de dois dígitos. O restante das criptomoedas seguiu seu rastro (pelo menos por um tempo).",
-   "lead_pt": null,
-   "roundup": true,
-   "category": "mercado",
    "coin": null
   }
  ]
