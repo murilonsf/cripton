@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:01:23.430920Z",
+ "updated_at": "2026-12-24T00:01:25.164514Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,25 @@
  ],
  "items": [
   {
+   "id": "161e8a23cdf2",
+   "url": "https://coinpost.jp/?p=753442",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-23T23:45:38Z",
+   "title_orig": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
+   "summary_orig": "プロジェクト・イレブンは、仮想通貨イーサリアムの規格ERC-20で発行されるトークンのAI・量子リスクを調べることができるツールを発表。初期分析の結果も説明した。",
+   "lead_orig": "この記事のポイントイーサリアムの対応だけでは不十分と指摘USDCやブラックロックのトークン化ファンドもリスクERC-20トークンの分析暗号資産（仮想通貨）のAI（人工知能）・量子セキュリティ企業プロジェクト・イレブンは22日、イーサリアム（ETH）の代替可能トークンの規格「ERC-20」で発行されるトークンの将来的なAI・量子リスク…",
+   "title_pt": "Risco quântico nas chaves de administrador de 80 tokens ERC-20, incluindo o USDT. O Project Eleven anuncia ferramenta de análise.",
+   "summary_pt": "O Project Eleven lançou uma ferramenta capaz de analisar os riscos de IA e quânticos dos tokens emitidos no padrão ERC-20 da criptomoeda Ethereum. Os resultados da análise inicial também foram explicados.",
+   "lead_pt": "Os pontos principais deste artigo são: A compatibilidade com o Ethereum por si só não é suficiente. O USDC e os fundos tokenizados da BlackRock também apresentam riscos. Análise de tokens ERC-20. A Project Eleven, uma empresa de IA (inteligência artificial) e segurança quântica para criptomoedas, apontou no dia 22 os futuros riscos de IA e quânticos dos tokens emitidos no padrão de tokens fungíveis \"ERC-20\" do Ethereum (ETH)...",
+   "roundup": false,
+   "explain_pt": "A Project Eleven, empresa de IA e segurança quântica, lançou uma ferramenta que verifica se chaves de administrador de tokens ERC-20 podem ser vulneráveis a ataques de computadores quânticos ou IA. A análise inicial mostrou riscos em 80 tokens, entre eles o USDT, USDC e fundos tokenizados da BlackRock. O texto não explica por que isso importa, apenas relata a ferramenta e os resultados.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
    "id": "75c0e46f16da",
    "url": "https://coinpost.jp/?p=753423",
    "source": "CoinPost",
@@ -19,14 +38,14 @@
    "lang": "ja",
    "published": "2026-12-23T22:50:34Z",
    "title_orig": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
-   "summary_orig": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radiu...",
+   "summary_orig": "米金融大手モルガン・スタンレーのストラテジストは、ビットコインの量子コンピュータ対策が、分散型の運営のためイーサリアムやソラナにやや後れていると述べた。デジタル資産の投資根拠は崩れないという。",
    "lead_orig": "この記事のポイントビットコインの課題は技術より合意形成と指摘デジタル資産の投資根拠、量子リスクでも崩れずと分析量子対策に遅れ量子コンピュータへの警戒が高まる中、仮想通貨ビットコイン（BTC）の対策は、他の主要ブロックチェーンより時間がかかる可能性がある。",
    "title_pt": "Bitcoin está um pouco atrás de outros ativos importantes em termos de medidas de proteção contra computação quântica devido à sua natureza descentralizada = Morgan Stanley",
-   "summary_pt": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radius...",
+   "summary_pt": "Um estrategista do Morgan Stanley, grande instituição financeira dos Estados Unidos, afirmou que as medidas do Bitcoin contra a computação quântica estão um pouco atrasadas em relação às da Ethereum e da Solana devido à sua operação descentralizada. Ele afirma que a lógica de investimento em ativos digitais permanece sólida.",
    "lead_pt": "Pontos-chave deste artigo O desafio do Bitcoin está mais no consenso do que na tecnologia. Aponta que a base de investimento em ativos digitais não se desmorona nem mesmo com o risco quântico. Analisa que, com o atraso nas medidas quânticas e o aumento da cautela em relação aos computadores quânticos, as medidas para o Bitcoin (BTC) podem levar mais tempo do que para outras blockchains importantes.",
-   "roundup": false,
    "explain_pt": "A Morgan Stanley apontou que o Bitcoin está um pouco atrás de outras criptomoedas na adoção de proteções contra computadores quânticos, porque sua rede é descentralizada. Isso significa que medidas para tornar o Bitcoin resistente a esses computadores podem demorar mais que nas blockchains mais centralizadas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +62,9 @@
    "title_pt": "Declaração do método de cálculo de ganhos e perdas com criptomoedas pode ser feita nos formulários de declaração de imposto de renda = Agência Nacional de Administração Tributária",
    "summary_pt": "A Agência Nacional de Administração Tributária do Japão revisou as Perguntas Frequentes sobre tributação de criptoativos. A partir do ano de 2026, as notificações e os pedidos de alteração de métodos de avaliação, como o método da média ponderada e o método da média móvel, poderão ser feitos por meio do preenchimento da declaração de imposto de renda simplificada (declaração azul) e do relatório de receitas e despesas.",
    "lead_pt": "O ponto deste artigo É possível solicitar a alteração do método de avaliação de criptoativos também na declaração de receitas e despesas. O objeto da solicitação é exclusivo para a declaração de imposto de renda a partir do ano de 2026. Não é necessário apresentar um formulário de notificação. No dia 23, o fisco japonês do Japão revisou as Perguntas Frequentes (FAQ) sobre tributação de criptoativos e esclareceu que a notificação do \"método de avaliação\" usado por pessoas físicas no cálculo de ganhos e perdas pode ser feita preenchendo a declaração de resultados do método de contabilidade simplificada (blue return) ou a declaração de receitas e despesas.",
-   "roundup": false,
    "explain_pt": "A Agência Nacional de Administração Tributária do Japão atualizou as perguntas frequentes e agora permite que pessoas físicas declarem, nos formulários de imposto de renda simplificado (declaração azul) ou no relatório de receitas e despesas, o método usado para calcular ganhos e perdas com cripto. Assim, mudar ou registrar o método de avaliação fica mais fácil a partir de 2026.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1113,23 +1132,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "7bef41de87a9",
-   "url": "https://coinpost.jp/?p=753204",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T04:34:45Z",
-   "title_orig": "「失敗許されぬ急務」、米下院超党派が仮想通貨含む金融業界に量子対策の即時着手を要請",
-   "summary_orig": "米下院の超党派4議員が、量子コンピュータに備えた暗号技術への即時移行を金融業界に求めた。書簡は仮想通貨の4団体にも送られた。AIの急速な進歩で対応が急がれる背景と、ビットコインなどの対策状況を伝える。",
-   "lead_orig": "この記事のポイント米下院4議員の書簡、仮想通貨4団体にも送付暗号技術の移行「失敗許されぬ任務」と位置づけ金融界に量子対策要請米下院の金融サービス委員会と情報特別委員会を率いる超党派の4議員は22日、金融業界に書簡を送り、量子コンピュータでも破られにくい「耐量子暗号技術（post-quantumcryptography）」へ直ちに移行するよう求めた。",
-   "title_pt": "\"Uma tarefa urgente que não admite falhas\": grupo bipartidário da Câmara dos Representantes dos EUA pede que o setor financeiro, incluindo o de criptomoedas, comece imediatamente a implementar medidas de proteção contra a computação quântica",
-   "summary_pt": "Quatro congressistas dos EUA, de ambos os partidos, pediram ao setor financeiro que faça a transição imediata para tecnologias de criptografia preparadas para computadores quânticos. A carta também foi enviada a quatro entidades do setor de criptomoedas. Apresentamos o contexto que torna urgente a necessidade de uma resposta ao rápido avanço da IA, além de informações sobre as medidas tomadas em relação ao Bitcoin e outros aspectos.",
-   "lead_pt": "Destaques deste artigo Quatro membros da Câmara dos Representantes dos EUA enviaram uma carta a quatro organizações de criptomoedas, descrevendo a transição para a criptografia como uma \"missão sem margem para erros\" e solicitando que o setor financeiro adote medidas de proteção contra a computação quântica. No dia 22, quatro membros bipartidários da Câmara dos Representantes dos EUA, que lideram o Comitê de Serviços Financeiros e o Comitê Seletivo de Inteligência, enviaram uma carta ao setor financeiro solicitando a transição imediata para a \"criptografia pós-quântica\", que é difícil de ser decifrada mesmo por computadores quânticos.",
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
