@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:01:12.101202Z",
+ "updated_at": "2026-12-24T10:01:17.428499Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3f7812ff0a6c",
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T09:08:08Z",
+   "title_orig": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "summary_orig": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin e ações asiáticas encontram ânimo natalino na trégua comercial entre EUA e China",
+   "summary_pt": "O Bitcoin e as ações asiáticas subiram após os Estados Unidos e a China terem prorrogado sua trégua comercial por seis meses, aliviando os temores de outra rodada de aumentos de tarifas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Os EUA e a China concordaram em manter a trégua comercial por mais seis meses. Com isso, o medo de novas tarifas diminuiu e o Bitcoin subiu, junto com ações de empresas asiáticas.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "2293190d38fe",
    "url": "https://www.btc-echo.de/news/usa-und-china-verlaengern-handelsfrieden-weihnachtsgeschenk-fuer-bitcoin-anleger-243014/",
@@ -24,7 +43,7 @@
    "title_pt": "EUA e China estendem a trégua comercial: um presente de Natal para os investidores de Bitcoin?",
    "summary_pt": "A inflação básica dos EUA sobe para o nível mais alto em três anos. Além disso, a disputa entre os EUA e a China sobre chips de IA permanece sem solução.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -1117,25 +1136,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "35151e460591",
-   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T11:00:00Z",
-   "title_orig": "How to survive a merry little crypto interrogation this Christmas",
-   "summary_orig": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-   "lead_orig": "",
-   "title_pt": "Como sobreviver a um pequeno e alegre interrogatório sobre criptomoedas neste Natal",
-   "summary_pt": "Quatro especialistas em criptomoedas ajudam a lidar com perguntas constrangedoras sobre perdas com Bitcoin, ameaças quânticas, Wall Street e apostas durante o jantar de Natal.",
-   "lead_pt": null,
-   "explain_pt": "Quatro especialistas em criptomoedas deram dicas para quem recebe perguntas embaraçosas sobre Bitcoin, risco de computadores quânticos, Wall Street e apostas durante o jantar de Natal. Eles explicam de forma simples como responder a cada assunto sem entrar em detalhes técnicos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
