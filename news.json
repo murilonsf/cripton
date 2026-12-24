@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T03:01:55.592480Z",
+ "updated_at": "2026-12-24T04:01:19.241329Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0b304f7dc29b",
+   "url": "https://coinpost.jp/?p=753512",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T03:30:48Z",
+   "title_orig": "ウクライナ大統領、仮想通貨の規制・課税法に署名 利益に原則23％",
+   "summary_orig": "ウクライナのゼレンスキー大統領が仮想通貨の規制・課税法に署名した。主な規定は2027年7月に施行予定で、個人の仮想通貨利益には原則23％が課税される。",
+   "lead_orig": "この記事のポイント主な規定は2027年7月1日より施行予定個人投資家の仮想通貨利益に23%課税へ仮想通貨を規制する法律が成立ウクライナのゼレンスキー大統領は23日、暗号資産（仮想通貨）市場の規制と課税を定める法律に署名した。この法案は、11月25日に最高会議で271人の賛成を得て可決されたものだ。",
+   "title_pt": "Presidente da Ucrânia assina lei de regulamentação e tributação de criptomoedas, com alíquota de 23% sobre os lucros",
+   "summary_pt": "O presidente ucraniano, Volodymyr Zelensky, assinou uma lei de regulamentação e tributação de criptomoedas. As principais disposições devem entrar em vigor em julho de 2027, e os lucros pessoais com criptomoedas serão, em princípio, tributados em 23%.",
+   "lead_pt": "Destaques deste artigo As principais disposições devem entrar em vigor em 1º de julho de 2027 Os lucros de investidores individuais com criptomoedas serão tributados em 23% Foi aprovada uma lei que regulamenta as criptomoedas No dia 23, o presidente da Ucrânia, Volodymyr Zelensky, assinou uma lei que estabelece a regulamentação e a tributação do mercado de criptoativos (criptomoedas). O projeto de lei foi aprovado em 25 de novembro pela Verkhovna Rada (Parlamento da Ucrânia) com 271 votos a favor.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "a6ad1d5e7af7",
    "url": "https://www.btc-echo.de/news/bitcoin-etfs-2027-kehren-die-milliarden-zurueck-242614/",
@@ -25,7 +43,8 @@
    "summary_pt": "Os ETFs de Bitcoin à vista registrarão saídas líquidas pela primeira vez em 2026 – no valor de mais de US$ 7 bilhões. O dinheiro poderá voltar a entrar em 2027?",
    "lead_pt": null,
    "roundup": false,
-   "explain_fail": 1,
+   "explain_pt": "Os fundos negociados em bolsa (ETFs) que compram Bitcoin à vista tiveram, em 2026, a primeira saída líquida de mais de US$ 7 bilhões. Há uma pergunta sobre se esse dinheiro pode voltar a entrar em 2027, mas ainda não há confirmação.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,9 +61,9 @@
    "title_pt": "A polícia de Singapura e a Tether recuperam US$ 3,8 milhões em criptomoedas roubadas em 6 horas",
    "summary_pt": "A Tether congelou mais de US$ 3,7 bilhões em ativos ilícitos este ano.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A polícia de Singapura, junto com a empresa Tether, recuperou US$ 3,8 milhões em criptomoedas roubadas em apenas 6 horas. A Tether também congelou mais de US$ 3,7 bilhões em ativos ilícitos este ano, mostrando que está atuando contra crimes envolvendo cripto.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +80,9 @@
    "title_pt": "O mercado otimista das criptomoedas, as atualizações na tecnologia de criptografia e as melhorias macroeconômicas podem levar a uma retomada antecipada = CIO da Bitwise",
    "summary_pt": "Matt Hogan, CIO da gestora de ativos norte-americana Bitwise, afirmou que, se o cenário macroeconômico melhorar, o mercado de alta das criptomoedas poderá retomar mais cedo do que o esperado. Ele também mencionou as diferenças em relação aos mercados de baixa anteriores, os planos de atualização da tecnologia cripto e os riscos para 2027.",
    "lead_pt": "Os pontos principais deste artigo são: A queda das criptomoedas não se deve a escândalos no setor, mas a fatores externos. Não é necessário o surgimento de novas tecnologias para a recuperação das criptomoedas. Condições para uma recuperação antecipada. Matt Hogan, Diretor de Investimentos (CIO) da gestora de ativos norte-americana Bitwise, afirmou em um relatório do dia 22 que, se o ambiente macroeconômico melhorar, o mercado de alta das criptomoedas pode retomar mais cedo do que muitos esperam.",
-   "roundup": false,
    "explain_pt": "Matt Hogan, diretor de investimentos da Bitwise, disse que se a economia global melhorar, o mercado de alta das criptomoedas pode voltar antes do esperado. Ele também apontou que novas atualizações de tecnologia cripto e riscos até 2027 fazem parte da análise.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -80,9 +99,9 @@
    "title_pt": "A BOOSTRY, subsidiária da Nomura, prevê que a tokenização de títulos públicos e ações no Japão ganhará força a partir de 2029",
    "summary_pt": "A BOOSTRY, subsidiária da Nomura, publicou o \"Guia de Finanças On-Chain\". Espera-se que a tokenização de títulos públicos e ações listadas no Japão comece a ganhar força a partir de 2029. Também foram apontados os desafios do mercado de STs, com um valor total de emissão superior a 400 bilhões de ienes, e o risco de marginalização do mercado nacional.",
    "lead_pt": "Os pontos principais deste artigo são: A previsão é de que o total acumulado de STs de oferta pública atinja 409,1 bilhões de ienes e ultrapasse 500 bilhões de ienes em 2024. Se houver atraso na implementação de títulos tokenizados denominados em ienes, o mercado interno ficará marginalizado. Previsão do período de disseminação da tokenização de títulos públicos e ações. A BOOSTRY, subsidiária da Nomura Holdings, publicou o \"Guia de Finanças On-Chain\" no dia 23.",
-   "roundup": false,
    "explain_pt": "A BOOSTRY, empresa da Nomura, publicou um guia que prevê que a tokenização de títulos públicos e ações no Japão ganhará força a partir de 2029. O texto alerta que atrasos podem deixar o mercado interno marginalizado.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -99,9 +118,9 @@
    "title_pt": "A Fundação Ethereum lança o \"EthBench\", um índice de avaliação de modelos de IA",
    "summary_pt": "A Fundação Ethereum lançou a primeira versão do benchmark de pesquisa \"EthBench\". A capacidade de implementar novas especificações nos clientes é avaliada por meio de 195 desafios em 17 tipos de modelos de IA.",
    "lead_pt": "Os pontos principais deste artigo são: Os 17 tipos de modelos de IA amplamente utilizados são abordados; Há planos para usá-los também em criptografia pós-quântica e verificação formal; Um indicador para medir o nível de compreensão da IA sobre o Ethereum; A Fundação Ethereum (ETH) lançou no dia 23 a versão inicial do \"EthBench\", um benchmark de pesquisa para avaliar o nível de compreensão do Ethereum por modelos de inteligência artificial (IA).",
-   "roundup": false,
    "explain_pt": "A Fundação Ethereum lançou o EthBench, um teste que mede como modelos de inteligência artificial conseguem entender e aplicar novas regras do Ethereum. O teste inclui 195 desafios distribuídos em 17 tipos diferentes de IA. O objetivo é avaliar o nível de compreensão desses modelos sobre a rede Ethereum.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -724,25 +743,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "6a0c9aedb22e",
-   "url": "https://coinpost.jp/?p=753348",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T13:30:52Z",
-   "title_orig": "ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ",
-   "summary_orig": "バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。",
-   "lead_orig": "この記事のポイント対応済み3、作業中2、新たな貢献4と分類意図的に不具合を入れた34種を156件のテストで検出バイナンスリサーチの評価仮想通貨取引所バイナンスの調査部門バイナンスリサーチ（BinanceResearch）は23日、アンソロピック（Anthropic）のAI「Claude」によるビットコイン（BTC）量子コンピュータ対策案の検証について、主要9論点のうち5つ…",
-   "title_pt": "9 pontos de discussão sobre as medidas quânticas do Bitcoin, 5 dos quais já foram iniciados pelos desenvolvedores = Binance Research",
-   "summary_pt": "No dia 23, a Binance Research avaliou a nota de verificação da proposta de medidas contra o risco quântico do Bitcoin, publicada pela Anthropic, e concluiu que, dos nove principais pontos de discussão, cinco já foram resolvidos pelos desenvolvedores ou estão em processo de resolução. Organizamos os pontos que se sobrepõem, como a remoção de dispositivos de segurança, e os quatro itens considerados novas contribuições, como testes de verificação.",
-   "lead_pt": "Este artigo foi classificado em \"3 pontos já resolvidos\", \"2 em andamento\" e \"4 novas contribuições\". Foram detectados 156 testes em 34 tipos de falhas inseridas intencionalmente. Avaliação da Binance Research: O departamento de pesquisa da Binance, a Binance Research, anunciou no dia 23 que, em relação à verificação da proposta de medidas contra computadores quânticos para o Bitcoin (BTC) pela IA \"Claude\" da Anthropic, 5 dos 9 principais pontos...",
-   "explain_pt": "A Binance Research analisou a proposta de medidas contra o risco de computadores quânticos para o Bitcoin e constatou que cinco dos nove pontos principais já foram resolvidos ou estão em andamento pelos desenvolvedores. Os demais quatro pontos são novidades, como novos testes de verificação. O artigo classifica os itens em \"3 já resolvidos\", \"2 em andamento\" e \"4 novas contribuições\".",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "4f743fc3ef83",
