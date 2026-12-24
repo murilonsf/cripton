@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T08:46:06.882273Z",
+ "updated_at": "2026-12-24T09:01:12.101202Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "EUA e China estendem a trégua comercial: um presente de Natal para os investidores de Bitcoin?",
    "summary_pt": "A inflação básica dos EUA sobe para o nível mais alto em três anos. Além disso, a disputa entre os EUA e a China sobre chips de IA permanece sem solução.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,9 +42,9 @@
    "title_pt": "Banco do Japão testa pagamentos on-chain com dinheiro do banco central e realiza testes de conexão com os três principais bancos",
    "summary_pt": "O Banco do Japão publicou um documento que organiza os pontos de discussão sobre o uso de moeda do banco central para liquidação de transações em blockchain. Foram realizados testes de conexão com os três principais bancos e a Nomura Securities, entre outros, e foram organizados dois métodos: a tokenização e a integração com os sistemas existentes. Também são apresentadas informações sobre o status dos testes do iene digital para pessoas físicas e as tendências nos Estados Unidos e na Europa.",
    "lead_pt": "Os pontos principais deste artigo são: 1) A organização de dois métodos: a tokenização do dinheiro do banco central e a integração com os sistemas existentes; 2) Para uso individual, o sistema foi projetado para reduzir o número de comunicações de cinco para quatro vezes; 3) O Banco do Japão organizou os pontos de discussão sobre pagamentos de grande valor; 4) No dia 24, o Banco do Japão publicou uma organização dos pontos de discussão sobre o uso do dinheiro do banco central para liquidação de transações em um livro-razão distribuído (DLT), como o blockchain.",
-   "roundup": false,
    "explain_pt": "O Banco do Japão divulgou um documento que reúne como usar o dinheiro do banco central em pagamentos via blockchain. Foram feitos testes de conexão com os três maiores bancos e a Nomura Securities, usando duas abordagens: transformar o dinheiro em tokens ou integrar ao sistema já existente.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
