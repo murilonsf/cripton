@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:26:21.182802Z",
+ "updated_at": "2026-12-24T17:01:19.623521Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3f52218fae9f",
+   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T16:26:00Z",
+   "title_orig": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "summary_orig": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin se aproxima de US$50 mil com a diminuição das tensões globais, mas a alta de Natal corre risco",
+   "summary_pt": "Bitcoin subiu à medida que as tensões geopolíticas diminuíram, mas a baixa atividade de negociação no Natal e a fraca demanda por ETFs podem colocar sua recuperação em risco.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin subiu perto de US$50 mil porque as tensões geopolíticas diminuíram. Porém, o volume de negociações caiu durante o Natal e a demanda fraca por ETFs (fundos que compram Bitcoin) pode ameaçar a alta. Isso significa que a recuperação pode ser frágil se o interesse continuar baixo.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "81c3651b0fc6",
    "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
@@ -24,9 +43,9 @@
    "title_pt": "Os 10 principais momentos \"WTF\" da Decrypt no mundo das criptomoedas e da tecnologia em 2026",
    "summary_pt": "De um escândalo de caso extraconjugal internacional que abalou Wall Street a agentes de IA que encontraram a religião e uma distribuição de Bitcoins no valor de US$ 43 bilhões, 2026 foi tudo menos um ano normal no setor de tecnologia.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Decrypt, site de notícias sobre cripto, reuniu os dez episódios mais inesperados que marcaram 2026, como escândalos e uma distribuição de bitcoins de US$ 43 bi. É só um resumo dos fatos mais curiosos do ano, sem indicar consequências.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,8 +62,8 @@
    "title_pt": "O XRP Ledger é mais novo do que se pensava? Um validador investiga o histórico da rede",
    "summary_pt": "O cofundador da Ripple, Arthur Britto, alertou no código-fonte contra a alteração de determinados números. Um dia depois, ele mesmo o fez.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -1116,25 +1135,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "5c276d20e5d3",
-   "url": "https://portaldobitcoin.uol.com.br/banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e-ativos-tokenizados/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-23T13:53:00Z",
-   "title_orig": "Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados",
-   "summary_orig": "Autoridade monetária acompanhará testes de tokenização da CVM e terá acesso a documentos técnicos dos projetos participantes",
-   "lead_orig": "O Banco Central anunciou nesta terça-feira (22) que passará a atuar em conjunto com a Comissão de Valores Mobiliários ( CVM ) na regulação e supervisão de criptoativos e ativos tokenizados no Brasil.",
-   "title_pt": "Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados",
-   "summary_pt": "Autoridade monetária acompanhará testes de tokenização da CVM e terá acesso a documentos técnicos dos projetos participantes",
-   "lead_pt": "O Banco Central anunciou nesta terça-feira (22) que passará a atuar em conjunto com a Comissão de Valores Mobiliários ( CVM ) na regulação e supervisão de criptoativos e ativos tokenizados no Brasil.",
-   "explain_pt": "O Banco Central anunciou que vai trabalhar junto com a Comissão de Valores Mobiliários (CVM) para criar regras e supervisionar criptoativos e ativos tokenizados no país. Cada órgão terá acesso a documentos técnicos dos projetos que participarem dos testes de tokenização.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
