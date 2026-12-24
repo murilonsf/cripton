@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T04:01:19.241329Z",
+ "updated_at": "2026-12-24T05:01:21.852309Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,63 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "479e64b8548a",
+   "url": "https://www.btc-echo.de/news/krypto-markt-2027-charles-schwab-warnt-vor-der-inflation-243009/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-24T04:30:00Z",
+   "title_orig": "Krypto-Markt 2027: Charles Schwab warnt vor der Inflation",
+   "summary_orig": "Charles Schwab sieht die Inflation 2027 als Risiko für den Krypto-Markt. Welche Rolle spielen Halving-Zyklus und Quantencomputer?",
+   "lead_orig": "",
+   "title_pt": "Mercado de criptomoedas em 2027: Charles Schwab alerta sobre a inflação",
+   "summary_pt": "Charles Schwab vê a inflação de 2027 como um risco para o mercado de criptomoedas. Qual é o papel do ciclo de halving e dos computadores quânticos?",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Charles Schwab, da corretora americana, disse que a inflação prevista para 2027 pode ser um risco para o mercado de criptomoedas. Ele também perguntou como o ciclo de halving (redução periódica da recompensa dos mineradores) e os computadores quânticos (máquinas muito poderosas que podem quebrar criptografias) podem influenciar esse cenário.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "913e89f39625",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T04:27:05Z",
+   "title_orig": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "summary_orig": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+   "lead_orig": "",
+   "title_pt": "Mais de 70% dos bancos coreanos pesquisados e corretoras estão de olho em negócios com stablecoins",
+   "summary_pt": "Uma pesquisa do Banco da Coreia também constatou que cerca de 40% dos entrevistados planejavam aumentar seus investimentos em ações em exchanges de criptomoedas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Uma pesquisa do Banco da Coreia mostrou que mais de 70% dos bancos e corretoras sul‑coreanos entrevistados estão interessados em fazer negócios com stablecoins (moedas digitais que acompanham o valor de uma moeda comum). Cerca de 40% dos participantes ainda planejam aumentar seus investimentos em ações nas exchanges de criptomoedas.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "656541a5e0ac",
+   "url": "https://coinpost.jp/?p=753447",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T04:10:46Z",
+   "title_orig": "米シティ、ブラックロックのビットコイン現物ETFに連動する仕組み債を発行へ",
+   "summary_orig": "米シティグループの子会社が、ブラックロックのビットコイン現物ETFに連動する仕組み債を12月29日に発行する予定だ。米国のビットコイン現物ETFでは、11月に過去最大の純流出を記録し、12月も資金流出が続いている。",
+   "lead_orig": "この記事のポイントETFが20％超下落なら元本割れの可能性現物ETFは9営業日で14億3,466万ドル純流出ETF連動の仕組み債米金融大手シティグループの完全子会社シティグループ・グローバル・マーケッツ・ホールディングスは、米資産運用大手ブラックロックが手がける仮想通貨ビットコインの現物ETFに連動する仕組み債を、29日に発行する予…",
+   "title_pt": "Citi e BlackRock dos EUA emitirão títulos estruturados vinculados a ETFs de Bitcoin à vista",
+   "summary_pt": "Uma subsidiária do Citigroup dos EUA planeja emitir, em 29 de dezembro, títulos estruturados vinculados ao ETF de Bitcoin à vista da BlackRock. Os ETFs de Bitcoin à vista dos EUA registraram a maior saída líquida da história em novembro, e as saídas de capital continuaram em dezembro.",
+   "lead_pt": "O ponto principal deste artigo é que, se o ETF cair mais de 20%, há a possibilidade de perda do capital inicial. Os ETFs de ativos físicos tiveram uma saída líquida de US$ 1,4346 bilhão em 9 dias úteis. As obrigações estruturadas vinculadas a ETFs. A Citigroup Global Markets Holdings, uma subsidiária integral do grande banco financeiro americano Citigroup, planeja emitir, no dia 29, obrigações estruturadas vinculadas a ETFs de ativos físicos de Bitcoin, um criptoativo gerenciado pela grande gestora de ativos americana BlackRock.",
+   "roundup": false,
+   "explain_pt": "A Citigroup, por meio de sua subsidiária nos EUA, vai emitir, no dia 29 de dezembro, obrigações estruturadas ligadas ao ETF de Bitcoin à vista da BlackRock. Essas obrigações são como um investimento que paga juros e cujo retorno depende do desempenho do ETF.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "0b304f7dc29b",
    "url": "https://coinpost.jp/?p=753512",
@@ -24,8 +81,8 @@
    "title_pt": "Presidente da Ucrânia assina lei de regulamentação e tributação de criptomoedas, com alíquota de 23% sobre os lucros",
    "summary_pt": "O presidente ucraniano, Volodymyr Zelensky, assinou uma lei de regulamentação e tributação de criptomoedas. As principais disposições devem entrar em vigor em julho de 2027, e os lucros pessoais com criptomoedas serão, em princípio, tributados em 23%.",
    "lead_pt": "Destaques deste artigo As principais disposições devem entrar em vigor em 1º de julho de 2027 Os lucros de investidores individuais com criptomoedas serão tributados em 23% Foi aprovada uma lei que regulamenta as criptomoedas No dia 23, o presidente da Ucrânia, Volodymyr Zelensky, assinou uma lei que estabelece a regulamentação e a tributação do mercado de criptoativos (criptomoedas). O projeto de lei foi aprovado em 25 de novembro pela Verkhovna Rada (Parlamento da Ucrânia) com 271 votos a favor.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -42,9 +99,9 @@
    "title_pt": "ETFs de Bitcoin em 2027: os bilhões vão voltar para o mercado de criptomoedas?",
    "summary_pt": "Os ETFs de Bitcoin à vista registrarão saídas líquidas pela primeira vez em 2026 – no valor de mais de US$ 7 bilhões. O dinheiro poderá voltar a entrar em 2027?",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Os fundos negociados em bolsa (ETFs) que compram Bitcoin à vista tiveram, em 2026, a primeira saída líquida de mais de US$ 7 bilhões. Há uma pergunta sobre se esse dinheiro pode voltar a entrar em 2027, mas ainda não há confirmação.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -315,23 +372,6 @@
    "coin": "XRP"
   },
   {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T21:19:00Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "roundup": true,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "3e7415adc0b1",
    "url": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/",
    "source": "Livecoins",
@@ -406,25 +446,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "9560c5dc5167",
-   "url": "https://coinpost.jp/?p=753417",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T20:00:48Z",
-   "title_orig": "UAE王族側、米民主党の調査を前にトランプ系仮想通貨企業の持ち株を全て寄付",
-   "summary_orig": "UAE王族側が、トランプ大統領の共同所有する仮想通貨企業ワールド・リバティの株式49％を米慈善信託に寄付したことが報じられた。米民主党は、年明けから議会でこの投資を調査する意向だ。",
-   "lead_orig": "この記事のポイントUAE政府がトランプ系企業からの撤退を促した寄付株の収益は米国の大学など4機関に配分へUAE王族側が撤退アラブ首長国連邦（UAE）の王族、タフヌーン国家安全保障顧問が後ろ盾の投資会社が、米国のトランプ大統領が共同所有する仮想通貨企業『ワールド・リバティ・ファイナンシャル』の持ち株を全て、米国の慈…",
-   "title_pt": "A família real dos Emirados Árabes Unidos doa todas as suas participações em empresas de criptomoedas ligadas a Trump antes da investigação do Partido Democrata dos EUA",
-   "summary_pt": "Foi divulgado que a família real dos Emirados Árabes Unidos doou 49% das ações da World Liberty, uma empresa de criptomoedas coproprietária do presidente Trump, a um fundo de caridade dos EUA. O Partido Democrata dos EUA pretende investigar esse investimento no Congresso a partir do início do ano.",
-   "lead_pt": "O ponto principal deste artigo é que o governo dos Emirados Árabes Unidos incentivou a retirada de investimentos de empresas ligadas a Trump. Os lucros das ações doadas serão distribuídos a quatro instituições, incluindo universidades dos Estados Unidos. A família real dos Emirados Árabes Unidos se retirou. Uma empresa de investimentos apoiada pela família real dos Emirados Árabes Unidos, com o Conselheiro de Segurança Nacional, Tahnoun, como patrocinador, retirou todas as suas participações na empresa de criptomoedas \"World Liberty Financial\", coproprietária do ex-presidente dos Estados Unidos, Donald Trump, e as doou a instituições de caridade dos Estados Unidos...",
-   "explain_pt": "A família real dos Emirados Árabes Unidos doou 49% das ações da World Liberty, empresa de criptomoedas ligada a Trump, a um fundo de caridade dos EUA. O Partido Democrata dos EUA pretende investigar esse investimento no Congresso a partir do início do ano.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "0792d3fdb1d1",
@@ -1118,25 +1139,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "dc4915e271c6",
-   "url": "https://www.btc-echo.de/news/ethereum-quantensicher-machen-diese-neun-unternehmen-schliessen-sich-zusammen-242936/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-23T08:00:00Z",
-   "title_orig": "Ethereum quantensicher machen: Diese neun Unternehmen schließen sich zusammen",
-   "summary_orig": "Wie viel Zeit bleibt Ethereum noch, um sich gegen Quantencomputer zu wappnen? Bitmine-Chef Tom Lee zeigt sich zuversichtlich und kündigt eine neue Allianz an.",
-   "lead_orig": "",
-   "title_pt": "Tornar o Ethereum resistente a ataques quânticos: estas nove empresas estão se unindo",
-   "summary_pt": "Quanto tempo ainda resta para o Ethereum se preparar contra os computadores quânticos? O CEO da Bitmine, Tom Lee, mostra-se confiante e anuncia uma nova aliança.",
-   "lead_pt": null,
-   "explain_pt": "Nove empresas se juntaram para criar soluções que deixem o Ethereum resistente a ataques de computadores quânticos. O CEO da Bitmine, Tom Lee, disse que a aliança está avançando nessa direção.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
