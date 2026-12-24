@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:01:25.656315Z",
+ "updated_at": "2026-12-24T15:01:23.818035Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,62 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7d531776e761",
+   "url": "https://www.btc-echo.de/news/koennen-ki-agenten-ethereum-programmieren-experten-starten-den-grossen-haertetest-243028/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-24T14:30:00Z",
+   "title_orig": "Können KI-Agenten Ethereum programmieren? Experten starten den großen Härtetest",
+   "summary_orig": "Die Ethereum Foundation hat 17 KI-Modelle auf die Probe gestellt. Für den Test mussten sich die Entwickler allerdings etwas einfallen lassen.",
+   "lead_orig": "",
+   "title_pt": "Os agentes de IA conseguem programar em Ethereum? Especialistas iniciam o grande teste de resistência",
+   "summary_pt": "A Fundação Ethereum testou 17 modelos de IA. No entanto, para o teste, os desenvolvedores tiveram que pensar em algo.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "1418c3fbc712",
+   "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T14:01:03Z",
+   "title_orig": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+   "summary_orig": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+   "lead_orig": "",
+   "title_pt": "O ano de 2026 na Solana: mais rápida do que nunca, apesar de um mercado brutal",
+   "summary_pt": "A Solana lançou a maior atualização de sua história e conquistou a Western Union, mas o SOL não conseguiu escapar da queda do mercado.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Solana lançou a maior atualização da sua história, trazendo melhorias de velocidade. A rede também firmou parceria com a Western Union. Mesmo assim, o preço do token SOL caiu junto com o mercado geral de criptomoedas.",
+   "explain_v": 4,
+   "category": "altcoins",
+   "coin": "SOL"
+  },
+  {
+   "id": "dff4e0084020",
+   "url": "https://coinpost.jp/?p=753602",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T14:00:26Z",
+   "title_orig": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
+   "summary_orig": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限も伝える。",
+   "lead_orig": "この記事のポイントUSDTと外部ウォレットの入出金は2027年初めに対応予定開設申請は4万件超、取引前にテスト合格が必要BTCとETHの売買を全顧客に開放ロシア最大手銀行のスベルバンク（Sberbank）は24日、銀行アプリ「スベルバンク・オンライン」で仮想通貨の売買を全顧客に開放したと発表した。タス通信やインタファクス通信が報じた。",
+   "title_pt": "O maior banco da Rússia, Sberbank, começa a negociar Bitcoins e Ethereums pelo aplicativo",
+   "summary_pt": "No dia 24, o Sberbank, maior banco da Rússia, anunciou que disponibilizou a compra e venda de Bitcoin (BTC) e Ethereum (ETH) no aplicativo do banco para todos os clientes. O número de solicitações para abrir uma carteira ultrapassou 40 mil. Também foram informados o momento em que o USDT será adicionado e o limite anual de compra imposto aos investidores comuns.",
+   "lead_pt": "Destaques deste artigo Os depósitos e saques de USDT e carteiras externas estarão disponíveis a partir do início de 2027. Mais de 40 mil solicitações de abertura de conta foram recebidas. É necessário ser aprovado em um teste antes de realizar negociações. A compra e venda de BTC e ETH estão disponíveis para todos os clientes. O Sberbank, o maior banco da Rússia, anunciou no dia 24 que a compra e venda de criptomoedas estão disponíveis para todos os clientes no aplicativo bancário \"Sberbank Online\". A notícia foi divulgada pelas agências de notícias TASS e Interfax.",
+   "roundup": false,
+   "explain_pt": "O Sberbank, maior banco da Rússia, abriu a compra e venda de Bitcoin e Ethereum para todos os clientes pelo aplicativo. Mais de 40 mil pessoas pediram abertura de carteira, mas precisam passar por um teste de aprovação. Depósitos, saques de USDT e carteiras externas devem chegar no início de 2027, com limite anual de compra para investidores comuns.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "BTC"
+  },
   {
    "id": "bf2bed34b0b9",
    "url": "https://coinpost.jp/?p=753593",
@@ -24,9 +80,9 @@
    "title_pt": "A oferta de Ethereum atingiu o nível mais alto de todos os tempos, com um aumento de cerca de 990 mil ETH em 2026 — análise",
    "summary_pt": "A oferta de Ethereum atingiu o nível mais alto de todos os tempos, com um aumento de cerca de 994 mil ETH em 2023. A redução causada por fatores como a queima entre 1º e 22 de dezembro representa 8,5% da quantidade emitida. Resumimos o impacto sobre as participações dos detentores e o histórico da proposta de redução da emissão, que foi retirada da lista de candidatas ao \"EIP-7002\".",
    "lead_pt": "O aumento na oferta de pontos mencionado neste artigo é de aproximadamente 0,84% ao ano. A proposta de redução da emissão diluída, que afetaria a participação dos detentores que não fazem staking, foi retirada da consideração da \"Hegota\" em outubro. A oferta total é de 122,33 milhões de ETH. A oferta da criptomoeda Ethereum (ETH) atingiu aproximadamente 122,33 milhões de ETH no dia 23, o nível mais alto já registrado.",
-   "roundup": false,
    "explain_pt": "A quantidade total de Ethereum (ETH) chegou a 122,33 milhões, o maior nível já registrado, com um aumento de cerca de 994 mil ETH em 2023. Uma queima de tokens entre 1 e 22 de dezembro reduziu 8,5% da emissão. A proposta de cortar a emissão, que afetaria quem não faz staking (deixar moedas travadas para ajudar a rede e ganhar recompensa), foi retirada da lista de candidatos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -77,9 +133,9 @@
    "title_pt": "Tom Lee explica a remuneração de aproximadamente US$ 190 milhões. A Bitmine está com prejuízo não realizado em ETH.",
    "summary_pt": "Tom Lee, presidente da empresa norte-americana Bitmine, que detém uma grande quantidade de ETH, defendeu sua remuneração de US$ 188,08 milhões para o ano fiscal de 2026. O valor de US$ 33 milhões em dinheiro não está condicionado ao cumprimento de metas de desempenho, e 4,5 milhões das até 6 milhões de ações estão vinculadas à proporção de ETH detida, ao preço das ações e outros fatores.",
    "lead_pt": "Pontos-chave deste artigo US$ 33 milhões em dinheiro não estão condicionados ao cumprimento de metas de desempenho. Não haverá votação para aprovar ou rejeitar a remuneração na assembleia geral de fevereiro. Detalhamento da remuneração do presidente e sua explicação. Tom Lee, presidente da Bitmine Immersion Technologies, empresa listada nos EUA, defendeu sua remuneração total de US$ 188,08 milhões para o ano fiscal de 2026 (de setembro de 2025 a agosto de 2026). A CNBC dos EUA informou no dia 23.",
-   "roundup": false,
    "explain_pt": "Tom Lee, presidente da Bitmine Immersion Technologies, defendeu que sua remuneração total para o ano fiscal de 2026 será de US$ 188,08 milhões. Desses, US$ 33 milhões são em dinheiro sem condição de metas e até 4,5 milhões de ações dependem da proporção de ETH que a empresa possui e do preço das ações. Não haverá votação dos acionistas para aprovar ou rejeitar esse pagamento.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -96,7 +152,7 @@
    "title_pt": "Presente de última hora para o Natal: vale a pena investir agora em um plano de poupança em Bitcoin?",
    "summary_pt": "Ainda não comprou um presente para a véspera de Natal? Um plano de poupança em Bitcoin é rápido de configurar – e, após a queda, o ponto de entrada está mais barato do que nunca. Mas quão lucrativa é realmente essa estratégia?",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -651,25 +707,6 @@
    "coin": null
   },
   {
-   "id": "c17229c8a8d7",
-   "url": "https://coinpost.jp/?p=753460",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T02:00:59Z",
-   "title_orig": "イーサリアム財団、AIモデル評価指標「EthBench」リリース",
-   "summary_orig": "イーサリアム財団が研究用ベンチマーク「EthBench」の初版を公開した。17種のAIモデルを対象に、新仕様をクライアントに実装する能力を195件の課題で測定する。",
-   "lead_orig": "この記事のポイント広く利用されている17種類のAIモデルが対象耐量子コンピュータ暗号や形式検証にも活用を構想AIのイーサリアム理解度を測る指標イーサリアム（ETH）財団は23日、人工知能（AI）モデルがイーサリアムをどの程度理解しているかを評価するための、研究用ベンチマーク「EthBench」の初期版を公開した。",
-   "title_pt": "A Fundação Ethereum lança o \"EthBench\", um índice de avaliação de modelos de IA",
-   "summary_pt": "A Fundação Ethereum lançou a primeira versão do benchmark de pesquisa \"EthBench\". A capacidade de implementar novas especificações nos clientes é avaliada por meio de 195 desafios em 17 tipos de modelos de IA.",
-   "lead_pt": "Os pontos principais deste artigo são: Os 17 tipos de modelos de IA amplamente utilizados são abordados; Há planos para usá-los também em criptografia pós-quântica e verificação formal; Um indicador para medir o nível de compreensão da IA sobre o Ethereum; A Fundação Ethereum (ETH) lançou no dia 23 a versão inicial do \"EthBench\", um benchmark de pesquisa para avaliar o nível de compreensão do Ethereum por modelos de inteligência artificial (IA).",
-   "explain_pt": "A Fundação Ethereum lançou o EthBench, um teste que mede como modelos de inteligência artificial conseguem entender e aplicar novas regras do Ethereum. O teste inclui 195 desafios distribuídos em 17 tipos diferentes de IA. O objetivo é avaliar o nível de compreensão desses modelos sobre a rede Ethereum.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
    "id": "ba733464ec25",
    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -1098,41 +1135,6 @@
    "roundup": true,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "9db8c01e42ed",
-   "url": "https://www.btc-echo.de/news/zcash-als-gewinner-der-ki-debatte-was-das-claude-lob-fuer-den-kurs-heisst-242978/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-23T13:00:00Z",
-   "title_orig": "Zcash als Gewinner der KI-Debatte? Was das Claude-Lob für den Kurs heißt",
-   "summary_orig": "Zcash gehört zu den großen Gewinnern am Krypto-Markt. Wie viel Luft hat der Privacy Coin noch nach oben?",
-   "lead_orig": "",
-   "title_pt": "O Zcash como vencedor do debate sobre IA? O que o elogio de Claude significa para o preço",
-   "summary_pt": "O Zcash está entre os grandes vencedores do mercado de criptomoedas. Quanto espaço ainda resta para a Privacy Coin crescer?",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "ff1d79e06e63",
-   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T12:56:21Z",
-   "title_orig": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: o Bitcoin cai de volta para US$ 47 mil, enquanto os dados de inflação apontam para mais aumentos nas taxas de juros",
-   "summary_pt": null,
-   "lead_pt": null,
-   "roundup": true,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
