@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:01:22.960463Z",
+ "updated_at": "2026-12-24T20:01:15.638360Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fff9a8b87cae",
+   "url": "https://coinpost.jp/?p=753632",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T19:00:13Z",
+   "title_orig": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
+   "summary_orig": "21sharesが、HYPEの2倍レバレッジ型など米国上場の仮想通貨ETF6本を清算すると発表した。取引は2027年1月4日に終了し、8日に清算する予定で、未売却の保有分は純資産価値で自動的に現金化される。",
+   "lead_orig": "この記事のポイント対象6本は1月4日に取引終了、8日に清算予定未売却の保有分は純資産価値で自動的に現金化ETF6本を提供終了仮想通貨ETFの発行大手21sharesは23日、米国に上場する仮想通貨ETF6本を閉鎖し、清算すると発表した。取引は米国時間2027年1月4日の通常取引終了で終わり、8日に清算する予定だ。",
+   "title_pt": "A 21shares encerrará a oferta de 6 ETFs de criptomoedas, incluindo o HYPE2x, em janeiro",
+   "summary_pt": "A 21shares anunciou que liquidará seis ETFs de criptomoedas listados nos Estados Unidos, incluindo o ETF de alavancagem dupla da HYPE. As negociações serão encerradas em 4 de janeiro de 2027 e a liquidação está prevista para o dia 8, quando as participações não vendidas serão automaticamente convertidas em dinheiro pelo valor patrimonial líquido.",
+   "lead_pt": "Pontos-chave deste artigo: As negociações dos 6 ETFs serão encerradas em 4 de janeiro, com liquidação programada para o dia 8. As participações não vendidas serão automaticamente convertidas em dinheiro pelo valor patrimonial líquido. A 21shares, uma das principais emissoras de ETFs de criptomoedas, anunciou no dia 23 que encerrará e liquidará 6 ETFs de criptomoedas listados nos Estados Unidos. As negociações terminarão no encerramento do horário comercial normal de 4 de janeiro de 2027, horário dos EUA, e a liquidação está prevista para o dia 8.",
+   "roundup": false,
+   "explain_pt": "A 21shares, que oferece fundos negociados como ações, vai encerrar a negociação de seis ETFs de criptomoedas nos EUA em 4 de janeiro de 2027. A liquidação acontecerá em 8 de janeiro, quando as cotas que não forem vendidas serão transformadas automaticamente em dinheiro pelo valor patrimonial líquido.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "adb48437ac8c",
    "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -24,9 +43,9 @@
    "title_pt": "Os melhores modelos de linguagem de grande escala de IA de 2026",
    "summary_pt": "Desde a criação de aplicativos com linguagem natural até a escrita de ficção e a execução de agentes autônomos, estes são os nossos modelos de IA favoritos de 2026, incluindo alternativas acessíveis e sem censura aos gigantes do setor.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A publicação listou os principais modelos de IA de grande escala que se destacam em 2026, incluindo opções mais baratas e sem censura em comparação com os grandes nomes do setor.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "Os avanços da IA colocam os planos de segurança quântica dos bancos em um caminho acelerado para 2027: Danny Ryan",
    "summary_pt": "Os avanços da IA estão levando os bancos a atualizar seus sistemas de segurança anos antes do esperado, de acordo com Danny Ryan, cofundador da Etherealize.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Danny Ryan, cofundador da Etherealize, disse que os recentes avanços em IA estão fazendo os bancos acelerar a atualização de seus sistemas de segurança quântica, antecipando planos que antes eram previstos para 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -852,25 +871,6 @@
    "summary_pt": "Matt Hogan, CIO da gestora de ativos norte-americana Bitwise, afirmou que, se o cenário macroeconômico melhorar, o mercado de alta das criptomoedas poderá retomar mais cedo do que o esperado. Ele também mencionou as diferenças em relação aos mercados de baixa anteriores, os planos de atualização da tecnologia cripto e os riscos para 2027.",
    "lead_pt": "Os pontos principais deste artigo são: A queda das criptomoedas não se deve a escândalos no setor, mas a fatores externos. Não é necessário o surgimento de novas tecnologias para a recuperação das criptomoedas. Condições para uma recuperação antecipada. Matt Hogan, Diretor de Investimentos (CIO) da gestora de ativos norte-americana Bitwise, afirmou em um relatório do dia 22 que, se o ambiente macroeconômico melhorar, o mercado de alta das criptomoedas pode retomar mais cedo do que muitos esperam.",
    "explain_pt": "Matt Hogan, diretor de investimentos da Bitwise, disse que se a economia global melhorar, o mercado de alta das criptomoedas pode voltar antes do esperado. Ele também apontou que novas atualizações de tecnologia cripto e riscos até 2027 fazem parte da análise.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "eba796040303",
-   "url": "https://coinpost.jp/?p=753471",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T02:20:22Z",
-   "title_orig": "野村傘下BOOSTRY、国内の国債・株トークン化は2029年以降本格化と想定",
-   "summary_orig": "野村傘下のBOOSTRYが「オンチェーン金融ガイドブック」を公表。国内の国債や上場株式のトークン化は2029年以降に本格化すると想定する。累計発行額4,000億円超のST市場の課題や、国内市場が周辺化するリスクも示した。",
-   "lead_orig": "この記事のポイント公募ST累計4,091億円、26年度に5,000億円超と予測円建てトークン化担保の整備が遅れれば国内市場は周辺化と警戒国債・株トークン化の普及時期を予測野村ホールディングス傘下のBOOSTRYは23日、「オンチェーン金融ガイドブック」を公表した。",
-   "title_pt": "A BOOSTRY, subsidiária da Nomura, prevê que a tokenização de títulos públicos e ações no Japão ganhará força a partir de 2029",
-   "summary_pt": "A BOOSTRY, subsidiária da Nomura, publicou o \"Guia de Finanças On-Chain\". Espera-se que a tokenização de títulos públicos e ações listadas no Japão comece a ganhar força a partir de 2029. Também foram apontados os desafios do mercado de STs, com um valor total de emissão superior a 400 bilhões de ienes, e o risco de marginalização do mercado nacional.",
-   "lead_pt": "Os pontos principais deste artigo são: A previsão é de que o total acumulado de STs de oferta pública atinja 409,1 bilhões de ienes e ultrapasse 500 bilhões de ienes em 2024. Se houver atraso na implementação de títulos tokenizados denominados em ienes, o mercado interno ficará marginalizado. Previsão do período de disseminação da tokenização de títulos públicos e ações. A BOOSTRY, subsidiária da Nomura Holdings, publicou o \"Guia de Finanças On-Chain\" no dia 23.",
-   "explain_pt": "A BOOSTRY, empresa da Nomura, publicou um guia que prevê que a tokenização de títulos públicos e ações no Japão ganhará força a partir de 2029. O texto alerta que atrasos podem deixar o mercado interno marginalizado.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
