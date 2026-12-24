@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:30:51.269926Z",
+ "updated_at": "2026-12-24T22:01:22.155901Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,25 @@
  ],
  "items": [
   {
+   "id": "28ea47fd04f0",
+   "url": "https://coinpost.jp/?p=753640",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T21:40:42Z",
+   "title_orig": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
+   "summary_orig": "ストラテジーのセイラー会長が、最後のビットコインが採掘される2140年の予測をXに投稿した。新規発行の終了後もネットワークは強くなり続けると話した。一方、ヴィタリック・ブテリン氏は過去にマイナーの手数料収入の不足を指摘していた。",
+   "lead_orig": "この記事のポイントセイラー氏、サトシの保有分は動かないままと予想新規発行の終了後、採掘業者の収入は手数料のみに採掘後も強固米ストラテジーのマイケル・セイラー会長は24日、最後のビットコイン（BTC）が採掘された後も、ネットワークは無傷のまま、これまで以上に安全で強くなり続けるとXで予測した。",
+   "title_pt": "O presidente Sailor prevê: \"Mesmo após a mineração do último Bitcoin, em 2140, a rede permanecerá sólida.\"",
+   "summary_pt": "O presidente da Strategy, Michael Saylor, publicou no X uma previsão de que o último Bitcoin será minerado em 2140. Ele disse que a rede continuará a se fortalecer mesmo após o fim da emissão de novas moedas. Por outro lado, Vitalik Buterin já havia apontado, no passado, a falta de receita de taxas para os mineradores.",
+   "lead_pt": "O ponto deste artigo é que se espera que os Bitcoins mantidos por Satoshi permaneçam intocados. Após o término da emissão de novos Bitcoins, a receita dos mineradores será apenas das taxas. Mesmo após a mineração, a estratégia da MicroStrategy permanece sólida. No dia 24, o presidente da MicroStrategy, Michael Saylor, previu no X que, mesmo após a mineração do último Bitcoin (BTC), a rede permanecerá intacta e continuará mais segura e forte do que nunca.",
+   "roundup": false,
+   "explain_pt": "Michael Saylor, presidente da MicroStrategy, escreveu no X que o último Bitcoin deve ser minerado em 2140 e que a rede continuará forte e segura depois disso. Ele reforçou que, mesmo sem novas moedas, a rede deve se manter sólida. A mensagem destaca a confiança de Saylor na durabilidade da rede após o fim da emissão.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "5dd46d863b94",
    "url": "https://coinpost.jp/?p=753641",
    "source": "CoinPost",
@@ -23,10 +42,10 @@
    "lead_orig": "この記事のポイント一部の顧客や開発者の連絡先も不正アクセスの対象ウォレット接続・取引の侵害は現時点で未確認不正アクセスの概要仮想通貨のウォレットとアプリをつなぐ接続サービスWalletConnectは25日、社内の一部のシステムとデータが、21日と22日に第三者による不正アクセスを受けたと公式Xで明らかにした。",
    "title_pt": "Acesso não autorizado ao serviço de conexão de carteiras WalletConnect, dados pessoais de usuários de pagamento afetados",
    "summary_pt": "WalletConnect, que conecta carteiras de criptomoedas a aplicativos, divulgou acesso não autorizado a sistemas internos. Dados pessoais de alguns usuários de um serviço de pagamento foram comprometidos, mas não há evidência de comprometimento de conexões ou transações de carteiras.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "Pontos-chave deste artigo Alguns clientes e contatos de desenvolvedores também foram alvo de acesso não autorizado Violações de conexão de carteira e transações não foram confirmadas até o momento Resumo do acesso não autorizado O WalletConnect, um serviço de conexão que vincula carteiras de criptomoedas a aplicativos, revelou em sua conta oficial no X, no dia 25, que alguns de seus sistemas e dados internos foram alvo de acesso não autorizado por terceiros nos dias 21 e 22.",
    "explain_pt": "A empresa que oferece o serviço WalletConnect, que liga carteiras de criptomoedas a aplicativos, revelou que hackers acessaram alguns sistemas internos nos dias 21 e 22. Foram expostos dados pessoais de alguns usuários de um serviço de pagamento, mas ainda não há sinal de que conexões de carteiras ou transações tenham sido comprometidas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -42,10 +61,10 @@
    "lead_orig": "この記事のポイントXRP現物ETF、累積で17億5,000万ドル流入現物ETF1本の月平均流入額、ジーキャッシュがXRP超えアルト銘柄へ資金流入米国の仮想通貨現物ETF市場では2026年、XRPやソラナ（SOL）などアルトコインの商品が流入超を保った一方、ビットコイン（BTC）は流出超に転じた。",
    "title_pt": "ETFs de XRP e Solana continuam recebendo investimentos em 2026, enquanto Bitcoin registra saída",
    "summary_pt": "Em 2026, os ETFs de criptomoedas nos EUA registraram saída de aproximadamente 7,8 bilhões de dólares em Bitcoin, mas XRP e Solana mantiveram fluxo de entrada. O volume acumulado de XRP superou o de Solana, e o G‑Cash teve a maior média mensal de entrada entre os dois ativos.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "Pontos-chave deste artigo ETFs de XRP à vista registram um influxo acumulado de US$ 1,75 bilhão O influxo médio mensal de um único ETF à vista O Zcash supera o XRP em termos de influxo de fundos para altcoins No mercado de ETFs de criptomoedas à vista dos Estados Unidos em 2026, enquanto produtos de altcoins como XRP e Solana (SOL) mantiveram um superávit de influxo, o Bitcoin (BTC) registrou um superávit de saída.",
    "explain_pt": "Nos Estados Unidos, os ETFs (fundos negociados em bolsa) que compram criptomoedas à vista mostraram, em 2026, saída de cerca de 7,8 bilhões de dólares em Bitcoin, enquanto XRP e Solana continuaram recebendo investimentos. O total investido em XRP já ultrapassou o de Solana, e o fundo G‑Cash teve a maior média mensal de entrada entre os dois.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "SOL"
   },
@@ -838,25 +857,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "656541a5e0ac",
-   "url": "https://coinpost.jp/?p=753447",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T04:10:46Z",
-   "title_orig": "米シティ、ブラックロックのビットコイン現物ETFに連動する仕組み債を発行へ",
-   "summary_orig": "米シティグループの子会社が、ブラックロックのビットコイン現物ETFに連動する仕組み債を12月29日に発行する予定だ。米国のビットコイン現物ETFでは、11月に過去最大の純流出を記録し、12月も資金流出が続いている。",
-   "lead_orig": "この記事のポイントETFが20％超下落なら元本割れの可能性現物ETFは9営業日で14億3,466万ドル純流出ETF連動の仕組み債米金融大手シティグループの完全子会社シティグループ・グローバル・マーケッツ・ホールディングスは、米資産運用大手ブラックロックが手がける仮想通貨ビットコインの現物ETFに連動する仕組み債を、29日に発行する予…",
-   "title_pt": "Citi e BlackRock dos EUA emitirão títulos estruturados vinculados a ETFs de Bitcoin à vista",
-   "summary_pt": "Uma subsidiária do Citigroup dos EUA planeja emitir, em 29 de dezembro, títulos estruturados vinculados ao ETF de Bitcoin à vista da BlackRock. Os ETFs de Bitcoin à vista dos EUA registraram a maior saída líquida da história em novembro, e as saídas de capital continuaram em dezembro.",
-   "lead_pt": "O ponto principal deste artigo é que, se o ETF cair mais de 20%, há a possibilidade de perda do capital inicial. Os ETFs de ativos físicos tiveram uma saída líquida de US$ 1,4346 bilhão em 9 dias úteis. As obrigações estruturadas vinculadas a ETFs. A Citigroup Global Markets Holdings, uma subsidiária integral do grande banco financeiro americano Citigroup, planeja emitir, no dia 29, obrigações estruturadas vinculadas a ETFs de ativos físicos de Bitcoin, um criptoativo gerenciado pela grande gestora de ativos americana BlackRock.",
-   "explain_pt": "A Citigroup, por meio de sua subsidiária nos EUA, vai emitir, no dia 29 de dezembro, obrigações estruturadas ligadas ao ETF de Bitcoin à vista da BlackRock. Essas obrigações são como um investimento que paga juros e cujo retorno depende do desempenho do ETF.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "a6ad1d5e7af7",
