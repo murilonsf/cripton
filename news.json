@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:01:15.638360Z",
+ "updated_at": "2026-12-24T21:01:13.796679Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,25 @@
  ],
  "items": [
   {
+   "id": "eea1cfd0ef4a",
+   "url": "https://livecoins.com.br/trybit-unifica-conversao-para-stablecoins-verificacao-aml-kyt-e-pagamentos-em-massa-para-empresas-de-igaming/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-24T20:53:08Z",
+   "title_orig": "Trybit unifica conversão para stablecoins, verificação AML/KYT e pagamentos em massa para empresas de iGaming",
+   "summary_orig": "A infraestrutura de pagamentos em cripto da Trybit combina a verificação das transações recebidas, a conversão automática para stablecoins e os pagamentos automatizados para ajudar operadores de iGaming a gerenciar…",
+   "lead_orig": "A Trybit , gateway de pagamento cripto global, atualizou recentemente suas ferramentas de pagamentos em massa para operadores internacionais de iGaming. As equipes financeiras agora podem identificar erros em cada linha antes de enviar um lote e acompanhar o status de cada transferência após o envio.",
+   "title_pt": "Trybit unifica conversão para stablecoins, verificação AML/KYT e pagamentos em massa para empresas de iGaming",
+   "summary_pt": "A infraestrutura de pagamentos em cripto da Trybit combina a verificação das transações recebidas, a conversão automática para stablecoins e os pagamentos automatizados para ajudar operadores de iGaming a gerenciar…",
+   "lead_pt": "A Trybit , gateway de pagamento cripto global, atualizou recentemente suas ferramentas de pagamentos em massa para operadores internacionais de iGaming. As equipes financeiras agora podem identificar erros em cada linha antes de enviar um lote e acompanhar o status de cada transferência após o envio.",
+   "roundup": false,
+   "explain_pt": "A Trybit, que oferece pagamentos em cripto, lançou uma ferramenta que junta três funções: verifica se as transações seguem as regras contra lavagem de dinheiro (AML/KYT), converte automaticamente o dinheiro recebido para stablecoins – moedas digitais que mantêm o valor de uma moeda comum, como o dólar – e permite enviar pagamentos em lote. Assim, as empresas de jogos online podem checar cada linha de pagamento antes de enviar e acompanhar o status depois.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
    "id": "fff9a8b87cae",
    "url": "https://coinpost.jp/?p=753632",
    "source": "CoinPost",
@@ -20,13 +39,13 @@
    "published": "2026-12-24T19:00:13Z",
    "title_orig": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
    "summary_orig": "21sharesが、HYPEの2倍レバレッジ型など米国上場の仮想通貨ETF6本を清算すると発表した。取引は2027年1月4日に終了し、8日に清算する予定で、未売却の保有分は純資産価値で自動的に現金化される。",
-   "lead_orig": "この記事のポイント対象6本は1月4日に取引終了、8日に清算予定未売却の保有分は純資産価値で自動的に現金化ETF6本を提供終了仮想通貨ETFの発行大手21sharesは23日、米国に上場する仮想通貨ETF6本を閉鎖し、清算すると発表した。取引は米国時間2027年1月4日の通常取引終了で終わり、8日に清算する予定だ。",
+   "lead_orig": "この記事のポイント対象6本は1月4日に取引終了、8日に清算予定ProSharesも仮想通貨関連ETF2本を清算へETF6本を提供終了仮想通貨ETFの発行大手21sharesは23日、米国に上場する仮想通貨ETF6本を閉鎖し、清算すると発表した。取引は米国時間2027年1月4日の通常取引終了で終わり、8日に清算する予定だ。",
    "title_pt": "A 21shares encerrará a oferta de 6 ETFs de criptomoedas, incluindo o HYPE2x, em janeiro",
    "summary_pt": "A 21shares anunciou que liquidará seis ETFs de criptomoedas listados nos Estados Unidos, incluindo o ETF de alavancagem dupla da HYPE. As negociações serão encerradas em 4 de janeiro de 2027 e a liquidação está prevista para o dia 8, quando as participações não vendidas serão automaticamente convertidas em dinheiro pelo valor patrimonial líquido.",
-   "lead_pt": "Pontos-chave deste artigo: As negociações dos 6 ETFs serão encerradas em 4 de janeiro, com liquidação programada para o dia 8. As participações não vendidas serão automaticamente convertidas em dinheiro pelo valor patrimonial líquido. A 21shares, uma das principais emissoras de ETFs de criptomoedas, anunciou no dia 23 que encerrará e liquidará 6 ETFs de criptomoedas listados nos Estados Unidos. As negociações terminarão no encerramento do horário comercial normal de 4 de janeiro de 2027, horário dos EUA, e a liquidação está prevista para o dia 8.",
-   "roundup": false,
+   "lead_pt": "Os seis fundos mencionados neste artigo deixarão de ser negociados em 4 de janeiro e estão programados para serem liquidados em 8 de janeiro. A ProShares também liquidará dois ETFs relacionados a criptomoedas. Seis ETFs deixarão de ser oferecidos. A 21shares, uma das principais emissoras de ETFs de criptomoedas, anunciou em 23 de dezembro que encerrará e liquidará seis ETFs de criptomoedas listados nos Estados Unidos. As negociações terminarão no encerramento do horário comercial normal de 4 de janeiro de 2027, horário dos EUA, e a liquidação está programada para o dia 8.",
    "explain_pt": "A 21shares, que oferece fundos negociados como ações, vai encerrar a negociação de seis ETFs de criptomoedas nos EUA em 4 de janeiro de 2027. A liquidação acontecerá em 8 de janeiro, quando as cotas que não forem vendidas serão transformadas automaticamente em dinheiro pelo valor patrimonial líquido.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -299,10 +318,10 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-24T13:17:43Z",
-   "title_orig": "Live updates: Bitcoin makes Christmas push for $50,000",
+   "title_orig": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
    "summary_orig": "",
    "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: o Bitcoin faz um avanço de Natal para US$ 50 mil",
+   "title_pt": "Atualizações em tempo real: Bitcoin não consegue atingir US$ 50 mil após alta anterior",
    "summary_pt": null,
    "lead_pt": null,
    "roundup": true,
@@ -1116,25 +1135,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "6cb395b33f1e",
-   "url": "https://portaldobitcoin.uol.com.br/pf-indicia-paulo-guedes-em-caso-de-piramide-de-criptomoedas-de-ate-r-2-bilhoes/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-23T16:30:00Z",
-   "title_orig": "PF indicia Paulo Guedes em caso de pirâmide de criptomoedas de até R$ 2 bilhões",
-   "summary_orig": "Paulo Guedes tinha contrato de R$ 10,8 milhões com a OnilX, investigada por um esquema que deixou danos a mais de 10 mil investidores",
-   "lead_orig": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes e outras 14 pessoas no âmbito de uma investigação sobre um suposto esquema de pirâmide financeira envolvendo investimentos em criptomoedas da empresa OnilX. Guedes foi indiciado por crime contra o Sistema Financeiro Nacional, pela suposta participação na oferta ou negociação irregular de valores mobiliários.",
-   "title_pt": "PF indicia Paulo Guedes em caso de pirâmide de criptomoedas de até R$ 2 bilhões",
-   "summary_pt": "Paulo Guedes tinha contrato de R$ 10,8 milhões com a OnilX, investigada por um esquema que deixou danos a mais de 10 mil investidores",
-   "lead_pt": "A Polícia Federal indiciou o ex-ministro da Economia Paulo Guedes e outras 14 pessoas no âmbito de uma investigação sobre um suposto esquema de pirâmide financeira envolvendo investimentos em criptomoedas da empresa OnilX. Guedes foi indiciado por crime contra o Sistema Financeiro Nacional, pela suposta participação na oferta ou negociação irregular de valores mobiliários.",
-   "explain_pt": "A Polícia Federal indiciou o ex‑ministro da Economia Paulo Guedes e mais 14 pessoas por suposta participação em esquema de pirâmide financeira envolvendo investimentos em criptomoedas da empresa OnilX; Guedes foi acusado de crime contra o Sistema Financeiro Nacional.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
    "coin": null
   }
  ]
