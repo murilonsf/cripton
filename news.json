@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:01:42.941973Z",
+ "updated_at": "2026-12-24T19:01:22.960463Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "adb48437ac8c",
+   "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T18:01:03Z",
+   "title_orig": "The Best AI Large Language Models of 2026",
+   "summary_orig": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+   "lead_orig": "",
+   "title_pt": "Os melhores modelos de linguagem de grande escala de IA de 2026",
+   "summary_pt": "Desde a criação de aplicativos com linguagem natural até a escrita de ficção e a execução de agentes autônomos, estes são os nossos modelos de IA favoritos de 2026, incluindo alternativas acessíveis e sem censura aos gigantes do setor.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A publicação listou os principais modelos de IA de grande escala que se destacam em 2026, incluindo opções mais baratas e sem censura em comparação com os grandes nomes do setor.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "8a575fc2430b",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T18:00:00Z",
+   "title_orig": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "summary_orig": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "lead_orig": "",
+   "title_pt": "Os avanços da IA colocam os planos de segurança quântica dos bancos em um caminho acelerado para 2027: Danny Ryan",
+   "summary_pt": "Os avanços da IA estão levando os bancos a atualizar seus sistemas de segurança anos antes do esperado, de acordo com Danny Ryan, cofundador da Etherealize.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Danny Ryan, cofundador da Etherealize, disse que os recentes avanços em IA estão fazendo os bancos acelerar a atualização de seus sistemas de segurança quântica, antecipando planos que antes eram previstos para 2027.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "0878c227c4ac",
    "url": "https://www.btc-echo.de/news/frohe-weihnachten-und-guten-rutsch-ins-neue-krypto-jahr-242988/",
@@ -24,9 +62,9 @@
    "title_pt": "O BTC-ECHO deseja: Feliz Natal e um próspero Ano Novo das criptomoedas!",
    "summary_pt": "O ano de 2026 está chegando ao fim, e o BTC-ECHO deseja a todos os leitores um Feliz Natal. Ho, ho, hodl: Mesmo após este inverno das criptomoedas tão persistente, a primavera para o Bitcoin pode chegar em breve no novo ano...",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O BTC-ECHO, um site de notícias sobre criptomoedas da Alemanha, desejou Feliz Natal e um bom ano novo aos leitores. Comentou que, apesar do inverno difícil para as criptos, a primavera do Bitcoin pode chegar logo no próximo ano.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +81,9 @@
    "title_pt": "“Bitcoin ficou barato e a vontade sumiu”, diz Raul Sena ao alertar para queda até US$ 20 mil",
    "summary_pt": "Para o Investidor Sardinha, o erro está no tamanho da posição, e quem não suporta queda extra de 80% deve manter alocação zero",
    "lead_pt": "O educador financeiro Raul Sena, conhecido como Investidor Sardinha , ironizou a reação do mercado diante do recuo do Bitcoin (BTC) ao afirmar que muitos sonhavam em voltar no tempo para comprar a moeda mais barata, mas perderam a vontade com a queda.",
-   "roundup": false,
    "explain_pt": "Raul Sena, conhecido como Investidor Sardinha, brincou que o Bitcoin ficou barato, mas a vontade de comprar sumiu. Alertou que quem não aguenta uma queda de até 80% deveria ficar sem posição no ativo.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,9 +100,9 @@
    "title_pt": "A Butter Network pede aos usuários que revoguem as aprovações de tokens, já que as perdas com o exploit ultrapassam US$ 3 milhões",
    "summary_pt": "Uma vulnerabilidade de contrato inteligente envolvendo a Butter Network drenou cerca de US$ 3,2 milhões de carteiras de criptomoedas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Butter Network, empresa americana de cripto, pediu que os usuários revogassem as autorizações de tokens porque um bug em um contrato inteligente fez perder cerca de US$ 3,2 milhões de carteiras.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,9 +119,9 @@
    "title_pt": "2026, o ano em que a inteligência artificial começou a trabalhar sozinha",
    "summary_pt": "Capazes de criar sites, negociar criptomoedas e administrar tarefas sem supervisão constante, agentes de IA ganharam espaço em 2026",
    "lead_pt": "Quatro anos depois de o ChatGPT ensinar milhões de pessoas a conversar com computadores, o setor de inteligência artificial passou 2026 descobrindo como fazer essas máquinas funcionarem sem que ninguém precise falar com elas. Agentes de IA criaram sites, gerenciaram operações de suporte ao cliente de empresas, negociaram criptomoedas e organizaram a vida digital de pessoas.",
-   "roundup": false,
    "explain_pt": "Em 2026, agentes de inteligência artificial começaram a operar sozinhos, criando sites, negociando criptomoedas e cuidando de tarefas sem supervisão humana.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1062,25 +1100,6 @@
    "coin": null
   },
   {
-   "id": "8982b31c5f2e",
-   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T17:14:51Z",
-   "title_orig": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-   "summary_orig": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-   "lead_orig": "",
-   "title_pt": "OCC considera flexibilizar regras de stablecoins antes da implementação da Lei GENIUS",
-   "summary_pt": "O OCC está revisando os requisitos de apoio financeiro para emissores de stablecoins antes da implementação da Lei GENIUS em janeiro.",
-   "lead_pt": null,
-   "explain_pt": "O OCC (órgão regulador bancário dos EUA) está analisando a exigência de reservas financeiras para emissores de stablecoins. A revisão acontece antes da entrada em vigor da Lei GENIUS em janeiro. Ainda não há decisão final.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "83e255bf1c3d",
    "url": "https://livecoins.com.br/pf-indicia-15-pessoas-na-operacao-iznop-dias-apos-stj-soltar-fundador-da-onilx/",
    "source": "Livecoins",
@@ -1117,25 +1136,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "12a1e341106c",
-   "url": "https://www.btc-echo.de/news/michael-saylor-die-sonne-wuerde-vergluehen-bevor-der-bitcoin-schluessel-nachgibt-242877/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-23T16:00:00Z",
-   "title_orig": "Michael Saylor: “Die Sonne würde verglühen, bevor der Bitcoin-Schlüssel nachgibt”",
-   "summary_orig": "Michael Saylor meldet sich in der Quanten-Debatte zu Wort. Mit seiner Rechnung will der Strategy-Gründer zeigen, warum Bitcoin-Anleger ruhig schlafen können.",
-   "lead_orig": "",
-   "title_pt": "Michael Saylor: “A luz do sol teria que acabar antes que a chave do Bitcoin cedesse”",
-   "summary_pt": "Michael Saylor entrou no debate sobre computadores quânticos. Com seus cálculos, o fundador da Strategy quer mostrar por que os investidores em Bitcoin podem ficar tranquilos.",
-   "lead_pt": null,
-   "explain_pt": "Michael Saylor, fundador da Strategy, afirmou que mesmo se a energia do sol acabar, as chaves que protegem o Bitcoin ainda não seriam quebradas por computadores quânticos. Ele fez cálculos para mostrar que a criptomoeda continua segura contra essa tecnologia. Assim, ele quer tranquilizar quem tem Bitcoin, dizendo que não precisam se preocupar com esse risco agora.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
