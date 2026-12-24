@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T00:01:25.164514Z",
+ "updated_at": "2026-12-24T01:01:21.776662Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bc6ecac864db",
+   "url": "https://coinpost.jp/?p=753439",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T00:20:49Z",
+   "title_orig": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
+   "summary_orig": "データ分析企業クリプトクアントの22日付レポートによると、ビットコインの量子コンピュータ対策は主要2案に絞られた。新型アドレスなど3要素で一致する一方、現行の署名方式だけの送金を認めるかで対立が続く。導入時期は決まっていない。",
+   "lead_orig": "この記事のポイント新型アドレスなど3つの要素は主要2案で共通支持最多は量子耐性署名SHRINCS、46人中7人主要2案に絞り込み仮想通貨ビットコイン（BTC）の量子コンピュータ対策で、開発者が今月公表した4つの設計案が、改訂を経て主要2案に絞られた。データ分析企業クリプトクアントが22日付のレポートで示した。",
+   "title_pt": "Duas propostas principais de medidas quânticas para o Bitcoin entram em conflito quanto ao tratamento das assinaturas atuais = CryptoQuant",
+   "summary_pt": "De acordo com um relatório da empresa de análise de dados CryptoQuant, publicado no dia 22, as medidas de proteção do Bitcoin contra computadores quânticos foram reduzidas a duas propostas principais. Embora haja concordância em relação a três elementos, como o novo tipo de endereço, continua o impasse sobre se as transferências devem ser permitidas apenas com o método de assinatura atual. A data de implementação ainda não foi decidida.",
+   "lead_pt": "Destaques deste artigo: Três elementos, incluindo o novo tipo de endereço, são comuns às duas propostas principais. A mais apoiada é a assinatura resistente a computação quântica SHRINCS, com 7 de 46 pessoas. As duas propostas principais foram selecionadas. No que diz respeito às medidas de proteção contra computadores quânticos para a criptomoeda Bitcoin (BTC), as quatro propostas de design divulgadas pelos desenvolvedores neste mês foram revisadas e reduzidas às duas propostas principais. A empresa de análise de dados CryptoQuant revelou isso em um relatório publicado no dia 22.",
+   "roundup": false,
+   "explain_pt": "Desenvolvedores de Bitcoin reduziram as propostas de proteção contra computadores quânticos a duas opções principais. Ambas concordam em três pontos, como um novo tipo de endereço, mas divergem sobre permitir transferências apenas com o método de assinatura atual. Ainda não há data definida para implementar qualquer das propostas.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "374df57ea3d4",
+   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-24T00:20:48Z",
+   "title_orig": "5 unsettling ways AI could change privacy forever",
+   "summary_orig": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+   "lead_orig": "",
+   "title_pt": "5 maneiras inquietantes pelas quais a IA pode mudar a privacidade para sempre",
+   "summary_pt": "Você se lembra de quando a privacidade na Internet consistia em usar um pseudônimo e colocar um adesivo na câmera do seu notebook? Esses dias podem ter acabado.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um artigo aponta que a inteligência artificial pode acabar com as práticas antigas de privacidade online, como usar nomes falsos ou cobrir a câmera do notebook. Segundo o texto, esses recursos podem deixar de ser eficazes.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "161e8a23cdf2",
    "url": "https://coinpost.jp/?p=753442",
@@ -24,9 +62,9 @@
    "title_pt": "Risco quântico nas chaves de administrador de 80 tokens ERC-20, incluindo o USDT. O Project Eleven anuncia ferramenta de análise.",
    "summary_pt": "O Project Eleven lançou uma ferramenta capaz de analisar os riscos de IA e quânticos dos tokens emitidos no padrão ERC-20 da criptomoeda Ethereum. Os resultados da análise inicial também foram explicados.",
    "lead_pt": "Os pontos principais deste artigo são: A compatibilidade com o Ethereum por si só não é suficiente. O USDC e os fundos tokenizados da BlackRock também apresentam riscos. Análise de tokens ERC-20. A Project Eleven, uma empresa de IA (inteligência artificial) e segurança quântica para criptomoedas, apontou no dia 22 os futuros riscos de IA e quânticos dos tokens emitidos no padrão de tokens fungíveis \"ERC-20\" do Ethereum (ETH)...",
-   "roundup": false,
    "explain_pt": "A Project Eleven, empresa de IA e segurança quântica, lançou uma ferramenta que verifica se chaves de administrador de tokens ERC-20 podem ser vulneráveis a ataques de computadores quânticos ou IA. A análise inicial mostrou riscos em 80 tokens, entre eles o USDT, USDC e fundos tokenizados da BlackRock. O texto não explica por que isso importa, apenas relata a ferramenta e os resultados.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1096,42 +1134,6 @@
    "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "a30ebf005ed1",
-   "url": "https://coinpost.jp/?p=753329",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T06:00:07Z",
-   "title_orig": "トランプ・メディア、バイビットに500BTC送金＝アナリスト",
-   "summary_orig": "米トランプ・メディア関連のウォレットから23日、500BTCがバイビットへ送られた。12月3日以降の移動は計2,773.8BTCで、約半分は借り入れの追加担保とみられる。同社が売却を認めた発表は確認されていない。",
-   "lead_orig": "この記事のポイント累計2,773.8BTC、約半分は追加担保か同社は担保外のBTCを現金化する方針、売却の発表は未確認500BTCをバイビットへ送金SNS「トゥルース・ソーシャル」を運営する米トランプ・メディア（TrumpMedia）の関連ウォレットから23日、500ビットコイン（BTC）が海外取引所バイビット（Bybit）へ送られた。",
-   "title_pt": "Trump Media transfere 500 BTC para a Bybit, segundo analista",
-   "summary_pt": "No dia 23, 500 BTC foram enviados para a Bybit a partir de uma carteira relacionada à Trump Media dos EUA. As transferências realizadas desde 3 de dezembro totalizam 2.773,8 BTC, e acredita-se que cerca de metade desse valor seja uma garantia adicional para empréstimos. Não foi confirmado nenhum comunicado em que a empresa admita a venda.",
-   "lead_pt": "O total de pontos deste artigo é de 2.773,8 BTC. Aproximadamente metade desse valor corresponde a garantias adicionais, ou a empresa planeja liquidar os BTC que não estão sob garantia. O anúncio da venda ainda não foi confirmado. 500 BTC foram transferidos para a Bybit. No dia 23, 500 Bitcoins (BTC) foram transferidos para a exchange estrangeira Bybit a partir de uma carteira associada à Trump Media, a empresa norte-americana que opera a rede social \"Truth Social\".",
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "bb5db466255a",
-   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T05:21:39Z",
-   "title_orig": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O Zcash superou o Bitcoin na última recuperação das criptomoedas. Mas essa é apenas metade da história.",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Zcash, uma moeda digital que esconde quem paga e recebe, bateu o Bitcoin, a primeira criptomoeda, na última alta do mercado. O título avisa que essa vitória mostra só parte do que está acontecendo.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
