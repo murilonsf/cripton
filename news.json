@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T05:01:21.852309Z",
+ "updated_at": "2026-12-24T06:01:22.821227Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fa8e716f60a1",
+   "url": "https://coinpost.jp/?p=751595",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T05:25:59Z",
+   "title_orig": "ビットコインの量子対策の現在地と、保有者が今できること",
+   "summary_orig": "BITCOIN JAPAN 2026で、三倉大司氏と加藤規新氏がビットコインの量子対策を議論。公開鍵をさらさないアドレスの使い方や、耐量子署名SHRINCSの現在地、保有者が今できる備えを語った。",
+   "lead_orig": "BITCOINJAPAN2026 セッションレポートビットコインの量子対策の現在地と、保有者が今できること加藤規新×三倉大司 ANAPホールディングスが主催し、DiamondHandsが企画共催、SBIイベントクリエイトが企画運営するビットコインイベント「BITCOINJAPAN2026」は11月28日に2日目を迎え、会場のベルサール秋葉原（東京都千代田区）ではビットコイナー向けのプログラム「…",
+   "title_pt": "O estado atual da resistência quântica do Bitcoin e o que os detentores podem fazer agora",
+   "summary_pt": "No BITCOIN JAPAN 2026, Daishi Mikura e Norihisa Kato debateram as medidas de proteção quântica para o Bitcoin. Eles falaram sobre como usar endereços que não expõem chaves públicas, o estágio atual da assinatura resistente a computação quântica SHRINCS e as medidas que os detentores podem tomar agora para se preparar.",
+   "lead_pt": "Relatório da sessão do BITCOINJAPAN2026: Situação atual das medidas de proteção quântica do Bitcoin e o que os detentores podem fazer agora Norihisa Kato x Hiroshi Mikura O evento do Bitcoin \"BITCOINJAPAN2026\", organizado pela ANAP Holdings, coproduzido pela DiamondHands e planejado e administrado pela SBI Event Create, teve seu segundo dia em 28 de novembro. No local do evento, o Belle Salle Akihabara (Chiyoda, Tóquio), ocorreu o programa para bitcoiners \"...",
+   "roundup": false,
+   "explain_pt": "Daishi Mikura e Norihisa Kato falaram, no evento BITCOINJAPAN2026 em Tóquio, sobre como proteger o Bitcoin contra computadores quânticos. Eles explicaram o uso de endereços que não revelam a chave pública e a assinatura resistente a quantum chamada SHRINCS. Também deram dicas de medidas que quem tem Bitcoin pode adotar agora para se preparar.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "bbc07018143c",
+   "url": "https://coinpost.jp/?p=751612",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T05:25:30Z",
+   "title_orig": "Mt.Gox元CEOが語る、暗号資産を盗む「隠し部品」とは",
+   "summary_orig": "BITCOIN JAPAN 2026で、Mt.Gox元CEOのマルク・カルプレス氏が登壇。一部の販売店で売られたハードウェアウォレットに仕込まれた「隠し部品」の仕組みと安全な入手方法、暗号資産取引所で流出が続く背景を語った。",
+   "lead_orig": "BITCOINJAPAN2026 セッションレポートMt.Gox元CEOが語る、暗号資産を盗む「隠し部品」とはマルク・カルプレス ANAPホールディングスが主催し、DiamondHandsが企画共催、CoinPostが企画・運営するビットコインイベント「BITCOINJAPAN2026」は2日目の11月28日、ビットコイナー向けの専門プログラム「BITCOINEREXPO」をベルサール秋葉原（東京都千代田区）で開…",
+   "title_pt": "O ex-CEO da Mt.Gox fala sobre o \"componente oculto\" usado para roubar criptomoedas",
+   "summary_pt": "No BITCOIN JAPAN 2026, o ex-CEO da Mt.Gox, Mark Karpelès, subiu ao palco. Ele falou sobre o mecanismo dos \"componentes ocultos\" instalados em carteiras de hardware vendidas em algumas lojas, como obtê-las com segurança e o contexto por trás dos vazamentos contínuos em exchanges de criptomoedas.",
+   "lead_pt": "Relatório da sessão do BITCOINJAPAN2026 O ex-CEO da Mt.Gox fala sobre o \"componente oculto\" usado para roubar criptomoedas Marc Karpeles O evento de Bitcoin \"BITCOINJAPAN2026\", organizado pela ANAP Holdings, coproduzido pela DiamondHands e planejado e operado pela CoinPost, realizou em seu segundo dia, 28 de novembro, o programa especializado para bitcoiners \"BITCOINEREXPO\" no Belle Salle Akihabara (Chiyoda, Tóquio)...",
+   "roundup": false,
+   "explain_pt": "No BITCOINJAPAN2026, Mark Karpelès, ex‑CEO da Mt.Gox, explicou que algumas carteiras de hardware vendidas em lojas contêm um \"componente oculto\" que pode ser usado para roubar criptomoedas. Ele descreveu como funciona esse mecanismo e deu orientações sobre como adquirir carteiras de forma segura.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "479e64b8548a",
    "url": "https://www.btc-echo.de/news/krypto-markt-2027-charles-schwab-warnt-vor-der-inflation-243009/",
@@ -24,9 +62,9 @@
    "title_pt": "Mercado de criptomoedas em 2027: Charles Schwab alerta sobre a inflação",
    "summary_pt": "Charles Schwab vê a inflação de 2027 como um risco para o mercado de criptomoedas. Qual é o papel do ciclo de halving e dos computadores quânticos?",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Charles Schwab, da corretora americana, disse que a inflação prevista para 2027 pode ser um risco para o mercado de criptomoedas. Ele também perguntou como o ciclo de halving (redução periódica da recompensa dos mineradores) e os computadores quânticos (máquinas muito poderosas que podem quebrar criptografias) podem influenciar esse cenário.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +81,9 @@
    "title_pt": "Mais de 70% dos bancos coreanos pesquisados e corretoras estão de olho em negócios com stablecoins",
    "summary_pt": "Uma pesquisa do Banco da Coreia também constatou que cerca de 40% dos entrevistados planejavam aumentar seus investimentos em ações em exchanges de criptomoedas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Uma pesquisa do Banco da Coreia mostrou que mais de 70% dos bancos e corretoras sul‑coreanos entrevistados estão interessados em fazer negócios com stablecoins (moedas digitais que acompanham o valor de uma moeda comum). Cerca de 40% dos participantes ainda planejam aumentar seus investimentos em ações nas exchanges de criptomoedas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -62,9 +100,9 @@
    "title_pt": "Citi e BlackRock dos EUA emitirão títulos estruturados vinculados a ETFs de Bitcoin à vista",
    "summary_pt": "Uma subsidiária do Citigroup dos EUA planeja emitir, em 29 de dezembro, títulos estruturados vinculados ao ETF de Bitcoin à vista da BlackRock. Os ETFs de Bitcoin à vista dos EUA registraram a maior saída líquida da história em novembro, e as saídas de capital continuaram em dezembro.",
    "lead_pt": "O ponto principal deste artigo é que, se o ETF cair mais de 20%, há a possibilidade de perda do capital inicial. Os ETFs de ativos físicos tiveram uma saída líquida de US$ 1,4346 bilhão em 9 dias úteis. As obrigações estruturadas vinculadas a ETFs. A Citigroup Global Markets Holdings, uma subsidiária integral do grande banco financeiro americano Citigroup, planeja emitir, no dia 29, obrigações estruturadas vinculadas a ETFs de ativos físicos de Bitcoin, um criptoativo gerenciado pela grande gestora de ativos americana BlackRock.",
-   "roundup": false,
    "explain_pt": "A Citigroup, por meio de sua subsidiária nos EUA, vai emitir, no dia 29 de dezembro, obrigações estruturadas ligadas ao ETF de Bitcoin à vista da BlackRock. Essas obrigações são como um investimento que paga juros e cujo retorno depende do desempenho do ETF.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -81,7 +119,7 @@
    "title_pt": "Presidente da Ucrânia assina lei de regulamentação e tributação de criptomoedas, com alíquota de 23% sobre os lucros",
    "summary_pt": "O presidente ucraniano, Volodymyr Zelensky, assinou uma lei de regulamentação e tributação de criptomoedas. As principais disposições devem entrar em vigor em julho de 2027, e os lucros pessoais com criptomoedas serão, em princípio, tributados em 23%.",
    "lead_pt": "Destaques deste artigo As principais disposições devem entrar em vigor em 1º de julho de 2027 Os lucros de investidores individuais com criptomoedas serão tributados em 23% Foi aprovada uma lei que regulamenta as criptomoedas No dia 23, o presidente da Ucrânia, Volodymyr Zelensky, assinou uma lei que estabelece a regulamentação e a tributação do mercado de criptoativos (criptomoedas). O projeto de lei foi aprovado em 25 de novembro pela Verkhovna Rada (Parlamento da Ucrânia) com 271 votos a favor.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
@@ -353,25 +391,6 @@
    "coin": "BTC"
   },
   {
-   "id": "730b98e28e8d",
-   "url": "https://coinpost.jp/?p=753426",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T21:25:40Z",
-   "title_orig": "XRPレジャー、耐量子署名の導入可否を2027年3月末までに投票へ",
-   "summary_orig": "米リップル社とXRPレジャー財団は、量子攻撃に備えた新たな電子署名を2027年3月末までにバリデーターの投票にかける目標を発表した。メインネットの全面移行は2027年を通じて進め、XRP保有者の対応は現時点で不要だ。",
-   "lead_orig": "この記事のポイントメインネットの全面移行は2027年を通じて実施へXRP保有者の対応は現時点で不要量子対策を投票へ米リップル社と非営利団体のXRPレジャー財団は23日、量子コンピュータでも破られにくい耐量子署名を、2027年3月末までにバリデーター（取引の検証者）の投票にかけられる状態にする目標を発表した。",
-   "title_pt": "XRP Ledger votará até o final de março de 2027 sobre a possibilidade de implementar assinaturas resistentes a ataques quânticos",
-   "summary_pt": "A Ripple, dos Estados Unidos, e a XRP Ledger Foundation anunciaram a meta de submeter uma nova assinatura eletrônica resistente a ataques quânticos à votação dos validadores até o final de março de 2027. A migração completa para a rede principal ocorrerá ao longo de 2027, e, no momento, não é necessária nenhuma ação por parte dos detentores de XRP.",
-   "lead_pt": "Pontos-chave deste artigo A migração completa para a rede principal será implementada ao longo de 2027. No momento, não é necessária nenhuma ação por parte dos detentores de XRP. As medidas de proteção contra computação quântica serão submetidas à votação. A Ripple, empresa sediada nos Estados Unidos, e a organização sem fins lucrativos XRP Ledger Foundation anunciaram, no dia 23, o objetivo de tornar as assinaturas resistentes à computação quântica, que são difíceis de serem decifradas mesmo por computadores quânticos, disponíveis para votação pelos validadores (verificadores de transações) até o final de março de 2027.",
-   "explain_pt": "A Ripple e a XRP Ledger Foundation anunciaram que vão colocar à votação dos validadores, até o fim de março de 2027, uma nova assinatura eletrônica que resiste a ataques de computadores quânticos. A mudança completa para a rede principal acontecerá ao longo de 2027 e, por enquanto, quem tem XRP não precisa fazer nada.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "XRP"
-  },
-  {
    "id": "3e7415adc0b1",
    "url": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/",
    "source": "Livecoins",
@@ -408,25 +427,6 @@
    "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "d7fdc0a05d67",
-   "url": "https://coinpost.jp/?p=753427",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-23T20:50:42Z",
-   "title_orig": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘 改訂版で解消",
-   "summary_orig": "アンソロピックのAI「クロード」がビットコインの量子コンピュータ対策の旧案を分析し、予備の署名が形だけになりうる抜け道と、ブロックの検証時間が延びうる点を課題に挙げた。抜け道は18日公表の改訂版で解消している。",
-   "lead_orig": "この記事のポイント旧案では予備の署名が形だけになる可能性量子耐性署名の安全性は一定の前提で証明量子対策案の課題AI開発のアンソロピックが23日に公開した研究ノートで、同社のAI「クロード」が、仮想通貨ビットコイン（BTC）の量子コンピュータ対策の旧案に2つの課題があると指摘した。",
-   "title_pt": "A Anthropic AI aponta uma brecha no antigo plano de defesa contra ataques quânticos ao Bitcoin e a elimina na versão revisada",
-   "summary_pt": "A IA \"Claude\", da Anthropic, analisou a antiga proposta de medidas de proteção do Bitcoin contra computadores quânticos e apontou como problemas a possibilidade de as assinaturas de reserva se tornarem apenas uma formalidade e o potencial aumento no tempo de validação dos blocos. A brecha foi eliminada na versão revisada publicada no dia 18.",
-   "lead_pt": "Pontos-chave deste artigo Na proposta anterior, havia a possibilidade de a assinatura de reserva ser apenas formal. A segurança da assinatura resistente a computação quântica é comprovada sob certas premissas. Desafios da proposta de medidas contra a computação quântica. Em um artigo de pesquisa publicado no dia 23 pela Anthropic, desenvolvedora de IA, foi apontado que a IA \"Claude\" da empresa identifica dois desafios na proposta anterior de medidas contra a computação quântica para a criptomoeda Bitcoin (BTC).",
-   "explain_pt": "A inteligência artificial Claude, da Anthropic, analisou a proposta antiga de proteção do Bitcoin contra ataques de computadores quânticos e encontrou duas falhas: a assinatura de reserva poderia ficar só de forma simbólica e o tempo de validação dos blocos poderia aumentar. Essas questões foram corrigidas na versão revisada publicada em 18 de maio.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "f0e1866da24b",
