@@ -1,6 +1,49 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "intro": "O dia foi marcado por notícias sobre a ameaça quântica a criptomoedas, com a Anthropic elogiando a segurança da Zcash e impulsionando o Bitcoin, além de movimentações de grandes players como Remix Point, Stripe e Trump Media.",
+   "items": [
+    {
+     "text": "A Remix Point comprou 8,09 BTC gastando 60 milhões de ienes, dentro de um limite de 500 milhões de ienes.",
+     "id": "ea547a116898",
+     "url": "https://coinpost.jp/?p=753317",
+     "title": "Remix Point compra mais 8,09 BTC por 60 milhões de ienes",
+     "source": "CoinPost"
+    },
+    {
+     "text": "Deputados dos EUA enviaram carta ao setor financeiro, incluindo cripto, pedindo medidas imediatas contra riscos de computação quântica.",
+     "id": "7bef41de87a9",
+     "url": "https://coinpost.jp/?p=753204",
+     "title": "\"Uma tarefa urgente que não admite falhas\": grupo bipartidário da Câmara dos Representantes dos EUA pede que o setor financeiro, incluindo o de criptomoedas, comece imediatamente a implementar medidas de proteção contra a computação quântica",
+     "source": "CoinPost"
+    },
+    {
+     "text": "O Bitcoin subiu cerca de 4 % e chegou a US$ 49 mil depois que a IA Anthropic elogiou a segurança da Zcash contra ataques quânticos.",
+     "id": "d7d9c2452454",
+     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-4-e-bate-us-49-mil-apos-anthropic-dar-boas-noticias-sobre-ameaca-quantica/",
+     "title": "Bitcoin hoje: BTC sobe 4% e bate US$ 49 mil após Anthropic dar boas notícias sobre ameaça quântica",
+     "source": "Portal do Bitcoin"
+    },
+    {
+     "text": "A Zcash bateu o Bitcoin na última alta do mercado, destacando sua tecnologia de privacidade.",
+     "id": "bb5db466255a",
+     "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+     "title": "O Zcash superou o Bitcoin na última recuperação das criptomoedas. Mas essa é apenas metade da história.",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "A Stripe recebeu aprovação final da OCC para que sua subsidiária Bridge opere um banco fiduciário e lançou serviço de armazenamento de dados de clientes.",
+     "id": "ed477e6d4d57",
+     "url": "https://coinpost.jp/?p=753313",
+     "title": "A Stripe, gigante de pagamentos, recebe aprovação final para operar um banco fiduciário na Bridge, sua subsidiária. Também anuncia serviço de armazenamento de informações de clientes.",
+     "source": "CoinPost"
+    }
+   ],
+   "count": 66,
+   "generated_at": "2026-12-24T03:01:55+00:00"
+  },
+  {
    "date": "2026-12-22",
    "intro": "O dia foi marcado por decisões judiciais de grande valor e por movimentos de grandes players no mercado de cripto.",
    "items": [
