@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:01:39.387387Z",
+ "updated_at": "2026-12-25T08:01:15.524978Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "8c4a11d50670",
+   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T06:45:19Z",
+   "title_orig": "China moves to ban building, selling and even storing bitcoin mining machines",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A China toma medidas para proibir a construção, a venda e até mesmo o armazenamento de máquinas de mineração de Bitcoin",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A China está proibindo a fabricação, a venda e até o armazenamento de máquinas de mineração de Bitcoin, que são equipamentos usados para gerar novos bitcoins resolvendo cálculos complexos. A medida impede que essas máquinas circulem no país.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "318a75ae397b",
    "url": "https://coinpost.jp/?p=753797",
@@ -24,9 +43,9 @@
    "title_pt": "O JPYSC começa a circular na rede Ethereum em 6 de janeiro, após a aprovação do projeto de lei tributária.",
    "summary_pt": "A \"JPYSC\", stablecoin fiduciária do Grupo SBI denominada em ienes, começará a circular na rede Ethereum em 6 de janeiro de 2027. Em resposta à decisão do Gabinete sobre o esboço da reforma tributária, o saldo emitido é de 32,5 bilhões de ienes. Foram estabelecidas as condições para depósitos e saques, bem como um plano de integração com o FMM tokenizado.",
    "lead_pt": "Os pontos deste artigo são: As taxas de depósito e saque são gratuitas. Apenas o Ethereum é compatível. Está sendo considerada a compatibilidade com a compra e o resgate de MMFs tokenizados. A compatibilidade com saques de contas internas para contas externas está sendo considerada. No dia 25, cinco empresas, incluindo a SBI Holdings e a SBIVC Trade, anunciaram que começarão a distribuir a stablecoin \"JPYSC\", atrelada ao iene e do tipo fiduciário, em blockchains públicas a partir de 6 de janeiro de 2027 (a CoinPost é uma empresa afiliada ao Grupo SBI...).",
-   "roundup": false,
    "explain_pt": "A SBI Group vai colocar a stablecoin JPYSC, atrelada ao iene, na rede Ethereum a partir de 6 de janeiro de 2027. A decisão segue a aprovação do esboço da reforma tributária. O saldo emitido será de 32,5 bilhões de ienes e já há regras para depósitos e saques.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": "ETH"
   },
@@ -43,9 +62,9 @@
    "title_pt": "Agência de Serviços Financeiros explica que a isenção especial de impostos sobre juros de margem também se aplica a derivativos de criptomoedas",
    "summary_pt": "Em um documento sobre a reforma tributária para o ano fiscal de 2027, a Agência de Serviços Financeiros (FSA) explicou que as operações com derivativos de criptomoedas serão incluídas na isenção fiscal especial para juros de margem recebidos por instituições financeiras estrangeiras. A seguir, organizamos os motivos pelos quais isso foi excluído até agora, o escopo limitado aos ativos registrados e a data de início da aplicação.",
    "lead_pt": "Pontos-chave deste artigo O prazo da isenção especial foi prorrogado por 3 anos, até o final de março de 2030. A aplicação aos derivativos de criptomoedas ocorrerá a partir dos juros obtidos após janeiro do ano seguinte à entrada em vigor da Lei Revisada dos Instrumentos Financeiros. Os derivativos de criptomoedas também serão elegíveis para a isenção especial. Em dezembro, a Agência de Serviços Financeiros anunciou, em um documento sobre a reforma tributária para o ano fiscal de 2027, que as transações de derivativos de criptomoedas seriam incluídas na isenção especial de impostos sobre juros de margem recebidos por instituições financeiras estrangeiras.",
-   "roundup": false,
    "explain_pt": "A Agência de Serviços Financeiros do Japão divulgou que a isenção fiscal especial para juros de margem também valerá para derivativos de criptomoedas. A medida vale para instituições financeiras estrangeiras e começa a valer a partir dos juros recebidos depois de janeiro do ano seguinte à lei revisada. O prazo da isenção foi estendido até março de 2030.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -62,9 +81,9 @@
    "title_pt": "Bitcoin sobe para US$ 50 mil à medida que o petróleo cai e as ações de tecnologia se recuperam",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Bitcoin é a moeda digital mais conhecida, cujo preço está subindo para cerca de US$ 50 mil. O aumento acontece enquanto o preço do petróleo cai e as ações de empresas de tecnologia recuperam valor. Não há outra informação além do que o título indica.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -81,9 +100,9 @@
    "title_pt": "A China esclarece o escopo da regulamentação da mineração de criptomoedas, incluindo a fabricação e o reparo de equipamentos",
    "summary_pt": "Em 22 de dezembro, a Comissão Nacional de Desenvolvimento e Reforma da China publicou um projeto de notificação para esclarecer a definição de mineração de criptomoedas. Além da importação, fabricação e reparo de equipamentos de mineração, a operação de pools também está incluída. O período para envio de comentários vai até 21 de janeiro de 2027. Também serão esclarecidas as diferenças em relação ao comunicado dos oito departamentos de fevereiro.",
    "lead_pt": "Pontos-chave deste artigo O período para o envio de comentários vai até 21 de janeiro de 2027. A versão preliminar antes da decisão final. A notificação de fevereiro envolvendo oito setores já proibiu as vendas domésticas de fabricantes de equipamentos. São apresentados diversos exemplos, desde equipamentos até pools. A Comissão Nacional de Desenvolvimento e Reforma (NDRC), responsável pela política econômica da China, publicou no dia 22 uma versão preliminar de uma notificação para esclarecer o escopo das \"atividades de mineração\" de criptomoedas e iniciou o período para o envio de comentários. O prazo é 21 de janeiro de 2027.",
-   "roundup": false,
    "explain_pt": "A Comissão Nacional de Desenvolvimento e Reforma da China publicou um projeto de notificação para definir melhor o que conta como mineração de criptomoedas. Agora a importação, fabricação, reparo de equipamentos e a operação de pools também são incluídas. O período para envio de comentários vai até 21 de janeiro de 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1115,24 +1134,6 @@
    "title_pt": "Bitcoin a US$ 35 mil? Investidores se preparam para vencimento de US$ 10 bilhões no Natal",
    "summary_pt": "US$ 10,6 bilhões em opções de Bitcoin e Ethereum vencem nesta sexta, em meio à cautela dos investidores após as fortes perdas recentes",
    "lead_pt": "Apesar da recuperação do Bitcoin (BTC) nas últimas horas, investidores do mercado de derivativos seguem buscando proteção contra uma eventual queda da criptomoeda para até US$ 35 mil às vésperas de um dos maiores vencimentos de opções do ano.",
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "3decf6332743",
-   "url": "https://www.btc-echo.de/news/bitcoin-kursanalyse-verhindert-der-us-dollar-die-kursumkehr-242987/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-23T18:00:00Z",
-   "title_orig": "Bitcoin-Kursanalyse: Verhindert der US-Dollar die Kursumkehr?",
-   "summary_orig": "Bitcoin (BTC) arbeitet weiterhin an einer Bodenbildung. Warum der US-Dollar und eine anhaltende Inflation als Bremssklotz wirken. Diese Chartmarken gilt es jetzt zu beachten.",
-   "lead_orig": "",
-   "title_pt": "Análise do preço do Bitcoin: o dólar americano está impedindo a reversão do preço?",
-   "summary_pt": "O Bitcoin (BTC) continua trabalhando para formar um fundo. Por que o dólar americano e a inflação persistente atuam como um freio. Agora é preciso prestar atenção a esses pontos do gráfico.",
-   "lead_pt": null,
    "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
