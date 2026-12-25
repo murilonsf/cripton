@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T15:01:42.257487Z",
+ "updated_at": "2026-12-25T16:01:21.250118Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1ac12f36a639",
+   "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-25T16:00:00Z",
+   "title_orig": "Frauen und Bitcoin: “Es ist völlig legitim, nicht in Krypto zu investieren”",
+   "summary_orig": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet.",
+   "lead_orig": "",
+   "title_pt": "Mulheres e Bitcoin: “É totalmente legítimo não investir em criptomoedas”",
+   "summary_pt": "A promessa de dinheiro fácil não atrai muitas mulheres. Ainda assim, elas estão perfeitamente preparadas para investir com sucesso.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um estudo ou comentário apontou que muitas mulheres não se interessam pela promessa de dinheiro rápido em criptomoedas, mas ainda assim estão bem preparadas para investir se quiserem.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "2e92a44b441c",
    "url": "https://portaldobitcoin.uol.com.br/2026-mostrou-por-que-jensen-huang-e-o-homem-que-a-industria-da-ia-nao-consegue-perder/",
@@ -24,9 +43,9 @@
    "title_pt": "2026 mostrou por que Jensen Huang é o homem que a indústria da IA não consegue perder",
    "summary_pt": "Em meio a um escândalo, Huang deixou o comando da Nvidia e voltou em duas semanas, acrescentando US$ 1 trilhão ao valor da empresa",
    "lead_pt": "Jensen Huang entrou na sede da Nvidia em Santa Clara, Califórnia, em 23 de novembro, sob aplausos e aclamação dos funcionários. Menos de duas semanas antes, o homem que passou 33 anos construindo a empresa havia renunciado após revelações de casos extraconjugais, incluindo um com uma mulher que autoridades de inteligência dos EUA suspeitavam de espionar para a China.",
-   "roundup": false,
    "explain_pt": "Jensen Huang, CEO da Nvidia, voltou ao cargo depois de ter deixado a empresa por causa de um escândalo de supostos casos extraconjugais. Ele retornou em menos de duas semanas e, segundo a notícia, ajudou a aumentar o valor da empresa em US$ 1 trilhão.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,8 +62,8 @@
    "title_pt": "Após previsão equivocada sobre o Bitcoin, especialista da Fidelity vê oportunidade favorável para comprar criptomoedas",
    "summary_pt": "Jurrien Timmer, da gestora de ativos Fidelity, havia declarado US$ 58 mil como o piso do Bitcoin. Agora, ele admite abertamente seu erro – e se aventura a fazer uma previsão otimista para 2027.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -61,9 +80,9 @@
    "title_pt": "A Coinbase foi explorada em mais de US$ 80 milhões por meio de um bug no processamento de depósitos",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Coinbase, que é uma plataforma onde as pessoas compram e vendem criptomoedas, sofreu um problema de software que deixou hackers levar mais de US$ 80 milhões ao explorar um erro no processamento de depósitos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -80,9 +99,9 @@
    "title_pt": "O ano de 2026 na Dogecoin: a DOGE recebe o selo de aprovação de Wall Street — e uma recepção indiferente",
    "summary_pt": "Os órgãos reguladores o consideraram uma commodity e seus apoiadores criaram uma empresa para ele, mas o DOGE ainda terminou o ano valendo menos de cinco centavos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Em 2026, reguladores dos EUA classificaram a Dogecoin como uma commodity e seus apoiadores criaram uma empresa para ela, mas mesmo com esse selo de aprovação, a moeda terminou o ano valendo menos de cinco centavos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "DOGE"
   },
@@ -230,7 +249,7 @@
    "title_pt": "Previsão do preço do ouro até o final de 2027: quão realista é US$ 7.000?",
    "summary_pt": "O preço do ouro sofreu uma correção de cerca de 35% desde a máxima histórica de janeiro. Por que um especialista de mercado fala agora de uma \"oferta especial\" – e até que ponto o metal precioso pode subir no novo ano.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
@@ -1064,25 +1083,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "27fa0746921a",
-   "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T10:24:00Z",
-   "title_orig": "Quantenschutz für Bitcoin: Kleine Zahlungen könnten 7 Prozent Gebühren kosten",
-   "summary_orig": "Bitcoin soll quantensicher werden: Warum das für Kleinanleger teuer werden könnte und welche Gebühren eine neue Analyse errechnet.",
-   "lead_orig": "",
-   "title_pt": "Proteção quântica para o Bitcoin: pagamentos pequenos podem custar 7% de taxas",
-   "summary_pt": "O Bitcoin deve se tornar resistente a ataques quânticos: por que isso pode sair caro para os pequenos investidores e quais taxas uma nova análise calcula.",
-   "lead_pt": null,
-   "explain_pt": "Foi anunciado que o Bitcoin vai receber proteção contra ataques de computadores quânticos. Uma análise indica que, por causa dessa mudança, pagamentos pequenos podem acabar pagando cerca de 7% de taxa.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "3f7812ff0a6c",
