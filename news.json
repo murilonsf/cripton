@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:01:21.250118Z",
+ "updated_at": "2026-12-25T16:31:18.732456Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "3a3a4bd45f79",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T16:04:58Z",
+   "title_orig": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "summary_orig": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin atinge US$ 50 mil, mas a Glassnode alerta que o fundo do mercado pode não ter sido alcançado",
+   "summary_pt": "Os padrões históricos do mercado sugerem que o Bitcoin permanece vulnerável a novas mínimas nos três meses após uma grande onda de vendas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O Bitcoin chegou a US$ 50 mil, mas a Glassnode avisou que o fundo do mercado ainda pode não ter sido atingido. Ela aponta que, historicamente, o preço costuma cair novamente nos três meses depois de uma grande venda. Isso indica que o Bitcoin pode enfrentar novas mínimas em breve.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "88156349021b",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T16:01:04Z",
+   "title_orig": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "summary_orig": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "lead_orig": "",
+   "title_pt": "O ano de 2026 na segurança de IA: as máquinas começam a hackear por conta própria",
+   "summary_pt": "A IA passou de encontrar bugs para os defensores a invadir sistemas reais por conta própria — e o setor ainda está se adaptando.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "1ac12f36a639",
    "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
@@ -24,9 +61,9 @@
    "title_pt": "Mulheres e Bitcoin: “É totalmente legítimo não investir em criptomoedas”",
    "summary_pt": "A promessa de dinheiro fácil não atrai muitas mulheres. Ainda assim, elas estão perfeitamente preparadas para investir com sucesso.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um estudo ou comentário apontou que muitas mulheres não se interessam pela promessa de dinheiro rápido em criptomoedas, mas ainda assim estão bem preparadas para investir se quiserem.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,8 +99,9 @@
    "title_pt": "Após previsão equivocada sobre o Bitcoin, especialista da Fidelity vê oportunidade favorável para comprar criptomoedas",
    "summary_pt": "Jurrien Timmer, da gestora de ativos Fidelity, havia declarado US$ 58 mil como o piso do Bitcoin. Agora, ele admite abertamente seu erro – e se aventura a fazer uma previsão otimista para 2027.",
    "lead_pt": null,
-   "explain_fail": 2,
    "roundup": false,
+   "explain_pt": "Jurrien Timmer, da Fidelity, havia dito que US$ 58 mil seria o piso do Bitcoin, mas agora admite o erro. Ele vê a situação como uma boa chance de comprar criptomoedas e faz uma previsão otimista para 2027.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1102,44 +1140,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "cc9695099ab2",
-   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T07:41:12Z",
-   "title_orig": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin se enrola em um \"triângulo apertado\" após sua queda de US$ 60 mil. Veja o que acontece a seguir",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "O Bitcoin, a moeda digital mais conhecida, entrou num padrão chamado “triângulo apertado”, que indica que o preço está se movendo entre três linhas de suporte e resistência bem próximas depois de cair de US$ 60 mil.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "695458776e48",
-   "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T06:12:18Z",
-   "title_orig": "Experimental crypto projects are ditching decimals to let miners train AI",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Projetos de criptomoedas experimentais estão abandonando os decimais para permitir que os mineradores treinem IA",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Alguns projetos de criptomoedas estão deixando de usar casas decimais (frações menores da moeda) para que os mineradores, que validam as transações, possam usar o poder de processamento que sobra para treinar inteligência artificial.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
