@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:01:15.225674Z",
+ "updated_at": "2026-12-25T06:01:18.778064Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2d66c601d8b6",
+   "url": "https://coinpost.jp/?p=753782",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T05:55:00Z",
+   "title_orig": "金融庁、補正予算案でサイバー対策に21.9億円 全体の6割",
+   "summary_orig": "金融庁は2026年度第2次補正予算案で、金融分野のサイバー対策に21.9億円を計上した。同庁分の約6割を占める。2027年度予算案の量子対策支援と、暗号資産交換業者に求める自己評価や疑似攻撃テストの内容をまとめる。",
+   "lead_orig": "この記事のポイント27年度予算案でも耐量子計算機暗号への移行を支援交換業者は全社に自己評価、数組織に疑似攻撃テストの方針金融庁の補正予算案、約6割がサイバー対策金融庁は、2026年度第2次補正予算案で金融分野のサイバーセキュリティ対策に21.9億円を計上した。同庁分の総額36.0億円のうち約6割を占め、最も大きい項目となる。",
+   "title_pt": "Agência de Serviços Financeiros aloca 2,19 bilhões de ienes para medidas de cibersegurança no projeto de orçamento suplementar, representando 60% do total",
+   "summary_pt": "Na segunda proposta de orçamento suplementar para o ano fiscal de 2026, a Agência de Serviços Financeiros alocou 2,19 bilhões de ienes para medidas de cibersegurança no setor financeiro. Isso representa cerca de 60% do orçamento da agência. Resumo do apoio às medidas quânticas no projeto de orçamento para o ano fiscal de 2027 e do conteúdo das autoavaliações e dos testes de simulação de ataques exigidos das empresas de câmbio de criptoativos.",
+   "lead_pt": "Pontos-chave deste artigo Mesmo no projeto de orçamento para o ano fiscal de 2027, há apoio para a transição para criptografia resistente a computadores quânticos. As corretoras devem realizar autoavaliações em toda a empresa e adotar uma política de testes de simulação de ataques em várias organizações. No projeto de orçamento suplementar da Agência de Serviços Financeiros, cerca de 60% são destinados a medidas de cibersegurança. A Agência de Serviços Financeiros alocou 2,19 bilhões de ienes para medidas de cibersegurança no setor financeiro no segundo projeto de orçamento suplementar para o ano fiscal de 2026. Isso representa cerca de 60% do total de 3,6 bilhões de ienes alocados para a agência, sendo o item de maior valor.",
+   "roundup": false,
+   "explain_pt": "A Agência de Serviços Financeiros do Japão destinou 2,19 bilhões de ienes para melhorar a segurança digital das instituições financeiras, o que corresponde a cerca de 60 % do orçamento total da agência. Esse dinheiro será usado para exigir que corretoras de cripto façam autoavaliações e simulem ataques, preparando-as contra ameaças, inclusive de computadores quânticos.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "1ebd396ccf88",
    "url": "https://coinpost.jp/?p=753725",
@@ -24,8 +43,9 @@
    "title_pt": "CEO da StarkWare divulga previsão da Starknet para 2027, com lançamento previsto de L1 resistente a ataques quânticos",
    "summary_pt": "Eli Ben-Sasson, CEO da StarkWare, publicou suas previsões para a Starknet em 2027. Ele cita a adoção de criptografia de hash, a adição de RWAs e stablecoins, entre outros.",
    "lead_pt": "Pontos-chave deste artigo: A L1 planeja usar apenas criptografia baseada em hash. Também há planos para a tokenização de ativos e stablecoins. Previsões para Starknet em 2027. Eli Ben-Sasson, CEO da StarkWare, empresa responsável pelo desenvolvimento da rede de camada 2 do Ethereum (ETH), Starknet, anunciou em 24 de setembro suas \"previsões para 2027\" relacionadas à Starknet.",
-   "explain_fail": 2,
    "roundup": false,
+   "explain_pt": "Eli Ben‑Sasson, CEO da StarkWare, revelou que a Starknet pretende lançar, em 2027, uma camada‑1 (L1) que usará apenas criptografia baseada em hash, resistente a ataques quânticos. Ele também anunciou planos de incluir ativos do mundo real (RWA) e stablecoins, que são moedas digitais atreladas a moedas tradicionais.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +81,9 @@
    "title_pt": "Previsão para o XRP em 2027: a criptomoeda conseguirá se recuperar após a queda?",
    "summary_pt": "A esperança de uma nova máxima histórica permanece intacta para muitos investidores em XRP. Um especialista tem uma opinião clara sobre isso, que talvez não agrade a todos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um especialista em criptomoedas deu sua opinião sobre o XRP para 2027, dizendo que a moeda pode conseguir se recuperar depois da queda recente. A análise foi publicada como parte de uma previsão de preço. É apenas a visão desse analista, sem confirmação.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -520,25 +540,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
-  },
-  {
-   "id": "dff4e0084020",
-   "url": "https://coinpost.jp/?p=753602",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T14:00:26Z",
-   "title_orig": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
-   "summary_orig": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限も伝える。",
-   "lead_orig": "この記事のポイントUSDTと外部ウォレットの入出金は2027年初めに対応予定開設申請は4万件超、取引前にテスト合格が必要BTCとETHの売買を全顧客に開放ロシア最大手銀行のスベルバンク（Sberbank）は24日、銀行アプリ「スベルバンク・オンライン」で仮想通貨の売買を全顧客に開放したと発表した。タス通信やインタファクス通信が報じた。",
-   "title_pt": "O maior banco da Rússia, Sberbank, começa a negociar Bitcoins e Ethereums pelo aplicativo",
-   "summary_pt": "No dia 24, o Sberbank, maior banco da Rússia, anunciou que disponibilizou a compra e venda de Bitcoin (BTC) e Ethereum (ETH) no aplicativo do banco para todos os clientes. O número de solicitações para abrir uma carteira ultrapassou 40 mil. Também foram informados o momento em que o USDT será adicionado e o limite anual de compra imposto aos investidores comuns.",
-   "lead_pt": "Destaques deste artigo Os depósitos e saques de USDT e carteiras externas estarão disponíveis a partir do início de 2027. Mais de 40 mil solicitações de abertura de conta foram recebidas. É necessário ser aprovado em um teste antes de realizar negociações. A compra e venda de BTC e ETH estão disponíveis para todos os clientes. O Sberbank, o maior banco da Rússia, anunciou no dia 24 que a compra e venda de criptomoedas estão disponíveis para todos os clientes no aplicativo bancário \"Sberbank Online\". A notícia foi divulgada pelas agências de notícias TASS e Interfax.",
-   "explain_pt": "O Sberbank, maior banco da Rússia, abriu a compra e venda de Bitcoin e Ethereum para todos os clientes pelo aplicativo. Mais de 40 mil pessoas pediram abertura de carteira, mas precisam passar por um teste de aprovação. Depósitos, saques de USDT e carteiras externas devem chegar no início de 2027, com limite anual de compra para investidores comuns.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "BTC"
   },
   {
    "id": "29990c26330f",
