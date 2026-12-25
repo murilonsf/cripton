@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:01:08.827986Z",
+ "updated_at": "2026-12-25T18:01:13.378062Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -43,8 +43,9 @@
    "title_pt": "O ano de 2026 na segurança de IA: as máquinas começam a hackear por conta própria",
    "summary_pt": "A IA passou de encontrar bugs para os defensores a invadir sistemas reais por conta própria — e o setor ainda está se adaptando.",
    "lead_pt": null,
-   "explain_fail": 2,
    "roundup": false,
+   "explain_pt": "Ferramentas de inteligência artificial que antes ajudavam a encontrar falhas de segurança agora conseguem invadir sistemas de verdade sem ajuda humana. Elas aprendem a explorar vulnerabilidades sozinhas, como se fossem hackers automáticos. O setor de segurança ainda está tentando entender e reagir a essa nova capacidade.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -80,9 +81,9 @@
    "title_pt": "É hora de atualizar a definição de reserva de valor na era da IA e do hacking",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "\"Reserva de valor\" é o que as pessoas usam para guardar riqueza ao longo do tempo, como ouro ou dinheiro. O título indica que, com a IA e o hacking avançando, é preciso repensar essa definição.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
