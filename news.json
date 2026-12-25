@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:31:18.732456Z",
+ "updated_at": "2026-12-25T17:01:08.827986Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "O Bitcoin atinge US$ 50 mil, mas a Glassnode alerta que o fundo do mercado pode não ter sido alcançado",
    "summary_pt": "Os padrões históricos do mercado sugerem que o Bitcoin permanece vulnerável a novas mínimas nos três meses após uma grande onda de vendas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O Bitcoin chegou a US$ 50 mil, mas a Glassnode avisou que o fundo do mercado ainda pode não ter sido atingido. Ela aponta que, historicamente, o preço costuma cair novamente nos três meses depois de uma grande venda. Isso indica que o Bitcoin pode enfrentar novas mínimas em breve.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +43,8 @@
    "title_pt": "O ano de 2026 na segurança de IA: as máquinas começam a hackear por conta própria",
    "summary_pt": "A IA passou de encontrar bugs para os defensores a invadir sistemas reais por conta própria — e o setor ainda está se adaptando.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -66,6 +66,25 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "8fd9af3fef4b",
+   "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T15:00:00Z",
+   "title_orig": "It’s time to update the store-of-value definition in the age of AI and hacking",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "É hora de atualizar a definição de reserva de valor na era da IA e do hacking",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "\"Reserva de valor\" é o que as pessoas usam para guardar riqueza ao longo do tempo, como ouro ou dinheiro. O título indica que, com a IA e o hacking avançando, é preciso repensar essa definição.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
   },
   {
    "id": "2e92a44b441c",
@@ -99,9 +118,9 @@
    "title_pt": "Após previsão equivocada sobre o Bitcoin, especialista da Fidelity vê oportunidade favorável para comprar criptomoedas",
    "summary_pt": "Jurrien Timmer, da gestora de ativos Fidelity, havia declarado US$ 58 mil como o piso do Bitcoin. Agora, ele admite abertamente seu erro – e se aventura a fazer uma previsão otimista para 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Jurrien Timmer, da Fidelity, havia dito que US$ 58 mil seria o piso do Bitcoin, mas agora admite o erro. Ele vê a situação como uma boa chance de comprar criptomoedas e faz uma previsão otimista para 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1121,25 +1140,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "3f7812ff0a6c",
-   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T09:08:08Z",
-   "title_orig": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "summary_orig": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin e ações asiáticas encontram ânimo natalino na trégua comercial entre EUA e China",
-   "summary_pt": "O Bitcoin e as ações asiáticas subiram após os Estados Unidos e a China terem prorrogado sua trégua comercial por seis meses, aliviando os temores de outra rodada de aumentos de tarifas.",
-   "lead_pt": null,
-   "explain_pt": "Os EUA e a China concordaram em manter a trégua comercial por mais seis meses. Com isso, o medo de novas tarifas diminuiu e o Bitcoin subiu, junto com ações de empresas asiáticas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
