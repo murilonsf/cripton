@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:01:25.763001Z",
+ "updated_at": "2026-12-25T20:01:14.173508Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Os 10 projetos de criptomoedas mais badalados de 2026",
    "summary_pt": "Os traders de criptomoedas passaram parte de 2026 apostando no petróleo, Wall Street entrou nos mercados de previsão e a Robinhood criou uma blockchain para ações que rapidamente se tornou um campo de testes para as meme coins.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Traders de criptomoedas passaram parte de 2026 apostando no petróleo, enquanto Wall Street entrou nos mercados de previsão. A Robinhood criou uma blockchain para ações, que acabou virando um campo de testes para moedas meme. São movimentos que mostram como o dinheiro digital está se misturando a outros ativos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,8 +43,8 @@
    "title_pt": "O Bitcoin se tornou popular, mas será que ele pode continuar sendo revolucionário?",
    "summary_pt": "À medida que Wall Street adota o Bitcoin, sua crescente adoção institucional levanta questões sobre sua promessa original de liberdade financeira, soberania individual e descentralização.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -61,9 +61,9 @@
    "title_pt": "Tendências das criptomoedas em 2027: o que realmente importa após o ano da queda",
    "summary_pt": "O Bitcoin e outras criptomoedas sofreram perdas significativas em 2026, mas o uso de criptomoedas continua crescendo. Quais são as três tendências que provavelmente moldarão 2027 e por que os investidores devem prestar muita atenção a elas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Em 2026 o Bitcoin e outras criptos perderam muito valor, mas o uso delas continuou crescendo. Analistas apontam três tendências que devem moldar 2027 e recomendam que os investidores fiquem de olho nelas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -80,9 +80,9 @@
    "title_pt": "Por dentro da Venice, a empresa privada de IA de US$ 1 bilhão do pioneiro do Bitcoin, Erik Voorhees",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Venice é uma empresa privada de inteligência artificial, avaliada em US$ 1 bilhão, fundada por Erik Voorhees, que é conhecido como pioneiro do Bitcoin.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
