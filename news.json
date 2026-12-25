@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T08:57:23.588059Z",
+ "updated_at": "2026-12-25T09:01:03.316803Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "ETFs de Bitcoin atraem US$ 282 milhões na véspera de Natal, revertendo saídas semanais",
    "summary_pt": "ETFs de Bitcoin à vista nos EUA fecharam a semana de negociação encurtada por causa do feriado com entrada líquida de US$ 7,6 milhões, depois que investidores retiraram quase US$ 294 milhões na segunda e terça.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Investidores colocaram US$ 7,6 mi em ETFs de Bitcoin à vista nos EUA, revertendo as retiradas de quase US$ 294 mi feitas na segunda e terça. O fluxo positivo apareceu na semana curta por causa do Natal.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +43,9 @@
    "title_pt": "Perspectiva cripto 2027: especialista espera recuperação “surpreendentemente rápida” do Bitcoin",
    "summary_pt": "Bitwise-CIO Matt Hougan faz balanço de fim de ano e explica a diferença em relação às crises cripto anteriores, apontando por que a recuperação em 2027 pode ser mais rápida.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Matt Hougan, diretor de investimentos da Bitwise, fez um balanço de fim de ano. Ele explicou que a recuperação do Bitcoin em 2027 pode ser surpreendentemente rápida comparada às crises anteriores.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -61,10 +61,10 @@
    "lead_orig": "この記事のポイントステーキング報酬も20.315％の分離課税を要望JBA調査で75.3％が源泉分離課税を希望源泉分離課税の選択制を要望日本ブロックチェーン協会（JBA、加納裕三代表理事）は25日、2027年度の暗号資産（仮想通貨）に関する税制改正要望を政府に提出した。",
    "title_pt": "JBA pede opção de tributação na fonte e revisão do imposto corporativo para cripto",
    "summary_pt": "A JBA apresentou ao governo, no dia 25, pedido de reforma tributária para ativos digitais em 2027, incluindo opção de tributação na fonte que elimina a necessidade de declaração, tributação separada de 20,315 % sobre recompensas de staking e adiamento de impostos na troca, entre outros nove itens.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "Os pontos deste artigo são: Requer-se tributação separada de 20,315% sobre as recompensas de staking. Em uma pesquisa da JBA, 75,3% dos entrevistados desejam tributação separada na fonte. Requer-se um sistema opcional de tributação separada na fonte. A Japan Blockchain Association (JBA, presidida por Yuzo Kano) apresentou ao governo, no dia 25, as propostas de reforma tributária para o ano fiscal de 2027 relacionadas a criptoativos (moedas virtuais).",
    "explain_pt": "A Associação Japonesa de Blockchain (JBA) enviou ao governo um pedido de mudança nas regras fiscais para cripto em 2027. Entre as propostas estão a opção de tributação na fonte, que dispensaria a declaração de imposto, e a taxação de 20,315 % sobre recompensas de staking.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
