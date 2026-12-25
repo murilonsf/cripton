@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:02:21.169622Z",
+ "updated_at": "2026-12-25T05:01:15.225674Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "CEO da StarkWare divulga previsão da Starknet para 2027, com lançamento previsto de L1 resistente a ataques quânticos",
    "summary_pt": "Eli Ben-Sasson, CEO da StarkWare, publicou suas previsões para a Starknet em 2027. Ele cita a adoção de criptografia de hash, a adição de RWAs e stablecoins, entre outros.",
    "lead_pt": "Pontos-chave deste artigo: A L1 planeja usar apenas criptografia baseada em hash. Também há planos para a tokenização de ativos e stablecoins. Previsões para Starknet em 2027. Eli Ben-Sasson, CEO da StarkWare, empresa responsável pelo desenvolvimento da rede de camada 2 do Ethereum (ETH), Starknet, anunciou em 24 de setembro suas \"previsões para 2027\" relacionadas à Starknet.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -42,9 +42,9 @@
    "title_pt": "Aceitação de pagamentos em JPYC para taxas de escritórios virtuais em 51 unidades a partir de fevereiro de 2025",
    "summary_pt": "O One Stop Business Center, que administra escritórios virtuais, firmou uma parceria comercial com a JPYC. A partir de fevereiro de 2027, será possível pagar a taxa mensal de uso das 51 unidades em todo o país com a stablecoin JPYC, denominada em ienes. Também foram definidos planos de descontos para membros e o uso da moeda para o reembolso de despesas internas.",
    "lead_pt": "Os pontos principais deste artigo são: Está previsto um desconto para membros que pagarem com JPYC. As condições serão anunciadas posteriormente. O JPYC também será usado para o reembolso de despesas e adiantamentos da empresa operadora. Será implementado o pagamento da taxa mensal de uso com JPYC. A One Stop Business Center (1SBC), que opera escritórios virtuais, anunciou em 25 de setembro uma parceria comercial com a JPYC Inc., emissora de stablecoins atreladas ao iene japonês.",
-   "roundup": false,
    "explain_pt": "A One Stop Business Center firmou parceria com a JPYC para aceitar a stablecoin JPYC, atrelada ao iene, nos pagamentos das taxas mensais de 51 escritórios virtuais. A partir de fevereiro de 2027, clientes poderão pagar com JPYC e terão descontos especiais. A moeda também será usada para reembolsos internos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -62,7 +62,8 @@
    "summary_pt": "A esperança de uma nova máxima histórica permanece intacta para muitos investidores em XRP. Um especialista tem uma opinião clara sobre isso, que talvez não agrade a todos.",
    "lead_pt": null,
    "roundup": false,
-   "explain_fail": 1,
+   "explain_pt": "Um especialista em criptomoedas deu sua opinião sobre o XRP para 2027, dizendo que a moeda pode conseguir se recuperar depois da queda recente. A análise foi publicada como parte de uma previsão de preço. É apenas a visão desse analista, sem confirmação.",
+   "explain_v": 4,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -538,23 +539,6 @@
    "roundup": false,
    "category": "ethereum",
    "coin": "BTC"
-  },
-  {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T13:25:01Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Aqui estão as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, o blockchain, a DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "roundup": true,
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "29990c26330f",
@@ -1113,6 +1097,23 @@
    "summary_pt": "O Bitcoin (BTC) continua trabalhando para formar um fundo. Por que o dólar americano e a inflação persistente atuam como um freio. Agora é preciso prestar atenção a esses pontos do gráfico.",
    "lead_pt": null,
    "explain_fail": 3,
+   "roundup": false,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "3f5a45c045e9",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-23T17:40:18Z",
+   "title_orig": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "summary_orig": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin é negociado próximo a US$ 47 mil, enquanto a inflação nos EUA alimenta as expectativas de aumento das taxas de juros",
+   "summary_pt": "Os traders estão precificando uma probabilidade de 85% de um aumento da taxa em janeiro, enquanto as saídas líquidas dos ETFs de Bitcoin à vista dos EUA atingiram US$ 2 bilhões em dezembro.",
+   "lead_pt": null,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
