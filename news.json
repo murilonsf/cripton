@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:01:16.326018Z",
+ "updated_at": "2026-12-25T03:01:16.819403Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "330af466f417",
+   "url": "https://coinpost.jp/?p=753657",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T02:30:55Z",
+   "title_orig": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
+   "summary_orig": "仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。",
+   "lead_orig": "この記事のポイント9種類の署名方式を先行公開ネットワークで実演量子対策の新署名、2027年1月初旬に導入予定量子対策を拡充仮想通貨アルゴランド（ALGO）のブロックチェーンで、量子コンピュータによる解読に備えた署名方式が、現在の1種類から5種類に増える見通しとなった。",
+   "title_pt": "Algorand expande os esquemas de assinatura resistentes a ataques quânticos de um para cinco tipos",
+   "summary_pt": "A criptomoeda Algorand (ALGO) planeja aumentar o número de métodos de assinatura de 1 para 5, a fim de se preparar para a decodificação por computadores quânticos. A atualização está prevista para o início de janeiro de 2027, e as contas existentes também poderão ser alteradas sem a necessidade de transferir fundos.",
+   "lead_pt": "Pontos principais deste artigo Nove tipos de métodos de assinatura demonstrados em uma rede de pré-lançamento Nova assinatura resistente a computação quântica, com implementação prevista para o início de janeiro de 2027 Expansão das medidas de resistência a computação quântica Na blockchain da criptomoeda Algorand (ALGO), o número de métodos de assinatura preparados para resistir à decodificação por computadores quânticos deve aumentar do atual tipo único para cinco tipos.",
+   "roundup": false,
+   "explain_pt": "A Algorand (ALGO) vai acrescentar mais quatro tipos de assinatura que são difíceis de quebrar por computadores quânticos, passando de um para cinco. A mudança deve acontecer no início de janeiro de 2027. Quem já tem conta pode mudar o método sem precisar enviar seus fundos para outro endereço.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "cfba41fe1465",
    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "6 das maiores questões de segurança de criptomoedas deste ano",
    "summary_pt": "Com mais de US$ 9 bilhões em criptomoedas roubadas este ano, perguntamos aos especialistas em segurança as questões mais prementes que estão na mente dos detentores de criptomoedas ao entrarmos em 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Especialistas em segurança foram questionados sobre os principais riscos que preocupam quem guarda criptomoedas, depois de mais de US$ 9 bilhões terem sido roubados este ano. Eles apontam as questões mais urgentes que os detentores devem ter em mente ao entrar em 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -592,25 +611,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "1c91c50b0ae5",
-   "url": "https://coinpost.jp/?p=753524",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T12:00:40Z",
-   "title_orig": "米通貨監督庁、ステーブルコイン運営資金要件の見直しを検討 個別調整も",
-   "summary_orig": "米通貨監督庁（OCC）は、ステーブルコイン発行者に総費用12カ月分の資産確保を求める運営資金要件の見直しを検討する。ジーニアス法の施行を前に、認可申請者からの個別の変更要請も受け付ける。",
-   "lead_orig": "この記事のポイント米OCC、ステーブルコインの運営資金要件見直しを検討。発行申請者からの個別の変更要請も検討する方針。12カ月分の総費用に相当する資産を確保米通貨監督庁（OCC）は22日、決済用ステーブルコイン発行事業者に義務付けている運営資金（オペレーショナル・バックストップ）要件について、規則の見直しを検討すると発表した。",
-   "title_pt": "A Agência de Supervisão Monetária dos EUA está considerando revisar os requisitos de capital operacional para stablecoins, incluindo ajustes individuais",
-   "summary_pt": "O Escritório de Controle da Moeda dos Estados Unidos (OCC) está considerando revisar os requisitos de capital operacional que exigem que os emissores de stablecoins mantenham ativos suficientes para cobrir 12 meses de despesas totais. Antes da entrada em vigor da Lei Genius, também serão aceitas solicitações individuais de alteração por parte dos candidatos à licença.",
-   "lead_pt": "Destaques deste artigo: O OCC dos EUA está considerando revisar os requisitos de capital operacional para stablecoins. A política também considera solicitações de alterações individuais de candidatos à emissão. Garantia de ativos equivalentes ao custo total de 12 meses No dia 22, o Escritório do Controlador da Moeda dos Estados Unidos (OCC) anunciou que está considerando revisar as regras relativas aos requisitos de capital operacional (reserva operacional) impostos às empresas emissoras de stablecoins para pagamentos.",
-   "explain_pt": "O Escritório de Controle da Moeda dos EUA (OCC) está pensando em mudar a regra que obriga emissores de stablecoins a manter reservas suficientes para cobrir 12 meses de despesas totais. Também pode aceitar pedidos individuais de ajuste antes da Lei Genius entrar em vigor. O texto não diz se a mudança será aprovada.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "4764da6cea52",

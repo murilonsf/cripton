@@ -1,6 +1,56 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "intro": "O Bitcoin subiu perto de US$ 48 mil, enquanto reguladores e bancos avançam em medidas contra riscos quânticos e ampliam serviços de cripto.",
+   "items": [
+    {
+     "text": "O preço do Bitcoin chegou a cerca de US$ 48 mil, com alta de 2,3% na manhã de 24 de dezembro.",
+     "id": "f052d55b47e1",
+     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-para-us-48-mil-e-reacende-esperanca-de-rali-de-natal/",
+     "title": "Bitcoin hoje: BTC sobe para US$ 48 mil e reacende esperança de rali de Natal",
+     "source": "Portal do Bitcoin"
+    },
+    {
+     "text": "O Departamento do Tesouro dos EUA finalizou regras para que estados fiscalizem stablecoins, permitindo operação por até um ano com licença estadual.",
+     "id": "34de17680e58",
+     "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O Departamento do Tesouro dos EUA finaliza as regras para a supervisão estadual das stablecoins",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Foi anunciada proteção quântica para o Bitcoin, mas pagamentos pequenos podem ter taxas de até 7%.",
+     "id": "27fa0746921a",
+     "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
+     "title": "Proteção quântica para o Bitcoin: pagamentos pequenos podem custar 7% de taxas",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "Especialistas da Agência de Serviços Financeiros explicaram que proteger blockchains contra computadores quânticos exige mudanças em seis áreas, não só nas assinaturas.",
+     "id": "fe6b26a069bd",
+     "url": "https://coinpost.jp/?p=753509",
+     "title": "Medidas quânticas para blockchain não se limitam à migração de assinaturas, segundo especialistas do grupo de estudo da Agência de Serviços Financeiros",
+     "source": "CoinPost"
+    },
+    {
+     "text": "O Sberbank, maior banco da Rússia, passou a oferecer compra e venda de Bitcoin e Ether pelo seu aplicativo bancário.",
+     "id": "eeba9a43a67c",
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O maior banco da Rússia, o Sberbank, lança o trading de criptomoedas",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Mais de 70% dos bancos e corretoras sul‑coreanos pesquisados mostraram interesse em negócios com stablecoins.",
+     "id": "913e89f39625",
+     "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Mais de 70% dos bancos coreanos pesquisados e corretoras estão de olho em negócios com stablecoins",
+     "source": "Cointelegraph"
+    }
+   ],
+   "count": 49,
+   "generated_at": "2026-12-25T03:01:16+00:00"
+  },
+  {
    "date": "2026-12-23",
    "intro": "O dia foi marcado por notícias sobre a ameaça quântica a criptomoedas, com a Anthropic elogiando a segurança da Zcash e impulsionando o Bitcoin, além de movimentações de grandes players como Remix Point, Stripe e Trump Media.",
    "items": [
