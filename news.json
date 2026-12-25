@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:01:34.880339Z",
+ "updated_at": "2026-12-25T00:01:29.777877Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,25 @@
  ],
  "items": [
   {
+   "id": "bf333000d357",
+   "url": "https://coinpost.jp/?p=753659",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-24T23:05:59Z",
+   "title_orig": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
+   "summary_orig": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
+   "lead_orig": "この記事のポイントSHA-256の42段階版、市販GPU1枚で突破今回の解析に量子コンピュータは使われていない42段階版を突破ビットコインの採掘や取引に使われる暗号技術「SHA-256」で、全64段階の計算を42段階に減らした簡略版が突破された。",
+   "title_pt": "Mesmo que a versão simplificada de 42 etapas do algoritmo criptográfico SHA-256 do Bitcoin seja quebrada, isso não afetará a versão completa.",
+   "summary_pt": "Na tecnologia de criptografia SHA-256 usada pelo Bitcoin, uma versão simplificada que reduziu o total de 64 etapas de cálculo para 42 etapas foi decifrada. Foi encontrado um exemplo em que o mesmo resultado de cálculo é obtido a partir de dados diferentes, e o artigo afirma que isso não afeta a versão completa, que também é usada pela criptomoeda Bitcoin.",
+   "lead_pt": "Pontos-chave deste artigo Versão de 42 etapas do SHA-256 Uma única GPU comercial foi suficiente para decifrá-la Computadores quânticos não foram usados nesta análise Decifração da versão de 42 etapas Uma versão simplificada do algoritmo criptográfico \"SHA-256\", usado na mineração e nas transações de Bitcoin, que reduz os 64 estágios de cálculo originais para 42, foi decifrada.",
+   "roundup": false,
+   "explain_pt": "Uma versão simplificada do algoritmo de segurança SHA-256, que o Bitcoin usa, foi quebrada ao reduzir de 64 para 42 etapas. Os pesquisadores mostraram que dá para obter o mesmo resultado com dados diferentes. O artigo diz que isso não afeta a versão completa, que continua segura para a criptomoeda.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "f9d78039fa10",
    "url": "https://coinpost.jp/?p=753638",
    "source": "CoinPost",
@@ -21,13 +40,14 @@
    "title_orig": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
    "summary_orig": "仮想通貨取引所大手バイナンスが、量子コンピュータの脅威に備え、6日から12日にかけて50万6,000BTCを新しいアドレスへ移した。公開鍵が露出した使い回しのアドレスに置かれた割合は、3週間足らずで保有分の81％から21％に下がった。",
    "lead_orig": "この記事のポイント50万6,000BTCを新しいアドレスへ移動移したビットコインは全てバイナンスの管理下露出分が21％に低下仮想通貨取引所大手バイナンスが、将来の量子コンピュータによる攻撃に備え、6日から12日にかけて50万6,000BTCのビットコイン（BTC）を新しいアドレスへ移したことがわかった。",
-   "title_pt": null,
-   "summary_pt": null,
-   "lead_pt": null,
+   "title_pt": "A Binance transfere 500 mil BTC por semana como medida de proteção contra computação quântica, reduzindo as participações em risco para 21%",
+   "summary_pt": "A Binance, uma das maiores exchanges de criptomoedas, transferiu 506 mil BTC para novos endereços entre os dias 6 e 12 em preparação para a ameaça dos computadores quânticos. A porcentagem de ativos mantidos em endereços reutilizados com chaves públicas expostas caiu de 81% para 21% em menos de três semanas.",
+   "lead_pt": "O ponto principal deste artigo é que todos os Bitcoins que foram transferidos para um novo endereço, totalizando 506 mil BTC, estão sob o controle da Binance. A exposição diminuiu para 21%. A Binance, uma das maiores exchanges de criptomoedas, transferiu 506 mil BTC para um novo endereço entre os dias 6 e 12, em preparação para futuros ataques de computadores quânticos.",
    "roundup": false,
-   "explain_fail": 1,
-   "category": "mercado",
-   "coin": null
+   "explain_pt": "A Binance enviou 506 mil bitcoins para endereços novos entre 6 e 12 de um mês, para se proteger de possíveis ataques de computadores quânticos. Assim, a parte dos fundos em endereços reutilizados, cujas chaves públicas estavam expostas, caiu de 81 % para 21 %.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "daed27279eb3",
@@ -41,10 +61,10 @@
    "lead_orig": "この記事のポイント日銀総裁、AI投資の収益性と資金調達に留意と指摘暗号資産のハッキング被害、2026年は過去最大AIと利上げ判断日本銀行（日銀）の植田和男総裁は24日、日本経済団体連合会（経団連）の審議員会で講演し、AIを巡る動向は、政策金利を引き上げて金融緩和の度合いを調整するタイミングやペースを検討する際の「重要な点検ポイントの…",
    "title_pt": "Governador do Banco do Japão coloca IA como ponto de checagem para decisões de alta de juros e aponta ameaças cibernéticas",
    "summary_pt": "Ueda afirmou que as tendências de IA são um ponto importante na avaliação do momento e ritmo de elevação da taxa de juros, além de apontar o crescimento das ameaças de segurança digital, citando o recorde de hackeamentos em cripto‑ativos e a preparação para computadores quânticos.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "Pontos-chave deste artigo O presidente do Banco do Japão destaca a necessidade de atenção à rentabilidade e ao financiamento dos investimentos em IA. Ataques de hackers a criptomoedas. O ano de 2026 será o maior da história em termos de IA e decisões de aumento de juros. No dia 24, o presidente do Banco do Japão (BOJ), Kazuo Ueda, discursou no Conselho de Administração da Federação das Empresas Japonesas (Keidanren) e afirmou que as tendências relacionadas à IA são \"pontos de verificação importantes\" ao considerar o momento e o ritmo para elevar as taxas de juros e ajustar o grau de flexibilização monetária...",
    "explain_pt": "O governador do Banco do Japão, Kazuo Ueda, disse que a evolução da inteligência artificial será um dos fatores analisados ao decidir subir a taxa de juros e alertou para o aumento das ameaças cibernéticas. Ele ainda destacou que os ataques a cripto‑ativos atingiram o maior número histórico e que já se prepara para computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -760,25 +780,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "fe6b26a069bd",
-   "url": "https://coinpost.jp/?p=753509",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T06:00:48Z",
-   "title_orig": "ブロックチェーンの量子対策、署名移行だけでは終わらず 金融庁研究会で有識者",
-   "summary_orig": "ジョージタウン大学の松尾真一郎研究教授が金融庁の研究会で、ブロックチェーンの耐量子暗号（PQC）移行には6領域の対応が要ると説明した。マルチシグなど仮想通貨の保管手法との両立や休眠資産の扱い、2035年の移行目標を整理する。",
-   "lead_orig": "この記事のポイントハッシュベース署名とマルチシグ、MPCを両立する安全で効率的な構成は未提示日本政府と米NISTの完了目標は2035年、NISTは前倒し日程を近く公表へ署名移行にとどまらない6領域米ジョージタウン大学の松尾真一郎研究教授は、金融庁の「AI等の健全な利活用の推進に関する研究会」で、ブロックチェーンの量子コンピュータ対策…",
-   "title_pt": "Medidas quânticas para blockchain não se limitam à migração de assinaturas, segundo especialistas do grupo de estudo da Agência de Serviços Financeiros",
-   "summary_pt": "Em um seminário da Agência de Serviços Financeiros, o professor-pesquisador Shinichiro Matsuo, da Universidade de Georgetown, explicou que a migração da blockchain para a criptografia pós-quântica (PQC) requer ações em seis áreas. Ele organizou as metas de transição para 2035, incluindo a compatibilidade com métodos de armazenamento de criptomoedas, como a assinatura múltipla, e o tratamento de ativos inativos.",
-   "lead_pt": "Os pontos deste artigo são: Ainda não foi apresentada uma configuração segura e eficiente que combine assinaturas baseadas em hash, multisig e MPC. O prazo para conclusão do governo japonês e do NIST dos EUA é 2035. O NIST anunciará em breve um cronograma antecipado. Não se limita à transição de assinaturas. Seis áreas. O professor-pesquisador Shinichiro Matsuo da Universidade de Georgetown, nos EUA, falou sobre as medidas contra computadores quânticos para blockchains no \"Seminário sobre a Promoção do Uso Saudável de IA e Outras Tecnologias\" da Agência de Serviços Financeiros...",
-   "explain_pt": "Em um seminário da Agência de Serviços Financeiros, o professor Shinichiro Matsuo explicou que proteger blockchains contra computadores quânticos exige mudanças em seis áreas, não só trocar as assinaturas. Ele apontou metas até 2035, incluindo adaptar métodos de guarda de moedas digitais e lidar com ativos inativos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   },
   {
