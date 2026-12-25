@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:01:14.173508Z",
+ "updated_at": "2026-12-25T21:01:24.906822Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1d4a218cfd5e",
+   "url": "https://coinpost.jp/?p=753897",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T20:55:19Z",
+   "title_orig": "高市首相、優先度の高い政府システムに2031年までの量子コンピュータ対策を指示",
+   "summary_orig": "#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radiu...",
+   "lead_orig": "この記事のポイント政府、2027年3月末までに暗号移行の工程表策定耐量子暗号の関連株4社、25日にストップ高2031年までに移行ビットコインなど暗号資産にも共通する暗号技術の解読リスクが指摘される中、高市早苗首相は25日、優先度の高い政府の情報システムについて、2031年までに量子コンピュータでも解読が困難な暗号技術へ移行するよう関…",
+   "title_pt": "Primeira-ministra Takayoshi Sae ordena que sistemas críticos do governo adotem criptografia resistente a computadores quânticos até 2031",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A primeira-ministra japonesa, Takayoshi Sae, pediu que os sistemas de informação mais críticos do governo mudem, até 2031, para tecnologias de criptografia que um computador quântico não consiga quebrar. Ela quer que isso seja prioridade porque há risco de esses computadores decifrarem as proteções atuais. Ainda não há um plano detalhado, só a ordem de mudança.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "79cfbace0a8a",
    "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
@@ -43,7 +62,7 @@
    "title_pt": "O Bitcoin se tornou popular, mas será que ele pode continuar sendo revolucionário?",
    "summary_pt": "À medida que Wall Street adota o Bitcoin, sua crescente adoção institucional levanta questões sobre sua promessa original de liberdade financeira, soberania individual e descentralização.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -803,25 +822,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
-  },
-  {
-   "id": "330af466f417",
-   "url": "https://coinpost.jp/?p=753657",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T02:30:55Z",
-   "title_orig": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
-   "summary_orig": "仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。",
-   "lead_orig": "この記事のポイント9種類の署名方式を先行公開ネットワークで実演量子対策の新署名、2027年1月初旬に導入予定量子対策を拡充仮想通貨アルゴランド（ALGO）のブロックチェーンで、量子コンピュータによる解読に備えた署名方式が、現在の1種類から5種類に増える見通しとなった。",
-   "title_pt": "Algorand expande os esquemas de assinatura resistentes a ataques quânticos de um para cinco tipos",
-   "summary_pt": "A criptomoeda Algorand (ALGO) planeja aumentar o número de métodos de assinatura de 1 para 5, a fim de se preparar para a decodificação por computadores quânticos. A atualização está prevista para o início de janeiro de 2027, e as contas existentes também poderão ser alteradas sem a necessidade de transferir fundos.",
-   "lead_pt": "Pontos principais deste artigo Nove tipos de métodos de assinatura demonstrados em uma rede de pré-lançamento Nova assinatura resistente a computação quântica, com implementação prevista para o início de janeiro de 2027 Expansão das medidas de resistência a computação quântica Na blockchain da criptomoeda Algorand (ALGO), o número de métodos de assinatura preparados para resistir à decodificação por computadores quânticos deve aumentar do atual tipo único para cinco tipos.",
-   "explain_pt": "A Algorand (ALGO) vai acrescentar mais quatro tipos de assinatura que são difíceis de quebrar por computadores quânticos, passando de um para cinco. A mudança deve acontecer no início de janeiro de 2027. Quem já tem conta pode mudar o método sem precisar enviar seus fundos para outro endereço.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "cfba41fe1465",
