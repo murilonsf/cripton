@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:01:16.819403Z",
+ "updated_at": "2026-12-25T04:02:21.169622Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,61 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "1ebd396ccf88",
+   "url": "https://coinpost.jp/?p=753725",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T03:35:02Z",
+   "title_orig": "スタークウェアCEO、スタークネットの2027年予測を公開 耐量子L1立ち上げ予定",
+   "summary_orig": "スタークウェアのエリ・ベン＝サッソンCEOがスタークネットについて2027年の予測を投稿した。ハッシュ暗号の採用、RWAとステーブルコインの追加などを挙げている。",
+   "lead_orig": "この記事のポイントハッシュベース暗号のみを利用するL1構築予定資産トークン化とステーブルコインも構想スタークネットの2027年を予想イーサリアム（ETH）のレイヤー2ネットワーク、スタークネットの開発を手がけるスタークウェアのエリ・ベン＝サッソンCEOは24日、スタークネットに関する「2027年の予測」を発表した。",
+   "title_pt": "CEO da StarkWare divulga previsão da Starknet para 2027, com lançamento previsto de L1 resistente a ataques quânticos",
+   "summary_pt": "Eli Ben-Sasson, CEO da StarkWare, publicou suas previsões para a Starknet em 2027. Ele cita a adoção de criptografia de hash, a adição de RWAs e stablecoins, entre outros.",
+   "lead_pt": "Pontos-chave deste artigo: A L1 planeja usar apenas criptografia baseada em hash. Também há planos para a tokenização de ativos e stablecoins. Previsões para Starknet em 2027. Eli Ben-Sasson, CEO da StarkWare, empresa responsável pelo desenvolvimento da rede de camada 2 do Ethereum (ETH), Starknet, anunciou em 24 de setembro suas \"previsões para 2027\" relacionadas à Starknet.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "5b696fc48592",
+   "url": "https://coinpost.jp/?p=753741",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T03:00:11Z",
+   "title_orig": "バーチャルオフィス料金、JPYC払いに対応へ 51拠点で27年2月頃",
+   "summary_orig": "バーチャルオフィス運営のワンストップビジネスセンターがJPYC社と業務提携。2027年2月頃から全国51拠点の月額利用料を円建てステーブルコインJPYCで支払えるようにする。会員向け割引の予定や、社内の経費精算での活用もまとめた。",
+   "lead_orig": "この記事のポイントJPYC払いの会員向け割引も予定、条件は後日発表運営会社の経費精算と立替金の返金にもJPYCを活用へ月額利用料のJPYC払いを導入へバーチャルオフィスを運営するワンストップビジネスセンター（1SBC）は25日、円建てステーブルコインを発行するJPYC株式会社との業務提携を発表した。",
+   "title_pt": "Aceitação de pagamentos em JPYC para taxas de escritórios virtuais em 51 unidades a partir de fevereiro de 2025",
+   "summary_pt": "O One Stop Business Center, que administra escritórios virtuais, firmou uma parceria comercial com a JPYC. A partir de fevereiro de 2027, será possível pagar a taxa mensal de uso das 51 unidades em todo o país com a stablecoin JPYC, denominada em ienes. Também foram definidos planos de descontos para membros e o uso da moeda para o reembolso de despesas internas.",
+   "lead_pt": "Os pontos principais deste artigo são: Está previsto um desconto para membros que pagarem com JPYC. As condições serão anunciadas posteriormente. O JPYC também será usado para o reembolso de despesas e adiantamentos da empresa operadora. Será implementado o pagamento da taxa mensal de uso com JPYC. A One Stop Business Center (1SBC), que opera escritórios virtuais, anunciou em 25 de setembro uma parceria comercial com a JPYC Inc., emissora de stablecoins atreladas ao iene japonês.",
+   "roundup": false,
+   "explain_pt": "A One Stop Business Center firmou parceria com a JPYC para aceitar a stablecoin JPYC, atrelada ao iene, nos pagamentos das taxas mensais de 51 escritórios virtuais. A partir de fevereiro de 2027, clientes poderão pagar com JPYC e terão descontos especiais. A moeda também será usada para reembolsos internos.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "81729451ddcb",
+   "url": "https://www.btc-echo.de/news/xrp-prognose-2027-gelingt-der-kryptowaehrung-das-comeback-243015/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-25T03:00:00Z",
+   "title_orig": "XRP-Prognose 2027: Gelingt der Kryptowährung nach dem Absturz ein Comeback?",
+   "summary_orig": "Die Hoffnung auf ein neues Allzeithoch ist bei vielen XRP-Anlegern ungebrochen. Ein Experte hat dazu eine klare Meinung, die nicht jedem gefallen dürfte.",
+   "lead_orig": "",
+   "title_pt": "Previsão para o XRP em 2027: a criptomoeda conseguirá se recuperar após a queda?",
+   "summary_pt": "A esperança de uma nova máxima histórica permanece intacta para muitos investidores em XRP. Um especialista tem uma opinião clara sobre isso, que talvez não agrade a todos.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "330af466f417",
    "url": "https://coinpost.jp/?p=753657",
@@ -24,9 +79,9 @@
    "title_pt": "Algorand expande os esquemas de assinatura resistentes a ataques quânticos de um para cinco tipos",
    "summary_pt": "A criptomoeda Algorand (ALGO) planeja aumentar o número de métodos de assinatura de 1 para 5, a fim de se preparar para a decodificação por computadores quânticos. A atualização está prevista para o início de janeiro de 2027, e as contas existentes também poderão ser alteradas sem a necessidade de transferir fundos.",
    "lead_pt": "Pontos principais deste artigo Nove tipos de métodos de assinatura demonstrados em uma rede de pré-lançamento Nova assinatura resistente a computação quântica, com implementação prevista para o início de janeiro de 2027 Expansão das medidas de resistência a computação quântica Na blockchain da criptomoeda Algorand (ALGO), o número de métodos de assinatura preparados para resistir à decodificação por computadores quânticos deve aumentar do atual tipo único para cinco tipos.",
-   "roundup": false,
    "explain_pt": "A Algorand (ALGO) vai acrescentar mais quatro tipos de assinatura que são difíceis de quebrar por computadores quânticos, passando de um para cinco. A mudança deve acontecer no início de janeiro de 2027. Quem já tem conta pode mudar o método sem precisar enviar seus fundos para outro endereço.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -485,25 +540,6 @@
    "coin": "BTC"
   },
   {
-   "id": "bf2bed34b0b9",
-   "url": "https://coinpost.jp/?p=753593",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T13:30:58Z",
-   "title_orig": "イーサリアム供給が過去最多 2026年に約99万ETH増＝分析",
-   "summary_orig": "イーサリアムの供給量が過去最多となり、2026年は約99.4万ETH増えた。12月1日から22日の焼却などによる減少分は発行量の8.5％。保有者の持ち分への影響と、「ヘゴタ」候補から外れた発行量削減案の経緯をまとめた。",
-   "lead_orig": "この記事のポイント供給増は年率換算で約0.84％、非ステーキング保有者の持ち分は希薄化発行量削減案は10月に「ヘゴタ」の検討対象から撤回供給量は1億2,233万ETHに仮想通貨イーサリアム（ETH）の供給量が23日時点で約1億2,233万ETHに達し、過去最多の水準となっている。",
-   "title_pt": "A oferta de Ethereum atingiu o nível mais alto de todos os tempos, com um aumento de cerca de 990 mil ETH em 2026 — análise",
-   "summary_pt": "A oferta de Ethereum atingiu o nível mais alto de todos os tempos, com um aumento de cerca de 994 mil ETH em 2023. A redução causada por fatores como a queima entre 1º e 22 de dezembro representa 8,5% da quantidade emitida. Resumimos o impacto sobre as participações dos detentores e o histórico da proposta de redução da emissão, que foi retirada da lista de candidatas ao \"EIP-7002\".",
-   "lead_pt": "O aumento na oferta de pontos mencionado neste artigo é de aproximadamente 0,84% ao ano. A proposta de redução da emissão diluída, que afetaria a participação dos detentores que não fazem staking, foi retirada da consideração da \"Hegota\" em outubro. A oferta total é de 122,33 milhões de ETH. A oferta da criptomoeda Ethereum (ETH) atingiu aproximadamente 122,33 milhões de ETH no dia 23, o nível mais alto já registrado.",
-   "explain_pt": "A quantidade total de Ethereum (ETH) chegou a 122,33 milhões, o maior nível já registrado, com um aumento de cerca de 994 mil ETH em 2023. Uma queima de tokens entre 1 e 22 de dezembro reduziu 8,5% da emissão. A proposta de cortar a emissão, que afetaria quem não faz staking (deixar moedas travadas para ajudar a rede e ganhar recompensa), foi retirada da lista de candidatos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
-  },
-  {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -536,25 +572,6 @@
    "roundup": true,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "d59d6eb59832",
-   "url": "https://coinpost.jp/?p=753583",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T13:00:42Z",
-   "title_orig": "トム・リー氏、報酬約1.9億ドルを説明 ビットマインはETH含み損",
-   "summary_orig": "ETHを大量保有する米ビットマインのトム・リー会長が、2026年度の報酬1億8,808万ドルを擁護した。現金3,300万ドルは業績目標の達成を条件とせず、株式は最大600万株のうち450万株がETH保有比率や株価などに連動する。",
-   "lead_orig": "この記事のポイント現金3,300万ドルは業績目標の達成を条件とせず2月総会の議案に報酬の賛否を問う投票はなし会長報酬の内訳と本人の説明米上場のビットマイン・イマージョン・テクノロジーズ（BitmineImmersionTechnologies）のトム・リー会長は、総額1億8,808万ドルに上る2026年度（2025年9月から2026年8月）の報酬を擁護した。米CNBCが23日に報じた。",
-   "title_pt": "Tom Lee explica a remuneração de aproximadamente US$ 190 milhões. A Bitmine está com prejuízo não realizado em ETH.",
-   "summary_pt": "Tom Lee, presidente da empresa norte-americana Bitmine, que detém uma grande quantidade de ETH, defendeu sua remuneração de US$ 188,08 milhões para o ano fiscal de 2026. O valor de US$ 33 milhões em dinheiro não está condicionado ao cumprimento de metas de desempenho, e 4,5 milhões das até 6 milhões de ações estão vinculadas à proporção de ETH detida, ao preço das ações e outros fatores.",
-   "lead_pt": "Pontos-chave deste artigo US$ 33 milhões em dinheiro não estão condicionados ao cumprimento de metas de desempenho. Não haverá votação para aprovar ou rejeitar a remuneração na assembleia geral de fevereiro. Detalhamento da remuneração do presidente e sua explicação. Tom Lee, presidente da Bitmine Immersion Technologies, empresa listada nos EUA, defendeu sua remuneração total de US$ 188,08 milhões para o ano fiscal de 2026 (de setembro de 2025 a agosto de 2026). A CNBC dos EUA informou no dia 23.",
-   "explain_pt": "Tom Lee, presidente da Bitmine Immersion Technologies, defendeu que sua remuneração total para o ano fiscal de 2026 será de US$ 188,08 milhões. Desses, US$ 33 milhões são em dinheiro sem condição de metas e até 4,5 milhões de ações dependem da proporção de ETH que a empresa possui e do preço das ações. Não haverá votação dos acionistas para aprovar ou rejeitar esse pagamento.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   },
   {
    "id": "1f8d39f65f85",
@@ -1117,25 +1134,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "83e255bf1c3d",
-   "url": "https://livecoins.com.br/pf-indicia-15-pessoas-na-operacao-iznop-dias-apos-stj-soltar-fundador-da-onilx/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-23T16:39:52Z",
-   "title_orig": "PF indicia 15 pessoas na Operação Iznop dias após STJ soltar fundador da OnilX",
-   "summary_orig": "Polícia Federal aponta oferta irregular de contratos ligados a criptomoedas sem aval da CVM e acusa dois investigados de lavagem transnacional",
-   "lead_orig": "A Polícia Federal (PF) concluiu na terça-feira (22) uma das principais etapas da Operação Iznop e indiciou 15 pessoas por oferta irregular de valores mobiliários ligados ao mercado de criptomoedas ligados a empresa OnilX . Segundo comunicado divulgado em Curitiba nesta quarta-feira (23), dois desses investigados também receberam indiciamento por lavagem transnacional de capitais.",
-   "title_pt": "PF indicia 15 pessoas na Operação Iznop dias após STJ soltar fundador da OnilX",
-   "summary_pt": "Polícia Federal aponta oferta irregular de contratos ligados a criptomoedas sem aval da CVM e acusa dois investigados de lavagem transnacional",
-   "lead_pt": "A Polícia Federal (PF) concluiu na terça-feira (22) uma das principais etapas da Operação Iznop e indiciou 15 pessoas por oferta irregular de valores mobiliários ligados ao mercado de criptomoedas ligados a empresa OnilX . Segundo comunicado divulgado em Curitiba nesta quarta-feira (23), dois desses investigados também receberam indiciamento por lavagem transnacional de capitais.",
-   "explain_pt": "A Polícia Federal indiciou 15 pessoas na Operação Iznop por oferecer contratos ligados a criptomoedas sem a aprovação da CVM; dois desses investigados também foram acusados de lavagem transnacional de capitais.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
