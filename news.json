@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:01:56.775867Z",
+ "updated_at": "2026-12-25T11:01:17.668821Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "867e4b5ec7b0",
+   "url": "https://www.btc-echo.de/news/bitcoin-blamiert-familie-amuesiert-eine-krypto-weihnachtsgeschichte-243002/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-25T10:00:00Z",
+   "title_orig": "Bitcoin blamiert, Familie amüsiert: Eine Krypto-Weihnachtsgeschichte",
+   "summary_orig": "Der Schwager grinst, Opa hat Fragen und Tante Emma muss plötzlich telefonieren. So kommst du als Krypto-Anleger durch die Weihnachtszeit.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin faz papelão, família se diverte: uma história de Natal sobre criptomoedas",
+   "summary_pt": "O cunhado sorri, o vovô tem perguntas e, de repente, a tia Emma precisa fazer um telefonema. É assim que você passa o período de Natal como investidor em criptomoedas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um cunhado sorri, o avô faz perguntas e a tia Emma precisa ligar durante o Natal. É a forma como um investidor de criptomoedas passa a festa, segundo a história.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "253fa2200efa",
    "url": "https://www.btc-echo.de/news/solana-strategie-gescheitert-treasury-liquidiert-35-prozent-243067/",
@@ -24,8 +43,8 @@
    "title_pt": "A estratégia da Solana fracassou? Empresa de tesouraria vende 35% dos tokens SOL",
    "summary_pt": "A SOL Strategies, empresa de tesouraria da Solana, teve que vender 35% de seus tokens para pagar dívidas. É assim que está a situação da arriscada aposta em criptomoedas.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "altcoins",
    "coin": "SOL"
   },
@@ -36,14 +55,14 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-25T09:42:25Z",
-   "title_orig": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+   "title_orig": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "summary_orig": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "lead_orig": "",
-   "title_pt": "O Bitcoin atinge US$ 50 mil pela primeira vez em duas semanas, enquanto o rali de Natal se mantém",
+   "title_pt": "O Bitcoin atinge US$ 50 mil pela primeira vez em 2 semanas com a manutenção do rali de Natal",
    "summary_pt": "O Bitcoin subiu para seu nível mais alto desde 10 de dezembro no dia de Natal, mas um possível \"cruzamento da morte\" em janeiro pode sinalizar uma nova queda.",
    "lead_pt": null,
    "roundup": false,
-   "explain_pt": "O Bitcoin subiu e chegou a US$ 50 mil, o nível mais alto que tinha desde 10 de dezembro, mantendo o rali de Natal. Analistas avisam que um \"cruzamento da morte\" (quando a média curta fica abaixo da média longa) pode aparecer em janeiro, sinalizando possível queda.",
+   "explain_pt": "No Natal, o preço do Bitcoin subiu para US $50 mil, seu nível mais alto desde 10 de dezembro. Analistas avisam que um “cruzamento da morte” previsto para janeiro pode indicar nova queda.",
    "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
@@ -61,9 +80,9 @@
    "title_pt": "A Cardano pede aos votantes da ADA para atualizarem sua constituição antes de uma grande atualização",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Cardano, plataforma de blockchain, pediu que quem vota com a moeda ADA participe da atualização da sua constituição, um conjunto de regras que orienta a rede, antes de uma grande atualização tecnológica.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "ADA"
   },
@@ -80,9 +99,9 @@
    "title_pt": "A enish encerra suas operações de tesouraria de criptoativos devido a preocupações com a computação quântica e para garantir fundos",
    "summary_pt": "No dia 25, a enish anunciou que encerrará seu negócio de tesouraria ativa, que detém e administra criptoativos, no final de dezembro. Os motivos são as preocupações com a segurança da tecnologia de criptografia e a necessidade de garantir a disponibilidade de fundos. A empresa cancelou o plano de aquisição de 400 milhões de ienes e planeja alocar 787 milhões de ienes para o setor de jogos.",
    "lead_pt": "Pontos-chave deste artigo: Os ¥ 400 milhões que estavam destinados à aquisição de criptomoedas serão reduzidos a zero. O investimento em jogos deverá aumentar para ¥ 787 milhões. Está prevista a implementação de benefícios para BTC e SOL. O negócio de DAT será encerrado no final de dezembro. A enish, uma empresa de jogos listada na seção Standard da Bolsa de Valores de Tóquio, anunciou no dia 25 que encerrará seu \"negócio de tesouraria ativa (DAT)\", que visa expandir as oportunidades de receita por meio da detenção e gestão de criptomoedas (moedas virtuais), no final de dezembro.",
-   "roundup": false,
    "explain_pt": "A enish, empresa japonesa de jogos, vai fechar seu negócio de tesouraria ativa, que comprava e guardava criptoativos, até o fim de dezembro. Ela citou medo de que computadores quânticos quebrem a segurança das criptografias e a necessidade de garantir dinheiro disponível para outras áreas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -99,9 +118,9 @@
    "title_pt": "Zaif descontinuará a negociação de 4 criptomoedas, incluindo Monacoin",
    "summary_pt": "A exchange de criptomoedas Zaif deixará de negociar quatro criptomoedas, incluindo a Monacoin (MONA), em 3 de fevereiro de 2027. As negociações em order book terminarão em 22 de janeiro, e os pedidos de saque de Skeb Coin (SKEB) poderão ser feitos até o dia 25. A seguir, apresentamos um resumo do tratamento dos saldos e da situação de outras empresas no Japão.",
    "lead_pt": "Pontos principais deste artigo O prazo para solicitação de saque da SKEB é 25 de janeiro às 14h. COT, MONA e XCP serão mantidos em custódia por 5 anos após a descontinuação. A Zaif descontinuará a negociação de 4 criptomoedas. A exchange de criptomoedas Zaif anunciou no dia 25 que descontinuará a negociação de MonaCoin (MONA), Cosplay Token (COT), SKEB Coin (SKEB) e Counterparty (XCP) a partir das 13h do dia 3 de fevereiro de 2027.",
-   "roundup": false,
    "explain_pt": "A exchange japonesa Zaif anunciou que vai parar de negociar quatro criptomoedas – Monacoin (MONA), Cosplay Token (COT), Skeb Coin (SKEB) e Counterparty (XCP) – a partir de 3 de fevereiro de 2027. As negociações no livro de ofertas encerram em 22 de janeiro, e quem quiser retirar SKEB tem até 25 de janeiro. Os saldos de MONA, COT e XCP ficarão guardados na plataforma por cinco anos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -232,9 +251,9 @@
    "title_pt": "Bitcoin ultrapassa US$ 50 mil com a queda do petróleo e a recuperação das ações de tecnologia",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Bitcoin, a moeda digital mais conhecida, subiu acima de 50 mil dólares enquanto o preço do petróleo caiu e as ações de empresas de tecnologia voltaram a subir. O petróleo é o combustível usado em transportes e energia; as ações de tecnologia são partes de empresas que criam softwares e aparelhos eletrônicos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -458,8 +477,8 @@
    "title_pt": "Mesmo que a versão simplificada do algoritmo criptográfico SHA-256, usado pelo Bitcoin e pelos bancos, seja quebrada, a versão completa não será afetada.",
    "summary_pt": "Na tecnologia de criptografia SHA-256 usada pelo Bitcoin, uma versão simplificada que reduziu o total de 64 etapas de cálculo para 42 etapas foi decifrada. Foi encontrado um exemplo em que o mesmo resultado de cálculo é obtido a partir de dados diferentes, e o artigo afirma que isso não afeta a versão completa, que também é usada pela criptomoeda Bitcoin.",
    "lead_pt": "Pontos-chave deste artigo Versão de 42 etapas do SHA-256 Quebra com uma única GPU comercial Computadores quânticos não foram usados nesta análise Quebra da versão de 42 etapas A tecnologia de criptografia \"SHA-256\", usada na mineração e nas transações de Bitcoin e também adotada em serviços financeiros como bancos online, teve sua versão simplificada, que reduz os 64 estágios de cálculo para 42, quebrada.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1026,25 +1045,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "a6ad1d5e7af7",
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-2027-kehren-die-milliarden-zurueck-242614/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T03:00:00Z",
-   "title_orig": "Bitcoin ETFs 2027: Kommen die Milliarden zurück in den Krypto-Markt?",
-   "summary_orig": "Die Bitcoin Spot ETFs verbuchen 2026 das erste Mal Nettoabflüsse – und das in Höhe von über sieben Milliarden US-Dollar. Kann das Geld 2027 wieder zurückfließen?",
-   "lead_orig": "",
-   "title_pt": "ETFs de Bitcoin em 2027: os bilhões vão voltar para o mercado de criptomoedas?",
-   "summary_pt": "Os ETFs de Bitcoin à vista registrarão saídas líquidas pela primeira vez em 2026 – no valor de mais de US$ 7 bilhões. O dinheiro poderá voltar a entrar em 2027?",
-   "lead_pt": null,
-   "explain_pt": "Os fundos negociados em bolsa (ETFs) que compram Bitcoin à vista tiveram, em 2026, a primeira saída líquida de mais de US$ 7 bilhões. Há uma pergunta sobre se esse dinheiro pode voltar a entrar em 2027, mas ainda não há confirmação.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "85b89cd94531",
