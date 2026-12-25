@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:01:17.668821Z",
+ "updated_at": "2026-12-25T12:01:22.736524Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "8ce77ba9bbec",
+   "url": "https://coinpost.jp/?p=753656",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-25T11:30:52Z",
+   "title_orig": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
+   "summary_orig": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
+   "lead_orig": "この記事のポイント12社とも米FRBの利上げを予想できなかった2026年のBTC最高値予想はビットワイズなど4社全て外れ最高値予想外れる仮想通貨運用会社のビットワイズ、グレースケール、21シェアーズと、トレーディング企業のPrestoが2026年に見込んでいたビットコイン（BTC）の最高値更新は、23日時点でいずれも実現していない。",
+   "title_pt": "Resultados das previsões de 12 instituições para o Bitcoin e as criptomoedas em 2026: taxa de acerto de 47%",
+   "summary_pt": "A previsão de quatro empresas, incluindo a Bitwise e a Grayscale, de que o Bitcoin atingiria uma nova máxima histórica em 2026 não se concretizou, e o preço caiu cerca de 46% desde o início do ano. A taxa de acerto das 94 previsões de 12 empresas foi de 47%, enquanto 75% das previsões que indicaram apenas a tendência estiveram corretas.",
+   "lead_pt": "Nenhuma das 12 empresas mencionadas neste artigo previu o aumento da taxa de juros do Federal Reserve dos EUA. Além disso, as previsões de pico do BTC para 2026 feitas por todas as quatro empresas, incluindo a Bitwise, não se concretizaram. As empresas de gestão de criptomoedas Bitwise, Grayscale e 21Shares, juntamente com a empresa de trading Presto, previram que o Bitcoin (BTC) atingiria um novo pico em 2026, mas nenhuma dessas previsões se concretizou até o dia 23.",
+   "roundup": false,
+   "explain_pt": "Doze empresas que fizeram previsões sobre o preço do Bitcoin e outras criptomoedas em 2026 acertaram menos da metade das 94 previsões, com taxa de acerto de 47%. As quatro que esperavam que o Bitcoin batesse um novo recorde não viram isso acontecer, e o preço caiu cerca de 46% desde o início do ano.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "39c071952750",
+   "url": "https://www.btc-echo.de/news/krypto-regulierung-in-der-ukraine-selenskyj-neues-gesetz-243068/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-25T11:30:04Z",
+   "title_orig": "Krypto-Regulierung in der Ukraine: Selenskyj unterzeichnet neues Gesetz",
+   "summary_orig": "Ab Juli 2027 sollen in der Ukraine neue Krypto-Vorschriften gelten. Welche Maßnahmen und Steuern auf Bitcoin-Anleger sowie Unternehmen zukommen.",
+   "lead_orig": "",
+   "title_pt": "Regulamentação das criptomoedas na Ucrânia: Zelensky assina nova lei",
+   "summary_pt": "A partir de julho de 2027, novas regulamentações sobre criptomoedas entrarão em vigor na Ucrânia. Quais medidas e impostos afetarão os investidores e as empresas de Bitcoin.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O presidente da Ucrânia, Zelensky, assinou uma lei que cria novas regras para criptomoedas. A partir de julho de 2027, essas regras e impostos vão valer para quem investe ou opera com Bitcoin no país.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "867e4b5ec7b0",
    "url": "https://www.btc-echo.de/news/bitcoin-blamiert-familie-amuesiert-eine-krypto-weihnachtsgeschichte-243002/",
@@ -24,9 +62,9 @@
    "title_pt": "Bitcoin faz papelão, família se diverte: uma história de Natal sobre criptomoedas",
    "summary_pt": "O cunhado sorri, o vovô tem perguntas e, de repente, a tia Emma precisa fazer um telefonema. É assim que você passa o período de Natal como investidor em criptomoedas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um cunhado sorri, o avô faz perguntas e a tia Emma precisa ligar durante o Natal. É a forma como um investidor de criptomoedas passa a festa, segundo a história.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,7 +81,7 @@
    "title_pt": "A estratégia da Solana fracassou? Empresa de tesouraria vende 35% dos tokens SOL",
    "summary_pt": "A SOL Strategies, empresa de tesouraria da Solana, teve que vender 35% de seus tokens para pagar dívidas. É assim que está a situação da arriscada aposta em criptomoedas.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
@@ -61,9 +99,9 @@
    "title_pt": "O Bitcoin atinge US$ 50 mil pela primeira vez em 2 semanas com a manutenção do rali de Natal",
    "summary_pt": "O Bitcoin subiu para seu nível mais alto desde 10 de dezembro no dia de Natal, mas um possível \"cruzamento da morte\" em janeiro pode sinalizar uma nova queda.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "No Natal, o preço do Bitcoin subiu para US $50 mil, seu nível mais alto desde 10 de dezembro. Analistas avisam que um “cruzamento da morte” previsto para janeiro pode indicar nova queda.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -460,24 +498,6 @@
    "lead_pt": "*Este relatório é um artigo enviado ao CoinPost pelo analista de criptomoedas Virtual NISHI (@Nishi8maru). Relatório do mercado de criptomoedas (escrito em 25/12 às 9h) Colaborador: NISHI Virtual, analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e Bastidores dos Criptoativos\".",
    "explain_pt": "O Bitcoin subiu perto de US$ 50 mil, impulsionado por compras à vista e pela liquidação forçada de posições vendidas nos contratos futuros. Esse aumento de volume no mercado à vista ajudou a empurrar o preço para cima.",
    "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "bf333000d357",
-   "url": "https://coinpost.jp/?p=753659",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-24T23:05:59Z",
-   "title_orig": "ビットコインや銀行の暗号技術SHA-256、簡略版が突破されるも完全版に影響なし",
-   "summary_orig": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
-   "lead_orig": "この記事のポイントSHA-256の42段階版、市販GPU1枚で突破今回の解析に量子コンピュータは使われていない42段階版を突破ビットコインの採掘や取引に使われ、オンラインバンキングなどの金融サービスでも採用されている暗号技術「SHA-256」で、全64段階の計算を42段階に減らした簡略版が突破された。",
-   "title_pt": "Mesmo que a versão simplificada do algoritmo criptográfico SHA-256, usado pelo Bitcoin e pelos bancos, seja quebrada, a versão completa não será afetada.",
-   "summary_pt": "Na tecnologia de criptografia SHA-256 usada pelo Bitcoin, uma versão simplificada que reduziu o total de 64 etapas de cálculo para 42 etapas foi decifrada. Foi encontrado um exemplo em que o mesmo resultado de cálculo é obtido a partir de dados diferentes, e o artigo afirma que isso não afeta a versão completa, que também é usada pela criptomoeda Bitcoin.",
-   "lead_pt": "Pontos-chave deste artigo Versão de 42 etapas do SHA-256 Quebra com uma única GPU comercial Computadores quânticos não foram usados nesta análise Quebra da versão de 42 etapas A tecnologia de criptografia \"SHA-256\", usada na mineração e nas transações de Bitcoin e também adotada em serviços financeiros como bancos online, teve sua versão simplificada, que reduz os 64 estágios de cálculo para 42, quebrada.",
-   "explain_fail": 2,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -1007,25 +1027,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
-  },
-  {
-   "id": "479e64b8548a",
-   "url": "https://www.btc-echo.de/news/krypto-markt-2027-charles-schwab-warnt-vor-der-inflation-243009/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T04:30:00Z",
-   "title_orig": "Krypto-Markt 2027: Charles Schwab warnt vor der Inflation",
-   "summary_orig": "Charles Schwab sieht die Inflation 2027 als Risiko für den Krypto-Markt. Welche Rolle spielen Halving-Zyklus und Quantencomputer?",
-   "lead_orig": "",
-   "title_pt": "Mercado de criptomoedas em 2027: Charles Schwab alerta sobre a inflação",
-   "summary_pt": "Charles Schwab vê a inflação de 2027 como um risco para o mercado de criptomoedas. Qual é o papel do ciclo de halving e dos computadores quânticos?",
-   "lead_pt": null,
-   "explain_pt": "Charles Schwab, da corretora americana, disse que a inflação prevista para 2027 pode ser um risco para o mercado de criptomoedas. Ele também perguntou como o ciclo de halving (redução periódica da recompensa dos mineradores) e os computadores quânticos (máquinas muito poderosas que podem quebrar criptografias) podem influenciar esse cenário.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "913e89f39625",
