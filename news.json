@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:47:21.318790Z",
+ "updated_at": "2026-12-25T02:01:16.326018Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "cfba41fe1465",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T01:49:00Z",
+   "title_orig": "6 of the biggest crypto security questions this year",
+   "summary_orig": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "lead_orig": "",
+   "title_pt": "6 das maiores questões de segurança de criptomoedas deste ano",
+   "summary_pt": "Com mais de US$ 9 bilhões em criptomoedas roubadas este ano, perguntamos aos especialistas em segurança as questões mais prementes que estão na mente dos detentores de criptomoedas ao entrarmos em 2027.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Especialistas em segurança foram questionados sobre os principais riscos que preocupam quem guarda criptomoedas, depois de mais de US$ 9 bilhões terem sido roubados este ano. Eles apontam as questões mais urgentes que os detentores devem ter em mente ao entrar em 2027.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "cad09ebfed7a",
    "url": "https://coinpost.jp/?p=753678",
@@ -24,9 +43,9 @@
    "title_pt": "Ataque ao swap de criptomoedas \"Butter Network\" resulta em perda estimada de mais de ¥ 500 milhões",
    "summary_pt": "Ocorreu um ataque que explorou a aprovação de contratos no serviço de câmbio de criptomoedas Butter Network. Estima-se que mais de US$ 3,2 milhões tenham sido desviados, e os usuários estão sendo aconselhados a revogar as aprovações.",
    "lead_pt": "Destaques deste artigo O \"ButterNetworkRouterV3\" foi alvo de um ataque que usou aprovações concedidas anteriormente. A Butter Network foi hackeada. A Butter Network, um serviço que permite a troca de criptomoedas entre diferentes blockchains, foi vítima de um ataque de hackers no dia 24. A informação foi divulgada pela empresa de segurança Web3 Blockaid.",
-   "roundup": false,
    "explain_pt": "A Butter Network, que permite trocar criptomoedas entre blockchains, sofreu um ataque que usou aprovações de contratos já concedidas. Os hackers desviaram mais de US$ 3,2 milhões. A empresa pediu que os usuários revoguem essas aprovações para impedir novos roubos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "Tesouro dos EUA decide regras finais para regulação estadual de stablecoins a partir de 18 de janeiro de 2027",
    "summary_pt": "No dia 23, o Departamento do Tesouro dos EUA publicou as regras finais com base na Lei Genius. A regra estabelece critérios para que as empresas emissoras de stablecoins com um valor em circulação inferior a US$ 10 bilhões optem pela supervisão estadual e concede às empresas já licenciadas pelos estados um período de carência de até 12 meses a partir de janeiro de 2027.",
    "lead_pt": "Pontos-chave deste artigo Reservas de stablecoins, estados e governo federal com os mesmos requisitos para novas emissões por empresas já estabelecidas. Durante o período de carência, até o dobro do valor do ano anterior. Definição dos padrões regulatórios estaduais. No dia 23, o Departamento do Tesouro dos EUA publicou as regras finais com base na lei de regulamentação de stablecoins, a \"Lei Genius\", estabelecendo os padrões que os regulamentos estaduais devem cumprir para que as empresas emissoras com um valor em circulação de até US$ 10 bilhões possam optar pela supervisão estadual em vez da federal.",
-   "roundup": false,
    "explain_pt": "O Departamento do Tesouro dos EUA publicou as regras finais da Lei Genius para regular stablecoins a partir de 18 de janeiro de 2027. Empresas com stablecoins de até US$ 10 bilhões podem escolher supervisão estadual e têm até 12 meses de carência para se adaptar.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -62,9 +81,9 @@
    "title_pt": "Bitcoin se aproxima de US$ 50 mil, impulsionado por compras à vista. Atenção à oferta e demanda do SQ principal | Virtual NISHI",
    "summary_pt": "Na madrugada do dia 25, a criptomoeda Bitcoin subiu para quase US$ 50 mil, um marco psicológico, e, no momento em que este artigo foi escrito, estava sendo negociada em torno de US$ 48.800. Nesta fase de recuperação, além do aumento do volume de negociações no mercado à vista, acredita-se que as recompras associadas à liquidação forçada de posições vendidas no mercado futuro também tenham contribuído para a alta.",
    "lead_pt": "*Este relatório é um artigo enviado ao CoinPost pelo analista de criptomoedas Virtual NISHI (@Nishi8maru). Relatório do mercado de criptomoedas (escrito em 25/12 às 9h) Colaborador: NISHI Virtual, analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e Bastidores dos Criptoativos\".",
-   "roundup": false,
    "explain_pt": "O Bitcoin subiu perto de US$ 50 mil, impulsionado por compras à vista e pela liquidação forçada de posições vendidas nos contratos futuros. Esse aumento de volume no mercado à vista ajudou a empurrar o preço para cima.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1077,25 +1096,6 @@
    "summary_pt": "O Bitcoin (BTC) continua trabalhando para formar um fundo. Por que o dólar americano e a inflação persistente atuam como um freio. Agora é preciso prestar atenção a esses pontos do gráfico.",
    "lead_pt": null,
    "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "3f5a45c045e9",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T17:40:18Z",
-   "title_orig": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "summary_orig": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin negocia perto de US$ 47 mil enquanto a inflação dos EUA alimenta expectativas de alta de juros",
-   "summary_pt": "Os traders estão precificando uma chance de 85 % de aumento da taxa em janeiro, enquanto os fluxos líquidos negativos dos ETFs de Bitcoin à vista nos EUA chegaram a US$ 2 bilhões em dezembro.",
-   "lead_pt": null,
-   "explain_pt": "O preço do Bitcoin está perto de US$ 47 mil. Os traders acham que há 85 % de chance de o Fed subir a taxa de juros em janeiro. Em dezembro, fundos de ETF de Bitcoin nos EUA perderam US$ 2 bilhões.",
-   "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
