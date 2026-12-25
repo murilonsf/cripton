@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:01:22.736524Z",
+ "updated_at": "2026-12-25T13:01:26.943874Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Resultados das previsões de 12 instituições para o Bitcoin e as criptomoedas em 2026: taxa de acerto de 47%",
    "summary_pt": "A previsão de quatro empresas, incluindo a Bitwise e a Grayscale, de que o Bitcoin atingiria uma nova máxima histórica em 2026 não se concretizou, e o preço caiu cerca de 46% desde o início do ano. A taxa de acerto das 94 previsões de 12 empresas foi de 47%, enquanto 75% das previsões que indicaram apenas a tendência estiveram corretas.",
    "lead_pt": "Nenhuma das 12 empresas mencionadas neste artigo previu o aumento da taxa de juros do Federal Reserve dos EUA. Além disso, as previsões de pico do BTC para 2026 feitas por todas as quatro empresas, incluindo a Bitwise, não se concretizaram. As empresas de gestão de criptomoedas Bitwise, Grayscale e 21Shares, juntamente com a empresa de trading Presto, previram que o Bitcoin (BTC) atingiria um novo pico em 2026, mas nenhuma dessas previsões se concretizou até o dia 23.",
-   "roundup": false,
    "explain_pt": "Doze empresas que fizeram previsões sobre o preço do Bitcoin e outras criptomoedas em 2026 acertaram menos da metade das 94 previsões, com taxa de acerto de 47%. As quatro que esperavam que o Bitcoin batesse um novo recorde não viram isso acontecer, e o preço caiu cerca de 46% desde o início do ano.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,11 +43,30 @@
    "title_pt": "Regulamentação das criptomoedas na Ucrânia: Zelensky assina nova lei",
    "summary_pt": "A partir de julho de 2027, novas regulamentações sobre criptomoedas entrarão em vigor na Ucrânia. Quais medidas e impostos afetarão os investidores e as empresas de Bitcoin.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O presidente da Ucrânia, Zelensky, assinou uma lei que cria novas regras para criptomoedas. A partir de julho de 2027, essas regras e impostos vão valer para quem investe ou opera com Bitcoin no país.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
+  },
+  {
+   "id": "2cd05db704e0",
+   "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T11:30:00Z",
+   "title_orig": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Ripple adianta atualização de segurança quântica do XRP com meta de votação para março de 2027",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Ripple, empresa que controla a moeda digital XRP, adiou a atualização de segurança contra computadores quânticos. A mudança será votada pelos validadores com objetivo de concluir até março de 2027.",
+   "explain_v": 4,
+   "category": "altcoins",
+   "coin": "XRP"
   },
   {
    "id": "867e4b5ec7b0",
@@ -283,15 +302,15 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-25T06:12:21Z",
-   "title_orig": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+   "title_orig": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
    "summary_orig": "",
    "lead_orig": "",
-   "title_pt": "Bitcoin ultrapassa US$ 50 mil com a queda do petróleo e a recuperação das ações de tecnologia",
+   "title_pt": "Bitcoin ultrapassa US$ 50.000 nas negociações de Natal à medida que a aversão ao risco diminui",
    "summary_pt": null,
    "lead_pt": null,
-   "explain_pt": "Bitcoin, a moeda digital mais conhecida, subiu acima de 50 mil dólares enquanto o preço do petróleo caiu e as ações de empresas de tecnologia voltaram a subir. O petróleo é o combustível usado em transportes e energia; as ações de tecnologia são partes de empresas que criam softwares e aparelhos eletrônicos.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_pt": "O preço do Bitcoin subiu acima de US$ 50.000 durante as negociações de Natal, já que os investidores ficaram menos receosos. A alta ocorreu em um dia de comércio típico de fim de ano.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1122,25 +1141,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "ecd83ff9a3f1",
-   "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-23T21:01:03Z",
-   "title_orig": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "summary_orig": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-   "lead_orig": "",
-   "title_pt": "O ano de 2026 na Ethereum: um \"navio de Teseu\" menor enfrenta as ameaças quânticas e da IA",
-   "summary_pt": "Os desenvolvedores do Ethereum passaram 2026 planejando reconstruir quase todo o protocolo, pois a computação quântica e a IA subiram na lista de ameaças.",
-   "lead_pt": null,
-   "explain_pt": "Os desenvolvedores do Ethereum passaram o ano de 2026 planejando refazer quase todo o protocolo da rede. Eles consideram que a computação quântica e a inteligência artificial podem representar riscos ao funcionamento atual da blockchain.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   }
  ]
 }
