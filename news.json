@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T21:35:52.240607Z",
+ "updated_at": "2026-12-25T22:01:14.877179Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "625f928363d3",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-25T21:50:46Z",
+   "title_orig": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "summary_orig": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "lead_orig": "",
+   "title_pt": "Operadora da Lido, Launchnodes, vai sair dos validadores da Ethereum após falha de segurança",
+   "summary_pt": "Uma análise on‑chain estima que validadores com US$ 289 milhões em Ether pararam de operar dois dias antes da Lido divulgar o vazamento.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Launchnodes, operadora da Lido, vai retirar seus validadores da rede Ethereum depois de um vazamento de segurança. Uma análise mostrou que esses validadores, que controlavam cerca de US$ 289 milhões em Ether, deixaram de cumprir suas funções dois dias antes da Lido anunciar o problema. A retirada ainda está em andamento.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
   {
    "id": "0481a21eb471",
    "url": "https://coinpost.jp/?p=753902",
@@ -24,9 +43,9 @@
    "title_pt": "O governo aprova em reunião do gabinete o esboço de reforma tributária que exclui os ETFs de criptomoedas do limite de investimento de crescimento do NISA",
    "summary_pt": "No dia 25, o governo aprovou em reunião do gabinete as linhas gerais da reforma tributária para o ano fiscal de 2027, que excluem os ETFs de criptomoedas do limite de investimento de crescimento do NISA. Não será mais necessário apresentar relatórios sobre stablecoins do tipo fiduciário, e certas transações de derivativos de criptomoedas serão adicionadas à isenção fiscal especial para juros de margem recebidos por instituições financeiras estrangeiras.",
    "lead_pt": "Os pontos principais deste artigo: Não é necessário apresentar o relatório por beneficiário de stablecoins do tipo fiduciário. Os juros sobre margens de derivativos de criptomoedas de instituições financeiras estrangeiras também serão isentos de impostos. O governo aprovou em reunião do gabinete o esboço geral. No dia 25, o governo aprovou em reunião do gabinete o esboço geral da reforma tributária para o ano fiscal de 2027, que exclui os ETFs (fundos de investimento negociados em bolsa) de criptomoedas, entre outros, da cota de investimento em crescimento do NISA (sistema de isenção de impostos para pequenos investimentos).",
-   "roundup": false,
    "explain_pt": "O governo japonês aprovou em reunião do gabinete o esboço da reforma tributária para 2027. A mudança tira os ETFs de criptomoedas da cota de investimento do NISA, que é um plano de isenção de impostos para pequenos investidores. Também elimina a obrigação de relatar stablecoins fiduciárias e isenta de impostos juros de margem de derivativos de cripto recebidos por bancos estrangeiros.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1121,25 +1140,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "208725e37209",
-   "url": "https://www.btc-echo.de/news/bitcoin-unter-zinsdruck-fed-entscheid-im-januar-und-handelsfrieden-243031/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T12:12:00Z",
-   "title_orig": "Bitcoin unter Zinsdruck: Fed-Entscheid im Januar und Handelsfrieden",
-   "summary_orig": "Der Bitcoin-Kurs erholt sich auf über 48.000 US-Dollar, Rückenwind kommt aus der Handelspolitik. Welches Hemmnis droht im Januar?",
-   "lead_orig": "",
-   "title_pt": "Bitcoin sob pressão das taxas de juros: decisão do Fed em janeiro e paz comercial",
-   "summary_pt": "O preço do Bitcoin se recupera para mais de US$ 48 mil, impulsionado pela política comercial. Qual é o obstáculo que ameaça em janeiro?",
-   "lead_pt": null,
-   "explain_pt": "O preço do Bitcoin subiu para mais de US$ 48 mil, ajudado por um clima de paz nas negociações comerciais. Porém, o texto aponta que uma decisão do Fed (banco central dos EUA) sobre juros em janeiro pode ser um obstáculo. Não há mais detalhes sobre o impacto.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
