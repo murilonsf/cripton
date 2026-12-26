@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:01:09.832610Z",
+ "updated_at": "2026-12-26T15:17:04.357825Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0bca2d5df23a",
+   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-26T15:01:03Z",
+   "title_orig": "Every AI Tool You Need in 2027",
+   "summary_orig": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+   "lead_orig": "",
+   "title_pt": "Todas as Ferramentas de IA que Você Precisa em 2027",
+   "summary_pt": "De agentes autônomos que aprendem seus hábitos a softwares que executam modelos de IA sem conexão à internet, essas cinco ferramentas podem mudar como você trabalha, cria e aprende em 2027.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O site Decrypt publicou uma lista de cinco ferramentas de IA que devem estar disponíveis em 2027, incluindo agentes autônomos que aprendem seus hábitos e softwares que rodam modelos de IA sem precisar de internet. Elas podem mudar a forma como você trabalha, cria e aprende.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "23852431486d",
    "url": "https://portaldobitcoin.uol.com.br/acoes-tokenizadas-como-funcionam-e-por-que-os-precos-podem-ser-diferentes-dos-da-bolsa/",
@@ -24,7 +43,7 @@
    "title_pt": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
    "summary_pt": "Reinvestimento de dividendos, liquidez e horário estão entre os fatores que explicam as diferenças entre ações tradicionais e as tokenizadas",
    "lead_pt": "“O próximo ciclo será em torno de títulos tokenizados”, disse recentemente Dmitry Tokarev, fundador da carteira de autocustódia Bron , ao The Paul Barron Show . Os números comprovam sua visão: os ativos do mundo real tokenizados que podem circular livremente entre carteiras em blockchains públicas alcançaram o valor de US$ 41,4 bilhões em 21 de dezembro de 2026, de acordo com dados da RWA.xyz.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "defi",
    "coin": null
@@ -61,7 +80,7 @@
    "title_pt": "Parceiro da Ripple prefere usar o Ethereum: o que isso significa para o preço do XRP?",
    "summary_pt": "A SBI, parceira de longa data da Ripple no Japão, prefere a Ethereum para uma stablecoin de iene em vez do ledger do XRP. Estas são as consequências para o preço do XRP.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "ethereum",
    "coin": "XRP"
@@ -1118,25 +1137,6 @@
    "summary_pt": "Desde a criação de aplicativos com linguagem natural até a escrita de ficção e a execução de agentes autônomos, estes são os nossos modelos de IA favoritos de 2026, incluindo alternativas acessíveis e sem censura aos gigantes do setor.",
    "lead_pt": null,
    "explain_pt": "A publicação listou os principais modelos de IA de grande escala que se destacam em 2026, incluindo opções mais baratas e sem censura em comparação com os grandes nomes do setor.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "8a575fc2430b",
-   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T18:00:00Z",
-   "title_orig": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "summary_orig": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-   "lead_orig": "",
-   "title_pt": "Os avanços da IA colocam os planos de segurança quântica dos bancos em um caminho acelerado para 2027: Danny Ryan",
-   "summary_pt": "Os avanços da IA estão levando os bancos a atualizar seus sistemas de segurança anos antes do esperado, de acordo com Danny Ryan, cofundador da Etherealize.",
-   "lead_pt": null,
-   "explain_pt": "Danny Ryan, cofundador da Etherealize, disse que os recentes avanços em IA estão fazendo os bancos acelerar a atualização de seus sistemas de segurança quântica, antecipando planos que antes eram previstos para 2027.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
