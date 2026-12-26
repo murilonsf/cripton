@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:17:04.357825Z",
+ "updated_at": "2026-12-26T16:01:19.886408Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "962a1965c0d4",
+   "url": "https://www.btc-echo.de/news/krypto-in-russland-sberbank-startet-bitcoin-handel-243085/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T16:00:00Z",
+   "title_orig": "Krypto-Start in Russland: Sberbank beginnt den Handel mit Bitcoin und Ethereum",
+   "summary_orig": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum offiziell für ihre Kunden frei. Wie enorm das Interesse der Anleger ausfällt – und welche Einschränkungen es gibt.",
+   "lead_orig": "",
+   "title_pt": "Início das criptomoedas na Rússia: o Sberbank começa a negociar Bitcoin e Ethereum",
+   "summary_pt": "O maior banco russo libera oficialmente a negociação de Bitcoin e Ethereum para seus clientes. O quão grande é o interesse dos investidores – e quais são as restrições.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O Sberbank, o maior banco da Rússia, passou a oferecer a compra e venda de Bitcoin e Ethereum aos seus clientes. Essa é a primeira vez que a instituição permite negociar essas duas criptomoedas diretamente. O texto não explica por que isso importa, apenas informa a novidade.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "BTC"
+  },
   {
    "id": "0bca2d5df23a",
    "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
@@ -24,9 +43,9 @@
    "title_pt": "Todas as Ferramentas de IA que Você Precisa em 2027",
    "summary_pt": "De agentes autônomos que aprendem seus hábitos a softwares que executam modelos de IA sem conexão à internet, essas cinco ferramentas podem mudar como você trabalha, cria e aprende em 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O site Decrypt publicou uma lista de cinco ferramentas de IA que devem estar disponíveis em 2027, incluindo agentes autônomos que aprendem seus hábitos e softwares que rodam modelos de IA sem precisar de internet. Elas podem mudar a forma como você trabalha, cria e aprende.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -914,24 +933,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "253fa2200efa",
-   "url": "https://www.btc-echo.de/news/solana-strategie-gescheitert-treasury-liquidiert-35-prozent-243067/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T09:48:30Z",
-   "title_orig": "Solana-Strategie gescheitert? Treasury-Firma veräußert 35 Prozent der SOL-Token",
-   "summary_orig": "Das Solana-Treasury-Unternehmen SOL Strategies verzeichnete muss 35 Prozent seiner Token verkaufen, um Schulden zu bedienen. So steht es um die riskante Krypto-Wette.",
-   "lead_orig": "",
-   "title_pt": "A estratégia da Solana fracassou? Empresa de tesouraria vende 35% dos tokens SOL",
-   "summary_pt": "A SOL Strategies, empresa de tesouraria da Solana, teve que vender 35% de seus tokens para pagar dívidas. É assim que está a situação da arriscada aposta em criptomoedas.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "SOL"
   },
   {
    "id": "9d1260268133",
