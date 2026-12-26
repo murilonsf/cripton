@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T04:01:11.232739Z",
+ "updated_at": "2026-12-26T05:01:26.691562Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Previsões para o Bitcoin em 2027 – quem vai errar desta vez?",
    "summary_pt": "Na verdade, dificilmente as coisas poderão piorar para o Bitcoin no próximo ano. Ou será que pode? Uma olhada nas bolas de cristal das celebridades das criptomoedas.",
    "lead_pt": null,
+   "explain_fail": 3,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,9 +42,9 @@
    "title_pt": "Entre as 100 principais criptomoedas, apenas 12 tiveram alta em 1 ano, indicando um processo de seleção natural = Relatório",
    "summary_pt": "A Four Pillars analisou o mercado de criptomoedas em 2026 e apontou uma tendência de concentração do crescimento em negociações especulativas e na infraestrutura financeira, bem como um foco nos lucros. Também são explicados os desafios da resistência quântica do Bitcoin.",
    "lead_pt": "Pontos-chave deste artigo Fase em que a utilidade real e a lucratividade são avaliadas Desafios para a resistência quântica do Bitcoin Mudanças no mercado de criptomoedas A FourPillars, empresa de pesquisa especializada em blockchain, publicou um relatório que analisa o cenário dos criptoativos (criptomoedas) em 2026.",
-   "roundup": false,
    "explain_pt": "A Four Pillars divulgou um relatório sobre o mercado de criptomoedas em 2026. Ela apontou que, entre as 100 maiores moedas, só 12 registraram alta em um ano, indicando concentração de crescimento. O estudo também menciona desafios de resistência quântica do Bitcoin.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
