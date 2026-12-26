@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:01:43.182865Z",
+ "updated_at": "2026-12-26T15:01:09.832610Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
    "summary_pt": "Reinvestimento de dividendos, liquidez e horário estão entre os fatores que explicam as diferenças entre ações tradicionais e as tokenizadas",
    "lead_pt": "“O próximo ciclo será em torno de títulos tokenizados”, disse recentemente Dmitry Tokarev, fundador da carteira de autocustódia Bron , ao The Paul Barron Show . Os números comprovam sua visão: os ativos do mundo real tokenizados que podem circular livremente entre carteiras em blockchains públicas alcançaram o valor de US$ 41,4 bilhões em 21 de dezembro de 2026, de acordo com dados da RWA.xyz.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "defi",
    "coin": null
   },
@@ -42,9 +42,9 @@
    "title_pt": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
    "summary_pt": "Dados da Lookonchain apontam saque de mais de US$ 86 milhões via 40 carteiras e conversão total para 42.454 ETH e 18,68 milhões de DAI",
    "lead_pt": "A maior corretora de bitcoin dos Estados Unidos, a Coinbase sofreu um ataque hacker no dia de Natal, sexta-feira (25), e perdeu cerca de US$ 85,6 milhões de seu caixa corporativo após a exploração de uma falha na plataforma. A corretora confirmou o incidente em comunicado na rede social X, garantiu que nenhum recurso de clientes sofreu impacto e afirmou que corrigiu o bug.",
-   "roundup": false,
    "explain_pt": "A Coinbase, maior corretora de bitcoin dos EUA, sofreu um ataque hacker no dia de Natal e perdeu cerca de US$ 85,6 milhões do seu caixa corporativo. O hack explorou uma falha na plataforma, mas a empresa garantiu que o dinheiro dos clientes não foi afetado e já corrigiu o problema.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -61,8 +61,8 @@
    "title_pt": "Parceiro da Ripple prefere usar o Ethereum: o que isso significa para o preço do XRP?",
    "summary_pt": "A SBI, parceira de longa data da Ripple no Japão, prefere a Ethereum para uma stablecoin de iene em vez do ledger do XRP. Estas são as consequências para o preço do XRP.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "ethereum",
    "coin": "XRP"
   },
@@ -117,9 +117,9 @@
    "title_pt": "Riqueza em criptomoedas: o fundador da Binance, CZ, ultrapassa o criador do Bitcoin, Satoshi",
    "summary_pt": "Apesar de possuir 1,1 milhão de Bitcoins, Satoshi Nakamoto não é mais o bilionário mais rico do mundo das criptomoedas. Esses dois titãs da indústria o ultrapassaram.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "CZ, fundador da Binance, agora tem mais riqueza em criptomoedas que Satoshi Nakamoto, criador do Bitcoin, que ainda possui 1,1 milhão de bitcoins. Segundo a notícia, CZ ultrapassou Satoshi no ranking dos bilionários do setor.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -136,9 +136,9 @@
    "title_pt": "O registro de criptomoedas do MiCA da UE mostra falhas 2 anos após o lançamento",
    "summary_pt": "O registro MiCA da ESMA está sendo analisado devido a links de white papers quebrados, registros duplicados de prestadores de serviços e empresas ausentes, enquanto o órgão regulador prepara um novo sistema para 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A ESMA, órgão regulador da UE, está revisando o registro de criptomoedas do MiCA porque encontrou links de documentos quebrados, registros de prestadores duplicados e empresas que não aparecem. Ela ainda vai criar um novo sistema, que deve ficar pronto em 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
