@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:01:28.341851Z",
+ "updated_at": "2026-12-26T12:01:11.916894Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Inflação 2027: Três por cento se tornarão a nova normalidade? Dr. Thomas Mayer alerta",
    "summary_pt": "A esperança de taxas de inflação mais baixas pode acabar em 2027. O economista Thomas Mayer explica o que isso significa para os investidores alemães.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
