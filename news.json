@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T05:01:26.691562Z",
+ "updated_at": "2026-12-26T08:01:25.127617Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6081005c12ad",
+   "url": "https://coinpost.jp/?p=753923",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-26T07:00:31Z",
+   "title_orig": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+   "summary_orig": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
+   "lead_orig": "この記事のポイント量子リスクのあるビットコインは約562万BTC大口が新アドレスへ移せばリスク対象は27％減に大口289件に集中仮想通貨ビットコイン（BTC）のうち、将来の量子コンピュータによる攻撃で盗まれるリスクがあるのは約562万BTCで、その27.2％にあたる約153万BTCが289のアドレスに集中していることが分かった。",
+   "title_pt": "Bitcoin com risco de ataque quântico futuro, 27% está concentrado em 289 endereços",
+   "summary_pt": "De aproximadamente 5,62 milhões de BTC com risco de ataque quântico futuro, 27,2% (~1,53 milhão de BTC) está concentrado em 289 endereços, segundo pesquisa divulgada em 23. Mudar para novos endereços pode reduzir a quantidade em risco.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um estudo mostrou que, dos cerca de 5,62 milhões de BTC que podem ser vulneráveis a futuros ataques de computadores quânticos, 27,2% (aproximadamente 1,53 milhão) estão guardados em apenas 289 endereços. Quem tem esses bitcoins pode transferi‑los para novos endereços e assim diminuir a parte exposta ao risco.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "49d57d624c16",
+   "url": "https://www.btc-echo.de/news/ich-kaufe-bitcoin-bei-diesem-kurs-so-schnell-ich-kann-243074/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T07:00:00Z",
+   "title_orig": "Adam Back verrät: “Ich kaufe Bitcoin bei diesem Kurs so schnell ich kann”",
+   "summary_orig": "Zuletzt mehrten sich die Gerüchte, dass Adam Back in Wahrheit Satoshi Nakomoto sei. Der Krypto-Veteran nimmt es gelassen – und kauft fleißig Bitcoin.",
+   "lead_orig": "",
+   "title_pt": "Adam Back revela: “Eu compro Bitcoin a esse preço o mais rápido que posso”",
+   "summary_pt": "Rumores de que Adam Back seria Satoshi Nakomoto aumentaram. O veterano das criptos leva tudo na boa – e compra Bitcoin intensamente.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Adam Back, um dos pioneiros das criptomoedas, disse que está comprando Bitcoin o mais rápido que pode ao preço atual. Ele também comentou que os rumores de que ele seria Satoshi Nakamoto não o incomodam.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "84fb588a83ff",
    "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/",
@@ -823,25 +861,6 @@
    "coin": "BTC"
   },
   {
-   "id": "318a75ae397b",
-   "url": "https://coinpost.jp/?p=753797",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T06:38:25Z",
-   "title_orig": "JPYSC、1月6日にイーサリアム上で流通開始 税制大綱決定受け",
-   "summary_orig": "SBIグループの信託型円建てステーブルコイン「JPYSC」が2027年1月6日、イーサリアム上で流通を始める。税制改正大綱の閣議決定を受けた対応で、発行残高は325億円。入出庫の条件やトークン化MMFとの連携計画をまとめた。",
-   "lead_orig": "この記事のポイント入出庫手数料は無料、対応はイーサリアムのみトークン化MMFの購入・償還への対応を検討口座内限定から外部への出庫に対応SBIホールディングスやSBIVCトレードなど5社は25日、信託型の円建てステーブルコイン「JPYSC」について、2027年1月6日からパブリックチェーン上での流通を始めると発表した（CoinPostはSBIグループの連…",
-   "title_pt": "O JPYSC começa a circular na rede Ethereum em 6 de janeiro, após a aprovação do projeto de lei tributária.",
-   "summary_pt": "A \"JPYSC\", stablecoin fiduciária do Grupo SBI denominada em ienes, começará a circular na rede Ethereum em 6 de janeiro de 2027. Em resposta à decisão do Gabinete sobre o esboço da reforma tributária, o saldo emitido é de 32,5 bilhões de ienes. Foram estabelecidas as condições para depósitos e saques, bem como um plano de integração com o FMM tokenizado.",
-   "lead_pt": "Os pontos deste artigo são: As taxas de depósito e saque são gratuitas. Apenas o Ethereum é compatível. Está sendo considerada a compatibilidade com a compra e o resgate de MMFs tokenizados. A compatibilidade com saques de contas internas para contas externas está sendo considerada. No dia 25, cinco empresas, incluindo a SBI Holdings e a SBIVC Trade, anunciaram que começarão a distribuir a stablecoin \"JPYSC\", atrelada ao iene e do tipo fiduciário, em blockchains públicas a partir de 6 de janeiro de 2027 (a CoinPost é uma empresa afiliada ao Grupo SBI...).",
-   "explain_pt": "A SBI Group vai colocar a stablecoin JPYSC, atrelada ao iene, na rede Ethereum a partir de 6 de janeiro de 2027. A decisão segue a aprovação do esboço da reforma tributária. O saldo emitido será de 32,5 bilhões de ienes e já há regras para depósitos e saques.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": "ETH"
-  },
-  {
    "id": "d6105dce4bdd",
    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
    "source": "CoinDesk",
@@ -1123,23 +1142,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
-  },
-  {
-   "id": "29990c26330f",
-   "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T13:17:43Z",
-   "title_orig": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Atualizações em tempo real: Bitcoin não consegue atingir US$ 50 mil após alta anterior",
-   "summary_pt": null,
-   "lead_pt": null,
-   "roundup": true,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
