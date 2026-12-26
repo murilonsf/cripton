@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:01:16.254672Z",
+ "updated_at": "2026-12-26T10:01:17.995253Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "54501c6cd03c",
+   "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T09:49:37Z",
+   "title_orig": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
+   "summary_orig": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes. Doch sein Ausblick auf das neue Handelsjahr 2027 ist nur kurzfristig optimistisch. Folgt nach der Erholung direkt der nächste Absturz?",
+   "lead_orig": "",
+   "title_pt": "Arthur Hayes: O Bitcoin sobe para US$ 90 mil – depois vem a próxima queda das criptomoedas",
+   "summary_pt": "Por enquanto, o Bitcoin pode ter atingido seu patamar mais baixo, segundo o veterano das criptomoedas Arthur Hayes. No entanto, sua perspectiva para o novo ano de negociações de 2027 é otimista apenas no curto prazo. A próxima queda virá logo após a recuperação?",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Arthur Hayes, um veterano do mercado de criptomoedas, disse que o Bitcoin pode ter encontrado seu ponto mais baixo e pode subir até US$ 90 mil. Ele acrescentou que, apesar do otimismo de curto prazo para 2027, espera que outra queda das criptomoedas aconteça logo depois da recuperação.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "47c9f6e4b37a",
+   "url": "https://journalducoin.com/actualites/coinbase-bug-depots-vol-tresorerie-fonds-clients/",
+   "source": "Journal du Coin",
+   "country": "fr",
+   "lang": "fr",
+   "published": "2026-12-26T08:57:31Z",
+   "title_orig": "Coinbase confirme un vol dans sa trésorerie après un bug, les fonds des clients sont épargnés",
+   "summary_orig": "Un bug dans le traitement des dépôts a permis de voler des fonds propres de Coinbase. La plateforme ne confirme pas les 80 millions évoqués.",
+   "lead_orig": "Coinbase a confirmé le 25 décembre le vol d’une partie de sa propre trésorerie. Des attaquants ont exploité un bug dans le traitement des dépôts. La plateforme assure que les fonds des clients ne sont pas touchés et que la faille est corrigée. There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform.",
+   "title_pt": "A Coinbase confirma um roubo de seu caixa após um bug, mas os fundos dos clientes são poupados",
+   "summary_pt": "Um bug no processamento de depósitos permitiu que fundos próprios da Coinbase fossem roubados. A plataforma não confirma os US$ 80 milhões mencionados.",
+   "lead_pt": "A Coinbase confirmou em 25 de dezembro o roubo de parte de seu próprio caixa. Os invasores exploraram um bug no processamento de depósitos. A plataforma garante que os fundos dos clientes não foram afetados e que a falha foi corrigida. Não houve acesso aos sistemas ou contas da Coinbase. Uma pequena quantia de dinheiro corporativo da Coinbase foi roubada devido a um bug na plataforma.",
+   "roundup": false,
+   "explain_pt": "A Coinbase confirmou que um bug no processamento de depósitos permitiu que invasores roubassem parte do caixa da própria empresa. A plataforma garantiu que os fundos dos clientes não foram afetados e que a falha já foi corrigida.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "c2fb0b2dc530",
    "url": "https://www.btc-echo.de/news/krypto-diebstahl-an-weihnachten-coinbase-verliert-85-millionen-243075/",
@@ -24,9 +62,9 @@
    "title_pt": "Roubo de criptomoedas no Natal: Coinbase perde US$ 85 milhões",
    "summary_pt": "No primeiro dia de Natal, invasores exploraram uma falha na plataforma da Coinbase. Por que, segundo a exchange de criptomoedas, o dinheiro dos clientes ainda está seguro.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "No primeiro dia de Natal, hackers aproveitaram uma falha na plataforma da Coinbase e roubaram cerca de US$ 85 milhões em criptomoedas. A exchange afirma que o dinheiro dos clientes continua seguro porque os fundos roubados eram da própria Coinbase, não das carteiras dos usuários.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1106,43 +1144,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "8278c12f343f",
-   "url": "https://www.btc-echo.de/news/ist-der-xrp-ledger-juenger-als-gedacht-validator-untersucht-die-netzwerkgeschichte-243040/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T16:00:00Z",
-   "title_orig": "Ist der XRP Ledger jünger als gedacht? Validator untersucht die Netzwerkgeschichte",
-   "summary_orig": "Ripple-Mitgründer Arthur Britto warnte im Quellcode davor, bestimmte Zahlen zu ändern. Einen Tag später tat er es selbst.",
-   "lead_orig": "",
-   "title_pt": "O XRP Ledger é mais novo do que se pensava? Um validador investiga o histórico da rede",
-   "summary_pt": "O cofundador da Ripple, Arthur Britto, alertou no código-fonte contra a alteração de determinados números. Um dia depois, ele mesmo o fez.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "XRP"
-  },
-  {
-   "id": "1418c3fbc712",
-   "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T14:01:03Z",
-   "title_orig": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-   "summary_orig": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-   "lead_orig": "",
-   "title_pt": "O ano de 2026 na Solana: mais rápida do que nunca, apesar de um mercado brutal",
-   "summary_pt": "A Solana lançou a maior atualização de sua história e conquistou a Western Union, mas o SOL não conseguiu escapar da queda do mercado.",
-   "lead_pt": null,
-   "explain_pt": "A Solana lançou a maior atualização da sua história, trazendo melhorias de velocidade. A rede também firmou parceria com a Western Union. Mesmo assim, o preço do token SOL caiu junto com o mercado geral de criptomoedas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "SOL"
   }
  ]
 }
