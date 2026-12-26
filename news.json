@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T08:35:11.360533Z",
+ "updated_at": "2026-12-26T09:01:16.254672Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c2fb0b2dc530",
+   "url": "https://www.btc-echo.de/news/krypto-diebstahl-an-weihnachten-coinbase-verliert-85-millionen-243075/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T08:43:27Z",
+   "title_orig": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
+   "summary_orig": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt. Warum Kundengelder laut der Krypto-Börse trotzdem sicher sind.",
+   "lead_orig": "",
+   "title_pt": "Roubo de criptomoedas no Natal: Coinbase perde US$ 85 milhões",
+   "summary_pt": "No primeiro dia de Natal, invasores exploraram uma falha na plataforma da Coinbase. Por que, segundo a exchange de criptomoedas, o dinheiro dos clientes ainda está seguro.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "No primeiro dia de Natal, hackers aproveitaram uma falha na plataforma da Coinbase e roubaram cerca de US$ 85 milhões em criptomoedas. A exchange afirma que o dinheiro dos clientes continua seguro porque os fundos roubados eram da própria Coinbase, não das carteiras dos usuários.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "6081005c12ad",
    "url": "https://coinpost.jp/?p=753923",
@@ -1105,24 +1124,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
-  },
-  {
-   "id": "7d531776e761",
-   "url": "https://www.btc-echo.de/news/koennen-ki-agenten-ethereum-programmieren-experten-starten-den-grossen-haertetest-243028/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T14:30:00Z",
-   "title_orig": "Können KI-Agenten Ethereum programmieren? Experten starten den großen Härtetest",
-   "summary_orig": "Die Ethereum Foundation hat 17 KI-Modelle auf die Probe gestellt. Für den Test mussten sich die Entwickler allerdings etwas einfallen lassen.",
-   "lead_orig": "",
-   "title_pt": "Os agentes de IA conseguem programar em Ethereum? Especialistas iniciam o grande teste de resistência",
-   "summary_pt": "A Fundação Ethereum testou 17 modelos de IA. No entanto, para o teste, os desenvolvedores tiveram que pensar em algo.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   },
   {
    "id": "1418c3fbc712",
