@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T03:01:20.271848Z",
+ "updated_at": "2026-12-26T04:01:11.232739Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "84fb588a83ff",
+   "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T03:00:00Z",
+   "title_orig": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
+   "summary_orig": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden. Oder doch? Ein Blick in die Glaskugeln der Krypto-Prominenz.",
+   "lead_orig": "",
+   "title_pt": "Previsões para o Bitcoin em 2027 – quem vai errar desta vez?",
+   "summary_pt": "Na verdade, dificilmente as coisas poderão piorar para o Bitcoin no próximo ano. Ou será que pode? Uma olhada nas bolas de cristal das celebridades das criptomoedas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "acdfbdc1328a",
    "url": "https://coinpost.jp/?p=753914",
@@ -25,7 +43,8 @@
    "summary_pt": "A Four Pillars analisou o mercado de criptomoedas em 2026 e apontou uma tendência de concentração do crescimento em negociações especulativas e na infraestrutura financeira, bem como um foco nos lucros. Também são explicados os desafios da resistência quântica do Bitcoin.",
    "lead_pt": "Pontos-chave deste artigo Fase em que a utilidade real e a lucratividade são avaliadas Desafios para a resistência quântica do Bitcoin Mudanças no mercado de criptomoedas A FourPillars, empresa de pesquisa especializada em blockchain, publicou um relatório que analisa o cenário dos criptoativos (criptomoedas) em 2026.",
    "roundup": false,
-   "explain_fail": 1,
+   "explain_pt": "A Four Pillars divulgou um relatório sobre o mercado de criptomoedas em 2026. Ela apontou que, entre as 100 maiores moedas, só 12 registraram alta em um ano, indicando concentração de crescimento. O estudo também menciona desafios de resistência quântica do Bitcoin.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
@@ -42,9 +61,9 @@
    "title_pt": "A maior empresa de energia do Japão vendeu seu negócio de mineração de Bitcoin. Um onsen pode dar a ela uma segunda vida.",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A maior empresa de energia do Japão vendeu a divisão que minerava Bitcoin, ou seja, que extraía a moeda digital. O título sugere que um onsen (fonte termal) poderia ser usado para dar um novo rumo ao negócio.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1119,24 +1138,6 @@
    "summary_pt": null,
    "lead_pt": null,
    "roundup": true,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "1f8d39f65f85",
-   "url": "https://www.btc-echo.de/news/bitcoin-sparplan-zu-weihnachten-lohnt-sich-das-243038/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T13:00:00Z",
-   "title_orig": "Last-Minute-Geschenk zu Weihnachten: Lohnt sich jetzt ein Bitcoin-Sparplan?",
-   "summary_orig": "Noch kein Geschenk für Heiligabend? Ein Bitcoin-Sparplan ist schnell eingerichtet – und nach dem Crash ist der Einstieg so günstig wie lange nicht. Doch wie rentabel ist die Strategie tatsächlich?",
-   "lead_orig": "",
-   "title_pt": "Presente de última hora para o Natal: vale a pena investir agora em um plano de poupança em Bitcoin?",
-   "summary_pt": "Ainda não comprou um presente para a véspera de Natal? Um plano de poupança em Bitcoin é rápido de configurar – e, após a queda, o ponto de entrada está mais barato do que nunca. Mas quão lucrativa é realmente essa estratégia?",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   }
