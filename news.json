@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:01:16.253774Z",
+ "updated_at": "2026-12-26T03:01:20.271848Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "acdfbdc1328a",
+   "url": "https://coinpost.jp/?p=753914",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-26T02:25:35Z",
+   "title_orig": "仮想通貨上位100銘柄、1年で上昇は12銘柄のみ 淘汰進む＝レポート",
+   "summary_orig": "Four Pillarsが2026年の仮想通貨市場を振り返り、投機的取引と金融インフラへの成長集中や収益重視の傾向を指摘した。ビットコインの量子耐性の課題も解説する。",
+   "lead_orig": "この記事のポイント実際の有用性や収益が評価されるフェーズへビットコイン量子耐性に向けた課題仮想通貨市場の変化ブロックチェーン専門のリサーチ会社FourPillarsは、2026年の暗号資産（仮想通貨）を振り返るレポートを発表。",
+   "title_pt": "Entre as 100 principais criptomoedas, apenas 12 tiveram alta em 1 ano, indicando um processo de seleção natural = Relatório",
+   "summary_pt": "A Four Pillars analisou o mercado de criptomoedas em 2026 e apontou uma tendência de concentração do crescimento em negociações especulativas e na infraestrutura financeira, bem como um foco nos lucros. Também são explicados os desafios da resistência quântica do Bitcoin.",
+   "lead_pt": "Pontos-chave deste artigo Fase em que a utilidade real e a lucratividade são avaliadas Desafios para a resistência quântica do Bitcoin Mudanças no mercado de criptomoedas A FourPillars, empresa de pesquisa especializada em blockchain, publicou um relatório que analisa o cenário dos criptoativos (criptomoedas) em 2026.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "bb47022a9115",
+   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-26T02:00:00Z",
+   "title_orig": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "A maior empresa de energia do Japão vendeu seu negócio de mineração de Bitcoin. Um onsen pode dar a ela uma segunda vida.",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A maior empresa de energia do Japão vendeu a divisão que minerava Bitcoin, ou seja, que extraía a moeda digital. O título sugere que um onsen (fonte termal) poderia ser usado para dar um novo rumo ao negócio.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "fe1811d360f6",
    "url": "https://coinpost.jp/?p=753898",
@@ -24,9 +61,9 @@
    "title_pt": "Data center de IA de empresa de mineração de Bitcoin gera receita equivalente a cerca de 1,5 usina nuclear — dezembro de 2026",
    "summary_pt": "As instalações para IA operadas comercialmente por empresas de mineração de Bitcoin e outras atingiram cerca de 1,5 gigawatts. De acordo com as informações divulgadas por seis empresas locadoras, 73% dos equipamentos foram alugados pela CoreWeave dos EUA, enquanto a Riot dos EUA só conseguiu confirmar receitas de aluguel para cerca de 2% da capacidade contratada.",
    "lead_pt": "Os pontos principais deste artigo são: 6 empresas que alugam equipamentos de IA; 73% dos equipamentos são alugados para a CoreWeave dos EUA; a Riot dos EUA gera receita de aluguel de cerca de 2% da capacidade contratada; situação atual da monetização de IA; empresas de mineração de criptomoedas, como o Bitcoin (BTC), e operadoras de data centers colocaram em operação comercial equipamentos para IA que consomem cerca de 1,5 gigawatts de energia.",
-   "roundup": false,
    "explain_pt": "Empresas de mineração de Bitcoin colocaram data centers de IA em operação comercial, consumindo cerca de 1,5 gigawatts – energia equivalente a 1,5 usinas nucleares. Seis locadoras divulgaram que 73% dos equipamentos foram alugados pela CoreWeave dos EUA, enquanto a Riot dos EUA só registrou receita de aluguel para cerca de 2% da capacidade que contratou.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -786,25 +823,6 @@
    "coin": "ETH"
   },
   {
-   "id": "8b126ca10ad5",
-   "url": "https://coinpost.jp/?p=753790",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T06:19:04Z",
-   "title_orig": "証拠金利子の非課税特例、暗号資産デリバティブも対象へ 金融庁説明",
-   "summary_orig": "金融庁は2027年度税制改正の資料で、海外金融機関が受け取る証拠金利子の非課税特例に暗号資産デリバティブ取引を加えると説明した。これまで除外してきた理由と、登録済み銘柄に限る対象範囲、適用開始の時期を整理する。",
-   "lead_orig": "この記事のポイント特例の期限は2030年3月末まで3年延長暗号資産デリバティブ分の適用は改正金商法の施行翌年1月以後の利子から暗号資産デリバティブも特例の対象に金融庁は12月に公表した2027年度税制改正の資料で、海外の金融機関が受け取る証拠金利子の非課税特例に、暗号資産デリバティブ取引を加えると説明した。",
-   "title_pt": "Agência de Serviços Financeiros explica que a isenção especial de impostos sobre juros de margem também se aplica a derivativos de criptomoedas",
-   "summary_pt": "Em um documento sobre a reforma tributária para o ano fiscal de 2027, a Agência de Serviços Financeiros (FSA) explicou que as operações com derivativos de criptomoedas serão incluídas na isenção fiscal especial para juros de margem recebidos por instituições financeiras estrangeiras. A seguir, organizamos os motivos pelos quais isso foi excluído até agora, o escopo limitado aos ativos registrados e a data de início da aplicação.",
-   "lead_pt": "Pontos-chave deste artigo O prazo da isenção especial foi prorrogado por 3 anos, até o final de março de 2030. A aplicação aos derivativos de criptomoedas ocorrerá a partir dos juros obtidos após janeiro do ano seguinte à entrada em vigor da Lei Revisada dos Instrumentos Financeiros. Os derivativos de criptomoedas também serão elegíveis para a isenção especial. Em dezembro, a Agência de Serviços Financeiros anunciou, em um documento sobre a reforma tributária para o ano fiscal de 2027, que as transações de derivativos de criptomoedas seriam incluídas na isenção especial de impostos sobre juros de margem recebidos por instituições financeiras estrangeiras.",
-   "explain_pt": "A Agência de Serviços Financeiros do Japão divulgou que a isenção fiscal especial para juros de margem também valerá para derivativos de criptomoedas. A medida vale para instituições financeiras estrangeiras e começa a valer a partir dos juros recebidos depois de janeiro do ano seguinte à lei revisada. O prazo da isenção foi estendido até março de 2030.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "d6105dce4bdd",
    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
    "source": "CoinDesk",
@@ -1121,25 +1139,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "eeba9a43a67c",
-   "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-24T12:24:16Z",
-   "title_orig": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "summary_orig": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-   "lead_orig": "",
-   "title_pt": "O maior banco da Rússia, o Sberbank, lança o trading de criptomoedas",
-   "summary_pt": "O Sberbank lançou a negociação de Bitcoin e Ether em seu aplicativo bancário, depois de receber mais de 40 mil solicitações de carteiras de criptomoedas desde o início de dezembro.",
-   "lead_pt": null,
-   "explain_pt": "O Sberbank, maior banco da Rússia, passou a oferecer compra e venda de Bitcoin e Ether dentro do seu aplicativo bancário. A mudança veio depois de receber mais de 40 mil pedidos de carteiras de criptomoedas desde o início de dezembro. O texto não indica consequências específicas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
