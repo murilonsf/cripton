@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T18:01:12.362274Z",
+ "updated_at": "2026-12-26T19:01:22.019876Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fac48696a8aa",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-26T18:00:00Z",
+   "title_orig": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "summary_orig": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "lead_orig": "",
+   "title_pt": "Regulamentação de criptomoedas nos EUA: retrospectiva do ano e o que está em jogo em 2027",
+   "summary_pt": "Os reguladores dos EUA avançaram com regras para stablecoins, custódia de criptomoedas e negociação em 2026, mas uma mudança no poder do Congresso deixa o futuro de reformas mais amplas incerto.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Os reguladores dos EUA criaram novas regras para stablecoins (moedas digitais que acompanham o valor de uma moeda comum), para quem guarda criptomoedas e para a negociação delas, tudo em 2026. Agora, como o Congresso mudou de maioria, ainda não se sabe se vão aprovar reformas mais amplas no futuro.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "f0834a01ac70",
+   "url": "https://www.btc-echo.de/news/solana-prognose-2027-wie-hoch-kann-der-sol-kurs-steigen-242757/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T18:00:00Z",
+   "title_orig": "Solana-Prognose 2027: Wie hoch kann der SOL-Kurs steigen?",
+   "summary_orig": "Solana konzentriert sich zur Zeit stark auf Quantensicherheit. Welche Höhen könnte der SOL-Kurs im Jahr 2027 erreichen? Das sagen Bitwise und Co.",
+   "lead_orig": "",
+   "title_pt": "Previsão para o Solana em 2027: até onde o preço do SOL pode subir?",
+   "summary_pt": "Atualmente, a Solana está muito focada na segurança quântica. Quais níveis o preço do SOL poderia atingir em 2027? É o que dizem a Bitwise e companhia.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "altcoins",
+   "coin": "SOL"
+  },
   {
    "id": "f4b7f58571a0",
    "url": "https://portaldobitcoin.uol.com.br/criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para-investidores/",
@@ -24,9 +61,9 @@
    "title_pt": "Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores",
    "summary_pt": "Retenção por 24 horas, fiscalização da Receita Federal e mudanças nas corretoras podem alterar a tributação dos investimentos",
    "lead_pt": "O investidor brasileiro de criptomoedas começará 2027 em um ambiente bastante diferente daquele que encontrou um ano antes. Com o avanço da regulamentação do Banco Central e das novas exigências da Receita Federal , comprar, vender e transferir ativos digitais exigirá atenção redobrada.",
-   "roundup": false,
    "explain_pt": "A Receita Federal vai exigir que quem compra, vende ou transfere criptomoedas mantenha o ativo por pelo menos 24 horas antes de declarar. O Banco Central também está avançando nas regras para as corretoras, o que pode mudar a forma de calcular os impostos. Essas mudanças vão exigir mais atenção dos investidores que operam no Brasil.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -43,9 +80,9 @@
    "title_pt": "O ano de 2026 no XRP: a Ripple se torna um banco enquanto o XRP cai abaixo de US$ 1",
    "summary_pt": "A Ripple conquistou uma licença bancária federal, uma classificação da Moody's e os negócios da Robinhood. Os detentores de XRP tiveram uma queda de 79%.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Ripple recebeu uma licença bancária federal nos EUA, ganhou uma classificação de crédito da Moody's e comprou os negócios de cripto da Robinhood. Ao mesmo tempo, o preço do XRP caiu abaixo de US$ 1, provocando uma desvalorização de 79% para quem detinha a moeda.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -954,25 +991,6 @@
    "coin": "XRP"
   },
   {
-   "id": "867e4b5ec7b0",
-   "url": "https://www.btc-echo.de/news/bitcoin-blamiert-familie-amuesiert-eine-krypto-weihnachtsgeschichte-243002/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T10:00:00Z",
-   "title_orig": "Bitcoin blamiert, Familie amüsiert: Eine Krypto-Weihnachtsgeschichte",
-   "summary_orig": "Der Schwager grinst, Opa hat Fragen und Tante Emma muss plötzlich telefonieren. So kommst du als Krypto-Anleger durch die Weihnachtszeit.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin faz papelão, família se diverte: uma história de Natal sobre criptomoedas",
-   "summary_pt": "O cunhado sorri, o vovô tem perguntas e, de repente, a tia Emma precisa fazer um telefonema. É assim que você passa o período de Natal como investidor em criptomoedas.",
-   "lead_pt": null,
-   "explain_pt": "Um cunhado sorri, o avô faz perguntas e a tia Emma precisa ligar durante o Natal. É a forma como um investidor de criptomoedas passa a festa, segundo a história.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "9d1260268133",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -1123,25 +1141,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "cfba41fe1465",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-25T01:49:00Z",
-   "title_orig": "6 of the biggest crypto security questions this year",
-   "summary_orig": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-   "lead_orig": "",
-   "title_pt": "6 das maiores questões de segurança de criptomoedas deste ano",
-   "summary_pt": "Com mais de US$ 9 bilhões em criptomoedas roubadas este ano, perguntamos aos especialistas em segurança as questões mais prementes que estão na mente dos detentores de criptomoedas ao entrarmos em 2027.",
-   "lead_pt": null,
-   "explain_pt": "Especialistas em segurança foram questionados sobre os principais riscos que preocupam quem guarda criptomoedas, depois de mais de US$ 9 bilhões terem sido roubados este ano. Eles apontam as questões mais urgentes que os detentores devem ter em mente ao entrar em 2027.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
