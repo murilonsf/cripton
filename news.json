@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T08:01:25.127617Z",
+ "updated_at": "2026-12-26T08:35:11.360533Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -23,10 +23,10 @@
    "lead_orig": "この記事のポイント量子リスクのあるビットコインは約562万BTC大口が新アドレスへ移せばリスク対象は27％減に大口289件に集中仮想通貨ビットコイン（BTC）のうち、将来の量子コンピュータによる攻撃で盗まれるリスクがあるのは約562万BTCで、その27.2％にあたる約153万BTCが289のアドレスに集中していることが分かった。",
    "title_pt": "Bitcoin com risco de ataque quântico futuro, 27% está concentrado em 289 endereços",
    "summary_pt": "De aproximadamente 5,62 milhões de BTC com risco de ataque quântico futuro, 27,2% (~1,53 milhão de BTC) está concentrado em 289 endereços, segundo pesquisa divulgada em 23. Mudar para novos endereços pode reduzir a quantidade em risco.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "O ponto principal deste artigo é que, se cerca de 5,62 milhões de Bitcoins (BTC), que estão em risco de serem afetados por computadores quânticos, forem transferidos para novos endereços, o risco será reduzido em 27%. Entre os Bitcoins (BTC) que estão em risco de serem roubados por ataques de computadores quânticos no futuro, cerca de 5,62 milhões de BTC estão em risco, e descobriu-se que aproximadamente 1,53 milhão de BTC, o que corresponde a 27,2% desse total, estão concentrados em 289 endereços.",
    "explain_pt": "Um estudo mostrou que, dos cerca de 5,62 milhões de BTC que podem ser vulneráveis a futuros ataques de computadores quânticos, 27,2% (aproximadamente 1,53 milhão) estão guardados em apenas 289 endereços. Quem tem esses bitcoins pode transferi‑los para novos endereços e assim diminuir a parte exposta ao risco.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +43,9 @@
    "title_pt": "Adam Back revela: “Eu compro Bitcoin a esse preço o mais rápido que posso”",
    "summary_pt": "Rumores de que Adam Back seria Satoshi Nakomoto aumentaram. O veterano das criptos leva tudo na boa – e compra Bitcoin intensamente.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Adam Back, um dos pioneiros das criptomoedas, disse que está comprando Bitcoin o mais rápido que pode ao preço atual. Ele também comentou que os rumores de que ele seria Satoshi Nakamoto não o incomodam.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
