@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:01:17.995253Z",
+ "updated_at": "2026-12-26T11:01:28.341851Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "f803789b478e",
+   "url": "https://www.btc-echo.de/news/inflation-2027-drei-prozent-als-normalitaet-thomas-mayer-243054/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-26T10:30:00Z",
+   "title_orig": "Inflation 2027: Werden drei Prozent zur neuen Normalität? Dr. Thomas Mayer warnt",
+   "summary_orig": "Die Hoffnung auf niedrigere Inflationsraten könnte sich auch 2027 zerschlagen. Top-Ökonom Thomas Mayer erklärt, was das für deutsche Anleger bedeutet.",
+   "lead_orig": "",
+   "title_pt": "Inflação 2027: Três por cento se tornarão a nova normalidade? Dr. Thomas Mayer alerta",
+   "summary_pt": "A esperança de taxas de inflação mais baixas pode acabar em 2027. O economista Thomas Mayer explica o que isso significa para os investidores alemães.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "54501c6cd03c",
    "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
@@ -24,9 +42,9 @@
    "title_pt": "Arthur Hayes: O Bitcoin sobe para US$ 90 mil – depois vem a próxima queda das criptomoedas",
    "summary_pt": "Por enquanto, o Bitcoin pode ter atingido seu patamar mais baixo, segundo o veterano das criptomoedas Arthur Hayes. No entanto, sua perspectiva para o novo ano de negociações de 2027 é otimista apenas no curto prazo. A próxima queda virá logo após a recuperação?",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Arthur Hayes, um veterano do mercado de criptomoedas, disse que o Bitcoin pode ter encontrado seu ponto mais baixo e pode subir até US$ 90 mil. Ele acrescentou que, apesar do otimismo de curto prazo para 2027, espera que outra queda das criptomoedas aconteça logo depois da recuperação.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +61,9 @@
    "title_pt": "A Coinbase confirma um roubo de seu caixa após um bug, mas os fundos dos clientes são poupados",
    "summary_pt": "Um bug no processamento de depósitos permitiu que fundos próprios da Coinbase fossem roubados. A plataforma não confirma os US$ 80 milhões mencionados.",
    "lead_pt": "A Coinbase confirmou em 25 de dezembro o roubo de parte de seu próprio caixa. Os invasores exploraram um bug no processamento de depósitos. A plataforma garante que os fundos dos clientes não foram afetados e que a falha foi corrigida. Não houve acesso aos sistemas ou contas da Coinbase. Uma pequena quantia de dinheiro corporativo da Coinbase foi roubada devido a um bug na plataforma.",
-   "roundup": false,
    "explain_pt": "A Coinbase confirmou que um bug no processamento de depósitos permitiu que invasores roubassem parte do caixa da própria empresa. A plataforma garantiu que os fundos dos clientes não foram afetados e que a falha já foi corrigida.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1030,25 +1048,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "0878c227c4ac",
-   "url": "https://www.btc-echo.de/news/frohe-weihnachten-und-guten-rutsch-ins-neue-krypto-jahr-242988/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-24T18:00:00Z",
-   "title_orig": "BTC-ECHO wünscht: Frohe Weihnachten und einen guten Rutsch ins neue Krypto-Jahr!",
-   "summary_orig": "Das Jahr 2026 neigt sich dem Ende und BTC-ECHO wünscht allen Lesern ein besinnliches Weihnachtsfest. Ho, ho, hodl: Auch auf diesen hartnäckigen Krypto-Winter könnte im neuen Jahr schon bald der Frühling für Bitcoin…",
-   "lead_orig": "",
-   "title_pt": "O BTC-ECHO deseja: Feliz Natal e um próspero Ano Novo das criptomoedas!",
-   "summary_pt": "O ano de 2026 está chegando ao fim, e o BTC-ECHO deseja a todos os leitores um Feliz Natal. Ho, ho, hodl: Mesmo após este inverno das criptomoedas tão persistente, a primavera para o Bitcoin pode chegar em breve no novo ano...",
-   "lead_pt": null,
-   "explain_pt": "O BTC-ECHO, um site de notícias sobre criptomoedas da Alemanha, desejou Feliz Natal e um bom ano novo aos leitores. Comentou que, apesar do inverno difícil para as criptos, a primavera do Bitcoin pode chegar logo no próximo ano.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "0157b7d0128b",
