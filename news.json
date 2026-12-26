@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:42:00.950341Z",
+ "updated_at": "2026-12-26T20:01:09.864640Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -43,7 +43,7 @@
    "title_pt": "Previsão para o Solana em 2027: até onde o preço do SOL pode subir?",
    "summary_pt": "Atualmente, a Solana está muito focada na segurança quântica. Quais níveis o preço do SOL poderia atingir em 2027? É o que dizem a Bitwise e companhia.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
@@ -61,9 +61,9 @@
    "title_pt": "A reputação do Bitcoin de ter um \"rali de Natal\" é, em grande parte, um mito, segundo uma análise de 11 anos",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um estudo de 11 anos afirma que a ideia de que o Bitcoin costuma subir muito no Natal, o chamado \"rali de Santa\", é na maioria das vezes um mito. O estudo mostra que esse padrão não se confirma nos dados históricos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
