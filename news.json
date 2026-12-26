@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T23:01:23.142187Z",
+ "updated_at": "2026-12-26T01:01:16.253774Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "fe1811d360f6",
+   "url": "https://coinpost.jp/?p=753898",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-26T00:00:28Z",
+   "title_orig": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+   "summary_orig": "ビットコイン採掘企業などが商業稼働させたAI向け設備が約1.5ギガワットに達した。貸し手6社の開示分では73％を米コアウィーブが借りており、米ライオットは契約容量の約2％でしか賃料収入を確認できていない。",
+   "lead_orig": "この記事のポイント6社が貸すAI設備、73％が米コアウィーブ向け米ライオットの賃料発生は契約容量の約2％AI収益化の現状仮想通貨ビットコイン（BTC）の採掘企業やデータセンター運営企業が商業稼働させたAI向け設備が、電力の規模で約1.5ギガワットに達した。",
+   "title_pt": "Data center de IA de empresa de mineração de Bitcoin gera receita equivalente a cerca de 1,5 usina nuclear — dezembro de 2026",
+   "summary_pt": "As instalações para IA operadas comercialmente por empresas de mineração de Bitcoin e outras atingiram cerca de 1,5 gigawatts. De acordo com as informações divulgadas por seis empresas locadoras, 73% dos equipamentos foram alugados pela CoreWeave dos EUA, enquanto a Riot dos EUA só conseguiu confirmar receitas de aluguel para cerca de 2% da capacidade contratada.",
+   "lead_pt": "Os pontos principais deste artigo são: 6 empresas que alugam equipamentos de IA; 73% dos equipamentos são alugados para a CoreWeave dos EUA; a Riot dos EUA gera receita de aluguel de cerca de 2% da capacidade contratada; situação atual da monetização de IA; empresas de mineração de criptomoedas, como o Bitcoin (BTC), e operadoras de data centers colocaram em operação comercial equipamentos para IA que consomem cerca de 1,5 gigawatts de energia.",
+   "roundup": false,
+   "explain_pt": "Empresas de mineração de Bitcoin colocaram data centers de IA em operação comercial, consumindo cerca de 1,5 gigawatts – energia equivalente a 1,5 usinas nucleares. Seis locadoras divulgaram que 73% dos equipamentos foram alugados pela CoreWeave dos EUA, enquanto a Riot dos EUA só registrou receita de aluguel para cerca de 2% da capacidade que contratou.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "c22ea2e78d90",
    "url": "https://coinpost.jp/?p=753900",
@@ -24,9 +43,9 @@
    "title_pt": "A estratégia de detenção de ações do JPMorgan, apesar de um aumento de 70% em 9 meses, não é necessariamente otimista",
    "summary_pt": "O número de ações da Strategy divulgadas pelo grande banco americano JPMorgan totalizava cerca de 850 mil no final de setembro, um aumento de aproximadamente 70% em relação ao final do ano passado. Como isso inclui os ativos sob gestão dos clientes, nem sempre o próprio JPMorgan é otimista, e estima-se que o valor de mercado tenha caído quase 60% com a subsequente queda no preço das ações.",
    "lead_pt": "Pontos-chave deste artigo: O valor de mercado das ações da Strategy caiu quase 60% em comparação com o final de setembro. Opções de venda (put options) com direito de vender. Ações detidas aumentaram 8 vezes em relação ao final do ano passado. Aumento de 70% em comparação com o início do ano. O JPMorgan Chase, um dos principais bancos dos Estados Unidos, divulgou que a Strategy é a maior detentora de Bitcoins (BTC) entre as empresas. No final de setembro, a Strategy detinha cerca de 850 mil ações, um aumento de aproximadamente 70% em relação ao final do ano passado.",
-   "roundup": false,
    "explain_pt": "O JPMorgan divulgou que a Strategy passou a ter cerca de 850 mil ações, um aumento de 70% em nove meses. Mesmo com mais ações, o valor de mercado caiu quase 60% porque o preço das ações caiu. O texto não diz que isso seja sinal de otimismo da própria JPMorgan.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "SBI oferecerá FMMs denominados em ienes na blockchain, permitindo que investidores estrangeiros negociem 24 horas por dia",
    "summary_pt": "A SBI Global Asset Management planeja oferecer o \"JYM\", um fundo de mercado monetário (FMM) denominado em ienes tokenizado, em Singapura a partir de 15 de janeiro de 2027. Investidores qualificados no exterior poderão negociar 24 horas por dia, 7 dias por semana, e também está sendo considerada a possibilidade de liquidação com a stablecoin JPYSC, denominada em ienes.",
    "lead_pt": "O ponto deste artigo é o FMM tokenizado \"JYM\", que está programado para ser oferecido em 15 de janeiro. Também está sendo considerado um mecanismo para emprestar ienes usando o FMM tokenizado como garantia. A SBI Global Asset Management, uma subsidiária da SBI Holdings, anunciou no dia 25 que planeja oferecer o \"JYM\", um FMM (fundo do mercado monetário) tokenizado denominado em ienes, em Singapura a partir de 15 de janeiro de 2027.",
-   "roundup": false,
    "explain_pt": "A SBI Global Asset Management vai lançar o fundo tokenizado \"JYM\", um fundo do mercado monetário em ienes, em Singapura a partir de 15 de janeiro de 2027. Investidores estrangeiros qualificados poderão comprar e vender a qualquer hora, 24 horas por dia, e a SBI ainda pensa em usar a stablecoin JPYSC, uma moeda digital atrelada ao iene, para liquidar as operações.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -803,25 +822,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "049dc9d4584e",
-   "url": "https://coinpost.jp/?p=753778",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T06:00:16Z",
-   "title_orig": "中国、仮想通貨マイニング規制の対象を明確化へ 機器製造や修理も",
-   "summary_orig": "中国の国家発展改革委員会は12月22日、仮想通貨マイニングの定義を明確にする通知案を公表した。マイニング機器の輸入や製造、修理に加え、プールの運営も対象に挙げる。意見募集は2027年1月21日まで。2月の8部門通知との違いも整理する。",
-   "lead_orig": "この記事のポイント意見募集は2027年1月21日まで、最終決定前の案2月の8部門通知は機器メーカーの国内販売を禁止済み機器からプールまで幅広く例示中国の経済政策を担う国家発展改革委員会（NDRC）は22日、仮想通貨の「マイニング活動」が指す範囲を明確にする通知案を公表し、意見募集を始めた。期限は2027年1月21日。",
-   "title_pt": "A China esclarece o escopo da regulamentação da mineração de criptomoedas, incluindo a fabricação e o reparo de equipamentos",
-   "summary_pt": "Em 22 de dezembro, a Comissão Nacional de Desenvolvimento e Reforma da China publicou um projeto de notificação para esclarecer a definição de mineração de criptomoedas. Além da importação, fabricação e reparo de equipamentos de mineração, a operação de pools também está incluída. O período para envio de comentários vai até 21 de janeiro de 2027. Também serão esclarecidas as diferenças em relação ao comunicado dos oito departamentos de fevereiro.",
-   "lead_pt": "Pontos-chave deste artigo O período para o envio de comentários vai até 21 de janeiro de 2027. A versão preliminar antes da decisão final. A notificação de fevereiro envolvendo oito setores já proibiu as vendas domésticas de fabricantes de equipamentos. São apresentados diversos exemplos, desde equipamentos até pools. A Comissão Nacional de Desenvolvimento e Reforma (NDRC), responsável pela política econômica da China, publicou no dia 22 uma versão preliminar de uma notificação para esclarecer o escopo das \"atividades de mineração\" de criptomoedas e iniciou o período para o envio de comentários. O prazo é 21 de janeiro de 2027.",
-   "explain_pt": "A Comissão Nacional de Desenvolvimento e Reforma da China publicou um projeto de notificação para definir melhor o que conta como mineração de criptomoedas. Agora a importação, fabricação, reparo de equipamentos e a operação de pools também são incluídas. O período para envio de comentários vai até 21 de janeiro de 2027.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "81729451ddcb",
