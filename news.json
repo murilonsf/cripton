@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:01:14.629707Z",
+ "updated_at": "2026-12-27T17:01:14.435399Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0f70431089d5",
+   "url": "https://www.btc-echo.de/news/krypto-steuer-wiso-steuer-ceo-im-interview-243046/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T16:00:00Z",
+   "title_orig": "Krypto-Steuer: “Nicht einfach hoffen, dass alles verjährt ist”, warnt WISO-Steuer-CEO",
+   "summary_orig": "Krypto-Gewinne nicht angegeben? WISO-Steuer-CEO Peter Schmitz erklärt, wann eine Selbstanzeige sinnvoll ist und warum Anleger nicht auf die Verjährung hoffen sollten.",
+   "lead_orig": "",
+   "title_pt": "Imposto sobre criptomoedas: “Não basta esperar que tudo prescreva”, adverte o CEO da WISO Steuer",
+   "summary_pt": "Não declarou os ganhos com criptomoedas? O CEO da WISO Steuer, Peter Schmitz, explica quando é aconselhável fazer uma declaração voluntária e por que os investidores não devem contar com a prescrição.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Peter Schmitz, CEO da WISO Steuer na Alemanha, alertou que quem não declarou ganhos com criptomoedas não pode contar que o prazo para ser cobrado vai acabar sozinho. Ele explicou que fazer uma declaração voluntária pode ser útil antes que o fisco descubra. O aviso serve para evitar multas ou problemas futuros.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "c2456db44e79",
    "url": "https://livecoins.com.br/deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e-multa-a-corretoras-que-atrasarem-bloqueios/",
@@ -24,9 +43,9 @@
    "title_pt": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
    "summary_pt": "Proposta pune divulgadores e influenciadores com até oito anos de prisão e permite venda antecipada de criptomoedas por volatilidade",
    "lead_pt": "O deputado federal Rodrigo Rollemberg (PSB-DF) protocolou na Câmara dos Deputados o Projeto de Lei 6.372/2026 para tipificar o crime de pirâmide financeira no Código Penal e endurecer o cerco contra fraudes com criptomoedas .",
-   "roundup": false,
    "explain_pt": "O deputado federal Rodrigo Rollemberg (PSB-DF) enviou à Câmara um projeto de lei para incluir as pirâmides envolvendo criptomoedas no Código Penal e prever até 10 anos de prisão para quem as organizar. O texto também propõe multa para corretoras que demorarem a bloquear contas suspeitas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "O ano de 2026 nos mercados de previsão: o uso de informações privilegiadas abala reguladores e legisladores",
    "summary_pt": "Os mercados de previsão atingiram volumes recordes este ano, mas os escândalos de uso de informações privilegiadas aumentaram a pressão regulatória.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Em 2026, os mercados de previsão registraram volumes recordes, mas escândalos de uso de informações privilegiadas aumentaram a pressão de reguladores e legisladores.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -590,25 +609,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "54501c6cd03c",
-   "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-26T09:49:37Z",
-   "title_orig": "Arthur Hayes: Bitcoin steigt auf 90.000 Dollar – dann folgt der nächste Krypto-Crash",
-   "summary_orig": "Vorerst könnte der Bitcoin-Boden drin sein, meint Krypto-Veteran Arthur Hayes. Doch sein Ausblick auf das neue Handelsjahr 2027 ist nur kurzfristig optimistisch. Folgt nach der Erholung direkt der nächste Absturz?",
-   "lead_orig": "",
-   "title_pt": "Arthur Hayes: O Bitcoin sobe para US$ 90 mil – depois vem a próxima queda das criptomoedas",
-   "summary_pt": "Por enquanto, o Bitcoin pode ter atingido seu patamar mais baixo, segundo o veterano das criptomoedas Arthur Hayes. No entanto, sua perspectiva para o novo ano de negociações de 2027 é otimista apenas no curto prazo. A próxima queda virá logo após a recuperação?",
-   "lead_pt": null,
-   "explain_pt": "Arthur Hayes, um veterano do mercado de criptomoedas, disse que o Bitcoin pode ter encontrado seu ponto mais baixo e pode subir até US$ 90 mil. Ele acrescentou que, apesar do otimismo de curto prazo para 2027, espera que outra queda das criptomoedas aconteça logo depois da recuperação.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "47c9f6e4b37a",
