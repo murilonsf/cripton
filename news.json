@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:01:16.614162Z",
+ "updated_at": "2026-12-27T12:01:18.948298Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6eb5dbbfc442",
+   "url": "https://www.btc-echo.de/news/krypto-totalverlust-makerdao-schoepfer-verzockt-millionen-243099/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T11:32:48Z",
+   "title_orig": "Krypto-Totalverlust: Wie der MakerDAO-Schöpfer seinen Reichtum verspielte",
+   "summary_orig": "Sieben Jahre lang galt MakerDAO-Schöpfer Rune Christensen als extrem wohlhabend, nun ist er praktisch pleite. Welche Fehler der Krypto-Unternehmer einräumt.",
+   "lead_orig": "",
+   "title_pt": "Perda total de criptomoedas: como o criador do MakerDAO perdeu sua fortuna",
+   "summary_pt": "Por sete anos, o criador da MakerDAO, Rune Christensen, foi considerado extremamente rico, mas agora está praticamente falido. Quais erros o empresário de criptomoedas admite ter cometido.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Rune Christensen, que criou a MakerDAO, ficou rico por sete anos, mas agora está quase falido. Ele admite ter cometido erros que fizeram sua fortuna desaparecer.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "129769ad6570",
    "url": "https://www.btc-echo.de/news/michael-saylor-das-schlimmste-was-bitcoin-passieren-konnte-242985/",
@@ -24,8 +43,8 @@
    "title_pt": "Michael Saylor? “A pior coisa que poderia acontecer com o Bitcoin”",
    "summary_pt": "O Bitcoin está passando por um inverno rigoroso. Por que o gestor de fundos Moritz Hessel continua investindo e critica Michael Saylor.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,7 +61,7 @@
    "title_pt": "Bitcoin de fontes termais? Empresa japonesa planeja mineração em onsen",
    "summary_pt": "Na cidade termal de Toyotomi, no norte do Japão, o gás natural não utilizado deverá alimentar os mineradores de Bitcoin no futuro. É isso que está por trás desse plano incomum.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -60,7 +79,7 @@
    "title_pt": "30,8 bilhões de XRP na mira: o escrow da Ripple deve ser queimado?",
    "summary_pt": "Uma nova proposta do GitHub pede que os 30,8 bilhões de XRP retidos em 20 carteiras da Ripple sejam queimados após o vencimento. Por que os especialistas alertam contra isso.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
@@ -512,24 +531,6 @@
    "lead_pt": null,
    "explain_pt": "Adam Back, um dos pioneiros das criptomoedas, disse que está comprando Bitcoin o mais rápido que pode ao preço atual. Ele também comentou que os rumores de que ele seria Satoshi Nakamoto não o incomodam.",
    "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "84fb588a83ff",
-   "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-26T03:00:00Z",
-   "title_orig": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
-   "summary_orig": "Schlimmer kann es für Bitcoin im kommenden Jahr eigentlich kaum werden. Oder doch? Ein Blick in die Glaskugeln der Krypto-Prominenz.",
-   "lead_orig": "",
-   "title_pt": "Previsões para o Bitcoin em 2027 – quem vai errar desta vez?",
-   "summary_pt": "Na verdade, dificilmente as coisas poderão piorar para o Bitcoin no próximo ano. Ou será que pode? Uma olhada nas bolas de cristal das celebridades das criptomoedas.",
-   "lead_pt": null,
-   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
