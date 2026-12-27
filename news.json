@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T19:01:25.524914Z",
+ "updated_at": "2026-12-27T20:01:12.001359Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9bcee991abc1",
+   "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-27T19:30:00Z",
+   "title_orig": "How to talk to journalists: State of Crypto",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Como falar com jornalistas: State of Crypto",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "É um guia que ensina como conversar com jornalistas sobre o universo das criptomoedas, explicando termos e estratégias para transmitir a mensagem de forma clara.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "92c30cc686e5",
    "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
@@ -24,9 +43,9 @@
    "title_pt": "O Ano dos Games 2026: IA Muda o Jogo",
    "summary_pt": "De mashups de Minecraft a ports não oficiais de GTA 6 para PC, programadores usaram IA para fazer o que as editoras não fariam.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Programadores usaram inteligência artificial para criar combinações de Minecraft e versões não oficiais de GTA 6 para PC, coisas que as editoras não fizeram. Eles aproveitaram ferramentas de IA para gerar conteúdo de jogos de forma rápida. O texto não explica por que isso importa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,8 +62,8 @@
    "title_pt": "A questão de US$ 10 bi: onde a cripto fica segura depois de 2026?",
    "summary_pt": "Um ano recorde de roubos de cripto expôs vulnerabilidades em exchanges e carteiras de hardware, enquanto avanços em IA mudam ataques e defesas.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +80,9 @@
    "title_pt": "Portfólio Cripto 2027: Estas 3 Moedas são recomendadas pelos principais modelos de IA",
    "summary_pt": "O mês de crise em dezembro abre novas oportunidades para investidores corajosos em 2027. Por que o Bitcoin é indispensável e em quais altcoins os principais modelos de IA estão apostando.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um estudo alemão mostrou que três moedas digitais foram recomendadas pelos principais modelos de inteligência artificial para 2027, destacando o Bitcoin como indispensável e apontando altcoins específicas. Os modelos de IA analisaram dados de mercado para escolher as melhores opções. O texto não explica por que isso importa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -80,7 +99,7 @@
    "title_pt": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
    "summary_pt": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção",
    "lead_pt": "O ano de 2026 está longe de deixar boas lembranças para a maioria dos investidores em criptomoedas . Com o Bitcoin (BTC) acumulando uma desvalorização de 45% e o Ethereum (ETH) perdendo quase metade de seu valor, o mercado enfrentou um dos períodos mais difíceis de sua história recente.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "defi",
    "coin": null
@@ -1118,25 +1137,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
-  },
-  {
-   "id": "2b8785f64d60",
-   "url": "https://coinpost.jp/?p=753808",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T13:00:36Z",
-   "title_orig": "ヘイズ氏、ビットコイン最大9万ドルへ反発も 仮想通貨の冬は続くと予想",
-   "summary_orig": "アーサー・ヘイズ氏は、ビットコインが2027年第1四半期に7万から8万ドル、場合によっては9万ドルまで反発する可能性があると述べた。FRBの短期国債購入を根拠に挙げる一方、AIバブル崩壊時は仮想通貨も急落すると警告した。",
-   "lead_orig": "この記事のポイント根拠はFRBの短期国債購入、1月中旬までに100億ドルAIバブル崩壊なら2008年型の急落、仮想通貨も連動来年1Qに最大9万ドルの反発予想閉鎖した仮想通貨取引所ビットメックス（BitMEX）の共同創業者アーサー・ヘイズ氏は、日本時間25日公開のポッドキャスト「WhenShiftHappens」に出演した。",
-   "title_pt": "O Sr. Hayes prevê que o inverno das criptomoedas continuará, mesmo com a recuperação do Bitcoin para até US$ 90 mil.",
-   "summary_pt": "Arthur Hayes afirmou que o Bitcoin pode se recuperar para US$ 70 mil a US$ 80 mil, e possivelmente até US$ 90 mil, no primeiro trimestre de 2027. Embora tenha citado as compras de títulos do Tesouro de curto prazo pelo Fed como justificativa, ele também alertou que as criptomoedas cairão drasticamente quando a bolha da IA estourar.",
-   "lead_pt": "Os principais argumentos deste artigo são a compra de títulos do Tesouro de curto prazo pelo Federal Reserve (Fed), o colapso da bolha da IA no valor de US$ 10 bilhões até meados de janeiro, uma queda acentuada semelhante à de 2008, e a correlação com as criptomoedas. Arthur Hayes, cofundador da BitMEX, uma exchange de criptomoedas que foi fechada, previu uma recuperação de até US$ 90 mil no primeiro trimestre do próximo ano. Ele participou do podcast \"When Shift Happens\", publicado no dia 25, horário do Japão.",
-   "explain_pt": "Arthur Hayes, cofundador da BitMEX, disse que o Bitcoin pode subir para entre US$ 70 mil e US$ 90 mil no primeiro trimestre de 2027. Ele atribui a alta às compras de títulos de curto prazo pelo Fed, mas alerta que, se a bolha da inteligência artificial estourar, as criptomoedas cairão muito forte.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
