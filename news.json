@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:01:14.435399Z",
+ "updated_at": "2026-12-27T18:01:10.235797Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6c64a4922c77",
+   "url": "https://portaldobitcoin.uol.com.br/de-alta-de-1-706-a-ameaca-quantica-as-criptomoedas-que-se-destacaram-em-2026/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-27T17:44:00Z",
+   "title_orig": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
+   "summary_orig": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção",
+   "lead_orig": "O ano de 2026 está longe de deixar boas lembranças para a maioria dos investidores em criptomoedas . Com o Bitcoin (BTC) acumulando uma desvalorização de 45% e o Ethereum (ETH) perdendo quase metade de seu valor, o mercado enfrentou um dos períodos mais difíceis de sua história recente.",
+   "title_pt": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
+   "summary_pt": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção",
+   "lead_pt": "O ano de 2026 está longe de deixar boas lembranças para a maioria dos investidores em criptomoedas . Com o Bitcoin (BTC) acumulando uma desvalorização de 45% e o Ethereum (ETH) perdendo quase metade de seu valor, o mercado enfrentou um dos períodos mais difíceis de sua história recente.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "defi",
+   "coin": null
+  },
   {
    "id": "0f70431089d5",
    "url": "https://www.btc-echo.de/news/krypto-steuer-wiso-steuer-ceo-im-interview-243046/",
@@ -24,9 +42,9 @@
    "title_pt": "Imposto sobre criptomoedas: “Não basta esperar que tudo prescreva”, adverte o CEO da WISO Steuer",
    "summary_pt": "Não declarou os ganhos com criptomoedas? O CEO da WISO Steuer, Peter Schmitz, explica quando é aconselhável fazer uma declaração voluntária e por que os investidores não devem contar com a prescrição.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Peter Schmitz, CEO da WISO Steuer na Alemanha, alertou que quem não declarou ganhos com criptomoedas não pode contar que o prazo para ser cobrado vai acabar sozinho. Ele explicou que fazer uma declaração voluntária pode ser útil antes que o fisco descubra. O aviso serve para evitar multas ou problemas futuros.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1118,25 +1136,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": "BTC"
-  },
-  {
-   "id": "8ce77ba9bbec",
-   "url": "https://coinpost.jp/?p=753656",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T11:30:52Z",
-   "title_orig": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-   "summary_orig": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
-   "lead_orig": "この記事のポイント12社とも米FRBの利上げを予想できなかった2026年のBTC最高値予想はビットワイズなど4社全て外れ最高値予想外れる仮想通貨運用会社のビットワイズ、グレースケール、21シェアーズと、トレーディング企業のPrestoが2026年に見込んでいたビットコイン（BTC）の最高値更新は、23日時点でいずれも実現していない。",
-   "title_pt": "Resultados das previsões de 12 instituições para o Bitcoin e as criptomoedas em 2026: taxa de acerto de 47%",
-   "summary_pt": "A previsão de quatro empresas, incluindo a Bitwise e a Grayscale, de que o Bitcoin atingiria uma nova máxima histórica em 2026 não se concretizou, e o preço caiu cerca de 46% desde o início do ano. A taxa de acerto das 94 previsões de 12 empresas foi de 47%, enquanto 75% das previsões que indicaram apenas a tendência estiveram corretas.",
-   "lead_pt": "Nenhuma das 12 empresas mencionadas neste artigo previu o aumento da taxa de juros do Federal Reserve dos EUA. Além disso, as previsões de pico do BTC para 2026 feitas por todas as quatro empresas, incluindo a Bitwise, não se concretizaram. As empresas de gestão de criptomoedas Bitwise, Grayscale e 21Shares, juntamente com a empresa de trading Presto, previram que o Bitcoin (BTC) atingiria um novo pico em 2026, mas nenhuma dessas previsões se concretizou até o dia 23.",
-   "explain_pt": "Doze empresas que fizeram previsões sobre o preço do Bitcoin e outras criptomoedas em 2026 acertaram menos da metade das 94 previsões, com taxa de acerto de 47%. As quatro que esperavam que o Bitcoin batesse um novo recorde não viram isso acontecer, e o preço caiu cerca de 46% desde o início do ano.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
    "coin": "BTC"
   }
  ]
