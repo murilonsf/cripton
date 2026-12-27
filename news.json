@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:01:09.311738Z",
+ "updated_at": "2026-12-27T15:01:16.585526Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "54ea3a64ecca",
+   "url": "https://www.btc-echo.de/news/bitcoin-auf-10-000-dollar-goldpreis-auf-2-700-dollar-243103/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T14:27:00Z",
+   "title_orig": "“Bitcoin auf 10.000 Dollar, Goldpreis auf 2.700 Dollar”: Finanzexperte warnt",
+   "summary_orig": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert. Warum Bloomberg-Analyst Mike McGlone für beide einen nochmals deutlich tieferen Boden erwartet.",
+   "lead_orig": "",
+   "title_pt": "“Bitcoin a US$ 10 mil, preço do ouro a US$ 2.700”: especialista financeiro alerta",
+   "summary_pt": "O preço do Bitcoin está abaixo de US$ 50 mil, enquanto o preço do ouro está em US$ 3.600. Por que o analista da Bloomberg, Mike McGlone, espera que ambos atinjam um patamar ainda mais baixo.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Mike McGlone, analista da Bloomberg, disse que o Bitcoin está abaixo de US$ 50 mil e o ouro em US$ 3.600, mas ele acha que ambos podem cair ainda mais. Ele acredita que os preços vão atingir patamares bem mais baixos.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "c3599bfe2f99",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-27T14:00:00Z",
+   "title_orig": "The West is building walls. Build your plan B first",
+   "summary_orig": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "lead_orig": "",
+   "title_pt": "O Ocidente está construindo muros. Crie seu plano B primeiro",
+   "summary_pt": "Vendi meu apartamento e investi minhas economias em Bitcoin, mas levar meu dinheiro comigo acabou sendo mais fácil do que encontrar um lugar para chamar de lar.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um autor contou que vendeu o apartamento e colocou todas as economias em Bitcoin. Ele disse que levar o dinheiro em cripto foi mais fácil do que encontrar um novo lugar para morar.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "b1d990358df5",
    "url": "https://livecoins.com.br/anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais/",
@@ -24,9 +62,9 @@
    "title_pt": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
    "summary_pt": "Documento orienta prestadoras de serviços na identificação de práticas como pump and dump, wash trading e uso de informação privilegiada",
    "lead_pt": "A Anbima (Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais) lançou na segunda-feira (21) um guia de boas práticas para orientar as PSAVs (prestadoras de serviços de ativos virtuais) na prevenção de condutas fraudulentas e irregulares relacionadas a ativos virtuais.",
-   "roundup": false,
    "explain_pt": "A Anbima, associação que reúne instituições do mercado financeiro, publicou um guia para as prestadoras de serviços de ativos virtuais. O documento mostra como reconhecer práticas como \"pump and dump\" (inflar o preço e vender), \"wash trading\" (negociar consigo mesmo) e uso de informação privilegiada. O objetivo é ajudar a prevenir fraudes no setor.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +81,9 @@
    "title_pt": "Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil",
    "summary_pt": "Documento orienta como identificar negociações suspeitas, prevenir insider trading e fiscalizar campanhas com influenciadores digitais",
    "lead_pt": "A Anbima (Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais) lançou na segunda-feira (21) um guia de boas práticas para prevenir fraudes e irregularidades no mercado brasileiro de criptomoedas , incluindo esquemas de manipulação de preços e criação de volumes artificiais de negociação.",
-   "roundup": false,
    "explain_pt": "A Anbima lançou um manual de boas práticas para evitar fraudes e manipulação de preços em criptomoedas no Brasil. Ele ensina a identificar negociações suspeitas, impedir o insider trading (uso de informação interna) e fiscalizar campanhas de influenciadores digitais. Assim, as empresas do mercado podem reduzir riscos de irregularidades.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -62,8 +100,8 @@
    "title_pt": "ZCash como concorrente do Bitcoin: quanto potencial de valorização tem a moeda de privacidade?",
    "summary_pt": "Apesar do inverno das criptomoedas, o ZCash encerra 2026 com um forte crescimento. Por que a Privacy Coin está desafiando o Bitcoin agora e quais níveis de preço serão decisivos.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -548,25 +586,6 @@
    "summary_pt": "Um bug no processamento de depósitos permitiu que fundos próprios da Coinbase fossem roubados. A plataforma não confirma os US$ 80 milhões mencionados.",
    "lead_pt": "A Coinbase confirmou em 25 de dezembro o roubo de parte de seu próprio caixa. Os invasores exploraram um bug no processamento de depósitos. A plataforma garante que os fundos dos clientes não foram afetados e que a falha foi corrigida. Não houve acesso aos sistemas ou contas da Coinbase. Uma pequena quantia de dinheiro corporativo da Coinbase foi roubada devido a um bug na plataforma.",
    "explain_pt": "A Coinbase confirmou que um bug no processamento de depósitos permitiu que invasores roubassem parte do caixa da própria empresa. A plataforma garantiu que os fundos dos clientes não foram afetados e que a falha já foi corrigida.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "c2fb0b2dc530",
-   "url": "https://www.btc-echo.de/news/krypto-diebstahl-an-weihnachten-coinbase-verliert-85-millionen-243075/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-26T08:43:27Z",
-   "title_orig": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
-   "summary_orig": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt. Warum Kundengelder laut der Krypto-Börse trotzdem sicher sind.",
-   "lead_orig": "",
-   "title_pt": "Roubo de criptomoedas no Natal: Coinbase perde US$ 85 milhões",
-   "summary_pt": "No primeiro dia de Natal, invasores exploraram uma falha na plataforma da Coinbase. Por que, segundo a exchange de criptomoedas, o dinheiro dos clientes ainda está seguro.",
-   "lead_pt": null,
-   "explain_pt": "No primeiro dia de Natal, hackers aproveitaram uma falha na plataforma da Coinbase e roubaram cerca de US$ 85 milhões em criptomoedas. A exchange afirma que o dinheiro dos clientes continua seguro porque os fundos roubados eram da própria Coinbase, não das carteiras dos usuários.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
@@ -1119,25 +1138,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "6821fee5fd54",
-   "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-25T09:37:58Z",
-   "title_orig": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A Cardano pede aos votantes da ADA para atualizarem sua constituição antes de uma grande atualização",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "A Cardano, plataforma de blockchain, pediu que quem vota com a moeda ADA participe da atualização da sua constituição, um conjunto de regras que orienta a rede, antes de uma grande atualização tecnológica.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "ADA"
   }
  ]
 }
