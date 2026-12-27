@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:01:18.948298Z",
+ "updated_at": "2026-12-27T12:05:12.327221Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Perda total de criptomoedas: como o criador do MakerDAO perdeu sua fortuna",
    "summary_pt": "Por sete anos, o criador da MakerDAO, Rune Christensen, foi considerado extremamente rico, mas agora está praticamente falido. Quais erros o empresário de criptomoedas admite ter cometido.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Rune Christensen, que criou a MakerDAO, ficou rico por sete anos, mas agora está quase falido. Ele admite ter cometido erros que fizeram sua fortuna desaparecer.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,7 +43,7 @@
    "title_pt": "Michael Saylor? “A pior coisa que poderia acontecer com o Bitcoin”",
    "summary_pt": "O Bitcoin está passando por um inverno rigoroso. Por que o gestor de fundos Moritz Hessel continua investindo e critica Michael Saylor.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
