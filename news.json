@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:01:15.712159Z",
+ "updated_at": "2026-12-27T03:01:16.223045Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9de0bc42f6be",
+   "url": "https://coinpost.jp/?p=753858",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-27T02:30:15Z",
+   "title_orig": "ビットコイン、暗号解読懸念後退で800万円台 年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
+   "summary_orig": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
+   "lead_orig": "今週の週次レポート国内大手取引所bitbankのアナリスト長谷川氏が、今週の暗号資産（仮想通貨）ビットコインチャートを図解し、今後の展望を読み解く。bitbankアナリスト分析（寄稿：長谷川友哉）今週の週次レポート：今週のビットコイン（BTC）対円相場は、週央から暗号解読懸念の後退を背景に反発し、25日正午時点では800万円近辺で推…",
+   "title_pt": "Bitcoin cai para a faixa dos ¥ 8 milhões após o recuo das preocupações com a criptografia. O foco está na superação dos US$ 50 mil até o final do ano | Artigo de um analista da bitbank",
+   "summary_pt": "O analista da bitbank, Sr. Hasegawa, comenta sobre o preço do Bitcoin nesta semana. Com a publicação da pesquisa da Anthropic sobre criptografia resistente a computação quântica, as preocupações com a decifração de criptomoedas diminuíram, e o BTC se recuperou rapidamente. A extensão da trégua comercial entre os Estados Unidos e a China também atuou como um fator favorável, fazendo com que o preço voltasse a ficar na faixa dos 8 milhões de ienes. As atenções se voltam para as atas do FOMC e para as mudanças no sentimento do mercado, para ver se o preço conseguirá ultrapassar claramente os US$ 50 mil até o final do ano.",
+   "lead_pt": "No relatório semanal desta semana, o analista Hasegawa, da bitbank, uma das principais corretoras do Japão, ilustra o gráfico do Bitcoin (criptomoeda) desta semana e interpreta as perspectivas futuras. Análise do analista da bitbank (colaboração: Tomoya Hasegawa) Relatório semanal desta semana: Nesta semana, o Bitcoin (BTC) em relação ao iene se recuperou a partir de meados da semana, impulsionado pelo alívio das preocupações com a decodificação. No dia 25, ao meio-dia, ele estava sendo negociado em torno de ¥ 8 milhões...",
+   "roundup": false,
+   "explain_pt": "O analista Tomoya Hasegawa, da corretora bitbank, explicou que o Bitcoin voltou a ficar na faixa de ¥8 milhões porque as preocupações com a possibilidade de computadores quânticos quebrarem a criptografia diminuíram após a pesquisa da Anthropic. Ele também apontou que a extensão da trégua comercial entre os EUA e a China ajudou a empurrar o preço para cima. Agora o foco está nas atas do FOMC e no sentimento do mercado para ver se o BTC supera US$ 50 mil até o fim do ano.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "c6cc61a55193",
    "url": "https://coinpost.jp/?p=753682",
@@ -24,9 +43,9 @@
    "title_pt": "Notícias semanais sobre criptomoedas (25/12) | Resumo sobre a ameaça quântica, o valor das perdas não realizadas do BTC, a transferência de 100 mil ETH e a alta repentina do ZEC",
    "summary_pt": "Esta semana, chamaram a atenção uma análise das perdas não realizadas dos detentores de Bitcoin, a publicação de uma análise da proposta de medidas de resistência quântica do Bitcoin pela Anthropic e um artigo sobre o conteúdo das medidas de resistência quântica do Bitcoin.",
    "lead_pt": "Apresentamos um resumo das notícias sobre criptomoedas (moedas virtuais) que mais chamaram a atenção na última semana (de 19/12 a 25/12). Esta semana, chamaram a atenção artigos sobre a análise das perdas não realizadas dos detentores de Bitcoin, a publicação da análise da Anthropic sobre as propostas de medidas de resistência quântica do Bitcoin e o conteúdo das medidas de resistência quântica do Bitcoin.",
-   "roundup": false,
    "explain_pt": "Foram publicados um resumo das notícias de criptomoedas da semana de 19 a 25/12. O texto destaca artigos que analisam as perdas não realizadas dos donos de Bitcoin, uma análise da Anthropic sobre propostas de proteção contra computadores quânticos e detalhes dessas medidas para o Bitcoin. Também menciona a movimentação de 100 mil ETH e a alta repentina do ZEC.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "BTC"
   },
@@ -1080,25 +1099,6 @@
    "summary_pt": "No dia 25, a enish anunciou que encerrará seu negócio de tesouraria ativa, que detém e administra criptoativos, no final de dezembro. Os motivos são as preocupações com a segurança da tecnologia de criptografia e a necessidade de garantir a disponibilidade de fundos. A empresa cancelou o plano de aquisição de 400 milhões de ienes e planeja alocar 787 milhões de ienes para o setor de jogos.",
    "lead_pt": "Pontos-chave deste artigo: Os ¥ 400 milhões que estavam destinados à aquisição de criptomoedas serão reduzidos a zero. O investimento em jogos deverá aumentar para ¥ 787 milhões. Está prevista a implementação de benefícios para BTC e SOL. O negócio de DAT será encerrado no final de dezembro. A enish, uma empresa de jogos listada na seção Standard da Bolsa de Valores de Tóquio, anunciou no dia 25 que encerrará seu \"negócio de tesouraria ativa (DAT)\", que visa expandir as oportunidades de receita por meio da detenção e gestão de criptomoedas (moedas virtuais), no final de dezembro.",
    "explain_pt": "A enish, empresa japonesa de jogos, vai fechar seu negócio de tesouraria ativa, que comprava e guardava criptoativos, até o fim de dezembro. Ela citou medo de que computadores quânticos quebrem a segurança das criptografias e a necessidade de garantir dinheiro disponível para outras áreas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "39b30917c7d2",
-   "url": "https://coinpost.jp/?p=753882",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T09:21:21Z",
-   "title_orig": "Zaif、モナコインなど4銘柄を取扱廃止へ",
-   "summary_orig": "仮想通貨取引所Zaifは、モナコイン（MONA）など4銘柄の取扱いを2027年2月3日に廃止する。板取引は1月22日に終了し、スケブコイン（SKEB）の出金申請は25日まで。残高の扱いと国内他社の取扱状況をまとめた。",
-   "lead_orig": "この記事のポイントSKEBの出金申請は1月25日14時で締め切りCOT・MONA・XCPは廃止後も5年間預かりZaif、4銘柄の取扱いを廃止仮想通貨取引所Zaif（ザイフ）は25日、モナコイン（MONA）、コスプレトークン（COT）、スケブコイン（SKEB）、カウンターパーティー（XCP）の取扱いを2027年2月3日13時に廃止すると発表した。",
-   "title_pt": "Zaif descontinuará a negociação de 4 criptomoedas, incluindo Monacoin",
-   "summary_pt": "A exchange de criptomoedas Zaif deixará de negociar quatro criptomoedas, incluindo a Monacoin (MONA), em 3 de fevereiro de 2027. As negociações em order book terminarão em 22 de janeiro, e os pedidos de saque de Skeb Coin (SKEB) poderão ser feitos até o dia 25. A seguir, apresentamos um resumo do tratamento dos saldos e da situação de outras empresas no Japão.",
-   "lead_pt": "Pontos principais deste artigo O prazo para solicitação de saque da SKEB é 25 de janeiro às 14h. COT, MONA e XCP serão mantidos em custódia por 5 anos após a descontinuação. A Zaif descontinuará a negociação de 4 criptomoedas. A exchange de criptomoedas Zaif anunciou no dia 25 que descontinuará a negociação de MonaCoin (MONA), Cosplay Token (COT), SKEB Coin (SKEB) e Counterparty (XCP) a partir das 13h do dia 3 de fevereiro de 2027.",
-   "explain_pt": "A exchange japonesa Zaif anunciou que vai parar de negociar quatro criptomoedas – Monacoin (MONA), Cosplay Token (COT), Skeb Coin (SKEB) e Counterparty (XCP) – a partir de 3 de fevereiro de 2027. As negociações no livro de ofertas encerram em 22 de janeiro, e quem quiser retirar SKEB tem até 25 de janeiro. Os saldos de MONA, COT e XCP ficarão guardados na plataforma por cinco anos.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",

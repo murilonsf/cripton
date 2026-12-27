@@ -1,6 +1,49 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "intro": "O dia foi marcado por alertas de risco quântico ao Bitcoin, um grande roubo na Coinbase e novidades regulatórias no Brasil e na Europa.",
+   "items": [
+    {
+     "text": "Hackers exploraram uma falha na Coinbase no dia de Natal e roubaram cerca de US$ 85 milhões em criptomoedas.",
+     "id": "c2fb0b2dc530",
+     "url": "https://www.btc-echo.de/news/krypto-diebstahl-an-weihnachten-coinbase-verliert-85-millionen-243075/",
+     "title": "Roubo de criptomoedas no Natal: Coinbase perde US$ 85 milhões",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "O Banco Central aprovou a compra da Data Rudder pela Núclea, empresa de prevenção a fraudes, embora o acordo ainda precise passar por etapas contratuais.",
+     "id": "63a2d064f15c",
+     "url": "https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea/",
+     "title": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
+     "source": "Livecoins"
+    },
+    {
+     "text": "O Sberbank, maior banco da Rússia, começou a oferecer compra e venda de Bitcoin e Ethereum aos seus clientes.",
+     "id": "962a1965c0d4",
+     "url": "https://www.btc-echo.de/news/krypto-in-russland-sberbank-startet-bitcoin-handel-243085/",
+     "title": "Início das criptomoedas na Rússia: o Sberbank começa a negociar Bitcoin e Ethereum",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "A ESMA, reguladora da UE, encontrou falhas no registro de criptomoedas do MiCA, como links quebrados e registros duplicados, e está revisando o sistema.",
+     "id": "19d4c3de0411",
+     "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O registro de criptomoedas do MiCA da UE mostra falhas 2 anos após o lançamento",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Um estudo de 11 anos concluiu que o chamado \"rali de Natal\" do Bitcoin é, na maioria das vezes, um mito.",
+     "id": "033767a3f6ca",
+     "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+     "title": "A reputação do Bitcoin de ter um \"rali de Natal\" é, em grande parte, um mito, segundo uma análise de 11 anos",
+     "source": "CoinDesk"
+    }
+   ],
+   "count": 18,
+   "generated_at": "2026-12-27T03:01:16+00:00"
+  },
+  {
    "date": "2026-12-25",
    "intro": "O Bitcoin chegou a US$ 50 mil durante as negociações de Natal, enquanto ETFs de Bitcoin registraram forte entrada de recursos. Nos EUA, a SEC avançou na integração entre Wall Street e cripto. No Japão, a Agência de Serviços Financeiros ampliou o orçamento para cibersegurança e estendeu isenção fiscal a derivativos de cripto. A StarkWare anunciou planos para uma camada‑1 resistente a ataques quânticos.",
    "items": [
