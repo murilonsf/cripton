@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T03:01:16.223045Z",
+ "updated_at": "2026-12-27T04:01:15.071821Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "218975e0ae01",
+   "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T03:00:00Z",
+   "title_orig": "Krypto-News: Bitcoin-Weihnachtsrallye, Haltefrist-Rettung und Coinbase-Drama",
+   "summary_orig": "Der Bitcoin-Kurs steigt an Weihnachten über 50.000 US-Dollar, die Jahreshaltefrist scheint vorerst gerettet und Coinbase wird zum Opfer von Hackern – die Krypto-News der Woche.",
+   "lead_orig": "",
+   "title_pt": "Notícias sobre criptomoedas: rally de Natal do Bitcoin, resgate do período de retenção e drama da Coinbase",
+   "summary_pt": "O preço do Bitcoin sobe acima de US$ 50 mil no Natal, o período de retenção de um ano parece estar salvo por enquanto e a Coinbase é vítima de hackers – as notícias da semana sobre criptomoedas.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin subiu acima de US$ 50 mil durante o Natal. O período de retenção de um ano, que impede a venda rápida das moedas, parece estar protegido por enquanto. A Coinbase sofreu um ataque de hackers, mas ainda não se sabe o impacto total.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "9de0bc42f6be",
    "url": "https://coinpost.jp/?p=753858",
@@ -24,9 +43,9 @@
    "title_pt": "Bitcoin cai para a faixa dos ¥ 8 milhões após o recuo das preocupações com a criptografia. O foco está na superação dos US$ 50 mil até o final do ano | Artigo de um analista da bitbank",
    "summary_pt": "O analista da bitbank, Sr. Hasegawa, comenta sobre o preço do Bitcoin nesta semana. Com a publicação da pesquisa da Anthropic sobre criptografia resistente a computação quântica, as preocupações com a decifração de criptomoedas diminuíram, e o BTC se recuperou rapidamente. A extensão da trégua comercial entre os Estados Unidos e a China também atuou como um fator favorável, fazendo com que o preço voltasse a ficar na faixa dos 8 milhões de ienes. As atenções se voltam para as atas do FOMC e para as mudanças no sentimento do mercado, para ver se o preço conseguirá ultrapassar claramente os US$ 50 mil até o final do ano.",
    "lead_pt": "No relatório semanal desta semana, o analista Hasegawa, da bitbank, uma das principais corretoras do Japão, ilustra o gráfico do Bitcoin (criptomoeda) desta semana e interpreta as perspectivas futuras. Análise do analista da bitbank (colaboração: Tomoya Hasegawa) Relatório semanal desta semana: Nesta semana, o Bitcoin (BTC) em relação ao iene se recuperou a partir de meados da semana, impulsionado pelo alívio das preocupações com a decodificação. No dia 25, ao meio-dia, ele estava sendo negociado em torno de ¥ 8 milhões...",
-   "roundup": false,
    "explain_pt": "O analista Tomoya Hasegawa, da corretora bitbank, explicou que o Bitcoin voltou a ficar na faixa de ¥8 milhões porque as preocupações com a possibilidade de computadores quânticos quebrarem a criptografia diminuíram após a pesquisa da Anthropic. Ele também apontou que a extensão da trégua comercial entre os EUA e a China ajudou a empurrar o preço para cima. Agora o foco está nas atas do FOMC e no sentimento do mercado para ver se o BTC supera US$ 50 mil até o fim do ano.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1008,25 +1027,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "39c071952750",
-   "url": "https://www.btc-echo.de/news/krypto-regulierung-in-der-ukraine-selenskyj-neues-gesetz-243068/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T11:30:04Z",
-   "title_orig": "Krypto-Regulierung in der Ukraine: Selenskyj unterzeichnet neues Gesetz",
-   "summary_orig": "Ab Juli 2027 sollen in der Ukraine neue Krypto-Vorschriften gelten. Welche Maßnahmen und Steuern auf Bitcoin-Anleger sowie Unternehmen zukommen.",
-   "lead_orig": "",
-   "title_pt": "Regulamentação das criptomoedas na Ucrânia: Zelensky assina nova lei",
-   "summary_pt": "A partir de julho de 2027, novas regulamentações sobre criptomoedas entrarão em vigor na Ucrânia. Quais medidas e impostos afetarão os investidores e as empresas de Bitcoin.",
-   "lead_pt": null,
-   "explain_pt": "O presidente da Ucrânia, Zelensky, assinou uma lei que cria novas regras para criptomoedas. A partir de julho de 2027, essas regras e impostos vão valer para quem investe ou opera com Bitcoin no país.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "2cd05db704e0",
