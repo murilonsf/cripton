@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:01:12.663577Z",
+ "updated_at": "2026-12-27T10:01:17.631407Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,42 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0a52b50d36e4",
+   "url": "https://www.btc-echo.de/news/bitcoin-aus-heissen-quellen-japan-start-up-plant-mining-243097/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T09:43:48Z",
+   "title_orig": "Bitcoin aus heißen Quellen? Japanische Firma plant Mining im Onsen",
+   "summary_orig": "Im nordjapanischen Thermalbadeort Toyotomi soll ungenutztes Erdgas künftig Bitcoin-Miner antreiben. Das steckt hinter dem ungewöhnlichen Plan.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin de fontes termais? Empresa japonesa planeja mineração em onsen",
+   "summary_pt": "Na cidade termal de Toyotomi, no norte do Japão, o gás natural não utilizado deverá alimentar os mineradores de Bitcoin no futuro. É isso que está por trás desse plano incomum.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "0fe5844b2b8a",
+   "url": "https://www.btc-echo.de/news/308-milliarden-xrp-im-visier-ripple-escrow-verbrennen-243093/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T09:00:14Z",
+   "title_orig": "30,8 Milliarden XRP im Visier: Sollte der Ripple-Escrow verbrannt werden?",
+   "summary_orig": "Ein neuer GitHub-Vorschlag fordert, die in 20 Ripple-Wallets gebundenen 30,8 Milliarden XRP nach Ablauf zu verbrennen. Warum Experten davor warnen.",
+   "lead_orig": "",
+   "title_pt": "30,8 bilhões de XRP na mira: o escrow da Ripple deve ser queimado?",
+   "summary_pt": "Uma nova proposta do GitHub pede que os 30,8 bilhões de XRP retidos em 20 carteiras da Ripple sejam queimados após o vencimento. Por que os especialistas alertam contra isso.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "e66c49a056ef",
    "url": "https://www.btc-echo.de/news/die-groesste-bitcoin-kaufchance-aller-zeiten-243090/",
@@ -746,25 +782,6 @@
    "coin": null
   },
   {
-   "id": "1ac12f36a639",
-   "url": "https://www.btc-echo.de/news/frauen-und-bitcoin-voellig-legitim-nicht-in-krypto-zu-investieren-242919/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T16:00:00Z",
-   "title_orig": "Frauen und Bitcoin: “Es ist völlig legitim, nicht in Krypto zu investieren”",
-   "summary_orig": "Das Versprechen vom schnellen Geld lässt viele Frauen kalt. Für erfolgreiches Investieren sind sie trotzdem bestens gerüstet.",
-   "lead_orig": "",
-   "title_pt": "Mulheres e Bitcoin: “É totalmente legítimo não investir em criptomoedas”",
-   "summary_pt": "A promessa de dinheiro fácil não atrai muitas mulheres. Ainda assim, elas estão perfeitamente preparadas para investir com sucesso.",
-   "lead_pt": null,
-   "explain_pt": "Um estudo ou comentário apontou que muitas mulheres não se interessam pela promessa de dinheiro rápido em criptomoedas, mas ainda assim estão bem preparadas para investir se quiserem.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "8fd9af3fef4b",
    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
    "source": "CoinDesk",
@@ -801,25 +818,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "108983aaae17",
-   "url": "https://www.btc-echo.de/news/nach-bitcoin-fehlprognose-fidelity-experte-sieht-kaufchance-243073/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T14:27:00Z",
-   "title_orig": "Nach Bitcoin-Fehlprognose: Fidelity-Experte sieht günstige Krypto-Kaufchance",
-   "summary_orig": "Jurrien Timmer vom Vermögensverwalter Fidelity hatte 58.000 US-Dollar als Bitcoin-Boden ausgerufen. Seinen Fehler gesteht er nun offen ein – und wagt einen optimistischen Ausblick auf 2027.",
-   "lead_orig": "",
-   "title_pt": "Após previsão equivocada sobre o Bitcoin, especialista da Fidelity vê oportunidade favorável para comprar criptomoedas",
-   "summary_pt": "Jurrien Timmer, da gestora de ativos Fidelity, havia declarado US$ 58 mil como o piso do Bitcoin. Agora, ele admite abertamente seu erro – e se aventura a fazer uma previsão otimista para 2027.",
-   "lead_pt": null,
-   "explain_pt": "Jurrien Timmer, da Fidelity, havia dito que US$ 58 mil seria o piso do Bitcoin, mas agora admite o erro. Ele vê a situação como uma boa chance de comprar criptomoedas e faz uma previsão otimista para 2027.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "51ff8c4107c2",
