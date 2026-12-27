@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T04:01:15.071821Z",
+ "updated_at": "2026-12-27T07:01:31.836118Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e66c49a056ef",
+   "url": "https://www.btc-echo.de/news/die-groesste-bitcoin-kaufchance-aller-zeiten-243090/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T07:00:00Z",
+   "title_orig": "“Das ist die wohl größte Bitcoin-Kaufchance überhaupt”",
+   "summary_orig": "Der Bitcoin-Kurs hat sich seit Jahresbeginn fast halbiert. Welche drei Gründe laut Strive-CEO Matt Cole nun für eine historische Einstiegsgelegenheit sprechen.",
+   "lead_orig": "",
+   "title_pt": "“Esta é provavelmente a maior oportunidade de compra de Bitcoin de todos os tempos”",
+   "summary_pt": "O preço do Bitcoin caiu quase pela metade desde o início do ano. Segundo o CEO da Strive, Matt Cole, quais são os três motivos que agora indicam uma oportunidade histórica de entrada.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "218975e0ae01",
    "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
@@ -24,9 +42,9 @@
    "title_pt": "Notícias sobre criptomoedas: rally de Natal do Bitcoin, resgate do período de retenção e drama da Coinbase",
    "summary_pt": "O preço do Bitcoin sobe acima de US$ 50 mil no Natal, o período de retenção de um ano parece estar salvo por enquanto e a Coinbase é vítima de hackers – as notícias da semana sobre criptomoedas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O preço do Bitcoin subiu acima de US$ 50 mil durante o Natal. O período de retenção de um ano, que impede a venda rápida das moedas, parece estar protegido por enquanto. A Coinbase sofreu um ataque de hackers, mas ainda não se sabe o impacto total.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -970,24 +988,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "8f6a35371223",
-   "url": "https://www.btc-echo.de/news/goldpreis-prognose-2027-wie-realistisch-sind-7-000-dollar-243070/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T13:00:00Z",
-   "title_orig": "Goldpreis-Prognose bis Ende 2027: Wie realistisch sind 7.000 Dollar?",
-   "summary_orig": "Der Goldpreis korrigierte seit dem Allzeithoch im Januar um etwa 35 Prozent. Warum ein Marktexperte jetzt von einem \"Sonderangebot\" spricht – und wie hoch das Edelmetall im neuen Jahr steigen könnte.",
-   "lead_orig": "",
-   "title_pt": "Previsão do preço do ouro até o final de 2027: quão realista é US$ 7.000?",
-   "summary_pt": "O preço do ouro sofreu uma correção de cerca de 35% desde a máxima histórica de janeiro. Por que um especialista de mercado fala agora de uma \"oferta especial\" – e até que ponto o metal precioso pode subir no novo ano.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
    "coin": null
   },
   {
