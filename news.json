@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:05:12.327221Z",
+ "updated_at": "2026-12-27T13:01:15.145268Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "81f2ad03218a",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-27T12:00:00Z",
+   "title_orig": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "summary_orig": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "lead_orig": "",
+   "title_pt": "A adoção do Bitcoin pelos governos veio com um preço alto em 2026",
+   "summary_pt": "As reservas de Bitcoin de Estados soberanos passaram de um símbolo de adoção generalizada a uma fonte de ansiedade no mercado, à medida que as ameaças de vendas por parte dos governos mantinham os traders reféns.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Governos que guardam Bitcoin como reserva começaram a dizer que podem vender parte desses ativos. Essa possibilidade deixou os traders preocupados, porque grandes vendas podem fazer o preço da moeda cair. O medo de que os governos realmente vendam cria ansiedade no mercado.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": "BTC"
+  },
   {
    "id": "6eb5dbbfc442",
    "url": "https://www.btc-echo.de/news/krypto-totalverlust-makerdao-schoepfer-verzockt-millionen-243099/",
@@ -1116,25 +1135,6 @@
    "summary_pt": "ETFs de Bitcoin à vista nos EUA fecharam a semana de negociação encurtada por causa do feriado com entrada líquida de US$ 7,6 milhões, depois que investidores retiraram quase US$ 294 milhões na segunda e terça.",
    "lead_pt": null,
    "explain_pt": "Investidores colocaram US$ 7,6 mi em ETFs de Bitcoin à vista nos EUA, revertendo as retiradas de quase US$ 294 mi feitas na segunda e terça. O fluxo positivo apareceu na semana curta por causa do Natal.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "8c4a11d50670",
-   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-25T06:45:19Z",
-   "title_orig": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A China toma medidas para proibir a construção, a venda e até mesmo o armazenamento de máquinas de mineração de Bitcoin",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "A China está proibindo a fabricação, a venda e até o armazenamento de máquinas de mineração de Bitcoin, que são equipamentos usados para gerar novos bitcoins resolvendo cálculos complexos. A medida impede que essas máquinas circulem no país.",
    "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
