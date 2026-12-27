@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:01:09.864640Z",
+ "updated_at": "2026-12-27T01:01:15.712159Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c6cc61a55193",
+   "url": "https://coinpost.jp/?p=753682",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-27T00:25:10Z",
+   "title_orig": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ",
+   "summary_orig": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
+   "lead_orig": "この一週間（12/19〜12/25）に最も注目の集まった暗号資産（仮想通貨）ニュースのまとめをお届けする。今週は、ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
+   "title_pt": "Notícias semanais sobre criptomoedas (25/12) | Resumo sobre a ameaça quântica, o valor das perdas não realizadas do BTC, a transferência de 100 mil ETH e a alta repentina do ZEC",
+   "summary_pt": "Esta semana, chamaram a atenção uma análise das perdas não realizadas dos detentores de Bitcoin, a publicação de uma análise da proposta de medidas de resistência quântica do Bitcoin pela Anthropic e um artigo sobre o conteúdo das medidas de resistência quântica do Bitcoin.",
+   "lead_pt": "Apresentamos um resumo das notícias sobre criptomoedas (moedas virtuais) que mais chamaram a atenção na última semana (de 19/12 a 25/12). Esta semana, chamaram a atenção artigos sobre a análise das perdas não realizadas dos detentores de Bitcoin, a publicação da análise da Anthropic sobre as propostas de medidas de resistência quântica do Bitcoin e o conteúdo das medidas de resistência quântica do Bitcoin.",
+   "roundup": false,
+   "explain_pt": "Foram publicados um resumo das notícias de criptomoedas da semana de 19 a 25/12. O texto destaca artigos que analisam as perdas não realizadas dos donos de Bitcoin, uma análise da Anthropic sobre propostas de proteção contra computadores quânticos e detalhes dessas medidas para o Bitcoin. Também menciona a movimentação de 100 mil ETH e a alta repentina do ZEC.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "BTC"
+  },
   {
    "id": "fac48696a8aa",
    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1103,25 +1122,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "d9e005537b50",
-   "url": "https://coinpost.jp/?p=753851",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-25T08:13:20Z",
-   "title_orig": "JBA、暗号資産の源泉分離課税の選択制や法人税見直しなどを要望",
-   "summary_orig": "日本ブロックチェーン協会（JBA）は25日、2027年度の暗号資産税制改正要望を政府に提出した。確定申告が不要になる源泉分離課税の選択制、ステーキング報酬への20.315％の分離課税、交換時の課税繰延べなど9項目の内容を整理する。",
-   "lead_orig": "この記事のポイントステーキング報酬も20.315％の分離課税を要望JBA調査で75.3％が源泉分離課税を希望源泉分離課税の選択制を要望日本ブロックチェーン協会（JBA、加納裕三代表理事）は25日、2027年度の暗号資産（仮想通貨）に関する税制改正要望を政府に提出した。",
-   "title_pt": "JBA pede opção de tributação na fonte e revisão do imposto corporativo para cripto",
-   "summary_pt": "A JBA apresentou ao governo, no dia 25, pedido de reforma tributária para ativos digitais em 2027, incluindo opção de tributação na fonte que elimina a necessidade de declaração, tributação separada de 20,315 % sobre recompensas de staking e adiamento de impostos na troca, entre outros nove itens.",
-   "lead_pt": "Os pontos deste artigo são: Requer-se tributação separada de 20,315% sobre as recompensas de staking. Em uma pesquisa da JBA, 75,3% dos entrevistados desejam tributação separada na fonte. Requer-se um sistema opcional de tributação separada na fonte. A Japan Blockchain Association (JBA, presidida por Yuzo Kano) apresentou ao governo, no dia 25, as propostas de reforma tributária para o ano fiscal de 2027 relacionadas a criptoativos (moedas virtuais).",
-   "explain_pt": "A Associação Japonesa de Blockchain (JBA) enviou ao governo um pedido de mudança nas regras fiscais para cripto em 2027. Entre as propostas estão a opção de tributação na fonte, que dispensaria a declaração de imposto, e a taxação de 20,315 % sobre recompensas de staking.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
   },
   {
    "id": "8c4a11d50670",
