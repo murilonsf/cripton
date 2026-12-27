@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T07:01:31.836118Z",
+ "updated_at": "2026-12-27T08:01:11.543413Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "“Esta é provavelmente a maior oportunidade de compra de Bitcoin de todos os tempos”",
    "summary_pt": "O preço do Bitcoin caiu quase pela metade desde o início do ano. Segundo o CEO da Strive, Matt Cole, quais são os três motivos que agora indicam uma oportunidade histórica de entrada.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
