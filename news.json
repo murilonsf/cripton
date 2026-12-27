@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:01:17.631407Z",
+ "updated_at": "2026-12-27T11:01:16.614162Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "129769ad6570",
+   "url": "https://www.btc-echo.de/news/michael-saylor-das-schlimmste-was-bitcoin-passieren-konnte-242985/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-27T10:00:00Z",
+   "title_orig": "Michael Saylor? “Das Schlimmste, was Bitcoin passieren konnte”",
+   "summary_orig": "Bitcoin erlebt gerade einen schmerzhaften Winter. Warum Fondsmanager Moritz Hessel trotzdem investiert bleibt und Michael Saylor kritisiert.",
+   "lead_orig": "",
+   "title_pt": "Michael Saylor? “A pior coisa que poderia acontecer com o Bitcoin”",
+   "summary_pt": "O Bitcoin está passando por um inverno rigoroso. Por que o gestor de fundos Moritz Hessel continua investindo e critica Michael Saylor.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "0a52b50d36e4",
    "url": "https://www.btc-echo.de/news/bitcoin-aus-heissen-quellen-japan-start-up-plant-mining-243097/",
@@ -24,8 +42,8 @@
    "title_pt": "Bitcoin de fontes termais? Empresa japonesa planeja mineração em onsen",
    "summary_pt": "Na cidade termal de Toyotomi, no norte do Japão, o gás natural não utilizado deverá alimentar os mineradores de Bitcoin no futuro. É isso que está por trás desse plano incomum.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,8 +60,8 @@
    "title_pt": "30,8 bilhões de XRP na mira: o escrow da Ripple deve ser queimado?",
    "summary_pt": "Uma nova proposta do GitHub pede que os 30,8 bilhões de XRP retidos em 20 carteiras da Ripple sejam queimados após o vencimento. Por que os especialistas alertam contra isso.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "altcoins",
    "coin": "XRP"
   },
@@ -704,25 +722,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "bfd8735676eb",
-   "url": "https://www.btc-echo.de/news/krypto-trends-2027-was-nach-dem-crash-jahr-wirklich-zaehlt-242611/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-25T18:00:00Z",
-   "title_orig": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
-   "summary_orig": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten.",
-   "lead_orig": "",
-   "title_pt": "Tendências das criptomoedas em 2027: o que realmente importa após o ano da queda",
-   "summary_pt": "O Bitcoin e outras criptomoedas sofreram perdas significativas em 2026, mas o uso de criptomoedas continua crescendo. Quais são as três tendências que provavelmente moldarão 2027 e por que os investidores devem prestar muita atenção a elas.",
-   "lead_pt": null,
-   "explain_pt": "Em 2026 o Bitcoin e outras criptos perderam muito valor, mas o uso delas continuou crescendo. Analistas apontam três tendências que devem moldar 2027 e recomendam que os investidores fiquem de olho nelas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "699f780c1209",
