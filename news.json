@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T21:01:17.025579Z",
+ "updated_at": "2026-12-28T21:08:02.538750Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "765453a3afa6",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T20:56:12Z",
+   "title_orig": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "summary_orig": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+   "lead_orig": "",
+   "title_pt": "A Aave aprova até US$ 63 milhões para liquidar a dívida do exploit da Kelp na Ethereum",
+   "summary_pt": "A contribuição poderia reduzir as reservas de tesouraria da Aave fora de seu token nativo, levantando questões sobre o financiamento do crescimento futuro e as recompras de tokens.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Aave, plataforma de empréstimos de criptomoedas, vai disponibilizar até US$ 63 milhões para pagar a dívida gerada pelo ataque da Kelp na rede Ethereum. O dinheiro será usado para quitar o valor que a Kelp deve depois do exploit (um ataque que roubou fundos).",
+   "explain_v": 4,
+   "category": "defi",
+   "coin": "ETH"
+  },
   {
    "id": "62d26e105e59",
    "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
@@ -24,9 +43,9 @@
    "title_pt": "A China dá o primeiro passo em direção a uma ampla lei de IA com novas regras de segurança e responsabilidade",
    "summary_pt": "O projeto de lei chinês, composto por 81 artigos, estabeleceria regras de segurança desde o desenvolvimento até a implementação, deixando em aberto até onde se estendem as responsabilidades dos desenvolvedores quando alguém no exterior baixa e modifica um modelo como o V4 Pro da DeepSeek.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A China apresentou um projeto de lei com 81 artigos que cria regras de segurança para inteligência artificial, desde a criação até o uso. O texto ainda não define até onde vão as responsabilidades dos desenvolvedores quando alguém de outro país baixa e altera um modelo, como o V4 Pro da DeepSeek.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -668,25 +687,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "a2b2e24f9140",
-   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T08:33:45Z",
-   "title_orig": "China warns of crypto mining malware targeting AI developers",
-   "summary_orig": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-   "lead_orig": "",
-   "title_pt": "China alerta sobre malware de mineração de cripto que mira desenvolvedores de IA",
-   "summary_pt": "O malware pode minerar mais de 30 criptomoedas e roubar credenciais de login de ferramentas de codificação de IA, incluindo Claude Code e Cursor.",
-   "lead_pt": null,
-   "explain_pt": "A China alertou que um malware está sendo usado contra desenvolvedores de IA. Ele pode minerar mais de 30 criptomoedas e roubar senhas de ferramentas de programação como Claude Code e Cursor.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "d51b11ef1e54",
