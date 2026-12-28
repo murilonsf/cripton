@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T07:01:52.496351Z",
+ "updated_at": "2026-12-28T08:01:13.412217Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "8a8802bcf62d",
+   "url": "https://www.btc-echo.de/news/bitcoin-unter-50-000-us-dollar-ein-historischer-negativrekord-243115/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-28T07:24:53Z",
+   "title_orig": "Bitcoin unter 50.000 US-Dollar – ein historischer Negativrekord",
+   "summary_orig": "Bitcoin rutscht wieder unter 50.000 US-Dollar und blickt auf den längsten Bärenmarkt seiner Geschichte zurück. Warum laut CryptoQuant trotzdem kein Grund zur Panik besteht.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin abaixo de US$ 50 mil – um recorde negativo histórico",
+   "summary_pt": "O Bitcoin cai novamente para menos de US$ 50 mil e relembra o maior mercado em baixa de sua história. Por que, segundo a CryptoQuant, ainda não há motivo para pânico.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O Bitcoin caiu de novo e ficou abaixo de US$ 50 mil, marcando o maior período de baixa da história. Segundo a CryptoQuant, apesar da queda, ainda não há motivo para pânico.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "52ede2f055da",
    "url": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes/",
@@ -24,8 +43,8 @@
    "title_pt": "Bitcoin tem pior dezembro em três anos com queda de 17,8% e pico de vendas de US$ 137,9 bilhões",
    "summary_pt": "Após mínima de US$ 43 mil em 6 de dezembro, reação de 14,6% não evitou distância de 47,6% frente ao fechamento do fim de 2024",
    "lead_pt": "O Bitcoin (BTC) registra em dezembro de 2026 um desempenho bem mais fraco que nos dois anos anteriores, com queda de 17,8% entre 30 de novembro e domingo (27). Nesse intervalo, a cotação recuou de US$ 59.959,48 para US$ 49.297,64, um contraste forte diante das baixas contidas de 3,4% em dezembro de 2024 e de 3,3% no mesmo mês de 2025.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,8 +61,8 @@
    "title_pt": "A Nomura venderá a Laser Digital, sua subsidiária de criptomoedas, para uma empresa britânica – Nikkei",
    "summary_pt": "O jornal Nikkei informou que a Nomura Holdings planeja vender sua subsidiária de criptomoedas, a Laser Digital, para a empresa britânica Marex. A empresa considerou que o ônus das regulamentações de capital era pesado e que a operação não era lucrativa. Apresentamos um resumo do processo de transição, que ocorreu cerca de quatro meses após o registro como empresa de câmbio no Japão, e dos movimentos de grandes empresas nacionais, como a Daiwa Securities.",
    "lead_pt": "Os pontos-chave deste artigo são: A empresa não é lucrativa devido ao ônus da regulamentação de capital, e os negócios relacionados continuarão por meio de colaboração. A divisão europeia registrou um prejuízo total de ¥ 43,5 bilhões em quatro trimestres. O prejuízo da Laser como empresa individual não foi divulgado. A Nomura venderá sua subsidiária de criptomoedas. O jornal Nikkei informou no dia 28 que a Nomura Holdings decidiu vender sua subsidiária de criptomoedas na Suíça, a Laser Digital.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -60,9 +79,9 @@
    "title_pt": "7.832 BTC entram em carteiras relacionadas à Metaplanet. A compra ainda não foi confirmada = Análise",
    "summary_pt": "Uma carteira supostamente relacionada à Metaplanet recebeu 7.832 BTC em dois dias. Parte das transferências veio da Coinbase Prime, e não foi confirmado se se trata de uma nova compra. Vamos organizar juntos as grandes transferências de dezembro e a política de tolerância à venda de cerca de 15%.",
    "lead_pt": "Parte dos remetentes mencionados neste artigo são da Coinbase Prime. A empresa permitiu a venda de cerca de 15% em 4 de dezembro, embora não tenha divulgado publicamente. A transferência foi separada da venda, e 7.832 BTC foram recebidos em dois dias. A conta de análise on-chain Lookonchain informou no dia 28 que, nos últimos dois dias, houve depósitos consecutivos de Bitcoin (BTC) em uma carteira supostamente pertencente à empresa japonesa de detenção de Bitcoin, Metaplanet...",
-   "roundup": false,
    "explain_pt": "Uma carteira associada à Metaplanet recebeu 7.832 BTC em dois dias, com parte dos fundos vindo da Coinbase Prime. Ainda não foi confirmado se foi uma compra nova.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -79,9 +98,9 @@
    "title_pt": "Adam Back propõe solução de compromisso para a transição pós-quântica do Bitcoin, permitindo também a opção de assinaturas atuais",
    "summary_pt": "Adam Back apresentou uma proposta que permite aos usuários optar por ativar a troca automática para assinaturas resistentes a ataques quânticos na criptomoeda Bitcoin. Explicamos o contexto e os pontos centrais do debate.",
    "lead_pt": "Os pontos principais deste artigo: A proposta de tornar opcional a alternância automática do método de assinatura, permitindo o uso contínuo do \"secp256k1\". A proposta de um método de assinatura híbrido para o Bitcoin. Em uma discussão no X no dia 26, Adam Back, criptógrafo e cofundador da Blockstream, abordou a questão da resistência quântica do Bitcoin (BTC). Ele reconheceu o uso contínuo do método de assinatura atual e sugeriu que os usuários pudessem optar pela alternância automática para o próximo método de assinatura...",
-   "roundup": false,
    "explain_pt": "Adam Back propôs que os usuários do Bitcoin possam escolher mudar automaticamente para assinaturas que resistam a computadores quânticos, mantendo a opção de usar o método atual (secp256k1).",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -172,7 +191,7 @@
    "title_pt": "Proposta de queima de 30,8 bilhões de XRP: é possível implementá-la sem o consentimento da Ripple? A comunidade está dividida.",
    "summary_pt": "Foi divulgada a proposta tecnológica \"EscrowBurn\", que visa queimar cerca de 30,8 bilhões de XRP gerenciados pela Ripple em custódia. Explicamos o mecanismo e as condições para sua implementação, a opinião de Schwartz e as opiniões a favor e contra a propriedade dos ativos.",
    "lead_pt": "Destaques deste artigo: Surgiu uma proposta para queimar cerca de 30,8 bilhões de XRP detidos pela Ripple. Para que a proposta seja aprovada, é necessário o voto favorável de mais de 80% dos validadores. Proposta técnica para 30,8 bilhões de XRP Surgiu uma proposta de alteração de protocolo para queimar cerca de 30,8 bilhões de XRP gerenciados pela Ripple em custódia (depósito) no \"XRP Ledger (XRPL)\", a blockchain subjacente à criptomoeda XRP.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
@@ -908,25 +927,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
-  },
-  {
-   "id": "962a1965c0d4",
-   "url": "https://www.btc-echo.de/news/krypto-in-russland-sberbank-startet-bitcoin-handel-243085/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-26T16:00:00Z",
-   "title_orig": "Krypto-Start in Russland: Sberbank beginnt den Handel mit Bitcoin und Ethereum",
-   "summary_orig": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum offiziell für ihre Kunden frei. Wie enorm das Interesse der Anleger ausfällt – und welche Einschränkungen es gibt.",
-   "lead_orig": "",
-   "title_pt": "Início das criptomoedas na Rússia: o Sberbank começa a negociar Bitcoin e Ethereum",
-   "summary_pt": "O maior banco russo libera oficialmente a negociação de Bitcoin e Ethereum para seus clientes. O quão grande é o interesse dos investidores – e quais são as restrições.",
-   "lead_pt": null,
-   "explain_pt": "O Sberbank, o maior banco da Rússia, passou a oferecer a compra e venda de Bitcoin e Ethereum aos seus clientes. Essa é a primeira vez que a instituição permite negociar essas duas criptomoedas diretamente. O texto não explica por que isso importa, apenas informa a novidade.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "BTC"
   },
   {
    "id": "0bca2d5df23a",
