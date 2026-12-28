@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:01:16.506524Z",
+ "updated_at": "2026-12-28T21:01:17.025579Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "62d26e105e59",
+   "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T20:29:52Z",
+   "title_orig": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "summary_orig": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro.",
+   "lead_orig": "",
+   "title_pt": "A China dá o primeiro passo em direção a uma ampla lei de IA com novas regras de segurança e responsabilidade",
+   "summary_pt": "O projeto de lei chinês, composto por 81 artigos, estabeleceria regras de segurança desde o desenvolvimento até a implementação, deixando em aberto até onde se estendem as responsabilidades dos desenvolvedores quando alguém no exterior baixa e modifica um modelo como o V4 Pro da DeepSeek.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A China apresentou um projeto de lei com 81 artigos que cria regras de segurança para inteligência artificial, desde a criação até o uso. O texto ainda não define até onde vão as responsabilidades dos desenvolvedores quando alguém de outro país baixa e altera um modelo, como o V4 Pro da DeepSeek.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "0a970fe9676a",
    "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "A Ethereum L2 HPP vai encerrar a mainnet e migrar para a Base",
    "summary_pt": "O projeto descontinuará sua blockchain em fevereiro, juntando-se a um número crescente de projetos de criptomoedas que estão transferindo recursos da infraestrutura de rede para o desenvolvimento de aplicativos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A camada 2 HPP, que roda sobre a Ethereum, vai fechar sua rede principal (mainnet) em fevereiro e mudar tudo para a Base, outra solução de camada 2. O projeto vai parar de manter a própria blockchain e usar a infraestrutura da Base para focar no desenvolvimento de aplicativos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -43,9 +62,9 @@
    "title_pt": "O ouro enfrenta o pior ano desde 2013, e o Bitcoin se prepara para perdas anuais consecutivas",
    "summary_pt": "As compras dos bancos centrais e os fluxos de entrada de ETFs amorteceram a queda do ouro, enquanto os ETFs de Bitcoin à vista dos EUA enfrentam seu primeiro ano de fluxos de saída líquidos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O ouro está tendo sua pior performance anual desde 2013, mas a queda foi atenuada porque bancos centrais continuam comprando e fundos negociados em bolsa (ETFs) ainda recebem dinheiro. Ao mesmo tempo, os ETFs de Bitcoin à vista nos EUA registram saídas líquidas pela primeira vez, indicando pressão de venda.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -100,7 +119,7 @@
    "title_pt": "Previsão do Ethereum: este é o início de um 2027 de alta?",
    "summary_pt": "A criptomoeda Ethereum (ETH) continua trabalhando para formar um fundo. A análise mais recente do preço do Ethereum explica quais níveis do gráfico determinarão a direção do preço.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
@@ -1118,24 +1137,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "6c64a4922c77",
-   "url": "https://portaldobitcoin.uol.com.br/de-alta-de-1-706-a-ameaca-quantica-as-criptomoedas-que-se-destacaram-em-2026/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-27T17:44:00Z",
-   "title_orig": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
-   "summary_orig": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção",
-   "lead_orig": "O ano de 2026 está longe de deixar boas lembranças para a maioria dos investidores em criptomoedas . Com o Bitcoin (BTC) acumulando uma desvalorização de 45% e o Ethereum (ETH) perdendo quase metade de seu valor, o mercado enfrentou um dos períodos mais difíceis de sua história recente.",
-   "title_pt": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
-   "summary_pt": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção",
-   "lead_pt": "O ano de 2026 está longe de deixar boas lembranças para a maioria dos investidores em criptomoedas . Com o Bitcoin (BTC) acumulando uma desvalorização de 45% e o Ethereum (ETH) perdendo quase metade de seu valor, o mercado enfrentou um dos períodos mais difíceis de sua história recente.",
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "defi",
    "coin": null
   }
  ]
