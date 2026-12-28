@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T03:01:27.785144Z",
+ "updated_at": "2026-12-28T04:01:12.972236Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "29fa278b6058",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T03:28:24Z",
+   "title_orig": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "summary_orig": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin cai para US$ 48,5 mil à medida que a alta de Natal perde força novamente",
+   "summary_pt": "O Bitcoin caiu entre o Natal e a véspera de Ano-Novo em sete dos últimos 10 anos.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin caiu para US$ 48,5 mil porque a alta que costuma acontecer entre o Natal e o Ano‑Novo perdeu força. O movimento segue um padrão: nos últimos 10 anos, em sete ocasiões o Bitcoin recuou nesse período.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "08b475a0985d",
    "url": "https://www.btc-echo.de/news/das-krypto-jahr-2026-als-die-eigene-wallet-zum-risiko-wurde-242882/",
@@ -24,8 +43,8 @@
    "title_pt": "O Ano Cripto 2026 – quando a própria carteira virou risco",
    "summary_pt": "Foi um ano em que até investidores endurecidos de Bitcoin precisaram de nervos fortes. O que abalou o mercado cripto em 2026, quem resistiu à crise e quais preocupações o setor leva para o novo ano.",
    "lead_pt": null,
-   "roundup": false,
    "explain_fail": 3,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -41,10 +60,10 @@
    "lead_orig": "この記事のポイント年間上限1,000人に対し、旅券発行は当初10件未満EUは投資市民権をビザ免除停止の根拠の一つにフリーダムビザ終了の意向欧州連合（EU）の欧州委員会は23日付の報告書で、エルサルバドルが仮想通貨などの拠出と引き換えに市民権を与える制度「フリーダムビザ」を、12月末までに終了する意向だと明らかにした。",
    "title_pt": "El Salvador encerra programa de cidadania por criptomoedas até o fim do ano, aponta relatório da UE",
    "summary_pt": "A Comissão Europeia informou que El Salvador pretende terminar o \"Freedom Visa\", que oferecia cidadania em troca de contribuições de cerca de um milhão de dólares em criptomoedas, até o final de dezembro. A emissão de passaportes era inicialmente inferior a dez. O relatório também aborda a relação com as regras de isenção de visto da UE.",
-   "lead_pt": null,
-   "roundup": false,
+   "lead_pt": "O ponto principal deste artigo é que, embora o limite anual seja de 1.000 pessoas, inicialmente foram emitidos menos de 10 passaportes. A União Europeia (UE) considera a cidadania por investimento como um dos motivos para suspender a isenção de visto. A Comissão Europeia da União Europeia (UE) revelou em um relatório de 23 de novembro que pretende encerrar o \"Visto da Liberdade\", um sistema em que El Salvador concede cidadania em troca de contribuições como criptomoedas, até o final de dezembro.",
    "explain_pt": "El Salvador vai encerrar, até o fim de dezembro, o programa \"Freedom Visa\" que concedia cidadania em troca de um aporte de cerca de um milhão de dólares em criptomoedas ou outros ativos. O governo anunciou a decisão em um relatório da Comissão Europeia. O texto não explica por que isso importa, apenas relata o fim do programa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1115,25 +1134,6 @@
    "summary_pt": "Em meio a um escândalo, Huang deixou o comando da Nvidia e voltou em duas semanas, acrescentando US$ 1 trilhão ao valor da empresa",
    "lead_pt": "Jensen Huang entrou na sede da Nvidia em Santa Clara, Califórnia, em 23 de novembro, sob aplausos e aclamação dos funcionários. Menos de duas semanas antes, o homem que passou 33 anos construindo a empresa havia renunciado após revelações de casos extraconjugais, incluindo um com uma mulher que autoridades de inteligência dos EUA suspeitavam de espionar para a China.",
    "explain_pt": "Jensen Huang, CEO da Nvidia, voltou ao cargo depois de ter deixado a empresa por causa de um escândalo de supostos casos extraconjugais. Ele retornou em menos de duas semanas e, segundo a notícia, ajudou a aumentar o valor da empresa em US$ 1 trilhão.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "51ff8c4107c2",
-   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-25T14:24:30Z",
-   "title_orig": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A Coinbase foi explorada em mais de US$ 80 milhões por meio de um bug no processamento de depósitos",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "A Coinbase, que é uma plataforma onde as pessoas compram e vendem criptomoedas, sofreu um problema de software que deixou hackers levar mais de US$ 80 milhões ao explorar um erro no processamento de depósitos.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
