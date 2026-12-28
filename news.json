@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T11:01:45.236602Z",
+ "updated_at": "2026-12-28T12:01:15.918988Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9f741e86953b",
+   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T11:39:47Z",
+   "title_orig": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+   "summary_orig": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+   "lead_orig": "",
+   "title_pt": "A Nomura concorda em vender a subsidiária de criptomoedas Laser Digital para a Marex",
+   "summary_pt": "A Nomura planeja continuar expandindo seus negócios de ativos digitais, apesar da venda da Laser Digital, que sofreu perdas com negociações no final de 2023.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Nomura, um banco japonês, vai vender sua subsidiária de cripto, a Laser Digital, para a Marex. Mesmo com a venda, a Nomura disse que pretende continuar crescendo no mercado de ativos digitais.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "e80278675ee6",
    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "summary_pt": "Bitcoin recuou dos máximos de duas semanas enquanto os traders avaliavam os ataques militares dos EUA a Cuba e a transferência de 1,66 bilhão de dólares em Bitcoin de carteiras vinculadas à Mt. Gox.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Os Estados Unidos fizeram ataques militares em Cuba e isso fez os traders ficarem cautelosos, levando o Bitcoin a cair dos picos de duas semanas. A movimentação de 1,66 bilhão de dólares em Bitcoin de carteiras ligadas à Mt. Gox também pesou no preço. O resultado é que a expectativa de chegar a 50 mil dólares ficou incerta.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +62,8 @@
    "title_pt": "Milliardenbewegung bei Mt. Gox – was steckt dahinter?",
    "summary_pt": "Após mais de meio ano de silêncio, há novamente movimentação nas carteiras da exchange insolvente, suscitando questões sobre o destino dos Bitcoins.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +80,9 @@
    "title_pt": "Lido moves $400 million in ether after contractor breach cuts staking returns",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Lido, um serviço que permite deixar Ether travado para ganhar recompensas (staking), transferiu 400 milhões de Ether depois que um fornecedor teve uma violação que diminuiu esses ganhos. A ação foi para proteger os fundos dos usuários.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": "ETH"
   },
@@ -136,9 +155,9 @@
    "title_pt": "Exchange falida Mt. Gox transfere US$ 1,6 bilhão em bitcoin, encerrando seis meses de inatividade",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Mt. Gox, que era uma bolsa de criptomoedas e está fechada, transferiu cerca de US$ 1,6 bilhão em bitcoin, encerrando seis meses sem fazer nada.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1116,25 +1135,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "f4b5dc09309f",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-26T12:30:00Z",
-   "title_orig": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Modelos de IA criados para pegar criminosos de bitcoin parecem muito melhores no papel do que na prática",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Modelos de IA (inteligência artificial) foram criados para identificar criminosos que usam bitcoin, mas funcionam bem só no papel, não na prática.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
