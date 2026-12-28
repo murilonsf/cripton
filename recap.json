@@ -1,6 +1,49 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "intro": "O Bitcoin subiu acima de US$ 50 mil no Natal enquanto a Coinbase sofreu ataques, e a Anbima lançou um guia contra fraudes em cripto no Brasil.",
+   "items": [
+    {
+     "text": "O preço do Bitcoin chegou a US$ 50 mil durante o Natal, impulsionando um breve rali.",
+     "id": "218975e0ae01",
+     "url": "https://www.btc-echo.de/news/krypto-news-bitcoin-rallye-haltefrist-rettung-und-coinbase-hack-243087/",
+     "title": "Notícias sobre criptomoedas: rally de Natal do Bitcoin, resgate do período de retenção e drama da Coinbase",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "A Anbima publicou um guia para prestadoras de serviços de ativos virtuais, mostrando como reconhecer fraudes.",
+     "id": "b1d990358df5",
+     "url": "https://livecoins.com.br/anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais/",
+     "title": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
+     "source": "Livecoins"
+    },
+    {
+     "text": "Hackers atacaram a Coinbase no período de Natal, mas as invasões não impediram a alta temporária do Bitcoin.",
+     "id": "38781698eb3c",
+     "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O exploit de Natal da Coinbase, o rali de Natal do Bitcoin: Hodler’s Digest",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Rune Christensen, criador da MakerDAO, admitiu erros que quase o deixaram falido após anos de riqueza.",
+     "id": "6eb5dbbfc442",
+     "url": "https://www.btc-echo.de/news/krypto-totalverlust-makerdao-schoepfer-verzockt-millionen-243099/",
+     "title": "Perda total de criptomoedas: como o criador do MakerDAO perdeu sua fortuna",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "O deputado Rodrigo Rollemberg propôs lei que inclui pirâmides com criptomoedas no Código Penal, com pena de até 10 anos e multa para corretoras que atrasarem bloqueios.",
+     "id": "c2456db44e79",
+     "url": "https://livecoins.com.br/deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e-multa-a-corretoras-que-atrasarem-bloqueios/",
+     "title": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
+     "source": "Livecoins"
+    }
+   ],
+   "count": 22,
+   "generated_at": "2026-12-28T03:01:27+00:00"
+  },
+  {
    "date": "2026-12-26",
    "intro": "O dia foi marcado por alertas de risco quântico ao Bitcoin, um grande roubo na Coinbase e novidades regulatórias no Brasil e na Europa.",
    "items": [
