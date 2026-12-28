@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:01:17.311446Z",
+ "updated_at": "2026-12-28T10:21:52.058537Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0dc631e01990",
+   "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T10:02:14Z",
+   "title_orig": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+   "summary_orig": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+   "lead_orig": "",
+   "title_pt": "GOPAX retoma parcialmente depósitos e saques de cripto após pausa de 52 dias",
+   "summary_pt": "A exchange sul‑coreana controlada pela Binance também retomou a aceitação de ordens de venda e planeja restaurar as de compra em etapas após uma ameaça de hacking.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A exchange sul‑coreana GOPAX, que tem a Binance como controladora, parou depósitos e saques por 52 dias. Agora ela voltou a aceitar depósitos e retiradas, mas só de forma parcial. Também reativou as ordens de venda e vai liberar as de compra aos poucos, depois de uma ameaça de hack.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "2890713f13cb",
    "url": "https://www.btc-echo.de/news/bitcoin-kaufen-drei-gruende-die-dagegen-sprechen-243105/",
@@ -24,8 +43,8 @@
    "title_pt": "Comprar Bitcoin em um mercado de baixa? 3 motivos que claramente desaconselham isso",
    "summary_pt": "No momento, investir em Bitcoin parece particularmente atraente. Mas nem todo mundo deve investir agora. Estes três motivos desaconselham a compra.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,9 +61,9 @@
    "title_pt": "Mineração de Bitcoin diante de uma queda anual histórica na dificuldade",
    "summary_pt": "A queda dos preços e o aumento dos custos operacionais estão cada vez mais afetando os mineradores de Bitcoin. No final do ano, surge agora uma novidade na história da rede Bitcoin.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A dificuldade de minerar Bitcoin caiu muito, o que torna a mineração mais fácil, mas os preços das moedas caíram e os custos operacionais subiram, criando um cenário difícil para os mineradores.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -117,8 +136,9 @@
    "title_pt": "EUA atacam Cuba – Bitcoin cai para 48.000 dólares",
    "summary_pt": "Após o ataque dos EUA a Cuba, o mercado de criptomoedas ampliou as perdas, com o Bitcoin registrando um recorde histórico de queda.",
    "lead_pt": null,
-   "explain_fail": 2,
    "roundup": false,
+   "explain_pt": "Depois de um ataque dos EUA a Cuba, o mercado de criptomoedas ampliou as perdas e o Bitcoin chegou a cair para 48.000 dólares, marcando um recorde de queda.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -135,9 +155,9 @@
    "title_pt": "Trump nomeia o inimigo mais perigoso da América, o mesmo que os primeiros bitcoiners combateram",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Trump afirmou que o maior inimigo dos EUA é o mesmo que os primeiros usuários do Bitcoin combatiam.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1115,25 +1135,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "6081005c12ad",
-   "url": "https://coinpost.jp/?p=753923",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-26T07:00:31Z",
-   "title_orig": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
-   "summary_orig": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
-   "lead_orig": "この記事のポイント量子リスクのあるビットコインは約562万BTC大口が新アドレスへ移せばリスク対象は27％減に大口289件に集中仮想通貨ビットコイン（BTC）のうち、将来の量子コンピュータによる攻撃で盗まれるリスクがあるのは約562万BTCで、その27.2％にあたる約153万BTCが289のアドレスに集中していることが分かった。",
-   "title_pt": "Bitcoin com risco de ataque quântico futuro, 27% está concentrado em 289 endereços",
-   "summary_pt": "De aproximadamente 5,62 milhões de BTC com risco de ataque quântico futuro, 27,2% (~1,53 milhão de BTC) está concentrado em 289 endereços, segundo pesquisa divulgada em 23. Mudar para novos endereços pode reduzir a quantidade em risco.",
-   "lead_pt": "O ponto principal deste artigo é que, se cerca de 5,62 milhões de Bitcoins (BTC), que estão em risco de serem afetados por computadores quânticos, forem transferidos para novos endereços, o risco será reduzido em 27%. Entre os Bitcoins (BTC) que estão em risco de serem roubados por ataques de computadores quânticos no futuro, cerca de 5,62 milhões de BTC estão em risco, e descobriu-se que aproximadamente 1,53 milhão de BTC, o que corresponde a 27,2% desse total, estão concentrados em 289 endereços.",
-   "explain_pt": "Um estudo mostrou que, dos cerca de 5,62 milhões de BTC que podem ser vulneráveis a futuros ataques de computadores quânticos, 27,2% (aproximadamente 1,53 milhão) estão guardados em apenas 289 endereços. Quem tem esses bitcoins pode transferi‑los para novos endereços e assim diminuir a parte exposta ao risco.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
