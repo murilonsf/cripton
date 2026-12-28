@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T17:01:26.934882Z",
+ "updated_at": "2026-12-28T18:01:21.774526Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4dd222331af8",
+   "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-28T17:50:47Z",
+   "title_orig": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "summary_orig": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+   "lead_orig": "",
+   "title_pt": "Trump lança bombas sobre Cuba, o Bitcoin cai abaixo de US$ 48 mil",
+   "summary_pt": "O Bitcoin está lutando para recuperar os US$ 50 mil, já que os ataques aéreos dos EUA a Cuba e as novas restrições às exportações de chips de IA para a China dão aos investidores mais motivos para se desfazerem de ativos de risco antes do final do ano.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Os Estados Unidos lançaram ataques aéreos contra Cuba e impuseram novas restrições à exportação de chips de IA para a China. Por causa disso, investidores estão vendendo Bitcoin, que caiu para menos de US$ 48 mil, tentando se livrar de ativos considerados de risco antes do fim do ano.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "9acafdd757bd",
    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
@@ -24,9 +43,9 @@
    "title_pt": "Carteiras da Mt. Gox movimentam US$ 1,66 bilhão em Bitcoin, quase esvaziando o estoque da exchange extinta",
    "summary_pt": "As carteiras vinculadas à Mt. Gox enviaram cerca de 34.358 BTC para novos endereços não identificados no final de domingo, de acordo com a Arkham, o que deixaria o patrimônio com apenas 28,8 BTC se as moedas tiverem saído de seu controle.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "As carteiras ligadas à Mt. Gox enviaram cerca de 34.358 bitcoins para endereços desconhecidos no domingo. Se as moedas realmente saíram do controle da exchange, restariam apenas 28,8 bitcoins no estoque da empresa extinta.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +62,9 @@
    "title_pt": "O Bitcoin se mantém próximo de US$ 48,5 mil enquanto os ataques dos EUA a Cuba pesam sobre as ações",
    "summary_pt": "O dólar americano se manteve próximo de uma máxima de 21 meses, enquanto os traders de Bitcoin enfrentaram possíveis liquidações de posições vendidas em torno de US$ 49 mil, à medida que a incerteza geopolítica pesava sobre os mercados.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O dólar americano ficou próximo da maior cotação dos últimos 21 meses, enquanto o preço do Bitcoin se manteve perto de US$ 48,5 mil. Traders de Bitcoin puderam enfrentar liquidações de posições vendidas ao redor de US$ 49 mil por causa da tensão geopolítica entre EUA e Cuba.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,9 +81,9 @@
    "title_pt": "A estratégia de Michael Saylor arrecada US$ 300 milhões e compra zero Bitcoins",
    "summary_pt": "A maior detentora corporativa de Bitcoin do mundo arrecadou US$ 300 milhões com a venda de ações ordinárias na semana passada, gastando a maior parte do valor obtido em recompras de ações preferenciais e mantendo o restante em reservas de caixa.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Michael Saylor, da maior empresa que detém Bitcoin, arrecadou US$ 300 milhões vendendo ações ordinárias. A maior parte do dinheiro foi usada para recomprar ações preferenciais e o restante ficou como reserva de caixa, sem comprar nenhum bitcoin.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -81,9 +100,9 @@
    "title_pt": "A gigante do Bitcoin Strategy faz uma pausa nas compras: o que os investidores precisam saber agora",
    "summary_pt": "No Natal, Michael Saylor renuncia a novas compras de Bitcoin. Em vez disso, a Strategy investiu quase US$ 243 milhões em suas próprias ações preferenciais.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Durante o Natal, Michael Saylor decidiu não comprar mais bitcoins. Em vez disso, a estratégia investiu quase US$ 243 milhões em suas próprias ações preferenciais.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1119,25 +1138,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "54ea3a64ecca",
-   "url": "https://www.btc-echo.de/news/bitcoin-auf-10-000-dollar-goldpreis-auf-2-700-dollar-243103/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-27T14:27:00Z",
-   "title_orig": "“Bitcoin auf 10.000 Dollar, Goldpreis auf 2.700 Dollar”: Finanzexperte warnt",
-   "summary_orig": "Der Bitcoin-Kurs steht unter 50.000 US-Dollar, während der Goldpreis bei 3.600 US-Dollar notiert. Warum Bloomberg-Analyst Mike McGlone für beide einen nochmals deutlich tieferen Boden erwartet.",
-   "lead_orig": "",
-   "title_pt": "“Bitcoin a US$ 10 mil, preço do ouro a US$ 2.700”: especialista financeiro alerta",
-   "summary_pt": "O preço do Bitcoin está abaixo de US$ 50 mil, enquanto o preço do ouro está em US$ 3.600. Por que o analista da Bloomberg, Mike McGlone, espera que ambos atinjam um patamar ainda mais baixo.",
-   "lead_pt": null,
-   "explain_pt": "Mike McGlone, analista da Bloomberg, disse que o Bitcoin está abaixo de US$ 50 mil e o ouro em US$ 3.600, mas ele acha que ambos podem cair ainda mais. Ele acredita que os preços vão atingir patamares bem mais baixos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
