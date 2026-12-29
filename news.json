@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:01:26.547506Z",
+ "updated_at": "2026-12-29T02:01:23.130458Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "dd4142126bcc",
+   "url": "https://coinpost.jp/?p=754000",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-29T01:30:27Z",
+   "title_orig": "ビットコイン現物出来高、7月比74％増 需要回復とは限らず＝アナリスト",
+   "summary_orig": "クリプトクアントのアナリストによると、12月のビットコイン現物出来高は主要5取引所で約1,933億ドルと、7月から74.1％増えた。バイナンスは約10カ月ぶりの高水準。売り圧力が続くなかでの増加で、需要の回復とは限らないという。",
+   "lead_orig": "この記事のポイントバイナンスは638億ドル、約10カ月ぶり高水準コインベースは542億ドル、7月の約2.1倍主要5取引所で1,933億ドルクリプトクアントのアナリスト、ダークフォスト（Darkfost）氏は28日、12月のビットコイン（BTC）現物出来高が、主要5取引所の合計で約1,933億ドル（約31.3兆円）に達したとXで報告した。7月の低水準から74.1％増えた。",
+   "title_pt": "Volume de negociação de Bitcoins à vista aumenta 74% em relação a julho, mas não necessariamente indica recuperação da demanda, segundo analistas",
+   "summary_pt": "De acordo com analistas da CryptoQuant, o volume de negociações à vista de Bitcoin em dezembro foi de cerca de US$ 193,3 bilhões nas cinco principais exchanges, um aumento de 74,1% em relação a julho. A Binance atingiu o nível mais alto em cerca de 10 meses. O aumento ocorreu em meio à pressão de venda contínua, o que não significa necessariamente uma recuperação da demanda.",
+   "lead_pt": "Destaques deste artigo: A Binance atingiu US$ 63,8 bilhões, o nível mais alto em cerca de 10 meses. A Coinbase atingiu US$ 54,2 bilhões, cerca de 2,1 vezes o valor de julho. US$ 193,3 bilhões nas 5 principais exchanges. No dia 28, Darkfost, analista da CryptoQuant, informou no X que o volume de negociações à vista de Bitcoin (BTC) em dezembro atingiu cerca de US$ 193,3 bilhões (cerca de ¥ 31,3 trilhões) no total das 5 principais exchanges. Um aumento de 74,1% em relação ao nível mais baixo de julho.",
+   "roundup": false,
+   "explain_pt": "Analistas da CryptoQuant disseram que o volume de negociações à vista de Bitcoin nas cinco maiores exchanges chegou a US$ 193,3 bilhões em dezembro, 74 % maior que em julho. A Binance registrou o maior valor em cerca de 10 meses. Eles alertam que o aumento aconteceu com pressão de venda contínua, então não prova que a demanda esteja se recuperando.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "c60196bd4c5f",
+   "url": "https://coinpost.jp/?p=753989",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-29T01:00:45Z",
+   "title_orig": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
+   "summary_orig": "ドラゴンフライのハシーブ・クレシ氏が2027年の仮想通貨市場予測を公表。2027年にビットコインは8万ドルに達すると予想し、耐量子移行やサトシのコインを巡る対立を論点に挙げた。",
+   "lead_orig": "この記事のポイントBTCはサトシのコインを巡る不確実性が重石か米議会がトランプ氏ミームコインなどを追及と予測2027年の仮想通貨市場予測暗号資産（仮想通貨）特化VCドラゴンフライ・キャピタルのマネージングパートナー、ハシーブ・クレシ氏は29日、2027年の市場予測を発表した。",
+   "title_pt": "\"Em 2027, espera-se que o Bitcoin atinja US$ 80 mil\", afirma sócio da Dragonfly Capital",
+   "summary_pt": "Haseeb Qureshi, da Dragonfly, divulgou suas previsões para o mercado de criptomoedas em 2027. Ele previu que o Bitcoin chegará a US$ 80 mil em 2027 e citou a transição pós-quântica e a disputa em torno das moedas de Satoshi como pontos de discussão.",
+   "lead_pt": "Os pontos principais deste artigo são: A incerteza em torno das moedas de Satoshi está pesando sobre o BTC; Previsão de que o Congresso dos EUA investigará as memecoins e outras moedas; Previsão para o mercado de criptomoedas em 2027. Haseeb Qureshi, sócio-gerente da Dragonfly Capital, uma empresa de capital de risco especializada em criptomoedas, divulgou no dia 29 suas previsões para o mercado de criptomoedas em 2027.",
+   "roundup": false,
+   "explain_pt": "Haseeb Qureshi, sócio‑gerente da Dragonfly Capital, previu que o Bitcoin pode valer US$ 80 mil em 2027. Ele citou a transição pós‑quântica (adaptação a computadores muito poderosos) e disputas sobre moedas de Satoshi como temas relevantes. É uma estimativa de futuro, não um fato confirmado.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "a4b91eccee0d",
    "url": "https://coinpost.jp/?p=753994",
@@ -24,9 +62,9 @@
    "title_pt": "A Strategy suspende a compra de Bitcoins, enquanto a Strive adiciona mais 94 BTC",
    "summary_pt": "A Strategy, dos EUA, não comprou Bitcoins entre 21 e 27 de dezembro, interrompendo uma sequência de oito semanas de compras adicionais. Cerca de 80% dos US$ 300 milhões obtidos com a venda de ações ordinárias foram usados para recomprar ações preferenciais STRC. Também informamos sobre a situação financeira da Strike, que adicionou 94 BTC.",
    "lead_pt": "O ponto principal deste artigo é que a empresa arrecadou US$ 300 milhões em ações ordinárias e US$ 240 milhões em ações preferenciais para recomprar as STRC. A Stripe possui 44.444 BTC e também aumentou sua reserva de caixa. A sequência de oito semanas de compras adicionais foi interrompida. A Strategy, a maior empresa dos EUA que detém Bitcoin e está listada na bolsa, informou em um documento enviado à Comissão de Valores Mobiliários dos EUA (SEC) no dia 28 que não comprou Bitcoin (BTC) na semana de 21 a 27 de setembro.",
-   "roundup": false,
    "explain_pt": "A Strategy, empresa americana que tem Bitcoin, informou que não comprou nenhuma moeda entre 21 e 27 de dezembro, encerrando oito semanas seguidas de compras. Cerca de 80% dos US$ 300 milhões arrecadados com a venda de ações ordinárias foram usados para recomprar ações preferenciais da própria empresa. A empresa ainda tem 44.444 BTC e aumentou sua reserva de caixa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +81,9 @@
    "title_pt": "Proposta da Aave busca acelerar a liquidação de US$ 477 milhões em ETH alavancado",
    "summary_pt": "Quase dois terços dos empréstimos são garantidos pelo rsETH da Kelp DAO, o token no centro do ataque de US$ 292 milhões de abril.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Aave apresentou uma proposta para acelerar a liquidação de US$ 477 milhões em posições de ETH alavancado. O objetivo é fechar essas operações mais rápido, reduzindo o risco de perdas maiores.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": "ETH"
   },
@@ -62,9 +100,9 @@
    "title_pt": "Comissão Financeira da Coreia do Sul anuncia plano de transição para a era pós-quântica. Empresas de criptomoedas farão a transição a partir do quarto trimestre de 2027.",
    "summary_pt": "A Comissão Financeira da Coreia do Sul anunciou um plano para a transição do setor financeiro para a criptografia pós-quântica. Também foi criado um item separado para explicar as medidas específicas para ativos digitais, incluindo criptomoedas.",
    "lead_pt": "Pontos-chave deste artigo Reuniões com o setor financeiro e órgãos de autorregulação de ativos digitais Consideração das características específicas dos ativos digitais Anúncio do plano de transição para a criptografia pós-quântica A Comissão Financeira da Coreia do Sul (FSC) anunciou no dia 28 um plano para a transição do setor financeiro para a criptografia pós-quântica (PQC).",
-   "roundup": false,
    "explain_pt": "A Comissão Financeira da Coreia do Sul divulgou um plano para mudar todo o setor financeiro para criptografia pós‑quântica, que resiste a computadores muito poderosos. As empresas de criptomoedas deverão fazer a transição a partir do quarto trimestre de 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1099,44 +1137,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": null
-  },
-  {
-   "id": "03049cd74f74",
-   "url": "https://coinpost.jp/?p=753934",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-27T23:55:17Z",
-   "title_orig": "ビットコイン、27年に8万ドル台後半も 過去サイクル分析＝アナリスト",
-   "summary_orig": "仮想通貨アナリストのKilla氏は、ビットコインが2027年に8万ドル台後半まで上昇する可能性を示した。過去の相場サイクルとフィボナッチ比率に基づく分析で、戻りの目安は8万2,000から8万4,000ドル。安値を再び更新する余地にも触れた。",
-   "lead_orig": "この記事のポイント0.618戻しは8万2,000から8万4,000ドルと算出来年1から3月期に安値を更新する余地も残ると指摘過去サイクルから見た戻りの目安仮想通貨アナリストのKilla氏は27日、ビットコイン（BTC）が2027年に8万ドル台後半まで上昇する可能性があるとXに投稿した。",
-   "title_pt": "Bitcoin, ainda na faixa dos US$ 80 mil em 2027, segundo análise de ciclos anteriores — analista",
-   "summary_pt": "O analista de criptomoedas Killa sugeriu que o Bitcoin pode subir para a faixa dos US$ 80 mil em 2027. Com base em uma análise dos ciclos de preços anteriores e nas proporções de Fibonacci, a faixa de recuperação estimada é de US$ 82 mil a US$ 84 mil. Ele também mencionou a possibilidade de o preço voltar a atingir uma nova mínima.",
-   "lead_pt": "O ponto de correção de 0,618 deste artigo é calculado como estando entre US$ 82 mil e US$ 84 mil, e também há espaço para novas baixas no primeiro trimestre do próximo ano. O analista de criptomoedas Killa apontou, com base em ciclos anteriores, que o Bitcoin (BTC) pode subir para a faixa dos US$ 80 mil no final de 2027, conforme publicado no X no dia 27.",
-   "explain_pt": "O analista de criptomoedas Killa disse que o Bitcoin pode chegar à faixa de US$ 80 mil por volta de 2027, usando como base ciclos de preço passados e a proporção de Fibonacci (uma regra que indica possíveis pontos de virada). Ele apontou um intervalo de recuperação entre US$ 82 mil e US$ 84 mil e avisou que ainda pode cair mais no início de 2027.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "516c5b3ec41e",
-   "url": "https://coinpost.jp/?p=753931",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-27T23:03:53Z",
-   "title_orig": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
-   "summary_orig": "ビットコインの弱気相場が過去最長となった。アナリストのDarkfost氏によると、2025年10月の最高値から12月5日の安値まで425日で、従来の406日を上回る。過去サイクルの日数や下落率との違いをグラスノードの分析も交えて整理する。",
-   "lead_orig": "この記事のポイント底値が未到達と仮定すれば、27日時点で447日2025年10月までの強気相場は1,050日、過去と同水準過去最長となった弱気相場クリプトクアントに寄稿するアナリストのDarkfost氏は27日、仮想通貨ビットコイン（BTC）の弱気相場が過去最長になったとXに投稿した。2025年10月の最高値から、直近の安値を付けた12月5日までの期間は425日。",
-   "title_pt": "Baixa do Bitcoin atinge recorde de 425 dias, aponta analista",
-   "summary_pt": "O analista Darkfost disse que a fase de baixa do Bitcoin, desde o pico de outubro de 2025 até 5 de dezembro, durou 425 dias, o maior já registrado, e analisou isso comparando com ciclos passados e dados da Glassnode.",
-   "lead_pt": "Destaques deste artigo Supondo que o preço mínimo ainda não tenha sido alcançado, no dia 27, o mercado estava em alta há 447 dias. Até outubro de 2025, o mercado estará em alta há 1.050 dias, o que é semelhante ao nível histórico. O mercado de baixa mais longo da história Darkfost, analista que contribui para a CryptoQuant, publicou no X, no dia 27, que o mercado de baixa da criptomoeda Bitcoin (BTC) se tornou o mais longo da história. Do pico de outubro de 2025 até a mínima mais recente em 5 de dezembro, o período foi de 425 dias.",
-   "explain_pt": "O analista Darkfost informou que o período de baixa do Bitcoin, que começou no pico de outubro de 2025, já durou 425 dias até 5 de dezembro, superando o recorde anterior de 406 dias. Ele comparou esses números com ciclos anteriores e com análises da Glassnode (empresa que fornece dados de blockchain).",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
