@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:01:33.940596Z",
+ "updated_at": "2026-12-29T11:01:18.166324Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "41009aaca50a",
+   "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T10:35:56Z",
+   "title_orig": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "summary_orig": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "lead_orig": "",
+   "title_pt": "Putin assina lei que exige que as exchanges de criptomoedas retenham os impostos dos investidores",
+   "summary_pt": "A nova lei tributária russa sobre criptomoedas exige que os intermediários retenham impostos a partir de 2028, seguindo a legislação que introduz alíquotas progressivas de 13% a 22%.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Putin assinou uma lei que obriga as plataformas de troca de criptomoedas a recolher o imposto devido pelos investidores a partir de 2028. A tributação será progressiva, variando de 13 % a 22 % conforme o valor.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "d634e8f89082",
+   "url": "https://www.btc-echo.de/news/auffaellige-wetten-auf-polymarket-kurz-vor-us-angriff-auf-kuba-243161/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-29T10:26:47Z",
+   "title_orig": "Auffällige Wetten auf Polymarket kurz vor US-Angriff auf Kuba",
+   "summary_orig": "Kurz vor dem US-Angriff auf Kuba häuften sich auf Polymarket auffällige Wetten. Wussten einige Nutzer mehr als die Öffentlichkeit?",
+   "lead_orig": "",
+   "title_pt": "Apostas incomuns no Polymarket pouco antes do ataque dos EUA a Cuba",
+   "summary_pt": "Pouco antes do ataque dos EUA a Cuba, houve um aumento de apostas incomuns no Polymarket. Alguns usuários sabiam mais do que o público em geral?",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Pouco antes de um ataque dos EUA a Cuba, apareceram apostas incomuns na plataforma Polymarket. Algumas pessoas se perguntam se usuários tinham informações privilegiadas que o público geral não tinha.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "a58b23163cb9",
    "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-wie-hoch-steigt-der-btc-kurs-243108/",
@@ -24,9 +62,9 @@
    "title_pt": "Previsão de Bitcoin para 2027: o preço que os especialistas esperam",
    "summary_pt": "Será que a maior criptomoeda terá um grande retorno em 2027? Três especialistas explicam quanto o preço pode subir e quais riscos eles veem.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Três especialistas falaram sobre quanto o preço do Bitcoin pode subir até 2027 e apontaram os riscos que enxergam. Eles não anunciaram nenhuma mudança concreta, apenas deram suas previsões.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +81,9 @@
    "title_pt": "Lido planeja votação em janeiro para transição de staking pós-quântico",
    "summary_pt": "A migração proposta pela Lido exigirá que operadores de nós registrem chaves resistentes a computadores quânticos ou corram o risco de perder aproximadamente 73 dias de recompensas de staking.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Lido quer que, em janeiro, os detentores votem para mudar o sistema de staking (deixar moedas travadas para ajudar a rede e ganhar recompensa) para usar chaves resistentes a computadores quânticos. Quem não registrar a nova chave pode perder cerca de 73 dias de recompensas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": null
   },
@@ -936,25 +974,6 @@
    "coin": "BTC"
   },
   {
-   "id": "b7509f8fe89d",
-   "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T12:16:09Z",
-   "title_orig": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "summary_orig": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
-   "lead_orig": "",
-   "title_pt": "eCash alerta que a violação da Cashtab pode ter exposto as seed phrases dos usuários",
-   "summary_pt": "A eCash pediu aos usuários que acessaram sua carteira web Cashtab durante um período de quase cinco horas no domingo que transferissem seus fundos para carteiras recém-criadas.",
-   "lead_pt": null,
-   "explain_pt": "A eCash avisou que quem usou a carteira web Cashtab num intervalo de quase cinco horas no domingo pode ter tido suas seed phrases (frases‑semente, que dão acesso às moedas) expostas. Por isso, recomenda que os usuários movam os fundos para carteiras novas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "fbca6a778c87",
    "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
    "source": "Decrypt",
@@ -1084,25 +1103,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "d51b11ef1e54",
-   "url": "https://www.btc-echo.de/news/krypto-hacks-erreichen-ueber-weihnachten-neuen-hoechststand-243116/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-28T08:11:33Z",
-   "title_orig": "Krypto-Hacks erreichen über Weihnachten neuen Höchststand",
-   "summary_orig": "Über die Feiertage häuften sich die Angriffe auf Krypto-Börsen und DeFi-Protokolle. Besonders betroffen war Coinbase. Für ein Projekt hat der Hack weitreichende Konsequenzen.",
-   "lead_orig": "",
-   "title_pt": "Ataques a cripto atingem recorde durante o Natal na Alemanha",
-   "summary_pt": "Durante as festas, os ataques a bolsas de cripto e protocolos DeFi aumentaram, com a Coinbase sendo a mais afetada e um projeto enfrentando consequências significativas.",
-   "lead_pt": null,
-   "explain_pt": "Na Alemanha, os ataques a bolsas de cripto e protocolos DeFi aumentaram durante o Natal, atingindo o maior número do ano. A Coinbase foi a mais afetada e um projeto sofreu consequências amplas.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "defi",
-   "coin": null
   },
   {
    "id": "1c1d1de7c64d",
