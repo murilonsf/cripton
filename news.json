@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:24:50.077971Z",
+ "updated_at": "2026-12-29T13:01:17.504555Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7f5f608cbcee",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T12:51:46Z",
+   "title_orig": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "summary_orig": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+   "lead_orig": "",
+   "title_pt": "A FTC da Coreia do Sul apoia o plano de permitir que as exchanges de criptomoedas contratem formadores de mercado",
+   "summary_pt": "A FTC afirmou que o plano poderia reduzir a diferença de liquidez entre as exchanges de criptomoedas pequenas e grandes e conter as oscilações de preços quando os tokens começarem a ser negociados.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A FTC da Coreia do Sul aprovou um plano que permite que as exchanges de criptomoedas contratem formadores de mercado, que são quem garantem liquidez (facilitam a compra e venda). O objetivo, segundo a FTC, é diminuir a diferença de liquidez entre exchanges pequenas e grandes e reduzir oscilações de preço quando novos tokens começarem a ser negociados.",
+   "explain_v": 4,
+   "category": "defi",
+   "coin": null
+  },
+  {
+   "id": "92eb253fed84",
+   "url": "https://portaldobitcoin.uol.com.br/brasil-bitcoin-perde-r-38-milhoes-em-possivel-ataque-hacker/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-29T12:36:14Z",
+   "title_orig": "Brasil Bitcoin perde R$ 38 milhões em possível ataque hacker",
+   "summary_orig": "Site da Brasil Bitcoin saiu do ar após empresas de segurança apontarem transferências suspeitas",
+   "lead_orig": "A corretora brasileira Brasil Bitcoin sofreu um suposto ataque hacker na manhã desta terça-feira (29), segundo alertas das empresas de segurança SlowMist e Scam Sniffer. As saídas suspeitas das carteiras da empresa já somam cerca de US$ 6,7 milhões (R$ 38,1 milhões) em criptomoedas , de acordo com a estimativa mais recente.",
+   "title_pt": "Brasil Bitcoin perde R$ 38 milhões em possível ataque hacker",
+   "summary_pt": "Site da Brasil Bitcoin saiu do ar após empresas de segurança apontarem transferências suspeitas",
+   "lead_pt": "A corretora brasileira Brasil Bitcoin sofreu um suposto ataque hacker na manhã desta terça-feira (29), segundo alertas das empresas de segurança SlowMist e Scam Sniffer. As saídas suspeitas das carteiras da empresa já somam cerca de US$ 6,7 milhões (R$ 38,1 milhões) em criptomoedas , de acordo com a estimativa mais recente.",
+   "roundup": false,
+   "explain_pt": "A corretora Brasil Bitcoin sofreu um ataque hacker na manhã de terça‑feira. Empresas de segurança detectaram saídas suspeitas de criptomoedas das carteiras da empresa, totalizando cerca de US$ 6,7 milhões (aproximadamente R$ 38 milhões). O site da corretora ficou fora do ar após o incidente.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "5572cd493aba",
    "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +62,9 @@
    "title_pt": "O Cazaquistão adiciona Bitcoins minerados à reserva de criptomoedas, afirma ministro",
    "summary_pt": "O Cazaquistão está adicionando Bitcoins do seu primeiro projeto estratégico de mineração à sua reserva nacional de criptomoedas, cujo tamanho atual ainda não está claro.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O governo do Cazaquistão está colocando bitcoins que foram minerados no seu primeiro projeto estratégico de mineração dentro da reserva nacional de criptomoedas. Ainda não se sabe quantas moedas foram adicionadas. O texto não explica por que isso importa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +81,9 @@
    "title_pt": "Concurso do Banco Central paga R$ 20 mil e exige domínio de criptomoedas, stablecoins, RWA e Drex",
    "summary_pt": "Perfis de Supervisão e Política Econômica incluem criptoativos e stablecoins, enquanto Segurança Cibernética cobra criptografia pós-quântica",
    "lead_pt": "O Banco Central do Brasil (BCB) publicou nesta segunda-feira (28), no Diário Oficial da União (DOU), o Edital 1/2026 de seu novo concurso público com 100 vagas imediatas e cadastro de reserva para o cargo de Auditor.",
-   "roundup": false,
    "explain_pt": "O Banco Central do Brasil abriu um concurso público com 100 vagas, oferecendo salário de R$ 20 mil. Os candidatos precisam entender criptomoedas, stablecoins (moedas digitais atreladas a moedas como o dólar), ativos reais tokenizados (RWA) e o sistema Drex. O anúncio não indica por que essas exigências são relevantes.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -62,9 +100,9 @@
    "title_pt": "O ano de 2026 na política de criptomoedas: a Lei da Transparência fica parada enquanto Washington se prepara para a mudança",
    "summary_pt": "As regras para as stablecoins tomaram forma e os reguladores intervieram, mas o projeto de lei sobre a estrutura do mercado de criptomoedas ficou parado no Senado antes das eleições de meio de mandato.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Nos EUA, as regras para stablecoins foram definidas e os reguladores começaram a agir. Ao mesmo tempo, um projeto de lei que organizaria o mercado de criptomoedas ficou parado no Senado antes das eleições de meio de mandato. O texto não diz por que isso importa.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -81,8 +119,8 @@
    "title_pt": "Quem são o Lazarus Group e o TraderTraitor? Por dentro dos grupos de hackers da Coreia do Norte",
    "summary_pt": "Lazarus Group e TraderTraitor são nomes dos hackers norte-coreanos responsáveis pelos maiores roubos de criptomoedas. Veja quem são e como atuam.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -879,25 +917,6 @@
    "coin": "BTC"
   },
   {
-   "id": "97165bf9a76e",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T16:43:29Z",
-   "title_orig": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "summary_orig": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin se mantém próximo de US$ 48,5 mil enquanto os ataques dos EUA a Cuba pesam sobre as ações",
-   "summary_pt": "O dólar americano se manteve próximo de uma máxima de 21 meses, enquanto os traders de Bitcoin enfrentaram possíveis liquidações de posições vendidas em torno de US$ 49 mil, à medida que a incerteza geopolítica pesava sobre os mercados.",
-   "lead_pt": null,
-   "explain_pt": "O dólar americano ficou próximo da maior cotação dos últimos 21 meses, enquanto o preço do Bitcoin se manteve perto de US$ 48,5 mil. Traders de Bitcoin puderam enfrentar liquidações de posições vendidas ao redor de US$ 49 mil por causa da tensão geopolítica entre EUA e Cuba.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "0e97bd79cdf9",
    "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
    "source": "Decrypt",
@@ -1122,25 +1141,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "ef55f51f5af0",
-   "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T10:20:49Z",
-   "title_orig": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Lido, um serviço que permite deixar Ether travado para ganhar recompensas (staking), transferiu 400 milhões de Ether depois que um fornecedor teve uma violação que diminuiu esses ganhos. A ação foi para proteger os fundos dos usuários.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "defi",
-   "coin": "ETH"
   }
  ]
 }
