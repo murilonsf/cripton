@@ -1,6 +1,56 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "intro": "Bitcoin recuou abaixo de US$ 48 mil após ataque dos EUA a Cuba, enquanto o mercado registrou recorde de hacks de fim de ano e a dificuldade de mineração do Bitcoin começou a cair.",
+   "items": [
+    {
+     "text": "Bitcoin caiu para cerca de US$ 48 mil depois que os EUA lançaram ataque militar a Cuba, provocando venda de investidores.",
+     "id": "83c0fa9c85bc",
+     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-48-mil-apos-ataque-dos-eua-a-cuba/",
+     "title": "Bitcoin hoje: BTC cai para US$ 48 mil após ataque dos EUA a Cuba",
+     "source": "Portal do Bitcoin"
+    },
+    {
+     "text": "Hackers invadiram ao menos 13 projetos de criptomoedas durante três dias, marcando recorde histórico de ataques no período de festas.",
+     "id": "f2af3c48c746",
+     "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Nada de \"Feliz Natal\" para as criptomoedas, já que os ataques de hackers durante as festas de fim de ano atingiram um recorde histórico",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A dificuldade de mineração de Bitcoin está prestes a cair pela primeira vez em um ano, tornando a mineração um pouco mais fácil.",
+     "id": "095dbba79df5",
+     "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+     "title": "A dificuldade de mineração de Bitcoin caminha para seu primeiro declínio anual desde seu lançamento em 2009",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "Lido transferiu US$ 400 milhões em Ether após violação de um fornecedor que reduziu os retornos de staking.",
+     "id": "ef55f51f5af0",
+     "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+     "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "A falida exchange Mt. Gox enviou cerca de US$ 1,6 bilhão em Bitcoin, encerrando seis meses de inatividade.",
+     "id": "f781038a1234",
+     "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+     "title": "Exchange falida Mt. Gox transfere US$ 1,6 bilhão em bitcoin, encerrando seis meses de inatividade",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "A Strategy interrompeu as compras de Bitcoin e usou US$ 243 milhões para recomprar ações da própria empresa.",
+     "id": "cd45c4399824",
+     "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "A Strategy pausa as compras de Bitcoin e recompra US$ 243 milhões em ações da STRC",
+     "source": "Cointelegraph"
+    }
+   ],
+   "count": 53,
+   "generated_at": "2026-12-29T03:00:57+00:00"
+  },
+  {
    "date": "2026-12-27",
    "intro": "O Bitcoin subiu acima de US$ 50 mil no Natal enquanto a Coinbase sofreu ataques, e a Anbima lançou um guia contra fraudes em cripto no Brasil.",
    "items": [
@@ -278,49 +328,6 @@
    ],
    "count": 63,
    "generated_at": "2026-12-23T03:01:49+00:00"
-  },
-  {
-   "date": "2026-12-21",
-   "intro": "O Bitcoin caiu para US$ 45 mil e caminha para fechar dois anos seguidos de queda pela primeira vez. Também foram notícia a soltura da esposa do \"Faraó dos Bitcoins\" e um vazamento de dados na Casa.",
-   "items": [
-    {
-     "text": "O preço do Bitcoin caiu para US$ 45 mil. A moeda perde quase 50% em 2026 e, se o ano fechar assim, terá dois anos seguidos de queda pela primeira vez na sua história.",
-     "id": "7e78f2648d75",
-     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo-inedito-em-17-anos/",
-     "title": "Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos",
-     "source": "Portal do Bitcoin"
-    },
-    {
-     "text": "A Justiça Federal do Rio soltou Mirelis Yoseline Diaz Zerpa, esposa do chamado \"Faraó dos Bitcoins\", e cancelou a exigência de entrega de senhas das carteiras.",
-     "id": "71377706aeca",
-     "url": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin/",
-     "title": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
-     "source": "Livecoins"
-    },
-    {
-     "text": "A Casa, provedora de carteiras de Bitcoin, alertou sobre risco de phishing após vazamento de e‑mails e detalhes de assinatura de clientes.",
-     "id": "40805418a925",
-     "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "title": "A Casa, provedora de carteiras de Bitcoin, alerta sobre phishing após violação de dados de clientes",
-     "source": "Cointelegraph"
-    },
-    {
-     "text": "A BitGo, empresa que guarda Bitcoins para clientes, informou que mais de 80% deles já têm proteção contra computadores quânticos (um tipo novo de computador que no futuro poderia quebrar as chaves atuais).",
-     "id": "4853c074b944",
-     "url": "https://coinpost.jp/?p=753034",
-     "title": "BitGo: mais de 80% dos Bitcoins armazenados já contam com medidas de proteção contra computação quântica",
-     "source": "CoinPost"
-    },
-    {
-     "text": "A Câmara dos Representantes dos EUA aprovou um projeto que proíbe apostas em mercados de previsão sobre guerras, assassinatos e mortes de pessoas. O Senado já tinha aprovado, e agora falta a decisão do presidente.",
-     "id": "9eaa8c6c8786",
-     "url": "https://coinpost.jp/?p=753051",
-     "title": "Câmara dos Representantes dos EUA aprova projeto de lei que proíbe apostas em mercados de previsão relacionadas a terrorismo, guerras e outros eventos",
-     "source": "CoinPost"
-    }
-   ],
-   "count": 81,
-   "generated_at": "2026-12-22T20:27:23+00:00"
   }
  ]
 }
