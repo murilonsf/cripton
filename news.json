@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:01:20.124354Z",
+ "updated_at": "2026-12-29T00:01:18.695439Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Google toma medidas para impedir que o Gemini ajude os usuários a quebrar a criptografia",
    "summary_pt": "O Google afirma que o Gemini ainda ajudará os desenvolvedores a proteger seus softwares e os estudantes a estudar criptografia. Ela não apresentou resultados de testes que mostrem o quão bem seus novos modelos conseguem diferenciar essas solicitações.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O Google anunciou que vai impedir que o Gemini, modelo de IA, ajude usuários a quebrar criptografia. A empresa diz que o Gemini ainda pode ser usado por desenvolvedores para proteger softwares e por estudantes para estudar criptografia, mas não mostrou testes que provem a eficácia da filtragem.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -98,7 +98,7 @@
    "title_pt": "Criptomoedas e ativos tokenizados podem estar chegando a uma conta de corretora perto de você, de acordo com a proposta da SEC",
    "summary_pt": null,
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
