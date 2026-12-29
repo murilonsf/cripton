@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:59:45.695959Z",
+ "updated_at": "2026-12-29T04:01:24.508693Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Escândalo da Polymarket: Major teria ganhado US$ 52 mil com informações privilegiadas",
    "summary_pt": "Ele sabia quando Israel e os Estados Unidos atacariam o Irã. Um oficial israelense teria transformado esse conhecimento em dinheiro no Polymarket.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -42,9 +42,9 @@
    "title_pt": "A empresa norte-americana Light Strategy recebe notificação de não conformidade da Nasdaq após suas ações caírem abaixo de US$ 1",
    "summary_pt": "A empresa norte-americana Light Strategy, detentora da criptomoeda Litecoin, recebeu uma notificação da Nasdaq após suas ações caírem abaixo de US$ 1. A empresa não será imediatamente retirada de cotação, mas receberá um período de carência.",
    "lead_pt": "Pontos principais deste artigo: A empresa detém 751.798 LTC no final de setembro, com valor inferior a US$ 1 por 30 dias úteis consecutivos. Recebeu notificação de não conformidade da Nasdaq. A Light Strategy (ticker: LITS), empresa norte-americana que detém a criptomoeda Litecoin (LTC) como ativo financeiro, recebeu uma notificação de não conformidade do departamento de elegibilidade para listagem da Nasdaq no dia 22.",
-   "roundup": false,
    "explain_pt": "A Light Strategy, empresa americana que detém a criptomoeda Litecoin, recebeu da Nasdaq (bolsa de valores dos EUA) um aviso de não conformidade porque suas ações ficaram abaixo de US$ 1 por 30 dias. Ela não será retirada imediatamente, mas tem um período de carência para se adequar.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +61,9 @@
    "title_pt": "Perspectivas do Bitcoin para 2027: datas que os investidores em criptomoedas devem conhecer",
    "summary_pt": "2026 trouxe o mercado de baixa previsto pelo ciclo clássico. Se 2027 trará a virada, isso pode depender de algumas datas importantes em Berlim, Bruxelas e Washington. Quais são elas e o que realmente importa.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um artigo aponta que o preço do Bitcoin em 2027 pode mudar dependendo de algumas datas importantes em Berlim, Bruxelas e Washington, como decisões regulatórias ou eventos políticos que afetam o mercado.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
