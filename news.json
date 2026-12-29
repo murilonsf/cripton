@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T04:01:24.508693Z",
+ "updated_at": "2026-12-29T05:01:13.140307Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,7 +24,7 @@
    "title_pt": "Escândalo da Polymarket: Major teria ganhado US$ 52 mil com informações privilegiadas",
    "summary_pt": "Ele sabia quando Israel e os Estados Unidos atacariam o Irã. Um oficial israelense teria transformado esse conhecimento em dinheiro no Polymarket.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
