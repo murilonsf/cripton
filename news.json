@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:01:23.323559Z",
+ "updated_at": "2026-12-29T20:28:11.352659Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e8e453f18236",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T20:08:10Z",
+   "title_orig": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "summary_orig": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
+   "lead_orig": "",
+   "title_pt": "A CFTC ultrapassou os limites ao aprovar os contratos perpétuos de ações, decidiu o juiz, interrompendo as apostas da Kalshi e da Coinbase",
+   "summary_pt": "A juíza Lorna Schofield suspendeu a aprovação da CFTC de futuros de ações individuais sem vencimento, considerando que a agência provavelmente extrapolou seus limites e que os produtos são provavelmente swaps baseados em valores mobiliários regulados pela SEC.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A juíza Lorna Schofield parou a aprovação da CFTC (agência que regula futuros nos EUA) de contratos de futuros de ações que não têm data de vencimento. Ela disse que a agência provavelmente foi além do que a lei permite e que esses contratos são provavelmente swaps (trocas) regulados pela SEC (agência de valores mobiliários).",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "cdaa93f6ce73",
    "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
@@ -24,9 +43,9 @@
    "title_pt": "Um dos principais países de mineração de Bitcoin do mundo agora está minerando para o Estado",
    "summary_pt": "De acordo com o novo programa de \"mineração estratégica\" do Cazaquistão, os investidores que constroem data centers não subsidiados entregam 10% do Bitcoin que mineram ao Estado, o que reforça o esforço de um ano do país para construir uma reserva nacional de criptomoedas.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O Cazaquistão lançou um programa de \"mineração estratégica\". Quem monta data centers sem subsídios tem que entregar 10% do Bitcoin que produz ao Estado. Isso ajuda o país a criar uma reserva nacional de criptomoedas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +62,9 @@
    "title_pt": "Argentina descarta pagamentos em criptomoedas para obtenção de cidadania em meio à recessão econômica",
    "summary_pt": "A decisão ocorre no momento em que o Bitcoin caminha para um segundo prejuízo anual consecutivo e a Argentina busca capital estrangeiro para cumprir suas obrigações de dívida.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Argentina decidiu que não vai aceitar criptomoedas como pagamento para obter cidadania. A medida foi anunciada enquanto o Bitcoin registra perdas e o país tenta atrair capital estrangeiro para pagar suas dívidas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,7 +100,7 @@
    "title_pt": "Você deixaria um agente de IA negociar sem perguntar? Um em cada oito britânicos diz que sim",
    "summary_pt": "Uma pesquisa da Autoridade de Conduta Financeira (FCA) mostra que alguns britânicos estão prontos para delegar decisões de investimento a agentes de IA, enquanto muitos não esperam nenhuma proteção ou não sabem o que se aplicaria em caso de perdas.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
@@ -118,7 +137,7 @@
    "title_pt": "Previsão para o XRP: o preço do Ripple pode decolar em 2027?",
    "summary_pt": "A criptomoeda Ripple (XRP) continua trabalhando para formar um fundo. Um início de ano otimista poderia proporcionar um novo impulso. Uma olhada no gráfico de preços.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
@@ -1113,24 +1132,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "dbaad3d93792",
-   "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T20:34:24Z",
-   "title_orig": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Criptomoedas e ativos tokenizados podem estar chegando a uma conta de corretora perto de você, de acordo com a proposta da SEC",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
