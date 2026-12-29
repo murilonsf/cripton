@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:01:19.060428Z",
+ "updated_at": "2026-12-29T22:01:15.046409Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "cc98e5814b1f",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T21:36:03Z",
+   "title_orig": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "summary_orig": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+   "lead_orig": "",
+   "title_pt": "Hacker da Coinbase se preparou por 19 meses e roubou US$ 87 milhões, segundo analistas",
+   "summary_pt": "A empresa de análise BitOK rastreou 340 operações de teste e pelo menos 57 contas da Coinbase por trás do exploit do dia de Natal. A exchange não informou quanto perdeu.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um hacker passou 19 meses estudando a Coinbase e conseguiu roubar cerca de US$ 87 milhões. A empresa de análise BitOK identificou 340 testes e ao menos 57 contas da exchange ligadas ao ataque que aconteceu no Natal. A Coinbase ainda não revelou o valor exato que perdeu.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "d591d836cc06",
+   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T21:25:13Z",
+   "title_orig": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "summary_orig": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+   "lead_orig": "",
+   "title_pt": "Liquidatários da BitMart e fundador entram em conflito por causa de transferências de criptomoedas não autorizadas",
+   "summary_pt": "Com os saques de clientes suspensos desde agosto, a incerteza sobre os ativos restantes da BitMart está crescendo antes de uma audiência judicial em janeiro.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Os liquidadores da BitMart e o fundador da exchange entraram em disputa porque foram feitas transferências de criptomoedas sem autorização. As retiradas de clientes estão paradas desde agosto, aumentando a dúvida sobre o que ainda resta na empresa. O caso será discutido em uma audiência judicial marcada para janeiro.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "535aae2f0527",
    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +62,9 @@
    "title_pt": "Ethereum vai pausar o slashing de atestadores em meio a preocupações com a segurança da IA",
    "summary_pt": "A atualização de 7 de janeiro visa proteger os validadores de penalidades financeiras em massa enquanto a Ethereum faz a transição para assinaturas resistentes a computação quântica.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Ethereum vai suspender temporariamente o slashing (penalidade financeira) dos atestadores, que são quem confirma as transações. A medida serve para evitar multas em massa enquanto a rede troca para assinaturas que resistam a computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -43,9 +81,9 @@
    "title_pt": "O FBI investiga um hack que roubou o código do modelo de IA mais poderoso do Google",
    "summary_pt": "O Google confirmou que um hacker roubou o código de dois modelos do Gemini no Natal, mas não revelou se o invasor também obteve os pesos que poderiam permitir que alguém os recriasse de forma independente.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O FBI está investigando um ataque que roubou o código de dois modelos de IA Gemini do Google. O Google confirmou o furto, mas ainda não sabe se o invasor também pegou os pesos, que são os dados necessários para recriar os modelos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -86,6 +124,25 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
+  },
+  {
+   "id": "511ecade8ff3",
+   "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T19:11:41Z",
+   "title_orig": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Juiz bloqueia a aprovação dos EUA para apostas em ações individuais na Kalshi, Coinbase e Bitnomial",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um juiz impediu que o governo dos EUA aprove apostas em ações individuais nas plataformas Kalshi, Coinbase e Bitnomial. Essas apostas são como jogos de previsão onde se aposta no preço de uma ação específica, e o juiz bloqueou a autorização para que elas funcionem.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
   },
   {
    "id": "e1dcb8b9e8cb",
@@ -824,25 +881,6 @@
    "coin": null
   },
   {
-   "id": "c2ea6d1210bd",
-   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T08:29:09Z",
-   "title_orig": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-   "summary_orig": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
-   "lead_orig": "",
-   "title_pt": "ETFs de Bitcoin prolongam a recuperação de Natal com US$ 449 milhões em entradas em 3 dias",
-   "summary_pt": "James Butterfill, da CoinShares, disse que os saques do ano correspondem a apenas 13% dos fluxos líquidos que os ETFs de Bitcoin à vista dos EUA atraíram em seus dois primeiros anos.",
-   "lead_pt": null,
-   "explain_pt": "Os ETFs de Bitcoin nos EUA receberam US$ 449 milhões em três dias, ajudando a manter a recuperação do mercado após o Natal. Segundo James Butterfill, as retiradas do ano correspondem a apenas 13 % dos fluxos líquidos desses fundos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "24f111472694",
    "url": "https://www.btc-echo.de/news/neue-bitcoin-adressen-sollen-vor-quantenangriffen-schuetzen-243155/",
    "source": "BTC-ECHO",
@@ -1099,40 +1137,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "a4b91eccee0d",
-   "url": "https://coinpost.jp/?p=753994",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-29T00:26:26Z",
-   "title_orig": "ストラテジー、ビットコイン購入を見送り ストライブは94BTC追加",
-   "summary_orig": "米ストラテジーは12月21日から27日にビットコインを購入せず、8週連続の買い増しが途切れた。普通株の売却で得た3億ドルの約8割は優先株STRCの買い戻しに充当。94BTCを追加したストライブの財務状況とあわせて伝える。",
-   "lead_orig": "この記事のポイント普通株で3億ドル調達、2.4億ドルを優先株STRC買い戻しにストライブの保有量は4万4,444BTC、現金も積み増し8週連続の買い増しが途切れる上場するビットコイン保有企業で最大の米ストラテジー（Strategy）は28日、21日から27日の1週間に仮想通貨ビットコイン（BTC）を購入しなかったと、米証券取引委員会（SEC）への提出書…",
-   "title_pt": "A Strategy suspende a compra de Bitcoins, enquanto a Strive adiciona mais 94 BTC",
-   "summary_pt": "A Strategy, dos EUA, não comprou Bitcoins entre 21 e 27 de dezembro, interrompendo uma sequência de oito semanas de compras. Cerca de 80% dos US$ 300 milhões obtidos com a venda de ações ordinárias foram usados para recomprar ações preferenciais STRC. Também informamos sobre a situação financeira da Strike, que adicionou 94 BTC.",
-   "lead_pt": "O ponto principal deste artigo é que a empresa arrecadou US$ 300 milhões em ações ordinárias e usou US$ 240 milhões para recomprar ações preferenciais STRC. A participação da Strike é de 44.444 BTC, e a empresa também aumentou sua reserva de caixa. A sequência de oito semanas de compras adicionais foi interrompida. A Strategy, a maior empresa de capital aberto detentora de Bitcoin nos Estados Unidos, informou em um documento enviado à Comissão de Valores Mobiliários dos Estados Unidos (SEC) no dia 28, que não comprou Bitcoin (BTC) durante a semana de 21 a 27 de...",
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "e4f592e4c8fc",
-   "url": "https://coinpost.jp/?p=753984",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-29T00:04:56Z",
-   "title_orig": "韓国金融委、耐量子移行計画を発表 仮想通貨業者は27年4Qから移行へ",
-   "summary_orig": "韓国の金融委員会は、金融業界が耐量子暗号へ移行するための計画を発表。別項目を設けて、仮想通貨を含むデジタル資産特有の対策についても説明した。",
-   "lead_orig": "この記事のポイント金融業界やデジタル資産の自主規制機関などと会議開催デジタル資産特有の特徴を考慮耐量子移行計画を発表韓国の金融委員会（FSC）は28日、金融業界が耐量子暗号（PQC）へ移行するための計画を発表した。",
-   "title_pt": "A Comissão Financeira da Coreia do Sul anuncia plano de transição para a era pós-quântica. As empresas de criptomoedas farão a transição a partir do quarto trimestre de 2027.",
-   "summary_pt": "A Comissão Financeira da Coreia do Sul anunciou um plano para a transição do setor financeiro para a criptografia pós-quântica. Também foi criado um item separado para explicar as medidas específicas para ativos digitais, incluindo criptomoedas.",
-   "lead_pt": "Pontos-chave deste artigo Reuniões com o setor financeiro e órgãos de autorregulação de ativos digitais Consideração das características específicas dos ativos digitais Anúncio do plano de transição para a criptografia pós-quântica A Comissão Financeira da Coreia do Sul (FSC) anunciou no dia 28 um plano para a transição do setor financeiro para a criptografia pós-quântica (PQC).",
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
