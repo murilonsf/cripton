@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T05:01:13.140307Z",
+ "updated_at": "2026-12-29T06:01:19.870009Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "9144edaa7faa",
+   "url": "https://coinpost.jp/?p=754003",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-29T06:00:00Z",
+   "title_orig": "トム・リー「ビットマインは2027年のイーサリアムに楽観的」 週次資産報告公開",
+   "summary_orig": "仮想通貨イーサリアムを保有するビットマインは、週次の資産報告を公開。トム・リー会長は、ビットマインは2027年のイーサリアムに楽観的であるとコメントした。",
+   "lead_orig": "この記事のポイントETH保有量は611万7,059ETHに増加5％保有目標は達成済み週次資産報告公開暗号資産（仮想通貨）イーサリアム（ETH）を保有する米上場企業ビットマイン・イマージョン・テクノロジーズ（以下、ビットマイン）は28日、週次の資産報告を公開した。",
+   "title_pt": "Tom Lee: \"A Bitwise está otimista em relação ao Ethereum em 2027\" Relatório semanal de ativos divulgado",
+   "summary_pt": "A Bitwise, que detém a criptomoeda Ethereum, divulgou seu relatório semanal de ativos. O presidente Tom Lee comentou que a Bitmine está otimista em relação ao Ethereum em 2027.",
+   "lead_pt": "Pontos-chave deste artigo: O saldo de ETH aumentou para 6.117.059 ETH. A meta de 5% de participação já foi alcançada. Divulgação do relatório semanal de ativos. A Bitmine Technologies (doravante, \"Bitmine\"), uma empresa listada nos Estados Unidos que detém o criptoativo (criptomoeda) Ethereum (ETH), divulgou seu relatório semanal de ativos no dia 28.",
+   "roundup": false,
+   "explain_pt": "A Bitmine Technologies, empresa dos EUA que possui Ethereum, publicou seu relatório semanal de ativos mostrando que o saldo de ETH subiu para 6,117,059, atingindo a meta de 5% de participação. O presidente Tom Lee declarou que a empresa está otimista com o Ethereum em 2027. O texto não explica por que isso importa.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "ETH"
+  },
+  {
+   "id": "5a2352364c25",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T04:57:30Z",
+   "title_orig": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "summary_orig": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+   "lead_orig": "",
+   "title_pt": "Hacker da Coinbase sondou exchanges de criptomoedas por 19 meses antes do ataque",
+   "summary_pt": "A empresa de análise de blockchain BitOK estima que o invasor roubou US$ 87,6 milhões da Coinbase usando apenas US$ 409 mil em stablecoins.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um hacker que investigou outras exchanges de criptomoedas por 19 meses acabou roubando US$ 87,6 milhões da Coinbase, usando apenas US$ 409 mil em stablecoins (moedas digitais atreladas a moedas como o dólar). O texto não indica por que o fato é relevante.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "58cb5a064582",
    "url": "https://www.btc-echo.de/news/polymarket-skandal-major-soll-mit-geheimwissen-52-000-us-dollar-verdient-haben-243147/",
@@ -727,25 +765,6 @@
    "coin": null
   },
   {
-   "id": "9f741e86953b",
-   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-28T11:39:47Z",
-   "title_orig": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-   "summary_orig": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-   "lead_orig": "",
-   "title_pt": "A Nomura concorda em vender a subsidiária de criptomoedas Laser Digital para a Marex",
-   "summary_pt": "A Nomura planeja continuar expandindo seus negócios de ativos digitais, apesar da venda da Laser Digital, que sofreu perdas com negociações no final de 2023.",
-   "lead_pt": null,
-   "explain_pt": "A Nomura, um banco japonês, vai vender sua subsidiária de cripto, a Laser Digital, para a Marex. Mesmo com a venda, a Nomura disse que pretende continuar crescendo no mercado de ativos digitais.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "b2866211842f",
    "url": "https://www.btc-echo.de/news/milliardenbewegung-bei-mt-gox-was-steckt-dahinter-243128/",
    "source": "BTC-ECHO",
@@ -1118,24 +1137,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "08b475a0985d",
-   "url": "https://www.btc-echo.de/news/das-krypto-jahr-2026-als-die-eigene-wallet-zum-risiko-wurde-242882/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-28T03:00:00Z",
-   "title_orig": "Das Krypto-Jahr 2026 – als die eigene Wallet zum Risiko wurde",
-   "summary_orig": "Es war ein Jahr, in dem selbst hartgesottene Bitcoin-Anleger starke Nerven brauchten. Was den Krypto-Markt 2026 erschütterte, wer der Krise trotzte und welche Sorgen die Branche mit ins neue Jahr nimmt.",
-   "lead_orig": "",
-   "title_pt": "O Ano Cripto 2026 – quando a própria carteira virou risco",
-   "summary_pt": "Foi um ano em que até investidores endurecidos de Bitcoin precisaram de nervos fortes. O que abalou o mercado cripto em 2026, quem resistiu à crise e quais preocupações o setor leva para o novo ano.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
