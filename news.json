@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:01:22.344183Z",
+ "updated_at": "2026-12-30T00:01:20.146499Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b30d56183ccb",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T23:02:40Z",
+   "title_orig": "21Shares to shutter 9 US crypto ETFs in January",
+   "summary_orig": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+   "lead_orig": "",
+   "title_pt": "A 21Shares vai encerrar 9 ETFs de criptomoedas dos EUA em janeiro",
+   "summary_pt": "Os últimos encerramentos incluem ETFs de staking de Ethereum e Solana e um ETF de Dogecoin, após uma \"revisão de rotina\" do portfólio de produtos da gestora de ativos nos Estados Unidos.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A gestora suíça 21Shares decidiu fechar nove fundos negociados em bolsa (ETFs) de criptomoedas nos EUA em janeiro. Entre eles estão ETFs que permitiam ganhar juros com Ethereum e Solana (staking) e um ETF de Dogecoin. O encerramento segue uma revisão de rotina da lista de produtos que a empresa oferece nos Estados Unidos.",
+   "explain_v": 4,
+   "category": "defi",
+   "coin": null
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -41,9 +60,9 @@
    "title_pt": "A estratégia adiciona 2.500 BTC, mas as participações em Bitcoin por ação caem 5%",
    "summary_pt": "A Strategy gastou US$ 1,17 bilhão na recompra de ações preferenciais em quatro semanas, mais de 10 vezes o seu investimento em Bitcoin.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Strategy comprou de volta ações preferenciais gastando US$ 1,17 bilhão em quatro semanas, valor que supera em mais de 10 vezes o que ela tem investido em Bitcoin. Ela também adicionou 2.500 BTC ao seu portfólio, mas como o número de ações aumentou, a quantidade de Bitcoin por ação caiu 5%.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -60,9 +79,9 @@
    "title_pt": "O ano de US$ 1 trilhão em stablecoins da Polygon acompanha a mudança em direção aos pagamentos",
    "summary_pt": "A Polygon processou um número recorde de 2,4 bilhões de transações em 2026, à medida que expandiu seus negócios de pagamentos em mercados emergentes e buscou novas fontes de receita.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Polygon registrou 2,4 bilhões de transações em 2026, um recorde, enquanto ampliava seu negócio de pagamentos em países em desenvolvimento e buscava novas fontes de receita. O volume enorme de transações está ligado ao crescimento das stablecoins da rede, que já movimentam cerca de US$ 1 trilhão.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -79,9 +98,9 @@
    "title_pt": "O credor da Solana, Save, vai encerrar suas atividades após um ataque, citando riscos de segurança relacionados à IA",
    "summary_pt": "A Save está encerrando suas atividades após mais de cinco anos de operação, na sequência de um exploit de US$ 10 mil que afetou três de seus pools de empréstimos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Save, empresa que emprestava cripto na rede Solana, vai fechar as portas depois de sofrer um ataque que roubou US$ 10 mil de três dos seus pools de empréstimos. Ela citou riscos de segurança ligados à inteligência artificial como motivo para encerrar as atividades.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
   },
@@ -780,25 +799,6 @@
    "summary_pt": null,
    "lead_pt": null,
    "explain_pt": "USDT é uma stablecoin, uma moeda digital que acompanha o valor do dólar. Ela está dominando uma parte recorde do mercado de cripto, o que, segundo o título, é visto como um sinal ruim para o Bitcoin.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "005b79a3fbb4",
-   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T11:00:20Z",
-   "title_orig": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-   "summary_orig": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
-   "lead_orig": "",
-   "title_pt": "As saídas de capital do Bitcoin atingiram um ritmo \"recorde\", enquanto a capitalização realizada caiu 6,6%",
-   "summary_pt": "O Bitcoin se recuperou 25% em relação à sua mínima de dezembro de US$ 40.800, mas os investidores continuaram a registrar perdas à medida que as moedas compradas anteriormente mudavam de mãos a preços mais baixos.",
-   "lead_pt": null,
-   "explain_pt": "Investidores estão tirando dinheiro do Bitcoin em ritmo recorde, fazendo a capitalização realizada cair 6,6%. Mesmo com o preço subindo 25% desde a baixa de dezembro, as pessoas continuam vendendo moedas por menos do que pagaram, registrando perdas.",
    "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
