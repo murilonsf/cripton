@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T04:01:23.650246Z",
+ "updated_at": "2026-12-30T05:01:32.552152Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "332753399a9b",
+   "url": "https://coinpost.jp/?p=752432",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-30T05:00:43Z",
+   "title_orig": "モルガン・スタンレーの2027年見通し、AI投資の収益化とインフレが焦点",
+   "summary_orig": "米モルガン・スタンレーが2027年の市場見通しを公開した。世界経済は堅調な成長が続く一方、インフレとAI投資の収益化が焦点になると分析している。",
+   "lead_orig": "この記事のポイントモルガン・スタンレーが2027年の市場見通しを公開AI投資は収益化の検証段階へ、インフレは最大の懸念材料に経済成長は堅調、インフレが先行きの懸念材料に米金融大手モルガン・スタンレーは14日、10部門の責任者が2027年の注目点を語る市場見通し「TheSignalsShaping2027（2027年の市場を左右するシグナル）」を公開した。",
+   "title_pt": "Previsão da Morgan Stanley para 2027, foco na monetização de investimentos em IA e inflação",
+   "summary_pt": "A Morgan Stanley dos EUA divulgou sua previsão de mercado para 2027. Enquanto a economia mundial mantém crescimento sólido, a inflação e a monetização de investimentos em IA são apontadas como principais focos.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Morgan Stanley, banco americano, divulgou sua previsão de mercado para 2027. Ela aponta que a economia mundial deve continuar crescendo, mas que a inflação e a forma de ganhar dinheiro com investimentos em IA serão os principais temas.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "145dffe095fc",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T03:58:16Z",
+   "title_orig": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "summary_orig": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "lead_orig": "",
+   "title_pt": "Coinbase confirma perda de US$ 87,5 milhões por exploração no Dia de Natal",
+   "summary_pt": "A Coinbase disse que detectou os depósitos fraudulentos em oito minutos e desde então implementou uma proteção automática para interromper o processamento da Solana.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Coinbase informou que perdeu 87,5 milhões de dólares por um ataque no dia de Natal, quando fraudadores fizeram depósitos falsos. A empresa detectou o problema em oito minutos e agora tem um bloqueio automático que impede o processamento de transações da rede Solana.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "eafcdddc9eb6",
    "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
@@ -24,9 +62,9 @@
    "title_pt": "Putin assina Lei de Mineração: a partir de janeiro, até cinco anos de prisão",
    "summary_pt": "Na semana passada o parlamento aprovou, e agora Putin também assinou. Para os mineradores russos o tempo está acabando.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Putin assinou uma lei que torna ilegal a mineração de criptomoedas na Rússia, com pena de até cinco anos de prisão a partir de janeiro. A medida foi aprovada pelo parlamento na semana passada e agora tem assinatura presidencial.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -43,7 +81,7 @@
    "title_pt": "Previsão do Bitcoin para 2027: fundo de mercado ou nova alta? O que dizem os analistas",
    "summary_pt": "US$ 100 mil ou queda para US$ 10 mil? No caso do Bitcoin, as previsões para 2027 divergem muito. O que importa no novo ano.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -747,25 +785,6 @@
    "coin": "BTC"
   },
   {
-   "id": "7f5f608cbcee",
-   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T12:51:46Z",
-   "title_orig": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "summary_orig": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-   "lead_orig": "",
-   "title_pt": "A FTC da Coreia do Sul apoia o plano de permitir que as exchanges de criptomoedas contratem formadores de mercado",
-   "summary_pt": "A FTC afirmou que o plano poderia reduzir a diferença de liquidez entre as exchanges de criptomoedas pequenas e grandes e conter as oscilações de preços quando os tokens começarem a ser negociados.",
-   "lead_pt": null,
-   "explain_pt": "A FTC da Coreia do Sul aprovou um plano que permite que as exchanges de criptomoedas contratem formadores de mercado, que são quem garantem liquidez (facilitam a compra e venda). O objetivo, segundo a FTC, é diminuir a diferença de liquidez entre exchanges pequenas e grandes e reduzir oscilações de preço quando novos tokens começarem a ser negociados.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "defi",
-   "coin": null
-  },
-  {
    "id": "92eb253fed84",
    "url": "https://portaldobitcoin.uol.com.br/brasil-bitcoin-perde-r-38-milhoes-em-possivel-ataque-hacker/",
    "source": "Portal do Bitcoin",
@@ -1123,24 +1142,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "58cb5a064582",
-   "url": "https://www.btc-echo.de/news/polymarket-skandal-major-soll-mit-geheimwissen-52-000-us-dollar-verdient-haben-243147/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-29T03:30:00Z",
-   "title_orig": "Polymarket-Skandal: Major soll mit Geheimwissen 52.000 US-Dollar verdient haben",
-   "summary_orig": "Er wusste, wann Israel und die USA den Iran angreifen würden. Dieses Wissen soll ein israelischer Offizier auf Polymarket zu Geld gemacht haben.",
-   "lead_orig": "",
-   "title_pt": "Escândalo da Polymarket: Major teria ganhado US$ 52 mil com informações privilegiadas",
-   "summary_pt": "Ele sabia quando Israel e os Estados Unidos atacariam o Irã. Um oficial israelense teria transformado esse conhecimento em dinheiro no Polymarket.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
