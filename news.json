@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:46:23.423919Z",
+ "updated_at": "2026-12-30T23:01:22.778105Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -41,8 +41,8 @@
    "title_pt": "Trump assina lei que proíbe apostas de guerra e morte em mercados de previsão dos EUA: relatório",
    "summary_pt": "Apostas lucrativas na Polymarket antes de possíveis ataques militares dos EUA a Cuba reacenderam preocupações sobre uso de informações privilegiadas, destacando os limites da nova lei.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -79,7 +79,8 @@
    "summary_pt": null,
    "lead_pt": null,
    "roundup": false,
-   "explain_fail": 1,
+   "explain_pt": "\"Rough consensus\" significa um acordo informal entre os desenvolvedores. Eles estão atualizando a proposta Waystone, que visa tornar o Bitcoin resistente a computadores quânticos.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
