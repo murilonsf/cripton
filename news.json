@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:01:18.818879Z",
+ "updated_at": "2026-12-30T22:01:17.124281Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "653658c6ce1b",
+   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T21:46:13Z",
+   "title_orig": "Fed officials float larger rate hikes as inflation progress stalls",
+   "summary_orig": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "lead_orig": "",
+   "title_pt": "Autoridades do Fed sugerem aumentos maiores das taxas à medida que o progresso da inflação estagna",
+   "summary_pt": "Quase todos os formuladores de políticas do Fed anteciparam um novo aperto monetário, enquanto o Bitcoin se manteve próximo a US$ 48.500 após a divulgação das atas da reunião de dezembro.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Funcionários do Federal Reserve (banco central dos EUA) disseram que podem subir as taxas de juros mais agressivamente porque a inflação não está avançando. Eles ainda não decidiram, mas indicaram que o próximo aperto pode ser maior. O Bitcoin ficou em torno de US$ 48.500 depois que foram divulgadas as atas da reunião de dezembro.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "2ea6a348fa27",
    "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
@@ -24,9 +43,9 @@
    "title_pt": "Diretor de IA da Meta pede desculpas após vazamento de áudio revelar o que ele pensa sobre os trabalhadores humanos",
    "summary_pt": "Alexandr Wang chamou os seres humanos de \"tão estúpidos\" e descreveu um futuro em que a IA substitui os empreendedores e as gigantes da tecnologia sugam a economia. Ele diz que lhe pediram para ser deliberadamente provocativo.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Alexandr Wang, chefe de IA da Meta, pediu desculpas depois que um áudio vazou mostrando que ele chamou os humanos de \"tão estúpidos\" e falou de um futuro em que a IA substitui empreendedores e as grandes techs drenam a economia. Ele disse que foi instruído a ser deliberadamente provocativo.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "O Zcash se aproxima de US$ 1 mil e caminha para ganhos anuais consecutivos, apesar da desaceleração das criptomoedas",
    "summary_pt": "O token nativo da Zcash, o ZEC, subiu mais de 80% este ano, à medida que os fluxos de entrada de ETFs superam US$ 260 milhões e os desenvolvedores trabalham para melhorar a segurança da rede.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O token ZEC, da rede Zcash, subiu mais de 80% este ano, aproximando‑se de US$ 1 mil, impulsionado por entradas de mais de US$ 260 mi em ETFs e pelos desenvolvedores que estão reforçando a segurança da rede.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,9 +100,9 @@
    "title_pt": "Atas do FOMC mostram que o Fed está totalmente hawkish; Nasdaq cai para a mínima da sessão",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "As atas do FOMC (reunião do comitê que define a política monetária dos EUA) indicam que o Fed está totalmente \"hawkish\", ou seja, focado em subir juros para conter a inflação. Ao mesmo tempo, o índice Nasdaq caiu até a mínima do dia.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -795,25 +814,6 @@
    "summary_pt": null,
    "lead_pt": null,
    "explain_pt": "O token VVV, criado pela Venice para usar inteligência artificial, aumentou quase 60 % em dezembro porque as vendas de IA estão sendo usadas para recomprar o próprio token.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "0ff219018088",
-   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T10:01:06Z",
-   "title_orig": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "summary_orig": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-   "lead_orig": "",
-   "title_pt": "A Bittensor para de produzir blocos em meio a suspeitas de exploração de criptomoedas",
-   "summary_pt": "Cerca de US$ 39 milhões em TAO saíram de cinco contas da Bittensor antes que a produção de blocos fosse interrompida, enquanto o Wrapped TAO despencou 77%.",
-   "lead_pt": null,
-   "explain_pt": "A rede Bittensor parou de produzir blocos. Cerca de US$ 39 milhões em TAO saíram de cinco contas antes da interrupção, e o Wrapped TAO (versão tokenizada) caiu 77 %.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
