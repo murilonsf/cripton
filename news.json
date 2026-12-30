@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:01:32.552152Z",
+ "updated_at": "2026-12-30T06:01:28.032934Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "7f21128e0d32",
+   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T05:04:37Z",
+   "title_orig": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "21Shares encerra ETFs de dogecoin, ether e SOL ao reduzir sua linha nos EUA",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A 21Shares, empresa que oferece fundos negociados em bolsa (ETFs) de criptomoedas, decidiu encerrar os ETFs de Dogecoin, Ether e Solana, reduzindo a maioria dos produtos que tinha nos EUA.",
+   "explain_v": 4,
+   "category": "ethereum",
+   "coin": "DOGE"
+  },
   {
    "id": "332753399a9b",
    "url": "https://coinpost.jp/?p=752432",
@@ -24,11 +43,30 @@
    "title_pt": "Previsão da Morgan Stanley para 2027, foco na monetização de investimentos em IA e inflação",
    "summary_pt": "A Morgan Stanley dos EUA divulgou sua previsão de mercado para 2027. Enquanto a economia mundial mantém crescimento sólido, a inflação e a monetização de investimentos em IA são apontadas como principais focos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Morgan Stanley, banco americano, divulgou sua previsão de mercado para 2027. Ela aponta que a economia mundial deve continuar crescendo, mas que a inflação e a forma de ganhar dinheiro com investimentos em IA serão os principais temas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
+  },
+  {
+   "id": "939e8792e796",
+   "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T04:50:01Z",
+   "title_orig": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Bitcoin e ouro caem enquanto Cuba teme aumento de rendimentos, ZEC sobe 7%",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin e do ouro caíram, enquanto o ZEC (Zcash, outra criptomoeda) subiu 7%, depois que a Cuba temia que o aumento dos rendimentos (juros) fosse mantido.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "145dffe095fc",
@@ -43,9 +81,9 @@
    "title_pt": "Coinbase confirma perda de US$ 87,5 milhões por exploração no Dia de Natal",
    "summary_pt": "A Coinbase disse que detectou os depósitos fraudulentos em oito minutos e desde então implementou uma proteção automática para interromper o processamento da Solana.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Coinbase informou que perdeu 87,5 milhões de dólares por um ataque no dia de Natal, quando fraudadores fizeram depósitos falsos. A empresa detectou o problema em oito minutos e agora tem um bloqueio automático que impede o processamento de transações da rede Solana.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -159,23 +197,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "defi",
-   "coin": null
-  },
-  {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T22:19:46Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "roundup": true,
-   "category": "regulamentacao",
    "coin": null
   },
   {
@@ -785,6 +806,23 @@
    "coin": "BTC"
   },
   {
+   "id": "7f5f608cbcee",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-29T12:51:46Z",
+   "title_orig": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "summary_orig": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "category": "defi",
+   "coin": null
+  },
+  {
    "id": "92eb253fed84",
    "url": "https://portaldobitcoin.uol.com.br/brasil-bitcoin-perde-r-38-milhoes-em-possivel-ataque-hacker/",
    "source": "Portal do Bitcoin",
@@ -1104,44 +1142,6 @@
    "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
-  },
-  {
-   "id": "38ccee08f079",
-   "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T05:10:02Z",
-   "title_orig": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "O Zcash sobe 5%, enquanto o Bitcoin, o Ether e o SOL sobem junto com as ações de empresas de chips asiáticas",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Zcash, Bitcoin, Ether e SOL são moedas digitais; todas subiram de preço. Ao mesmo tempo, as ações de empresas que fabricam chips na Ásia também ganharam valor. O movimento indica que os investidores estão comprando tanto cripto quanto ações de tecnologia ao mesmo tempo.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "BTC"
-  },
-  {
-   "id": "4fb1131651b7",
-   "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T04:52:00Z",
-   "title_orig": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "A atualização quântica do Bitcoin precisa de regras para carteiras e agora já conta com um rascunho",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "A atualização quântica do Bitcoin é uma proposta para proteger a rede contra futuros computadores quânticos muito poderosos. Agora existe um rascunho de regras que as carteiras (programas que guardam as moedas) precisarão seguir para usar essa proteção.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
