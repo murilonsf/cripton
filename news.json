@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T02:01:16.978665Z",
+ "updated_at": "2026-12-30T03:01:19.468166Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0d2ee670b531",
+   "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-30T03:00:00Z",
+   "title_orig": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
+   "summary_orig": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt.",
+   "lead_orig": "",
+   "title_pt": "Previsão do Bitcoin para 2027: fundo de mercado ou nova alta? O que dizem os analistas",
+   "summary_pt": "US$ 100 mil ou queda para US$ 10 mil? No caso do Bitcoin, as previsões para 2027 divergem muito. O que importa no novo ano.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "1396ac8649be",
+   "url": "https://coinpost.jp/?p=753103",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-30T02:00:54Z",
+   "title_orig": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
+   "summary_orig": "米上院でのクラリティー法案審議入り採決失敗、米中間選挙、AI・量子リスクへの懸念の高まりなどがあった2026年。本記事では同年の時価総額上位銘柄と国内発プロジェクトの仮想通貨の年間騰落率をまとめている。",
+   "lead_orig": "2026年の仮想通貨市場暗号資産（仮想通貨）市場は2026年、米国とイスラエルによるイラン攻撃、米上院でのクラリティー法案審議入り採決失敗、米中間選挙での共和党敗北など、今年も米国の動向から大きな影響を受けた。",
+   "title_pt": "Resumo do valor de mercado das 20 principais criptomoedas e dos tokens nacionais, e das taxas de variação em 2026",
+   "summary_pt": "O ano de 2026 foi marcado por eventos como o fracasso da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA, as eleições de meio de mandato nos EUA e o aumento das preocupações com os riscos relacionados à IA e à computação quântica. Este artigo apresenta um resumo das ações com maior valor de mercado no mesmo ano e das variações anuais das criptomoedas de projetos nacionais.",
+   "lead_pt": "Mercado de criptomoedas em 2026 O mercado de criptomoedas em 2026 foi fortemente influenciado pelos acontecimentos nos Estados Unidos, como o ataque ao Irã pelos EUA e Israel, a rejeição da votação para a deliberação do projeto de lei Clarity no Senado dos EUA e a derrota do Partido Republicano nas eleições de meio de mandato dos EUA.",
+   "roundup": false,
+   "explain_pt": "Um artigo reúne as 20 criptomoedas com maior valor de mercado em 2026 e os tokens de projetos nacionais, mostrando a variação anual de cada uma. O texto também menciona que eventos nos EUA, como a rejeição do projeto de lei Clarity e as eleições de meio de mandato, influenciaram o mercado.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "e350d71d98b3",
    "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,8 +61,8 @@
    "title_pt": "CEO de IA da Microsoft pede \"proibição total\" de agentes de IA autossustentáveis",
    "summary_pt": "Mustafa Suleyman prevê que, em 2027, os agentes de IA serão capazes de administrar empresas inteiras, gerar seus próprios lucros e adquirir os recursos necessários para se manterem em funcionamento.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -1102,42 +1139,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "61dda9ddf7b3",
-   "url": "https://www.btc-echo.de/news/krypto-ausblick-2027-steuer-fed-halving-die-wichtigsten-termine-242529/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-29T03:00:00Z",
-   "title_orig": "Bitcoin-Ausblick 2027: Diese Termine sollten Krypto-Anleger kennen",
-   "summary_orig": "2026 brachte den Bärenmarkt, den der klassische Zyklus vorhergesagt hatte. Ob 2027 die Wende bringt, hängt womöglich an wenigen wichtigen Terminen in Berlin, Brüssel und Washington. Welche das sind und worauf es ankommt.",
-   "lead_orig": "",
-   "title_pt": "Perspectivas do Bitcoin para 2027: datas que os investidores em criptomoedas devem conhecer",
-   "summary_pt": "2026 trouxe o mercado de baixa previsto pelo ciclo clássico. Se 2027 trará a virada, isso pode depender de algumas datas importantes em Berlim, Bruxelas e Washington. Quais são elas e o que realmente importa.",
-   "lead_pt": null,
-   "explain_pt": "Um artigo aponta que o preço do Bitcoin em 2027 pode mudar dependendo de algumas datas importantes em Berlim, Bruxelas e Washington, como decisões regulatórias ou eventos políticos que afetam o mercado.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "dd4142126bcc",
-   "url": "https://coinpost.jp/?p=754000",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-29T01:30:27Z",
-   "title_orig": "ビットコイン現物出来高、7月比74％増 需要回復とは限らず＝アナリスト",
-   "summary_orig": "クリプトクアントのアナリストによると、12月のビットコイン現物出来高は主要5取引所で約1,933億ドルと、7月から74.1％増えた。バイナンスは約10カ月ぶりの高水準。売り圧力が続くなかでの増加で、需要の回復とは限らないという。",
-   "lead_orig": "この記事のポイントバイナンスは638億ドル、約10カ月ぶり高水準コインベースは542億ドル、7月の約2.1倍主要5取引所で1,933億ドルクリプトクアントのアナリスト、ダークフォスト（Darkfost）氏は28日、12月のビットコイン（BTC）現物出来高が、主要5取引所の合計で約1,933億ドル（約31.3兆円）に達したとXで報告した。7月の低水準から74.1％増えた。",
-   "title_pt": "Volume de negociação de Bitcoin à vista aumenta 74% em relação a julho, mas não necessariamente indica recuperação da demanda, segundo analistas",
-   "summary_pt": "Segundo analistas da CryptoQuant, o volume de negociações à vista de Bitcoin em dezembro totalizou cerca de US$ 193,3 bilhões nas cinco principais exchanges, um aumento de 74,1% em relação a julho. A Binance atingiu o nível mais alto em cerca de 10 meses. O aumento ocorreu em meio à pressão de venda contínua, o que não necessariamente indica uma recuperação da demanda.",
-   "lead_pt": "Destaques deste artigo: A Binance atingiu US$ 63,8 bilhões, o nível mais alto em cerca de 10 meses. A Coinbase atingiu US$ 54,2 bilhões, cerca de 2,1 vezes o valor de julho. US$ 193,3 bilhões nas cinco principais exchanges. No dia 28, Darkfost, analista da CryptoQuant, informou no X que o volume de negociações à vista de Bitcoin (BTC) em dezembro atingiu cerca de US$ 193,3 bilhões (cerca de ¥ 31,3 trilhões) no total das cinco principais exchanges. Um aumento de 74,1% em relação ao nível mais baixo de julho.",
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
