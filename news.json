@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T00:01:20.146499Z",
+ "updated_at": "2026-12-30T01:01:16.125460Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "6886f3f73633",
+   "url": "https://coinpost.jp/?p=750466",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-30T00:00:07Z",
+   "title_orig": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+   "summary_orig": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
+   "lead_orig": "この記事のポイントFRB利上げやインフレが重石と予想クラリティー法案の2027年成立は困難と見解2027年の仮想通貨市場を展望暗号資産（仮想通貨）運用会社のコインシェアーズは12月2日、2027年を展望するレポートを発表した。",
+   "title_pt": "Previsão de que o preço do Bitcoin em 2027 ficará entre US$ 60 mil e US$ 90 mil = CoinShares",
+   "summary_pt": "A CoinShares publicou seu relatório de perspectivas do mercado de criptomoedas para 2027. O relatório apresenta opiniões sobre a previsão de preço do Bitcoin, os retornos que a tokenização de ativos oferece aos investidores e o Projeto de Lei Clarity, entre outros temas.",
+   "lead_pt": "O ponto principal deste artigo é que o aumento da taxa de juros do Fed e a inflação são esperados como fatores de peso, e acredita-se que será difícil aprovar o Projeto de Lei Clarity em 2027. Perspectivas para o mercado de criptomoedas em 2027. A CoinShares, uma empresa de gestão de criptoativos (criptomoedas), publicou um relatório em 2 de dezembro com as perspectivas para 2027.",
+   "roundup": false,
+   "explain_pt": "A CoinShares, empresa que administra criptoativos, publicou um relatório com previsões para 2027. Ela estima que o preço do Bitcoin fique entre US$ 60 mil e US$ 90 mil e aponta que a alta dos juros nos EUA e a inflação vão pesar. Também diz que será difícil aprovar o Projeto de Lei Clarity até lá.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "b30d56183ccb",
    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "A 21Shares vai encerrar 9 ETFs de criptomoedas dos EUA em janeiro",
    "summary_pt": "Os últimos encerramentos incluem ETFs de staking de Ethereum e Solana e um ETF de Dogecoin, após uma \"revisão de rotina\" do portfólio de produtos da gestora de ativos nos Estados Unidos.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A gestora suíça 21Shares decidiu fechar nove fundos negociados em bolsa (ETFs) de criptomoedas nos EUA em janeiro. Entre eles estão ETFs que permitiam ganhar juros com Ethereum e Solana (staking) e um ETF de Dogecoin. O encerramento segue uma revisão de rotina da lista de produtos que a empresa oferece nos Estados Unidos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": null
   },
@@ -1117,23 +1136,6 @@
    "title_pt": "Volume de negociação de Bitcoin à vista aumenta 74% em relação a julho, mas não necessariamente indica recuperação da demanda, segundo analistas",
    "summary_pt": "Segundo analistas da CryptoQuant, o volume de negociações à vista de Bitcoin em dezembro totalizou cerca de US$ 193,3 bilhões nas cinco principais exchanges, um aumento de 74,1% em relação a julho. A Binance atingiu o nível mais alto em cerca de 10 meses. O aumento ocorreu em meio à pressão de venda contínua, o que não necessariamente indica uma recuperação da demanda.",
    "lead_pt": "Destaques deste artigo: A Binance atingiu US$ 63,8 bilhões, o nível mais alto em cerca de 10 meses. A Coinbase atingiu US$ 54,2 bilhões, cerca de 2,1 vezes o valor de julho. US$ 193,3 bilhões nas cinco principais exchanges. No dia 28, Darkfost, analista da CryptoQuant, informou no X que o volume de negociações à vista de Bitcoin (BTC) em dezembro atingiu cerca de US$ 193,3 bilhões (cerca de ¥ 31,3 trilhões) no total das cinco principais exchanges. Um aumento de 74,1% em relação ao nível mais baixo de julho.",
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "c60196bd4c5f",
-   "url": "https://coinpost.jp/?p=753989",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-29T01:00:45Z",
-   "title_orig": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
-   "summary_orig": "ドラゴンフライのハシーブ・クレシ氏が2027年の仮想通貨市場予測を公表。2027年にビットコインは8万ドルに達すると予想し、耐量子移行やサトシのコインを巡る対立を論点に挙げた。",
-   "lead_orig": "この記事のポイントBTCはサトシのコインを巡る不確実性が重石か米議会がトランプ氏ミームコインなどを追及と予測2027年の仮想通貨市場予測暗号資産（仮想通貨）特化VCドラゴンフライ・キャピタルのマネージングパートナー、ハシーブ・クレシ氏は29日、2027年の市場予測を発表した。",
-   "title_pt": "\"Em 2027, o Bitcoin deve chegar a US$ 80 mil\", afirma sócio da Dragonfly Capital",
-   "summary_pt": "Haseeb Qureshi, da Dragonfly, divulgou suas previsões para o mercado de criptomoedas em 2027. Ele previu que o Bitcoin chegará a US$ 80 mil em 2027 e citou a transição pós-quântica e a disputa em torno das moedas de Satoshi como pontos de discussão.",
-   "lead_pt": "Os pontos principais deste artigo são: A incerteza em torno das moedas de Satoshi está pesando sobre o BTC; Previsão de que o Congresso dos EUA investigará as memecoins e outras moedas; Previsão para o mercado de criptomoedas em 2027. Haseeb Qureshi, sócio-gerente da Dragonfly Capital, uma empresa de capital de risco especializada em criptomoedas, divulgou em 29 de outubro sua previsão para o mercado de criptomoedas em 2027.",
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
