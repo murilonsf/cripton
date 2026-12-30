@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:58:56.898937Z",
+ "updated_at": "2026-12-30T17:01:15.665745Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "A Coinbase confirma que o hack do dia de Natal lhe custou US$ 87,5 milhões e atribui a culpa a um bug da Solana",
    "summary_pt": "Um invasor explorou um bug no software de depósito da Solana da empresa para sacar os fundos, afirma a Coinbase.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Coinbase disse que um ataque no dia de Natal fez a empresa perder US$ 87,5 milhões. O invasor aproveitou um erro (bug) no software de depósito da Solana, que a Coinbase usa, para retirar o dinheiro.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
   },
@@ -43,9 +43,9 @@
    "title_pt": "Por que a Coinbase pode precisar de uma nova câmara de compensação para os contratos perpétuos de Bitcoin",
    "summary_pt": "Uma contestação legal da CME poderia forçar a Coinbase a buscar um novo parceiro de compensação para seus negócios de contratos perpétuos de Bitcoin alavancados nos EUA.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A CME (bolsa de derivativos dos EUA) entrou com um processo que pode impedir a Coinbase de usar sua atual câmara de compensação. Por isso, a Coinbase pode precisar encontrar outro parceiro para liquidar contratos perpétuos de Bitcoin alavancados nos EUA.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,8 +62,8 @@
    "title_pt": "Os ETFs de Bitcoin voltam a subir no final do ano: um bom começo para 2027?",
    "summary_pt": "No final do ano, o dinheiro voltará a fluir para os ETFs de Bitcoin. Ainda há um saldo negativo para 2026, mas, por baixo, a situação parece melhor do que o balanço sugere.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -80,9 +80,9 @@
    "title_pt": "O preço do Bitcoin testa US$ 49 mil enquanto os mercados se preparam para as atas do Fed",
    "summary_pt": "O Bitcoin ganhou terreno à medida que os investidores avaliaram as perspectivas de aperto monetário no início de 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O preço do Bitcoin subiu e chegou perto de US$ 49 mil enquanto o mercado esperava as atas (resumo) da reunião do Fed. Os investidores estavam avaliando se haverá mais aperto na política monetária no início de 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -137,9 +137,9 @@
    "title_pt": "A Coinbase afirma que um bug nos depósitos da Solana está por trás do hack de US$ 87,5 milhões em fundos corporativos",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Coinbase, que é uma plataforma americana de compra e venda de criptomoedas, disse que um erro no sistema de depósitos da Solana (uma rede de blockchain) permitiu que hackers roubassem US$ 87,5 milhões de fundos de empresas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
   },
@@ -156,9 +156,9 @@
    "title_pt": "Criptomoedas em alta e em baixa: 10 previsões sobre criptomoedas para 2027 e um boletim de notas para 2026",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O título indica que foram feitas dez previsões sobre o futuro das criptomoedas até 2027 e que também foi elaborado um relatório avaliando o desempenho das moedas em 2026.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
