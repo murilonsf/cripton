@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T03:01:19.468166Z",
+ "updated_at": "2026-12-30T04:01:23.650246Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "eafcdddc9eb6",
+   "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-30T03:30:00Z",
+   "title_orig": "Putin unterschreibt Mining-Gesetz: Ab Januar drohen bis zu fünf Jahre Haft",
+   "summary_orig": "Vergangene Woche stimmte das Parlament zu, jetzt hat auch Putin unterschrieben. Für Russlands Miner wird die Zeit knapp.",
+   "lead_orig": "",
+   "title_pt": "Putin assina Lei de Mineração: a partir de janeiro, até cinco anos de prisão",
+   "summary_pt": "Na semana passada o parlamento aprovou, e agora Putin também assinou. Para os mineradores russos o tempo está acabando.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Putin assinou uma lei que torna ilegal a mineração de criptomoedas na Rússia, com pena de até cinco anos de prisão a partir de janeiro. A medida foi aprovada pelo parlamento na semana passada e agora tem assinatura presidencial.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "0d2ee670b531",
    "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-bodenbildung-oder-neuer-bullrun-242973/",
@@ -24,8 +43,8 @@
    "title_pt": "Previsão do Bitcoin para 2027: fundo de mercado ou nova alta? O que dizem os analistas",
    "summary_pt": "US$ 100 mil ou queda para US$ 10 mil? No caso do Bitcoin, as previsões para 2027 divergem muito. O que importa no novo ano.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,9 +61,9 @@
    "title_pt": "Resumo do valor de mercado das 20 principais criptomoedas e dos tokens nacionais, e das taxas de variação em 2026",
    "summary_pt": "O ano de 2026 foi marcado por eventos como o fracasso da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA, as eleições de meio de mandato nos EUA e o aumento das preocupações com os riscos relacionados à IA e à computação quântica. Este artigo apresenta um resumo das ações com maior valor de mercado no mesmo ano e das variações anuais das criptomoedas de projetos nacionais.",
    "lead_pt": "Mercado de criptomoedas em 2026 O mercado de criptomoedas em 2026 foi fortemente influenciado pelos acontecimentos nos Estados Unidos, como o ataque ao Irã pelos EUA e Israel, a rejeição da votação para a deliberação do projeto de lei Clarity no Senado dos EUA e a derrota do Partido Republicano nas eleições de meio de mandato dos EUA.",
-   "roundup": false,
    "explain_pt": "Um artigo reúne as 20 criptomoedas com maior valor de mercado em 2026 e os tokens de projetos nacionais, mostrando a variação anual de cada uma. O texto também menciona que eventos nos EUA, como a rejeição do projeto de lei Clarity e as eleições de meio de mandato, influenciaram o mercado.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -61,7 +80,7 @@
    "title_pt": "CEO de IA da Microsoft pede \"proibição total\" de agentes de IA autossustentáveis",
    "summary_pt": "Mustafa Suleyman prevê que, em 2027, os agentes de IA serão capazes de administrar empresas inteiras, gerar seus próprios lucros e adquirir os recursos necessários para se manterem em funcionamento.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
@@ -1119,23 +1138,6 @@
    "summary_pt": "Ele sabia quando Israel e os Estados Unidos atacariam o Irã. Um oficial israelense teria transformado esse conhecimento em dinheiro no Polymarket.",
    "lead_pt": null,
    "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "b2c3906a1545",
-   "url": "https://coinpost.jp/?p=754007",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-29T03:00:03Z",
-   "title_orig": "米ライトストラテジー、株価1ドル割れでナスダックから不適合通知",
-   "summary_orig": "仮想通貨ライトコインを保有する米ライトストラテジーが、株価の1ドル割れでナスダックから通知を受けた。直ちに上場廃止とはならず、猶予期間が与えられる。",
-   "lead_orig": "この記事のポイント過去30営業日連続で1ドルを下回る9月末時点で75万1,798LTCを保有ナスダックから不適合に関する通知書暗号資産（仮想通貨）ライトコイン（LTC）を財務資産として保有する米ライトストラテジー（ティッカー：LITS）は22日、ナスダックの上場資格部門から、不適合に関する通知書を受領した。",
-   "title_pt": "A empresa norte-americana Right Strategy recebe notificação de não conformidade da Nasdaq após suas ações caírem abaixo de US$ 1",
-   "summary_pt": "A empresa norte-americana Light Strategy, detentora da criptomoeda Litecoin, recebeu uma notificação da Nasdaq informando que o preço de suas ações caiu abaixo de US$ 1. A empresa não será imediatamente retirada de bolsa, mas receberá um período de carência.",
-   "lead_pt": "Pontos principais deste artigo: A empresa detém 751.798 LTC no final de setembro, com valor inferior a US$ 1 por 30 dias úteis consecutivos. Recebeu uma notificação de não conformidade da Nasdaq. A Light Strategy (ticker: LITS), uma empresa norte-americana que detém a criptomoeda Litecoin (LTC) como ativo financeiro, recebeu uma notificação de não conformidade do departamento de elegibilidade para listagem da Nasdaq no dia 22.",
    "roundup": false,
    "category": "mercado",
    "coin": null
