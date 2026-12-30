@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:01:17.124281Z",
+ "updated_at": "2026-12-30T22:46:23.423919Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,41 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T22:19:54Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
+   "lead_pt": null,
+   "roundup": true,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "3291b4fa4050",
+   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T22:11:27Z",
+   "title_orig": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "summary_orig": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "lead_orig": "",
+   "title_pt": "Trump assina lei que proíbe apostas de guerra e morte em mercados de previsão dos EUA: relatório",
+   "summary_pt": "Apostas lucrativas na Polymarket antes de possíveis ataques militares dos EUA a Cuba reacenderam preocupações sobre uso de informações privilegiadas, destacando os limites da nova lei.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "653658c6ce1b",
    "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,11 +59,29 @@
    "title_pt": "Autoridades do Fed sugerem aumentos maiores das taxas à medida que o progresso da inflação estagna",
    "summary_pt": "Quase todos os formuladores de políticas do Fed anteciparam um novo aperto monetário, enquanto o Bitcoin se manteve próximo a US$ 48.500 após a divulgação das atas da reunião de dezembro.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Funcionários do Federal Reserve (banco central dos EUA) disseram que podem subir as taxas de juros mais agressivamente porque a inflação não está avançando. Eles ainda não decidiram, mas indicaram que o próximo aperto pode ser maior. O Bitcoin ficou em torno de US$ 48.500 depois que foram divulgadas as atas da reunião de dezembro.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
+  },
+  {
+   "id": "043d45574019",
+   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T21:43:03Z",
+   "title_orig": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "'Rough consensus' à vista enquanto desenvolvedores de Bitcoin atualizam proposta inicial de upgrade quântico Waystone",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "2ea6a348fa27",
@@ -521,23 +574,6 @@
    "coin": "ETH"
   },
   {
-   "id": "043a2bf5f6f7",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T13:20:30Z",
-   "title_orig": "Here’s what happened in crypto today",
-   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lead_orig": "",
-   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
-   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
-   "lead_pt": null,
-   "roundup": true,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
    "id": "a6766ede9958",
    "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -761,25 +797,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "d39c89d9faf2",
-   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T10:25:56Z",
-   "title_orig": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-   "summary_orig": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-   "lead_orig": "",
-   "title_pt": "Compradores de Bitcoin na Coinbase e Binance em destaque enquanto o rompimento de US$ 50 mil continua em jogo",
-   "summary_pt": "Os compradores poderiam impulsionar o Bitcoin para além de US$ 50 mil em meio a uma pressão de venda relativamente fraca perto do topo de sua faixa de negociação, de acordo com a Glassnode.",
-   "lead_pt": null,
-   "explain_pt": "Compradores nas exchanges Coinbase e Binance estão comprando Bitcoin. Segundo a Glassnode, isso pode levar o preço a passar de US$ 50 mil porque a pressão de venda está fraca perto do topo da faixa de negociação.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "0a16b6fa7ae1",
@@ -1119,25 +1136,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "e8e453f18236",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T20:08:10Z",
-   "title_orig": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-   "summary_orig": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
-   "lead_orig": "",
-   "title_pt": "A CFTC ultrapassou os limites ao aprovar os contratos perpétuos de ações, decidiu o juiz, interrompendo as apostas da Kalshi e da Coinbase",
-   "summary_pt": "A juíza Lorna Schofield suspendeu a aprovação da CFTC de futuros de ações individuais sem vencimento, considerando que a agência provavelmente extrapolou seus limites e que os produtos são provavelmente swaps baseados em valores mobiliários regulados pela SEC.",
-   "lead_pt": null,
-   "explain_pt": "A juíza Lorna Schofield parou a aprovação da CFTC (agência que regula futuros nos EUA) de contratos de futuros de ações que não têm data de vencimento. Ela disse que a agência provavelmente foi além do que a lei permite e que esses contratos são provavelmente swaps (trocas) regulados pela SEC (agência de valores mobiliários).",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
