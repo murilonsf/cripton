@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:01:16.125460Z",
+ "updated_at": "2026-12-30T02:01:16.978665Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e350d71d98b3",
+   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T01:54:18Z",
+   "title_orig": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "summary_orig": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "lead_orig": "",
+   "title_pt": "CEO de IA da Microsoft pede \"proibição total\" de agentes de IA autossustentáveis",
+   "summary_pt": "Mustafa Suleyman prevê que, em 2027, os agentes de IA serão capazes de administrar empresas inteiras, gerar seus próprios lucros e adquirir os recursos necessários para se manterem em funcionamento.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "6886f3f73633",
    "url": "https://coinpost.jp/?p=750466",
@@ -24,9 +42,9 @@
    "title_pt": "Previsão de que o preço do Bitcoin em 2027 ficará entre US$ 60 mil e US$ 90 mil = CoinShares",
    "summary_pt": "A CoinShares publicou seu relatório de perspectivas do mercado de criptomoedas para 2027. O relatório apresenta opiniões sobre a previsão de preço do Bitcoin, os retornos que a tokenização de ativos oferece aos investidores e o Projeto de Lei Clarity, entre outros temas.",
    "lead_pt": "O ponto principal deste artigo é que o aumento da taxa de juros do Fed e a inflação são esperados como fatores de peso, e acredita-se que será difícil aprovar o Projeto de Lei Clarity em 2027. Perspectivas para o mercado de criptomoedas em 2027. A CoinShares, uma empresa de gestão de criptoativos (criptomoedas), publicou um relatório em 2 de dezembro com as perspectivas para 2027.",
-   "roundup": false,
    "explain_pt": "A CoinShares, empresa que administra criptoativos, publicou um relatório com previsões para 2027. Ela estima que o preço do Bitcoin fique entre US$ 60 mil e US$ 90 mil e aponta que a alta dos juros nos EUA e a inflação vão pesar. Também diz que será difícil aprovar o Projeto de Lei Clarity até lá.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -705,25 +723,6 @@
    "summary_pt": "Site da Brasil Bitcoin saiu do ar após empresas de segurança apontarem transferências suspeitas",
    "lead_pt": "A corretora brasileira Brasil Bitcoin confirmou que sofreu um ataque hacker na manhã desta terça-feira (29). As saídas das carteiras da empresa somam cerca de US$ 6,7 milhões (R$ 38,1 milhões) em criptomoedas , segundo estimativa da empresa de segurança Scam Sniffer.",
    "explain_pt": "A corretora Brasil Bitcoin confirmou que sofreu um ataque hacker na manhã de 29. Os hackers tiraram cerca de US$ 6,7 milhões (aprox. R$ 38 milhões) das carteiras da empresa, segundo a empresa de segurança Scam Sniffer.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "5572cd493aba",
-   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T12:11:54Z",
-   "title_orig": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "summary_orig": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-   "lead_orig": "",
-   "title_pt": "O Cazaquistão adiciona Bitcoins minerados à reserva de criptomoedas, afirma ministro",
-   "summary_pt": "O Cazaquistão está adicionando Bitcoins do seu primeiro projeto estratégico de mineração à sua reserva nacional de criptomoedas, cujo tamanho atual ainda não está claro.",
-   "lead_pt": null,
-   "explain_pt": "O governo do Cazaquistão está colocando bitcoins que foram minerados no seu primeiro projeto estratégico de mineração dentro da reserva nacional de criptomoedas. Ainda não se sabe quantas moedas foram adicionadas. O texto não explica por que isso importa.",
    "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
