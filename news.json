@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:41:27.031304Z",
+ "updated_at": "2026-12-30T09:01:16.064781Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e9c09f3ab2ff",
+   "url": "https://www.btc-echo.de/news/bitcoin-im-alltag-metaplanet-steigt-bei-fintech-ein-und-plant-eine-kreditkarte-243201/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-30T09:00:00Z",
+   "title_orig": "Bitcoin im Alltag: Metaplanet steigt bei Fintech ein und plant eine Kreditkarte",
+   "summary_orig": "Bislang machte Metaplanet vor allem mit seinen milliardenschweren Bitcoin-Käufen auf sich aufmerksam. Nun steigt das Unternehmen ins Kreditkartengeschäft ein.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin no dia a dia: a Metaplanet entra no setor de fintech e planeja lançar um cartão de crédito",
+   "summary_pt": "Até agora, a Metaplanet chamou a atenção principalmente por suas compras bilionárias de Bitcoin. Agora, a empresa está entrando no setor de cartões de crédito.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Metaplanet, conhecida por comprar bilhões em Bitcoin, decidiu entrar no mercado de cartões de crédito. Ela está planejando lançar seu próprio cartão, como quem cria um novo produto bancário para usar criptomoedas no dia a dia.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "676f96a9476e",
    "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "O que os usuários de criptomoedas da UE precisam saber sobre o prazo fiscal de 1º de janeiro",
    "summary_pt": "As plataformas de criptomoedas da UE têm até sexta-feira para coletar informações sobre a residência fiscal dos usuários existentes, e a falta de informações pode bloquear os saques.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Plataformas de criptomoedas da UE têm até sexta‑feira para pedir aos usuários a informação de onde pagam imposto. Se o usuário não informar, a plataforma pode impedir que ele saque seus fundos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "CFTC freada: tribunal dos EUA suspende a aprovação de ações perpétuas",
    "summary_pt": "Derrota para a CFTC, agência reguladora do mercado futuro dos EUA. Na disputa sobre o comércio de ações 24 horas por dia, o chefe da agência, Michael Selig, já anuncia resistência.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um tribunal dos EUA decidiu suspender a autorização para negociação de contratos de ações que funcionam 24 horas por dia. O chefe da CFTC, Michael Selig, já avisou que a agência vai resistir à decisão.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -173,9 +192,9 @@
    "title_pt": "Previsões da Morgan Stanley para 2027: foco na monetização de investimentos em IA e na inflação",
    "summary_pt": "O Morgan Stanley dos EUA divulgou suas previsões de mercado para 2027. A análise indica que, embora a economia mundial continue crescendo de forma sólida, a inflação e a monetização dos investimentos em IA serão os principais focos.",
    "lead_pt": "Pontos-chave deste artigo A Morgan Stanley divulgou sua perspectiva de mercado para 2027. Os investimentos em IA estão entrando na fase de verificação de monetização, e a inflação é a maior preocupação. O crescimento econômico está sólido, mas a inflação é uma preocupação para o futuro. No dia 14, a gigante financeira americana Morgan Stanley divulgou a perspectiva de mercado \"The Signals Shaping 2027 (Sinais que influenciarão o mercado em 2027)\", na qual os responsáveis por 10 setores falam sobre os pontos de atenção para 2027.",
-   "roundup": false,
    "explain_pt": "O Morgan Stanley dos EUA divulgou sua previsão para 2027, dizendo que a economia deve continuar crescendo, mas a inflação será um grande problema. Eles também apontam que os investimentos em IA vão entrar na fase de transformar resultados em dinheiro.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -267,9 +286,9 @@
    "title_pt": "Resumo do valor de mercado das 20 principais criptomoedas e dos tokens nacionais, bem como das taxas de variação em 2026",
    "summary_pt": "O ano de 2026 foi marcado pelo fracasso da votação para iniciar a deliberação do Projeto de Lei Clarity no Senado dos EUA, pelas eleições de meio de mandato nos EUA e pelo aumento das preocupações com os riscos relacionados à IA e à computação quântica. Este artigo resume as ações com maior valor de mercado no mesmo ano e as variações anuais das criptomoedas de projetos nacionais.",
    "lead_pt": "Mercado de criptomoedas em 2026 O mercado de criptomoedas em 2026 foi fortemente influenciado pelos acontecimentos nos Estados Unidos, como o ataque ao Irã pelos EUA e Israel, a rejeição da votação para a deliberação do Projeto de Lei Clarity no Senado dos EUA e a derrota do Partido Republicano nas eleições de meio de mandato dos EUA.",
-   "roundup": false,
    "explain_pt": "Um artigo listou as 20 criptomoedas com maior valor de mercado e os tokens criados no Japão, mostrando como cada uma mudou de preço em 2026. O texto explica que o mercado foi afetado por eventos nos EUA, como a rejeição da votação para iniciar o Projeto de Lei Clarity no Senado, as eleições de meio de mandato e preocupações com IA e computação quântica.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -304,9 +323,9 @@
    "title_pt": "Previsão de que o preço do Bitcoin em 2027 ficará entre US$ 60 mil e US$ 90 mil = CoinShares",
    "summary_pt": "A CoinShares divulgou seu relatório de perspectivas do mercado de criptomoedas para 2027. O relatório apresenta opiniões sobre a previsão de preço do Bitcoin, os retornos que a tokenização de ativos oferece aos investidores e o Projeto de Lei Clarity, entre outros tópicos.",
    "lead_pt": "O ponto principal deste artigo é que o aumento da taxa de juros do Fed e a inflação são esperados como fatores de peso, e acredita-se que será difícil aprovar o Projeto de Lei Clarity em 2027. Perspectivas para o mercado de criptomoedas em 2027. A CoinShares, uma empresa de gestão de criptoativos (criptomoedas), publicou um relatório em 2 de dezembro com suas perspectivas para 2027.",
-   "roundup": false,
    "explain_pt": "A CoinShares publicou um relatório dizendo que espera o preço do Bitcoin ficar entre US$ 60 mil e US$ 90 mil em 2027. Ela aponta que o aumento da taxa de juros do Fed e a inflação devem pesar, e que a aprovação do Projeto de Lei Clarity será difícil naquele ano.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1077,25 +1096,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "24f111472694",
-   "url": "https://www.btc-echo.de/news/neue-bitcoin-adressen-sollen-vor-quantenangriffen-schuetzen-243155/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-29T08:08:47Z",
-   "title_orig": "Neue Bitcoin-Adressen sollen vor Quantenangriffen schützen",
-   "summary_orig": "Ein neuer Adresstyp soll Bitcoin vor potenziellen Quantenangriffen schützen. Ein Entwickler hat nun erste Tests für Hardware-Wallets durchgeführt.",
-   "lead_orig": "",
-   "title_pt": "Novos endereços de Bitcoin devem proteger contra ataques quânticos",
-   "summary_pt": "Um novo tipo de endereço deve proteger o Bitcoin de possíveis ataques quânticos. Um desenvolvedor já realizou os primeiros testes em carteiras de hardware.",
-   "lead_pt": null,
-   "explain_pt": "Um desenvolvedor criou um novo tipo de endereço para Bitcoin e já fez os primeiros testes em carteiras de hardware, visando proteger a rede de possíveis ataques de computadores quânticos.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "19bd526d3f32",
