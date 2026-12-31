@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T23:01:22.778105Z",
+ "updated_at": "2026-12-31T00:01:17.539035Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2b55910352f6",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-30T23:26:58Z",
+   "title_orig": "US agencies name cryptographic algorithms at risk from AI advances",
+   "summary_orig": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "lead_orig": "",
+   "title_pt": "Agências dos EUA apontam algoritmos criptográficos em risco devido aos avanços da IA",
+   "summary_pt": "Cinco agências pediram uma migração mais rápida para se afastar da criptografia vulnerável após descobertas matemáticas feitas por laboratórios de IA.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Cinco agências dos EUA alertaram que alguns algoritmos de criptografia podem ficar vulneráveis por causa dos avanços da inteligência artificial. Elas pediram que as instituições migrem rapidamente para métodos de segurança mais fortes. Isso importa porque, se os algoritmos forem quebrados, informações protegidas podem ser expostas.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -41,7 +60,7 @@
    "title_pt": "Trump assina lei que proíbe apostas de guerra e morte em mercados de previsão dos EUA: relatório",
    "summary_pt": "Apostas lucrativas na Polymarket antes de possíveis ataques militares dos EUA a Cuba reacenderam preocupações sobre uso de informações privilegiadas, destacando os limites da nova lei.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
@@ -78,9 +97,9 @@
    "title_pt": "'Rough consensus' à vista enquanto desenvolvedores de Bitcoin atualizam proposta inicial de upgrade quântico Waystone",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "\"Rough consensus\" significa um acordo informal entre os desenvolvedores. Eles estão atualizando a proposta Waystone, que visa tornar o Bitcoin resistente a computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -756,25 +775,6 @@
    "summary_pt": "A Morgan Stanley, a BlackRock e a Bitwise lançaram novos fundos de criptomoedas este ano. Enquanto isso, é praticamente certo que os ETFs de Bitcoin à vista registrarão seu primeiro ano de saídas líquidas.",
    "lead_pt": null,
    "explain_pt": "Morgan Stanley, BlackRock e Bitwise lançaram novos fundos de criptomoedas em 2026, e os ETFs de Bitcoin à vista devem registrar seu primeiro ano com mais dinheiro saindo do que entrando.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "e79b50a7f91d",
-   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T11:00:00Z",
-   "title_orig": "Three ways crypto could deepen its ties with Wall Street in 2027",
-   "summary_orig": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-   "lead_orig": "",
-   "title_pt": "Três maneiras pelas quais as criptomoedas podem estreitar seus laços com Wall Street em 2027",
-   "summary_pt": "Ativos financeiros tokenizados, investimentos institucionais em Bitcoin e mercados de previsão emergindo como novas ferramentas de dados financeiros são algumas das tendências das criptomoedas que podem moldar a adoção do setor em 2027.",
-   "lead_pt": null,
-   "explain_pt": "Especialistas apontam que, em 2027, ativos financeiros tokenizados, investimentos institucionais em Bitcoin e mercados de previsão podem ser ferramentas que ajudem a criptomoeda a se integrar mais à Wall Street.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
