@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T07:01:27.748707Z",
+ "updated_at": "2026-12-31T08:01:22.473905Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -12,6 +12,24 @@
  ],
  "items": [
   {
+   "id": "b8e2afe90438",
+   "url": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2026-12-31T07:04:15Z",
+   "title_orig": "Hat Bitcoin seinen Bärenmarktboden bereits gefunden?",
+   "summary_orig": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin já encontrou o fundo do mercado em baixa?",
+   "summary_pt": "A última vez que houve tantos contratos futuros de Bitcoin em aberto foi em outubro de 2025. Enquanto isso, o Federal Reserve dos EUA sinaliza novos aumentos nas taxas de juros.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
    "id": "043a2bf5f6f7",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -21,8 +39,8 @@
    "title_orig": "Here’s what happened in crypto today",
    "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "lead_orig": "",
-   "title_pt": null,
-   "summary_pt": null,
+   "title_pt": "Veja o que aconteceu hoje no mundo das criptomoedas",
+   "summary_pt": "Precisa saber o que aconteceu no mundo das criptomoedas hoje? Confira as últimas notícias sobre as tendências e os eventos diários que afetam o preço do Bitcoin, a blockchain, as DeFi, a Web3 e a regulamentação das criptomoedas.",
    "lead_pt": null,
    "roundup": true,
    "category": "regulamentacao",
@@ -60,9 +78,9 @@
    "title_pt": "Perspectivas do mercado de criptomoedas para 2027 da Delphi Digital: o Bitcoin será prejudicado pelos riscos relacionados à computação quântica e à inteligência artificial",
    "summary_pt": "A Delphi Digital faz uma previsão do mercado de criptomoedas para 2027. A análise indica que os tokens se polarizarão entre \"dinheiro\" e \"fluxo de caixa\", e que os riscos quânticos e de IA pesarão sobre o BTC.",
    "lead_pt": "Os pontos principais deste artigo são: A criptomoeda é polarizada em \"dinheiro\" ou \"fluxo de caixa\". São analisadas as opiniões e tendências, como a tokenização de ações e os pagamentos por meio de agentes de IA. É feita uma previsão multifacetada do mercado em 2027. A Delphi Digital, uma empresa de pesquisa de criptomoedas (moedas virtuais), publicou um relatório em dezembro de 2026 com uma perspectiva do mercado de criptomoedas em 2027.",
-   "roundup": false,
    "explain_pt": "A Delphi Digital, empresa de pesquisa de cripto, publicou um relatório em dezembro de 2026 com previsões para 2027. Ela diz que os tokens vão se dividir entre \"dinheiro\" (uso como moeda) e \"fluxo de caixa\" (gerar renda). Também alerta que o Bitcoin pode ser prejudicado por riscos ligados à computação quântica (máquinas muito poderosas que podem quebrar proteções) e à inteligência artificial.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1064,24 +1082,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "272c0658a9dc",
-   "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-fed-protokoll-kommt-die-naechste-zinserhoehung-im-januar-243198/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-30T06:56:32Z",
-   "title_orig": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
-   "summary_orig": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort.",
-   "lead_orig": "",
-   "title_pt": "Bitcoin antes da ata do Fed: o próximo aumento da taxa de juros será em janeiro?",
-   "summary_pt": "Enquanto o Zcash registra um crescimento de dois dígitos, o Bitcoin corre o risco de encerrar o ano com um desempenho historicamente fraco. O Fed se manifestará novamente esta noite.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "b17952f78a2c",
