@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:41:10.801307Z",
+ "updated_at": "2026-12-31T04:01:15.013562Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Apenas 10 a 15% em Bitcoin? É assim que Benjamin Cowen investiria",
    "summary_pt": "O analista de criptomoedas Benjamin Cowen investe muito mais dinheiro em ações do que em criptomoedas. Qual deve ser a porcentagem do Bitcoin no portfólio?",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
