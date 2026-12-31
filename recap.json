@@ -1,6 +1,49 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "intro": "O dia foi marcado por decisões regulatórias na Rússia e nos EUA, perdas de milhões na Coinbase e quedas no preço do Bitcoin.",
+   "items": [
+    {
+     "text": "Putin assinou lei que torna ilegal a mineração de criptomoedas na Rússia, com pena de até cinco anos de prisão a partir de janeiro.",
+     "id": "eafcdddc9eb6",
+     "url": "https://www.btc-echo.de/news/putin-unterschreibt-mining-gesetz-ab-januar-drohen-bis-zu-fuenf-jahre-haft-243193/",
+     "title": "Putin assina Lei de Mineração: a partir de janeiro, até cinco anos de prisão",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "A Coinbase informou que perdeu 87,5 milhões de dólares em um ataque no dia de Natal, causado por depósitos falsos.",
+     "id": "145dffe095fc",
+     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Coinbase confirma perda de US$ 87,5 milhões por exploração no Dia de Natal",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A 21Shares decidiu encerrar os ETFs de Dogecoin, Ether e Solana nos EUA, reduzindo sua linha de produtos.",
+     "id": "7f21128e0d32",
+     "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+     "title": "21Shares encerra ETFs de dogecoin, ether e SOL ao reduzir sua linha nos EUA",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "O preço do Bitcoin subiu e chegou perto de 49 mil dólares enquanto o mercado aguardava as atas da reunião do Fed.",
+     "id": "01c84bae1b45",
+     "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O preço do Bitcoin testa US$ 49 mil enquanto os mercados se preparam para as atas do Fed",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Desenvolvedores do Zcash anunciaram atualização para proteger pagamentos privados contra ataques de computadores quânticos, prevista para janeiro.",
+     "id": "29a790c48e69",
+     "url": "https://www.btc-echo.de/news/zcash-ruestet-sich-gegen-quantencomputer-diese-neuerung-kommt-schon-im-januar-243206/",
+     "title": "O Zcash está se preparando para os computadores quânticos: essa novidade chega já em janeiro",
+     "source": "BTC-ECHO"
+    }
+   ],
+   "count": 56,
+   "generated_at": "2026-12-31T03:01:54+00:00"
+  },
+  {
    "date": "2026-12-29",
    "intro": "O dia foi marcado por alertas regulatórios e movimentos de grandes fundos, além de novidades sobre segurança quântica e um novo cartão de crédito que devolve Bitcoin.",
    "items": [
@@ -285,49 +328,6 @@
    ],
    "count": 49,
    "generated_at": "2026-12-25T03:01:16+00:00"
-  },
-  {
-   "date": "2026-12-23",
-   "intro": "O dia foi marcado por notícias sobre a ameaça quântica a criptomoedas, com a Anthropic elogiando a segurança da Zcash e impulsionando o Bitcoin, além de movimentações de grandes players como Remix Point, Stripe e Trump Media.",
-   "items": [
-    {
-     "text": "A Remix Point comprou 8,09 BTC gastando 60 milhões de ienes, dentro de um limite de 500 milhões de ienes.",
-     "id": "ea547a116898",
-     "url": "https://coinpost.jp/?p=753317",
-     "title": "Remix Point compra mais 8,09 BTC por 60 milhões de ienes",
-     "source": "CoinPost"
-    },
-    {
-     "text": "Deputados dos EUA enviaram carta ao setor financeiro, incluindo cripto, pedindo medidas imediatas contra riscos de computação quântica.",
-     "id": "7bef41de87a9",
-     "url": "https://coinpost.jp/?p=753204",
-     "title": "\"Uma tarefa urgente que não admite falhas\": grupo bipartidário da Câmara dos Representantes dos EUA pede que o setor financeiro, incluindo o de criptomoedas, comece imediatamente a implementar medidas de proteção contra a computação quântica",
-     "source": "CoinPost"
-    },
-    {
-     "text": "O Bitcoin subiu cerca de 4 % e chegou a US$ 49 mil depois que a IA Anthropic elogiou a segurança da Zcash contra ataques quânticos.",
-     "id": "d7d9c2452454",
-     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-4-e-bate-us-49-mil-apos-anthropic-dar-boas-noticias-sobre-ameaca-quantica/",
-     "title": "Bitcoin hoje: BTC sobe 4% e bate US$ 49 mil após Anthropic dar boas notícias sobre ameaça quântica",
-     "source": "Portal do Bitcoin"
-    },
-    {
-     "text": "A Zcash bateu o Bitcoin na última alta do mercado, destacando sua tecnologia de privacidade.",
-     "id": "bb5db466255a",
-     "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-     "title": "O Zcash superou o Bitcoin na última recuperação das criptomoedas. Mas essa é apenas metade da história.",
-     "source": "CoinDesk"
-    },
-    {
-     "text": "A Stripe recebeu aprovação final da OCC para que sua subsidiária Bridge opere um banco fiduciário e lançou serviço de armazenamento de dados de clientes.",
-     "id": "ed477e6d4d57",
-     "url": "https://coinpost.jp/?p=753313",
-     "title": "A Stripe, gigante de pagamentos, recebe aprovação final para operar um banco fiduciário na Bridge, sua subsidiária. Também anuncia serviço de armazenamento de informações de clientes.",
-     "source": "CoinPost"
-    }
-   ],
-   "count": 66,
-   "generated_at": "2026-12-24T03:01:55+00:00"
   }
  ]
 }
