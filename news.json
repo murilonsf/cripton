@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T11:01:21.610963Z",
+ "updated_at": "2026-12-31T12:01:15.375939Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2a4cab645ed0",
+   "url": "https://livecoins.com.br/brasil-quer-ampliar-cerco-no-mercosul-para-rastrear-custodiar-e-confiscar-criptomoedas-do-crime/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-31T11:34:52Z",
+   "title_orig": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
+   "summary_orig": "Prioridade do governo para o próximo biênio busca identificar, custodiar e viabilizar o perdimento de criptomoedas em ações transnacionais",
+   "lead_orig": "O Brasil definiu a identificação, o rastreamento, a custódia e o confisco de criptomoedas como prioridades na cooperação jurídica do Mercosul para o próximo biênio. A diretriz consta no Relatório de Gestão Parcial de 2026 que o Ministério da Justiça e Segurança Pública (MJSP), por meio da Secretaria Nacional de Justiça (Senajus), divulgou na segunda-feira (28).",
+   "title_pt": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
+   "summary_pt": "Prioridade do governo para o próximo biênio busca identificar, custodiar e viabilizar o perdimento de criptomoedas em ações transnacionais",
+   "lead_pt": "O Brasil definiu a identificação, o rastreamento, a custódia e o confisco de criptomoedas como prioridades na cooperação jurídica do Mercosul para o próximo biênio. A diretriz consta no Relatório de Gestão Parcial de 2026 que o Ministério da Justiça e Segurança Pública (MJSP), por meio da Secretaria Nacional de Justiça (Senajus), divulgou na segunda-feira (28).",
+   "roundup": false,
+   "explain_pt": "O Ministério da Justiça e Segurança Pública, através da Senajus, incluiu no relatório de 2026 a identificação, o rastreamento, a custódia e o confisco de criptomoedas como metas da cooperação jurídica do Mercosul para os próximos dois anos.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "de35e739f08c",
    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "Os endereços ativos de Bitcoin caem 11% em uma semana, atingindo o nível mais baixo desde 2019",
    "summary_pt": "As taxas de transação de Bitcoin caíram para o nível mais baixo desde janeiro de 2020, mesmo com o aumento de 37% no número de transações diárias durante a semana de Natal.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O número de endereços ativos de Bitcoin caiu 11% em uma semana, chegando ao menor nível desde 2019. Mesmo assim, as taxas pagas para confirmar transações ficaram no menor patamar desde janeiro de 2020, enquanto as transações diárias subiram 37% na semana de Natal.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +62,8 @@
    "title_pt": "Imposto sobre o Bitcoin a partir de 2027: a data-limite ainda vai mudar?",
    "summary_pt": "A partir de amanhã, entra em vigor a data-limite prevista no projeto de lei para a eliminação do período de retenção do Bitcoin, mas nada foi decidido. Frank Schäffler explica onde a lei ainda pode fracassar e por que ele considera a data-limite juridicamente...",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -298,15 +317,15 @@
    "country": "jp",
    "lang": "ja",
    "published": "2026-12-31T01:50:33Z",
-   "title_orig": "米政府が早期移行すべき暗号技術を明示、ビットコインや銀行が使う方式も該当",
+   "title_orig": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に ビットコインの方式も早期移行対象",
    "summary_orig": "米国家安全保障局（NSA）など5機関が31日、早期移行すべき暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入る。銀行も使うP-256は、使用期限が8年早まり2027年末となった。",
    "lead_orig": "この記事のポイント米5機関、旧式署名など3種類は即時対策を要請銀行も使うP-256、期限を8年早め2027年末に早期移行の対象を特定米国家安全保障局（NSA）や米国立標準技術研究所（NIST）など米政府の5機関は日本時間31日、量子コンピュータでも破られにくい「ポスト量子暗号（PQC）」への移行を急ぐべき暗号技術を、共同声明で具体的…",
-   "title_pt": "O governo dos EUA indica claramente as tecnologias de criptografia que devem ser adotadas antecipadamente, incluindo o Bitcoin e os métodos usados pelos bancos",
+   "title_pt": "O governo dos EUA e os bancos antecipam em 8 anos o prazo para a tecnologia de criptografia, para o final de 2027. O método do Bitcoin também será alvo de uma transição antecipada.",
    "summary_pt": "No dia 31, cinco agências, incluindo a Agência de Segurança Nacional dos Estados Unidos (NSA), indicaram quatro tipos de tecnologias de criptografia que devem ser substituídas antecipadamente. Os métodos de assinatura do Bitcoin e do Ethereum também estão incluídos, embora não tenham sido mencionados explicitamente. O prazo de uso do P-256, que também é utilizado pelos bancos, foi antecipado em 8 anos, passando para o final de 2027.",
    "lead_pt": "O ponto principal deste artigo é que cinco agências dos EUA, incluindo o P-256, que também é usado por bancos, e três tipos de assinaturas obsoletas, exigem medidas imediatas. A Agência de Segurança Nacional dos EUA (NSA) e o Instituto Nacional de Padrões e Tecnologia dos EUA (NIST), entre outras cinco agências do governo dos EUA, especificaram em uma declaração conjunta, no dia 31, horário do Japão, as tecnologias de criptografia que devem ser rapidamente substituídas pela \"criptografia pós-quântica (PQC)\", que é difícil de ser decifrada mesmo por computadores quânticos...",
-   "explain_pt": "Cinco agências do governo dos EUA, entre elas a NSA e o NIST, divulgaram que quatro tipos de criptografia precisam ser trocados logo por versões pós‑quânticas, que são difíceis de quebrar mesmo com computadores quânticos. Eles apontaram que os métodos de assinatura usados no Bitcoin e no Ethereum também entram nessa lista, assim como os usados por bancos e serviços da web.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_pt": "Cinco agências dos EUA, entre elas a NSA e o NIST, anunciaram que quatro tecnologias de criptografia, inclusive o padrão P‑256 usado por bancos, devem ser substituídas já em 2027 por criptografia pós‑quântica, que resiste a computadores quânticos. Os métodos de assinatura do Bitcoin e do Ethereum também estão na lista de substituição antecipada.",
+   "explain_v": 4,
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -1119,25 +1138,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "76e0b5dbaea3",
-   "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T05:47:16Z",
-   "title_orig": "Here's how bitcoin and XRP bear markets keep getting deeper",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Veja como os mercados de baixa do Bitcoin e do XRP continuam se aprofundando",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "Os preços do Bitcoin e do XRP continuam caindo, aprofundando os mercados de baixa (períodos de queda prolongada). A tendência é que as perdas se tornem maiores ao longo do tempo.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
