@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:01:09.538419Z",
+ "updated_at": "2026-12-31T20:12:57.209065Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,9 @@
    "title_pt": "Fora das criptomoedas, dentro da IA: por que as empresas de tesouraria trocaram tokens por data centers",
    "summary_pt": "Em 2026, empresas de tesouraria de criptomoedas e mineradores de Bitcoin venderam bilhões de dólares em tokens para investir na IA. Veja por que eles fizeram isso e como está indo a aposta até agora.",
    "lead_pt": null,
-   "explain_fail": 2,
    "roundup": false,
+   "explain_pt": "Empresas que administram fundos de criptomoedas e mineradoras de Bitcoin venderam bilhões de dólares em tokens para comprar data centers, que são os lugares onde os servidores de inteligência artificial ficam. Elas fizeram isso porque acreditam que a IA vai gerar mais retorno que os cripto‑ativos nos próximos anos. A aposta já está em andamento, mas ainda depende dos resultados dos projetos de IA.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
