@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:01:15.375939Z",
+ "updated_at": "2026-12-31T12:13:12.769846Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
    "summary_pt": "Prioridade do governo para o próximo biênio busca identificar, custodiar e viabilizar o perdimento de criptomoedas em ações transnacionais",
    "lead_pt": "O Brasil definiu a identificação, o rastreamento, a custódia e o confisco de criptomoedas como prioridades na cooperação jurídica do Mercosul para o próximo biênio. A diretriz consta no Relatório de Gestão Parcial de 2026 que o Ministério da Justiça e Segurança Pública (MJSP), por meio da Secretaria Nacional de Justiça (Senajus), divulgou na segunda-feira (28).",
-   "roundup": false,
    "explain_pt": "O Ministério da Justiça e Segurança Pública, através da Senajus, incluiu no relatório de 2026 a identificação, o rastreamento, a custódia e o confisco de criptomoedas como metas da cooperação jurídica do Mercosul para os próximos dois anos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -62,7 +62,7 @@
    "title_pt": "Imposto sobre o Bitcoin a partir de 2027: a data-limite ainda vai mudar?",
    "summary_pt": "A partir de amanhã, entra em vigor a data-limite prevista no projeto de lei para a eliminação do período de retenção do Bitcoin, mas nada foi decidido. Frank Schäffler explica onde a lei ainda pode fracassar e por que ele considera a data-limite juridicamente...",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": "BTC"
@@ -323,9 +323,9 @@
    "title_pt": "O governo dos EUA e os bancos antecipam em 8 anos o prazo para a tecnologia de criptografia, para o final de 2027. O método do Bitcoin também será alvo de uma transição antecipada.",
    "summary_pt": "No dia 31, cinco agências, incluindo a Agência de Segurança Nacional dos Estados Unidos (NSA), indicaram quatro tipos de tecnologias de criptografia que devem ser substituídas antecipadamente. Os métodos de assinatura do Bitcoin e do Ethereum também estão incluídos, embora não tenham sido mencionados explicitamente. O prazo de uso do P-256, que também é utilizado pelos bancos, foi antecipado em 8 anos, passando para o final de 2027.",
    "lead_pt": "O ponto principal deste artigo é que cinco agências dos EUA, incluindo o P-256, que também é usado por bancos, e três tipos de assinaturas obsoletas, exigem medidas imediatas. A Agência de Segurança Nacional dos EUA (NSA) e o Instituto Nacional de Padrões e Tecnologia dos EUA (NIST), entre outras cinco agências do governo dos EUA, especificaram em uma declaração conjunta, no dia 31, horário do Japão, as tecnologias de criptografia que devem ser rapidamente substituídas pela \"criptografia pós-quântica (PQC)\", que é difícil de ser decifrada mesmo por computadores quânticos...",
-   "roundup": false,
    "explain_pt": "Cinco agências dos EUA, entre elas a NSA e o NIST, anunciaram que quatro tecnologias de criptografia, inclusive o padrão P‑256 usado por bancos, devem ser substituídas já em 2027 por criptografia pós‑quântica, que resiste a computadores quânticos. Os métodos de assinatura do Bitcoin e do Ethereum também estão na lista de substituição antecipada.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": "BTC"
   },
