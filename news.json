@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T19:01:39.357394Z",
+ "updated_at": "2026-12-31T20:01:09.538419Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Fora das criptomoedas, dentro da IA: por que as empresas de tesouraria trocaram tokens por data centers",
    "summary_pt": "Em 2026, empresas de tesouraria de criptomoedas e mineradores de Bitcoin venderam bilhões de dólares em tokens para investir na IA. Veja por que eles fizeram isso e como está indo a aposta até agora.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -42,9 +42,9 @@
    "title_pt": "Resoluções de Ano-Novo das criptomoedas: o que os líderes do setor querem ver em 2027",
    "summary_pt": "Desde tornar as stablecoins parte da vida cotidiana até preparar as blockchains para a computação quântica, os executivos do setor de criptomoedas compartilham suas prioridades para o próximo ano.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Executivos do setor de cripto disseram que querem que as stablecoins (moedas digitais que acompanham o valor de uma moeda comum, como o dólar) sejam usadas no dia a dia. Também planejam preparar as blockchains para a computação quântica, que são computadores muito potentes que podem ameaçar a segurança atual.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -61,9 +61,9 @@
    "title_pt": "Falências, azar e contratempos: assim foi 2023 para o Bitcoin e companhia.",
    "summary_pt": "Até mesmo os investidores mais experientes em Bitcoin precisaram de nervos de aço este ano. Estes foram os pontos altos e baixos do mercado de criptomoedas em 2026.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Em 2026, o mercado de Bitcoin e cripto passou por altos e baixos intensos, exigindo nervos de aço dos investidores mais experientes. Houve momentos de grande valorização e também quedas bruscas, marcando um ano volátil para o setor.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -137,9 +137,9 @@
    "title_pt": "\"Massacre do dia de Ano-Novo\": o mercado de títulos entra em colapso, afetando o Bitcoin, enquanto Trump aprova tarifas sobre o cobre e considera ataques ao Irã",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O \"massacre do dia de Ano‑Novo\" indica que o mercado de títulos (onde se negociam dívidas) despencou, arrastando o preço do Bitcoin. O presidente dos EUA, Donald Trump, aprovou tarifas sobre o cobre e está pensando em ataques ao Irã.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -156,9 +156,9 @@
    "title_pt": "Criptomoedas para consultores: as criptomoedas estão prestes a ficar chatas, e isso é bom",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O título fala que o mercado de criptomoedas (moedas digitais) vai ficar menos agitado, quase como se fosse algo rotineiro. Isso seria bom para quem dá orientação financeira, os consultores, porque um ambiente mais estável facilita o trabalho deles. Não há detalhes de quem disse isso ou quando acontecerá.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
