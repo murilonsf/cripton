@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T15:02:05.214204Z",
+ "updated_at": "2026-12-31T16:01:17.296971Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "2dfafcf2f12a",
+   "url": "https://livecoins.com.br/bitcoin-derrete-43-em-2026-apaga-us-783-bilhoes-e-vive-primeiro-ano-de-fuga-nos-etfs/",
+   "source": "Livecoins",
+   "country": "br",
+   "lang": "pt",
+   "published": "2026-12-31T15:59:21Z",
+   "title_orig": "Bitcoin derrete 43% em 2026, apaga US$ 783 bilhões e vive primeiro ano de fuga nos ETFs",
+   "summary_orig": "Criptomoeda saiu de US$ 87,5 mil em janeiro para US$ 50,4 mil nesta quinta-feira (31) sob pressão de juros altos e tombo no quarto trimestre",
+   "lead_orig": "O Bitcoin (BTC) encerra 2026 no vermelho e acumula queda anual de 43,17% segundo dados do CoinMarketCap nesta quinta-feira (31), com a cotação em US$ 50.424,64. Nos registros históricos da plataforma entre 1º de janeiro e 30 de dezembro, a moeda digital recuou de US$ 87.508,05 para US$ 48.033,08, uma baixa de 45,11% que reflete horários e pontos de referência distintos em relação ao retrato do último dia do ano.",
+   "title_pt": "Bitcoin derrete 43% em 2026, apaga US$ 783 bilhões e vive primeiro ano de fuga nos ETFs",
+   "summary_pt": "Criptomoeda saiu de US$ 87,5 mil em janeiro para US$ 50,4 mil nesta quinta-feira (31) sob pressão de juros altos e tombo no quarto trimestre",
+   "lead_pt": "O Bitcoin (BTC) encerra 2026 no vermelho e acumula queda anual de 43,17% segundo dados do CoinMarketCap nesta quinta-feira (31), com a cotação em US$ 50.424,64. Nos registros históricos da plataforma entre 1º de janeiro e 30 de dezembro, a moeda digital recuou de US$ 87.508,05 para US$ 48.033,08, uma baixa de 45,11% que reflete horários e pontos de referência distintos em relação ao retrato do último dia do ano.",
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin caiu de cerca de US$ 87,5 mil em janeiro para US$ 50,4 mil em 31 de dezembro, uma queda anual de 43 % segundo o CoinMarketCap. Essa queda reflete a pressão de juros altos e a queda no último trimestre.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "c77cce810e42",
+   "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-31T15:00:00Z",
+   "title_orig": "Crypto's center of gravity moves to New York",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "O centro de gravidade das criptomoedas se desloca para Nova York",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O foco das discussões sobre criptomoedas está mudando para Nova York, indicando que autoridades e empresas da cidade estão se tornando mais influentes no setor.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "208917fd999e",
    "url": "https://portaldobitcoin.uol.com.br/chefe-de-ia-da-meta-se-desculpa-apos-chamar-humanos-de-estupidos-em-audio-vazado/",
@@ -24,9 +62,9 @@
    "title_pt": "Chefe de IA da Meta se desculpa após chamar humanos de “estúpidos” em áudio vazado",
    "summary_pt": "Alexandr Wang chamou os humanos de “tão estúpidos” e descreveu um futuro em que a IA substitui empreendedores",
    "lead_pt": "O diretor de IA da Meta , Alexandr Wang, pediu desculpas após um áudio vazado revelar suas declarações a uma sala cheia de fundadores de startups de que a inteligência artificial acabaria sendo melhor em ganhar dinheiro do que qualquer um deles. “Os humanos são tão estúpidos.",
-   "roundup": false,
    "explain_pt": "Alexandr Wang, diretor de IA da Meta, pediu desculpas depois que um áudio vazado mostrou que ele chamou os humanos de “tão estúpidos” e disse que a IA vai ganhar dinheiro melhor que eles.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -60,9 +98,9 @@
    "title_pt": "O Ethereum supera a Solana após 25 meses: o que realmente está por trás da mudança",
    "summary_pt": "Pela primeira vez em mais de dois anos, o Ethereum ultrapassa a Solana no trading em DEXs. Por que isso tem menos a ver com o Ethereum do que parece.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Pela primeira vez em mais de dois anos, o Ethereum passou a ter mais negociações que a Solana em exchanges descentralizadas (DEXs).",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -79,8 +117,8 @@
    "title_pt": "Bola de cristal das criptomoedas para 2027: o Congresso alguma vez aprovará a Lei Clarity?",
    "summary_pt": "Especialistas afirmam que um projeto de lei sobre a estrutura do mercado de criptomoedas ainda pode ser aprovado em um Congresso controlado pelos democratas, mas terá que começar do zero.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -97,7 +135,7 @@
    "title_pt": "O preço do XRP está prestes a mudar? Esta baleia está retirando milhões da Binance",
    "summary_pt": "Uma baleia retira 1,5 milhão de XRP da Binance, mas seu maior investimento é outro. O que isso significa para o preço do XRP.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "XRP"
@@ -340,9 +378,9 @@
    "title_pt": "Perspectivas do mercado de criptomoedas para 2027 da Delphi Digital: o Bitcoin será prejudicado pelos riscos quânticos e da IA",
    "summary_pt": "A Delphi Digital faz uma previsão do mercado de criptomoedas para 2027. A análise indica que os tokens se polarizarão entre \"dinheiro\" e \"fluxo de caixa\", e acredita-se que o BTC será prejudicado pelos riscos quânticos e de IA.",
    "lead_pt": "O ponto principal deste artigo é que as criptomoedas estão se polarizando entre \"dinheiro\" e \"fluxo de caixa\". Analisa tendências como a tokenização de ações e pagamentos por agentes de IA. Faz uma previsão multifacetada do mercado em 2027. A Delphi Digital, uma empresa de pesquisa de criptomoedas (moedas virtuais), publicou um relatório em dezembro de 2026 com uma perspectiva do mercado de criptomoedas para 2027.",
-   "roundup": false,
    "explain_pt": "A Delphi Digital publicou um relatório que prevê o mercado de criptomoedas para 2027. Ela diz que os tokens vão se dividir entre \"dinheiro\" e \"fluxo de caixa\" e que o Bitcoin pode ser prejudicado por riscos de computadores quânticos e de inteligência artificial.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1088,44 +1126,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "197e0d3f343e",
-   "url": "https://livecoins.com.br/ex-jogador-do-avai-ve-negocio-melar-no-uruguai-porque-clube-quis-pagar-com-criptomoedas/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-30T11:29:06Z",
-   "title_orig": "Ex-jogador do Avaí vê negócio melar no Uruguai porque clube quis pagar com criptomoedas",
-   "summary_orig": "Universidad Central da Venezuela aceitou quitar cláusula de US$ 70 mil pelo argentino Nicolás Cabral, mas oferta em criptomoedas fez o Wanderers recuar",
-   "lead_orig": "A transferência do defensor argentino Nicolás Cabral, ex-jogador do Avaí em 2026, fracassou no mercado da bola sul-americano depois que o clube interessado propôs pagar a multa rescisória em criptomoedas .",
-   "title_pt": "Ex-jogador do Avaí vê negócio melar no Uruguai porque clube quis pagar com criptomoedas",
-   "summary_pt": "Universidad Central da Venezuela aceitou quitar cláusula de US$ 70 mil pelo argentino Nicolás Cabral, mas oferta em criptomoedas fez o Wanderers recuar",
-   "lead_pt": "A transferência do defensor argentino Nicolás Cabral, ex-jogador do Avaí em 2026, fracassou no mercado da bola sul-americano depois que o clube interessado propôs pagar a multa rescisória em criptomoedas .",
-   "explain_pt": "O clube uruguaio queria pagar a multa de US$ 70 mil ao defensor argentino Nicolás Cabral em criptomoedas, mas a proposta fez o Wanderers recuar e a transferência não aconteceu.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "db3c7c35f62f",
-   "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T11:01:03Z",
-   "title_orig": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-   "summary_orig": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
-   "lead_orig": "",
-   "title_pt": "O ano de 2026 nos ETFs de criptomoedas: Wall Street abriu mais portas enquanto os investidores se dirigiam às saídas",
-   "summary_pt": "A Morgan Stanley, a BlackRock e a Bitwise lançaram novos fundos de criptomoedas este ano. Enquanto isso, é praticamente certo que os ETFs de Bitcoin à vista registrarão seu primeiro ano de saídas líquidas.",
-   "lead_pt": null,
-   "explain_pt": "Morgan Stanley, BlackRock e Bitwise lançaram novos fundos de criptomoedas em 2026, e os ETFs de Bitcoin à vista devem registrar seu primeiro ano com mais dinheiro saindo do que entrando.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
    "coin": null
   }
  ]
