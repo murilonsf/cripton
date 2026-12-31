@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:01:22.587711Z",
+ "updated_at": "2026-12-31T10:01:24.399027Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "94% de aprovação: a Starknet quer contar com os mineradores de Bitcoin no futuro",
    "summary_pt": "A preocupação com os computadores quânticos está por trás da reformulação da Starknet. A nova Mainnet deve ser lançada já no primeiro trimestre de 2027.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Starknet anunciou que vai adaptar sua rede para usar o poder de mineração do Bitcoin. A mudança foi motivada pelo medo de que computadores quânticos quebrem a segurança atual. A nova versão oficial da rede (mainnet) deve ser lançada no primeiro trimestre de 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,9 +43,9 @@
    "title_pt": "ETFs de Bitcoin atraem US$ 53 milhões em entradas no penúltimo dia de negociação de 2026",
    "summary_pt": "Os ETFs de Bitcoin à vista dos EUA estão a caminho de registrar seu primeiro ano de saídas líquidas desde o lançamento em 2024, com os investidores retirando US$ 7,34 bilhões até agora neste ano.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Os fundos negociados em bolsa que acompanham o preço do Bitcoin receberam US$ 53 milhões no penúltimo dia de negociação de 2026. Apesar desse ingresso, os investidores já retiraram US$ 7,34 bilhões este ano, indicando que os ETFs podem ter seu primeiro período com saída líquida desde que começaram em 2024.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,9 +62,9 @@
    "title_pt": "Agências dos EUA, lideradas pela NSA, pedem uma atualização pós-quântica urgente, pois a criptografia mais antiga está sendo eliminada mais rapidamente",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Agências dos EUA, com a NSA na liderança, pediram uma atualização urgente para proteger dados contra computadores quânticos, já que a criptografia antiga está sendo desativada mais rápido.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,8 +81,8 @@
    "title_pt": "O Bitcoin encontrou seu fundo? O preço do BTC sobe acima de US$ 50 mil",
    "summary_pt": "A última vez que houve tantos contratos futuros de Bitcoin em aberto foi em outubro de 2025. Enquanto isso, o Federal Reserve dos EUA sinaliza novos aumentos nas taxas de juros.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
