@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:01:18.754455Z",
+ "updated_at": "2026-12-31T02:01:15.454230Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "a4cdf5250da5",
+   "url": "https://coinpost.jp/?p=754045",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2026-12-31T01:50:33Z",
+   "title_orig": "米政府が早期移行すべき暗号技術を明記、ビットコインや銀行が使う方式も該当",
+   "summary_orig": "米国家安全保障局（NSA）など5機関が31日、ポスト量子暗号への早期移行が必要な暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入り、銀行やWebサービスにも関係する。",
+   "lead_orig": "この記事のポイント米5機関、旧式署名など3種類は即時対策を要請銀行やWebで使うP-256も早期移行の対象早期移行の対象を特定米国家安全保障局（NSA）や米国立標準技術研究所（NIST）など米政府の5機関は日本時間31日、量子コンピュータでも破られにくい「ポスト量子暗号（PQC）」への移行を急ぐべき暗号技術を、共同声明で具体的に示し…",
+   "title_pt": "O governo dos EUA especifica as tecnologias de criptografia que devem ser adotadas antecipadamente, incluindo o Bitcoin e os métodos usados pelos bancos",
+   "summary_pt": "No dia 31, cinco agências, incluindo a Agência de Segurança Nacional dos Estados Unidos (NSA), apresentaram quatro tipos de tecnologias de criptografia que exigem uma transição antecipada para a criptografia pós-quântica. Os métodos de assinatura do Bitcoin e do Ethereum também estão incluídos, embora não sejam mencionados nominalmente, e também afetam bancos e serviços da Web.",
+   "lead_pt": "Pontos principais deste artigo Cinco agências dos EUA, incluindo assinaturas antigas, exigem medidas imediatas para três tipos de criptografia O P-256, usado em bancos e na Internet, também está sujeito a uma transição antecipada Identificação dos itens sujeitos à transição antecipada Em 31 de janeiro (horário do Japão), cinco agências do governo dos EUA, incluindo a Agência de Segurança Nacional (NSA) e o Instituto Nacional de Padrões e Tecnologia (NIST), emitiram uma declaração conjunta especificando as tecnologias de criptografia que devem ser rapidamente substituídas pela \"criptografia pós-quântica (PQC)\", que é difícil de ser decifrada mesmo por computadores quânticos...",
+   "roundup": false,
+   "explain_pt": "Cinco agências do governo dos EUA, entre elas a NSA e o NIST, divulgaram que quatro tipos de criptografia precisam ser trocados logo por versões pós‑quânticas, que resistem a computadores quânticos. Essa troca inclui os métodos de assinatura usados pelo Bitcoin e pelo Ethereum, ainda que não sejam citados pelo nome, e também afeta bancos e serviços da web.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": "BTC"
+  },
   {
    "id": "80cf013daec1",
    "url": "https://coinpost.jp/?p=750517",
@@ -24,9 +43,9 @@
    "title_pt": "BlackRock: em 2027, o foco estará nas empresas que usam IA, com dúvidas sobre o efeito de diversificação do Bitcoin e do ouro",
    "summary_pt": "A BlackRock divulgou suas perspectivas globais para 2027. A IA passou da fase de construção de infraestrutura para a fase de implementação e utilização, o que elevou a recomendação de investimento em ações dos EUA para \"sobreponderação\". Resumimos os três temas principais e as políticas para títulos e investimentos diversificados.",
    "lead_pt": "Pontos-chave deste artigo A BlackRock aumenta a alocação em ações dos EUA em sua previsão para 2027 A monetização de empresas que utilizam IA será o principal tema de 2027 Da construção de infraestrutura de IA à implementação e utilização A BlackRock, uma das maiores gestoras de ativos dos EUA, publicou em 1º de outubro seu \"Panorama Global para 2027 (2027 Global Outlook)\".",
-   "roundup": false,
    "explain_pt": "A BlackRock, gestora de investimentos dos EUA, publicou seu Panorama Global para 2027. Ela disse que a inteligência artificial (IA) já está sendo usada por empresas, então vai focar mais nelas. Também aumentou a recomendação de comprar ações americanas, mas ficou incerta sobre o quanto o Bitcoin e o ouro ajudam a diversificar a carteira.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -38,10 +57,10 @@
    "lang": "en",
    "published": "2026-12-30T23:26:58Z",
    "title_orig": "US agencies name cryptographic algorithms at risk from AI advances",
-   "summary_orig": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "summary_orig": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
    "lead_orig": "",
    "title_pt": "Agências dos EUA apontam algoritmos criptográficos em risco devido aos avanços da IA",
-   "summary_pt": "Cinco agências pediram uma migração mais rápida para se afastar da criptografia vulnerável após descobertas matemáticas feitas por laboratórios de IA.",
+   "summary_pt": "O professor de criptografia Matthew Green afirma que o alerta reforça a urgência da mudança planejada do Ethereum para assinaturas de validadores resistentes a computação quântica.",
    "lead_pt": null,
    "explain_pt": "Cinco agências dos EUA alertaram que alguns algoritmos de criptografia podem ficar vulneráveis por causa dos avanços da inteligência artificial. Elas pediram que as instituições migrem rapidamente para métodos de segurança mais fortes. Isso importa porque, se os algoritmos forem quebrados, informações protegidas podem ser expostas.",
    "explain_v": 4,
@@ -1119,25 +1138,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "cc98e5814b1f",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-29T21:36:03Z",
-   "title_orig": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "summary_orig": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-   "lead_orig": "",
-   "title_pt": "Hacker da Coinbase se preparou por 19 meses e roubou US$ 87 milhões, segundo analistas",
-   "summary_pt": "A empresa de análise BitOK rastreou 340 operações de teste e pelo menos 57 contas da Coinbase por trás do exploit do dia de Natal. A exchange não informou quanto perdeu.",
-   "lead_pt": null,
-   "explain_pt": "Um hacker passou 19 meses estudando a Coinbase e conseguiu roubar cerca de US$ 87 milhões. A empresa de análise BitOK identificou 340 testes e ao menos 57 contas da exchange ligadas ao ataque que aconteceu no Natal. A Coinbase ainda não revelou o valor exato que perdeu.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   }
  ]
 }
