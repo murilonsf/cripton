@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T04:01:15.013562Z",
+ "updated_at": "2026-12-31T05:01:15.614390Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,7 +24,7 @@
    "title_pt": "Apenas 10 a 15% em Bitcoin? É assim que Benjamin Cowen investiria",
    "summary_pt": "O analista de criptomoedas Benjamin Cowen investe muito mais dinheiro em ações do que em criptomoedas. Qual deve ser a porcentagem do Bitcoin no portfólio?",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -150,15 +150,15 @@
    "country": "us",
    "lang": "en",
    "published": "2026-12-30T23:26:58Z",
-   "title_orig": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title_orig": "NSA names cryptographic algorithms at risk from AI advances",
    "summary_orig": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
    "lead_orig": "",
-   "title_pt": "Agências dos EUA apontam algoritmos criptográficos em risco devido aos avanços da IA",
+   "title_pt": "A NSA aponta algoritmos criptográficos em risco devido aos avanços da IA",
    "summary_pt": "O professor de criptografia Matthew Green afirma que o alerta reforça a urgência da mudança planejada do Ethereum para assinaturas de validadores resistentes a computação quântica.",
    "lead_pt": null,
-   "explain_pt": "Cinco agências dos EUA alertaram que alguns algoritmos de criptografia podem ficar vulneráveis por causa dos avanços da inteligência artificial. Elas pediram que as instituições migrem rapidamente para métodos de segurança mais fortes. Isso importa porque, se os algoritmos forem quebrados, informações protegidas podem ser expostas.",
-   "explain_v": 4,
    "roundup": false,
+   "explain_pt": "A NSA avisou que alguns algoritmos de criptografia podem ficar vulneráveis por causa dos avanços da inteligência artificial. O professor Matthew Green explicou que esse alerta aumenta a pressa para o Ethereum mudar para assinaturas de validadores resistentes a computadores quânticos, ou seja, proteções que não podem ser quebradas por máquinas muito poderosas.",
+   "explain_v": 4,
    "category": "mercado",
    "coin": null
   },
