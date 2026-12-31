@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T06:01:22.632193Z",
+ "updated_at": "2026-12-31T07:01:27.748707Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,23 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "043a2bf5f6f7",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2026-12-31T06:00:00Z",
+   "title_orig": "Here’s what happened in crypto today",
+   "summary_orig": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lead_orig": "",
+   "title_pt": null,
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": true,
+   "category": "regulamentacao",
+   "coin": null
+  },
   {
    "id": "f4399dbef482",
    "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +41,9 @@
    "title_pt": "Desenvolvedor de Bitcoin mantém compromisso com a Waystone, apesar do aviso da NSA",
    "summary_pt": "Matt Corallo afirma que as novas carteiras de Bitcoin devem evitar depender exclusivamente da secp256k1, mesmo que a proposta revisada da Waystone permita isso como uma opção independente.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Matt Corallo, desenvolvedor de Bitcoin, disse que as novas carteiras devem evitar usar só o algoritmo secp256k1 (a curva criptográfica padrão). Ele mantém essa posição mesmo que a proposta revisada da Waystone permita usar esse algoritmo como opção independente, apesar do alerta da NSA.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -44,7 +61,8 @@
    "summary_pt": "A Delphi Digital faz uma previsão do mercado de criptomoedas para 2027. A análise indica que os tokens se polarizarão entre \"dinheiro\" e \"fluxo de caixa\", e que os riscos quânticos e de IA pesarão sobre o BTC.",
    "lead_pt": "Os pontos principais deste artigo são: A criptomoeda é polarizada em \"dinheiro\" ou \"fluxo de caixa\". São analisadas as opiniões e tendências, como a tokenização de ações e os pagamentos por meio de agentes de IA. É feita uma previsão multifacetada do mercado em 2027. A Delphi Digital, uma empresa de pesquisa de criptomoedas (moedas virtuais), publicou um relatório em dezembro de 2026 com uma perspectiva do mercado de criptomoedas em 2027.",
    "roundup": false,
-   "explain_fail": 1,
+   "explain_pt": "A Delphi Digital, empresa de pesquisa de cripto, publicou um relatório em dezembro de 2026 com previsões para 2027. Ela diz que os tokens vão se dividir entre \"dinheiro\" (uso como moeda) e \"fluxo de caixa\" (gerar renda). Também alerta que o Bitcoin pode ser prejudicado por riscos ligados à computação quântica (máquinas muito poderosas que podem quebrar proteções) e à inteligência artificial.",
+   "explain_v": 4,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -61,9 +79,9 @@
    "title_pt": "O Bitcoin ultrapassa os US$ 51 mil, e o ZEC e o DASH roubam a cena",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O preço do Bitcoin passou de US$ 51 mil. Ao mesmo tempo, as criptomoedas ZEC (Zcash) e DASH (digital cash) ganharam destaque no mercado.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -782,24 +800,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "cc4a84b84c29",
-   "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T13:03:00Z",
-   "title_orig": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "summary_orig": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-   "lead_orig": "",
-   "title_pt": "Bitcoin sobreviveria a um apocalipse zumbi? Grandes questões",
-   "summary_pt": "A rede Bitcoin tem mantido quase 100% de uptime desde seu lançamento, e seus defensores afirmam que nem um apocalipse zumbi poderia derrubá‑la.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "3b2b7bc66b3b",
