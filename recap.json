@@ -1,6 +1,49 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "intro": "O dia foi marcado por preocupações com a computação quântica e por quedas no preço do Bitcoin, enquanto reguladores brasileiros anunciaram novas regras para corretoras de cripto.",
+   "items": [
+    {
+     "text": "A Solana pretende ficar resistente a ataques de computadores quânticos já em fevereiro, enquanto o Bitcoin ainda não tem data para isso.",
+     "id": "09d467257243",
+     "url": "https://www.btc-echo.de/news/quanten-wettlauf-wo-bitcoin-ethereum-und-solana-jetzt-stehen-243215/",
+     "title": "Corrida quântica: onde o Bitcoin, o Ethereum e a Solana estão agora",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "Agências dos EUA, lideradas pela NSA, pediram atualização urgente de criptografia para proteger dados contra computadores quânticos.",
+     "id": "3f982dd66b47",
+     "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+     "title": "Agências dos EUA, lideradas pela NSA, pedem uma atualização pós-quântica urgente, pois a criptografia mais antiga está sendo eliminada mais rapidamente",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "O preço do Bitcoin ultrapassou US$ 51 mil, mas acabou caindo para menos de US$ 50 mil no fim de dezembro, refletindo forte desvalorização.",
+     "id": "36a462f93964",
+     "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+     "title": "O Bitcoin ultrapassa os US$ 51 mil, e o ZEC e o DASH roubam a cena",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "Endereços ativos de Bitcoin caíram 11% em uma semana, atingindo o nível mais baixo desde 2019, embora as taxas de transação tenham ficado em baixa.",
+     "id": "de35e739f08c",
+     "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Os endereços ativos de Bitcoin caem 11% em uma semana, atingindo o nível mais baixo desde 2019",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A partir de 1º de janeiro de 2027, o Banco Central do Brasil exigirá que corretoras de cripto enviem ao BCB o saldo dos clientes, os ativos guardados e provas de custódia.",
+     "id": "d3b4f1309461",
+     "url": "https://livecoins.com.br/regras-do-banco-central-do-brasil-mudam-a-rotina-de-quem-tem-ativos-virtuais-em-corretora-a-partir-de-1-de-janeiro/",
+     "title": "Regras do Banco Central do Brasil mudam a rotina de quem tem ativos virtuais em corretora a partir de 1 de janeiro",
+     "source": "Livecoins"
+    }
+   ],
+   "count": 27,
+   "generated_at": "2027-01-01T03:01:16+00:00"
+  },
+  {
    "date": "2026-12-30",
    "intro": "O dia foi marcado por decisões regulatórias na Rússia e nos EUA, perdas de milhões na Coinbase e quedas no preço do Bitcoin.",
    "items": [
@@ -278,56 +321,6 @@
    ],
    "count": 45,
    "generated_at": "2026-12-26T03:01:20+00:00"
-  },
-  {
-   "date": "2026-12-24",
-   "intro": "O Bitcoin subiu perto de US$ 48 mil, enquanto reguladores e bancos avançam em medidas contra riscos quânticos e ampliam serviços de cripto.",
-   "items": [
-    {
-     "text": "O preço do Bitcoin chegou a cerca de US$ 48 mil, com alta de 2,3% na manhã de 24 de dezembro.",
-     "id": "f052d55b47e1",
-     "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-para-us-48-mil-e-reacende-esperanca-de-rali-de-natal/",
-     "title": "Bitcoin hoje: BTC sobe para US$ 48 mil e reacende esperança de rali de Natal",
-     "source": "Portal do Bitcoin"
-    },
-    {
-     "text": "O Departamento do Tesouro dos EUA finalizou regras para que estados fiscalizem stablecoins, permitindo operação por até um ano com licença estadual.",
-     "id": "34de17680e58",
-     "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "title": "O Departamento do Tesouro dos EUA finaliza as regras para a supervisão estadual das stablecoins",
-     "source": "Cointelegraph"
-    },
-    {
-     "text": "Foi anunciada proteção quântica para o Bitcoin, mas pagamentos pequenos podem ter taxas de até 7%.",
-     "id": "27fa0746921a",
-     "url": "https://www.btc-echo.de/news/quantenschutz-fuer-bitcoin-zahlungen-mit-hohen-gebuehren-243026/",
-     "title": "Proteção quântica para o Bitcoin: pagamentos pequenos podem custar 7% de taxas",
-     "source": "BTC-ECHO"
-    },
-    {
-     "text": "Especialistas da Agência de Serviços Financeiros explicaram que proteger blockchains contra computadores quânticos exige mudanças em seis áreas, não só nas assinaturas.",
-     "id": "fe6b26a069bd",
-     "url": "https://coinpost.jp/?p=753509",
-     "title": "Medidas quânticas para blockchain não se limitam à migração de assinaturas, segundo especialistas do grupo de estudo da Agência de Serviços Financeiros",
-     "source": "CoinPost"
-    },
-    {
-     "text": "O Sberbank, maior banco da Rússia, passou a oferecer compra e venda de Bitcoin e Ether pelo seu aplicativo bancário.",
-     "id": "eeba9a43a67c",
-     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "title": "O maior banco da Rússia, o Sberbank, lança o trading de criptomoedas",
-     "source": "Cointelegraph"
-    },
-    {
-     "text": "Mais de 70% dos bancos e corretoras sul‑coreanos pesquisados mostraram interesse em negócios com stablecoins.",
-     "id": "913e89f39625",
-     "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "title": "Mais de 70% dos bancos coreanos pesquisados e corretoras estão de olho em negócios com stablecoins",
-     "source": "Cointelegraph"
-    }
-   ],
-   "count": 49,
-   "generated_at": "2026-12-25T03:01:16+00:00"
   }
  ]
 }
