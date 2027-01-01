@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:01:39.290732Z",
+ "updated_at": "2027-01-01T16:01:09.351580Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bbdf860699f2",
+   "url": "https://www.btc-echo.de/news/94-prozent-zustimmung-xrp-ledger-aktiviert-neues-update-zum-jahreswechsel-243273/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T16:00:00Z",
+   "title_orig": "94 Prozent Zustimmung: XRP Ledger aktiviert neues Update zum Jahreswechsel",
+   "summary_orig": "Auf dem XRP Ledger konnten sich Händler bislang Vorteile sichern, ohne dafür zu bezahlen. Schuld war ein Fehler im Code.",
+   "lead_orig": "",
+   "title_pt": "94% de aprovação: XRP Ledger ativa nova atualização no início do ano",
+   "summary_pt": "Até agora, os traders conseguiam obter vantagens no XRP Ledger sem pagar por elas. A culpa foi de um erro no código.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A equipe do XRP Ledger vai lançar uma atualização no início do ano porque descobriram um erro no código que deixava traders ganhando vantagens sem pagar por elas. A correção vai impedir esse benefício indevido.",
+   "explain_v": 4,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "47222aae5693",
    "url": "https://portaldobitcoin.uol.com.br/21shares-encerra-seus-etfs-de-ethereum-solana-e-dogecoin/",
@@ -24,9 +43,9 @@
    "title_pt": "21Shares encerra seus ETFs de Ethereum, Solana e Dogecoin",
    "summary_pt": "A emissora suíça liquidará seus fundos de Dogecoin (TDOG), Ethereum Staking (TETH) e Solana Staking (TSOL) até o início de fevereiro",
    "lead_pt": "A 21Shares está encerrando três de seus ETFs de criptomoedas nos EUA, menos de um ano após o lançamento. A emissora suíça afirmou que liquidará seu ETF de Dogecoin (TDOG), o ETF de staking de Ethereum (TETH) e o ETF de staking da Solana (TSOL), de acordo com um documento protocolado na terça-feira (29).",
-   "roundup": false,
    "explain_pt": "A 21Shares, empresa suíça, vai fechar três ETFs de criptomoedas nos EUA: um de Dogecoin, um de staking de Ethereum e outro de staking de Solana. Ela vai liquidar esses fundos até o começo de fevereiro, devolvendo o dinheiro aos investidores.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -43,9 +62,9 @@
    "title_pt": "Oito meses após o hack da Kelp DAO: a Aave fecha um déficit financeiro de US$ 84 milhões",
    "summary_pt": "A Aave pretende apresentar um novo modelo de recompra nas próximas semanas. As receitas do ano anterior fornecem uma boa base para isso.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Aave, plataforma de empréstimos cripto, conseguiu cobrir um déficit de US$ 84 milhões que ficou após o ataque à Kelp DAO há oito meses. Ela pretende lançar um novo modelo de recompra nas próximas semanas, usando as receitas do ano passado como base.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": null
   },
@@ -62,8 +81,8 @@
    "title_pt": "Bola de cristal das criptomoedas para 2027: as criptomoedas podem voltar com força?",
    "summary_pt": "Depois de um ano de 2026 brutal, os especialistas dizem que uma recuperação do Bitcoin é possível, mas depende do Fed, dos temores relacionados à computação quântica e de como você define uma recuperação.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -135,7 +154,7 @@
    "title_pt": "Chainlink aumenta sua reserva: será que o LINK está virando a maré?",
    "summary_pt": "Desde o verão, a Chainlink não acumulou tantos LINK em um mês como em dezembro. Agora, vê‑se se o fundo foi atingido.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "altcoins",
    "coin": "LINK"
@@ -873,24 +892,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "b8e2afe90438",
-   "url": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-31T07:04:15Z",
-   "title_orig": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
-   "summary_orig": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht.",
-   "lead_orig": "",
-   "title_pt": "O Bitcoin encontrou seu fundo? O preço do BTC sobe acima de US$ 50 mil",
-   "summary_pt": "A última vez que houve tantos contratos futuros de Bitcoin em aberto foi em outubro de 2025. Enquanto isso, o Federal Reserve dos EUA sinaliza novos aumentos nas taxas de juros.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "f4399dbef482",
