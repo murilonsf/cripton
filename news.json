@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T06:01:13.408012Z",
+ "updated_at": "2027-01-01T08:01:25.494649Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b1831e71d6fe",
+   "url": "https://www.btc-echo.de/news/bitcoin-startet-ins-neue-jahr-steigende-oelpreise-trueben-die-aussichten-243269/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T07:10:06Z",
+   "title_orig": "Bitcoin startet ins neue Jahr: Steigende Ölpreise trüben die Aussichten",
+   "summary_orig": "Berichte über neue US-Angriffe auf den Iran treiben die Inflationssorgen an. Eine weitere Zinserhöhung wird damit wahrscheinlicher.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin inicia o novo ano: alta nos preços do petróleo escurece as perspectivas",
+   "summary_pt": "Relatos de novos ataques dos EUA ao Irã aumentam as preocupações com a inflação. Uma nova alta nos juros se torna mais provável.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do petróleo subiu e isso deixa o cenário para o Bitcoin menos otimista. Notícias de novos ataques dos EUA ao Irã aumentam o medo de inflação, o que pode levar o banco central a subir os juros novamente. Isso pode fazer o Bitcoin ficar mais caro de comprar porque o dinheiro fica mais caro.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "ec274a986c41",
    "url": "https://coinpost.jp/?p=750862",
@@ -24,9 +43,9 @@
    "title_pt": "Bitcoin em 2027: \"A demanda superando a oferta\" pode influenciar o preço, segundo a Fidelity",
    "summary_pt": "A Fidelity dos EUA faz uma previsão do mercado de criptomoedas para 2027. A empresa apontou a possibilidade de a demanda por Bitcoin, por parte de investidores institucionais e outros, se tornar mais importante do que a oferta, e também mencionou a concorrência por capital com investimentos em IA e as tendências regulatórias nos EUA.",
    "lead_pt": "Os pontos principais deste artigo são: A queda do BTC em 2026 pode ser parcialmente atribuída à solidez da economia dos Estados Unidos. A Fidelity prevê que, em 2027, a construção de infraestrutura de IA será um fator de incerteza que influenciará o mercado. Em 2 de dezembro de 2026, a Fidelity, uma das maiores gestoras de ativos dos Estados Unidos, publicou um relatório com suas perspectivas para o mercado de criptomoedas (moedas virtuais) em 2027.",
-   "roundup": false,
    "explain_pt": "A Fidelity, uma gestora de investimentos dos EUA, publicou um relatório dizendo que, em 2027, a procura por Bitcoin de investidores institucionais pode ficar maior que a quantidade disponível, o que pode mexer no preço. Ela também alertou que o dinheiro pode ser dividido entre Bitcoin e investimentos em inteligência artificial, e que as regras nos EUA vão influenciar o mercado.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1110,24 +1129,6 @@
    "roundup": false,
    "category": "altcoins",
    "coin": "SOL"
-  },
-  {
-   "id": "d24a4bd6c7a7",
-   "url": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-30T16:00:00Z",
-   "title_orig": "Bitcoin ETFs ziehen zum Jahresende nochmal an: Guter Start für 2027?",
-   "summary_orig": "Zum Jahresende fließt wieder Geld in die Bitcoin ETFs. Für 2026 steht trotzdem ein Minus, doch unter der Oberfläche sieht es besser aus, als die Bilanz vermuten lässt.",
-   "lead_orig": "",
-   "title_pt": "Os ETFs de Bitcoin voltam a subir no final do ano: um bom começo para 2027?",
-   "summary_pt": "No final do ano, o dinheiro voltará a fluir para os ETFs de Bitcoin. Ainda há um saldo negativo para 2026, mas, por baixo, a situação parece melhor do que o balanço sugere.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
