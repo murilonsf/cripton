@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T09:41:19.655958Z",
+ "updated_at": "2027-01-01T10:01:22.076713Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "0bb4f521aaf4",
+   "url": "https://www.btc-echo.de/news/bitcoin-in-2027-kaufen-das-raet-ein-experte-243130/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T10:00:00Z",
+   "title_orig": "Bitcoin kaufen in 2027? Dazu rät ein Trading-Experte beim Vermögensaufbau",
+   "summary_orig": "Neues Jahr, neuer Plan? Nach dem Crash wollen viele Anleger 2027 bei Bitcoin vieles anders machen. Trading-Experte Florian Sondershausen verrät, nach welchen Regeln er Vermögen aufbaut und welche Fehler am meisten Geld…",
+   "lead_orig": "",
+   "title_pt": "Bitcoin comprar em 2027? Um especialista em trading dá conselhos sobre construção de patrimônio",
+   "summary_pt": "Novo ano, novo plano? Após a queda, muitos investidores querem fazer as coisas de forma diferente em 2027 com Bitcoin. O especialista em trading Florian Sondershausen revela as regras que usa para construir patrimônio e quais erros mais custam dinheiro…",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "83195ae2daf8",
    "url": "https://www.btc-echo.de/news/120-000-us-dollar-strafe-pro-tag-243270/",
@@ -24,9 +42,9 @@
    "title_pt": "Multa de US$ 120 mil por dia: Kalshi desobedece a liminar",
    "summary_pt": "Os moradores de Washington puderam continuar apostando na Kalshi por meio de mais de 14 corretoras. A empresa não vê nisso nenhuma violação e pretende entrar com um recurso.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um tribunal deu à Kalshi uma multa de US$ 120 mil por dia porque a empresa continuou permitindo que moradores de Washington apostassem na plataforma através de mais de 14 corretoras, desobedecendo a ordem judicial. A Kalshi afirma que não está violando nada e vai recorrer da decisão.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -43,9 +61,9 @@
    "title_pt": "Hackeamento da Bittensor: o rastro dos fundos leva a 19 incidentes com criptomoedas desde setembro",
    "summary_pt": "A Arisk relaciona as carteiras do hacker da Bittensor a 19 incidentes desde setembro. A Chainalysis identificou um erro de US$ 1,78 milhão.",
    "lead_pt": "Os fundos roubados da Bittensor na quarta-feira passaram por uma rede de carteiras vinculadas a 19 incidentes desde setembro. Essa é a conclusão da empresa de análise Arisk, divulgada na quinta-feira pelo Cointelegraph, que estima o valor do roubo em US$ 39 milhões. Desses 19 incidentes, 17 já eram de conhecimento público. A Arisk acrescenta um saque nunca antes relatado na Sui e um suposto ataque que não conseguiu confirmar.",
-   "roundup": false,
    "explain_pt": "A empresa de análise Arisk descobriu que as carteiras usadas pelo hacker da Bittensor apareceram em 19 incidentes envolvendo criptomoedas desde setembro. A Chainalysis apontou um erro de US$ 1,78 milhão nos registros dessas transações.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1093,24 +1111,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "db1fa435c528",
-   "url": "https://www.btc-echo.de/news/eigenheim-statt-bitcoin-was-an-der-anekdote-wirklich-dran-ist-243247/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-30T17:10:03Z",
-   "title_orig": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
-   "summary_orig": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie. Was er damit gemacht hat und wie viel sie heute wert wären.",
-   "lead_orig": "",
-   "title_pt": "Eigenheim statt Bitcoin? Was an der Anekdote wirklich dran ist",
-   "summary_pt": "Ein Student kauft 2009 für 24 US-Dollar 5.000 Bitcoin und vergisst sie. Was er damit gemacht hat und wie viel sie heute wert wären.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "75c996e904a5",
