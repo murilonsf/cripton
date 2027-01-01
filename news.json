@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T19:01:08.337542Z",
+ "updated_at": "2027-01-01T20:01:08.455610Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal",
    "summary_pt": "Sob o novo programa de “mineração estratégica” do Cazaquistão, data centers repassam 10% do Bitcoin minerado ao Estado",
    "lead_pt": "O Cazaquistão, um dos principais polos de mineração de Bitcoin do mundo, começou a direcionar parte das moedas que minera diretamente para uma reserva estatal de criptomoedas .",
-   "roundup": false,
    "explain_pt": "O Cazaquistão, que tem muitos centros de mineração de Bitcoin, criou um programa chamado “mineração estratégica”. Nesse programa, os operadores de data centers devem entregar 10% do Bitcoin que produzem ao Estado, formando uma reserva de criptomoedas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,7 +62,7 @@
    "title_pt": "Bitcoin e Ethereum convencem: XRP ainda precisa provar valor?",
    "summary_pt": "Bitcoin, Ethereum, Solana e XRP foram analisados no Charles‑Schwab‑Check. O estrategista Jim Ferraioli explicou quais redes o convenceram e onde permanece cético.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "ethereum",
    "coin": "BTC"
