@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:01:08.455610Z",
+ "updated_at": "2027-01-01T21:01:12.113340Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "c779797bc155",
+   "url": "https://coinpost.jp/?p=754079",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-01T20:50:08Z",
+   "title_orig": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+   "summary_orig": "米ストラテジーのビットコイン保有量は2026年に計18万2,500BTC増え、85万5,000BTCに達した。増加分は年間採掘量を上回ったが、株式数の増加により1株あたりの保有量は9.6％減った。",
+   "lead_orig": "この記事のポイント純増分は2026年のBTC採掘量を約12％上回るBTC価格は平均取得単価を約35％下回る水準年間採掘量を上回るビットコインを大量保有する米上場企業ストラテジーは、2026年に18万2,500ビットコイン（BTC）を積み増し、85万5,000BTCを保有して2027年を迎えた。",
+   "title_pt": "Os saldos de Bitcoin da Strategy aumentarão em 182.500 BTC em 2026, ultrapassando 4% do limite máximo de emissão",
+   "summary_pt": "Em 2026, os Bitcoins detidos pela Strategy dos EUA aumentarão em 182.500 BTC, totalizando 855.000 BTC. O aumento superou a quantidade anual de mineração, mas, devido ao aumento no número de ações, a quantidade detida por ação diminuiu 9,6%.",
+   "lead_pt": "O aumento líquido de pontos nesta rubrica é de aproximadamente 12% acima do volume de mineração de BTC em 2026. O preço do BTC está aproximadamente 35% abaixo do preço médio de aquisição. A Strategy, uma empresa listada nos EUA que detém uma grande quantidade de Bitcoins, superior ao volume anual de mineração, aumentou suas reservas em 182.500 Bitcoins (BTC) em 2026, iniciando 2027 com 855.000 BTC em posse.",
+   "roundup": false,
+   "explain_pt": "A Strategy, empresa americana que guarda muitos bitcoins, vai comprar 182.500 BTC em 2026, chegando a 855.000 BTC. Esse volume de compra supera a quantidade de bitcoins que será minerada no mesmo ano. Mesmo assim, como a empresa vai emitir mais ações, a quantidade de bitcoin por ação cai 9,6 %. O preço do bitcoin está cerca de 35 % abaixo do preço médio que a empresa pagou.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "4857f4791d61",
    "url": "https://portaldobitcoin.uol.com.br/cazaquistao-passa-a-reter-parte-do-bitcoin-minerado-no-pais-para-reserva-estatal/",
@@ -1114,23 +1133,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "a4cdf5250da5",
-   "url": "https://coinpost.jp/?p=754045",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-31T01:50:33Z",
-   "title_orig": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に ビットコインの方式も早期移行対象",
-   "summary_orig": "米国家安全保障局（NSA）など5機関が31日、早期移行すべき暗号技術4種類を示した。ビットコインやイーサリアムの署名方式も、名指しされていないが範囲に入る。銀行も使うP-256は、使用期限が8年早まり2027年末となった。",
-   "lead_orig": "この記事のポイント米5機関、旧式署名など3種類は即時対策を要請銀行も使うP-256、期限を8年早め2027年末に早期移行の対象を特定米国家安全保障局（NSA）や米国立標準技術研究所（NIST）など米政府の5機関は日本時間31日、量子コンピュータでも破られにくい「ポスト量子暗号（PQC）」への移行を急ぐべき暗号技術を、共同声明で具体的…",
-   "title_pt": "O governo dos EUA e os bancos antecipam em 8 anos o prazo para a tecnologia de criptografia, para o final de 2027. O método do Bitcoin também será alvo de uma transição antecipada.",
-   "summary_pt": "No dia 31, cinco agências, incluindo a Agência de Segurança Nacional dos Estados Unidos (NSA), indicaram quatro tipos de tecnologias de criptografia que devem ser substituídas antecipadamente. Os métodos de assinatura do Bitcoin e do Ethereum também estão incluídos, embora não tenham sido mencionados especificamente. O prazo de uso do P-256, que também é utilizado pelos bancos, foi antecipado em 8 anos, passando para o final de 2027.",
-   "lead_pt": "Os pontos principais deste artigo são: Cinco agências dos EUA, incluindo a Agência de Segurança Nacional (NSA) e o Instituto Nacional de Padrões e Tecnologia (NIST), solicitaram medidas imediatas para três tipos de criptografia, incluindo assinaturas obsoletas. O P-256, que também é usado por bancos, teve seu prazo antecipado em oito anos para o final de 2027, tornando-se alvo de uma transição antecipada. No dia 31, horário do Japão, as cinco agências do governo dos EUA emitiram uma declaração conjunta especificando as tecnologias de criptografia que devem ser rapidamente substituídas pela \"criptografia pós-quântica (PQC)\", que é difícil de ser decifrada mesmo por computadores quânticos...",
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": "BTC"
   }
  ]
 }
