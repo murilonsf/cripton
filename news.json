@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T04:01:09.976995Z",
+ "updated_at": "2027-01-01T05:01:11.005742Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Bitcoin cai pelo segundo ano consecutivo pela primeira vez na história. Espera-se que o mercado no Ano Novo de 2024 seja de cobertura de posições vendidas | Virtual NISHI",
    "summary_pt": "Na manhã do dia 31 de dezembro, a criptomoeda Bitcoin subiu para cerca de US$ 51.600, seu nível mais alto em aproximadamente quatro semanas. No entanto, com a queda das ações dos EUA em meio ao aumento acentuado das taxas de juros de longo prazo dos EUA e ao aumento dos preços do petróleo, a moeda caiu temporariamente para cerca de US$ 48.900 nas primeiras horas do dia 1º de janeiro.",
    "lead_pt": "*Este relatório é um artigo enviado ao CoinPost pelo analista de criptomoedas Virtual NISHI (@Nishi8maru). Relatório do mercado de criptomoedas (redigido em 1º/1, às 00h) Colaborador: NISHI Virtual NISHI Virtual Analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e os Bastidores das Criptomoedas\". Envolvido na divulgação de informações relacionadas a investimentos necessárias para o setor japonês.",
-   "roundup": false,
    "explain_pt": "No dia 31 de dezembro, o Bitcoin subiu para cerca de US$ 51.600, mas na madrugada de 1º de janeiro caiu para aproximadamente US$ 48.900 devido à queda das ações americanas e ao aumento das taxas de juros e do preço do petróleo.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,7 +62,7 @@
    "title_pt": "Com a aceleração das medidas de segurança quântica em 2026, como foi a variação na classificação das 20 principais criptomoedas por valor de mercado nos últimos 9 anos?",
    "summary_pt": "Em 2026, as criptomoedas enfrentaram vários fatores negativos, como o aumento das ameaças relacionadas à IA e à computação quântica, a rejeição da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA e o vazamento não autorizado de fundos da Binance. Ao encerrarmos o ano, vamos relembrar as mudanças na classificação do valor de mercado dos últimos 9 anos.",
    "lead_pt": "Nos últimos 9 anos, o mercado de criptomoedas (ativos digitais) enfrentou vários fatores negativos em 2023, como o aumento das ameaças relacionadas à IA (inteligência artificial) e à computação quântica, a rejeição da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA, a derrota do Partido Republicano dos EUA, que apoia as criptomoedas, nas eleições de meio de mandato e o vazamento de fundos da Binance. No momento em que este artigo foi escrito (24 de dezembro), o preço do Bitcoin havia caído mais de 46% em relação ao ano anterior.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
