@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T05:01:11.005742Z",
+ "updated_at": "2027-01-01T06:01:13.408012Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "ec274a986c41",
+   "url": "https://coinpost.jp/?p=750862",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-01T05:00:20Z",
+   "title_orig": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
+   "summary_orig": "米フィデリティが2027年の仮想通貨市場を展望。ビットコインは供給より機関投資家などの需要が重要になる可能性を指摘し、AI投資との資金競争や米規制の動向にも言及した。",
+   "lead_orig": "この記事のポイント2026年のBTC低迷は米国経済の堅調さも一部要因かAIインフラ構築が市場を左右する不確定要素にフィデリティが2027年を展望米資産運用大手フィデリティは2026年12月2日、2027年の暗号資産（仮想通貨）市場の見通しを展望するレポートを発表した。",
+   "title_pt": "Bitcoin em 2027: \"A demanda superando a oferta\" pode influenciar o preço, segundo a Fidelity",
+   "summary_pt": "A Fidelity dos EUA faz uma previsão do mercado de criptomoedas para 2027. A empresa apontou a possibilidade de a demanda por Bitcoin, por parte de investidores institucionais e outros, se tornar mais importante do que a oferta, e também mencionou a concorrência por capital com investimentos em IA e as tendências regulatórias nos EUA.",
+   "lead_pt": "Os pontos principais deste artigo são: A queda do BTC em 2026 pode ser parcialmente atribuída à solidez da economia dos Estados Unidos. A Fidelity prevê que, em 2027, a construção de infraestrutura de IA será um fator de incerteza que influenciará o mercado. Em 2 de dezembro de 2026, a Fidelity, uma das maiores gestoras de ativos dos Estados Unidos, publicou um relatório com suas perspectivas para o mercado de criptomoedas (moedas virtuais) em 2027.",
+   "roundup": false,
+   "explain_pt": "A Fidelity, uma gestora de investimentos dos EUA, publicou um relatório dizendo que, em 2027, a procura por Bitcoin de investidores institucionais pode ficar maior que a quantidade disponível, o que pode mexer no preço. Ela também alertou que o dinheiro pode ser dividido entre Bitcoin e investimentos em inteligência artificial, e que as regras nos EUA vão influenciar o mercado.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "4f81747ce393",
    "url": "https://coinpost.jp/?p=753899",
@@ -1109,25 +1128,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "5e31b0e0db47",
-   "url": "https://livecoins.com.br/lei-maria-da-penha-pode-ganhar-regra-para-congelar-criptomoedas-e-contas-digitais-de-agressores/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-30T15:49:38Z",
-   "title_orig": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
-   "summary_orig": "Substitutivo ao PL 255/2025 adotado pela Comissão da Mulher inclui criptoativos, plataformas digitais e contas bancárias nas medidas protetivas patrimoniais",
-   "lead_orig": "A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados adotou um substitutivo ao Projeto de Lei 255/2025 que prevê o bloqueio judicial de criptomoedas de agressores em casos de violência doméstica e familiar.",
-   "title_pt": "Lei Maria da Penha pode ganhar regra para congelar criptomoedas e contas digitais de agressores",
-   "summary_pt": "Substitutivo ao PL 255/2025 adotado pela Comissão da Mulher inclui criptoativos, plataformas digitais e contas bancárias nas medidas protetivas patrimoniais",
-   "lead_pt": "A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados adotou um substitutivo ao Projeto de Lei 255/2025 que prevê o bloqueio judicial de criptomoedas de agressores em casos de violência doméstica e familiar.",
-   "explain_pt": "A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados aprovou um texto que permite o bloqueio judicial de criptomoedas, plataformas digitais e contas bancárias de agressores em casos de violência doméstica.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
   }
  ]
 }
