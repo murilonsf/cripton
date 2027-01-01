@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:01:08.544095Z",
+ "updated_at": "2027-01-01T12:01:18.648902Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "f1400530ecb0",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-01T11:43:13Z",
+   "title_orig": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "summary_orig": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+   "lead_orig": "",
+   "title_pt": "A Relay interrompe os serviços no início de 2027 devido a uma suspeita de exploit de US$ 11 milhões",
+   "summary_pt": "A Relay afirmou que nenhum fundo de usuário estava em risco e que estava trabalhando em uma solução após identificar a origem do incidente.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A Relay vai parar de operar no começo de 2027 porque suspeita que alguém tentou roubar US$ 11 milhões. A empresa garantiu que nenhum dinheiro dos usuários está em risco e que já está trabalhando para corrigir o problema.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "d2e33213b9f0",
    "url": "https://www.btc-echo.de/news/nur-noch-neun-statt-urspruenglich-73-tage-ethereum-verkuerzt-geplante-staking-sperrfrist-243271/",
@@ -24,9 +43,9 @@
    "title_pt": "Apenas mais nove dias, em vez dos 73 dias originais: o Ethereum reduz o período de bloqueio de staking planejado",
    "summary_pt": "Cerca de 317 mil ETH ainda estão com validadores que têm endereços de saque desatualizados. Sem uma atualização em tempo hábil, os stakers de Ethereum correm o risco de sofrer uma perda permanente.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A rede Ethereum decidiu encurtar o tempo que os fundos ficam travados ao fazer staking, passando de 73 para apenas nove dias. Isso afeta quem ainda tem ETH depositado em validadores com endereços de saque antigos. Se esses usuários não atualizarem seus endereços a tempo, podem perder o dinheiro de forma permanente.",
    "explain_v": 4,
+   "roundup": false,
    "category": "defi",
    "coin": "ETH"
   },
@@ -43,7 +62,7 @@
    "title_pt": "Bitcoin comprar em 2027? Um especialista em trading dá conselhos sobre construção de patrimônio",
    "summary_pt": "Novo ano, novo plano? Após a queda, muitos investidores querem fazer as coisas de forma diferente em 2027 com Bitcoin. O especialista em trading Florian Sondershausen revela as regras que usa para construir patrimônio e quais erros mais custam dinheiro…",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -994,25 +1013,6 @@
    "summary_pt": "Alexandr Wang chamou os seres humanos de \"tão estúpidos\" e descreveu um futuro em que a IA substitui os empreendedores e as gigantes da tecnologia sugam a economia. Ele diz que lhe pediram para ser deliberadamente provocativo.",
    "lead_pt": null,
    "explain_pt": "Alexandr Wang, chefe de IA da Meta, pediu desculpas depois que um áudio vazou mostrando que ele chamou os humanos de \"tão estúpidos\" e falou de um futuro em que a IA substitui empreendedores e as grandes techs drenam a economia. Ele disse que foi instruído a ser deliberadamente provocativo.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "3e7f6c45b546",
-   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T20:04:25Z",
-   "title_orig": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "summary_orig": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-   "lead_orig": "",
-   "title_pt": "O Zcash se aproxima de US$ 1 mil e caminha para ganhos anuais consecutivos, apesar da desaceleração das criptomoedas",
-   "summary_pt": "O token nativo da Zcash, o ZEC, subiu mais de 80% este ano, à medida que os fluxos de entrada de ETFs superam US$ 260 milhões e os desenvolvedores trabalham para melhorar a segurança da rede.",
-   "lead_pt": null,
-   "explain_pt": "O token ZEC, da rede Zcash, subiu mais de 80% este ano, aproximando‑se de US$ 1 mil, impulsionado por entradas de mais de US$ 260 mi em ETFs e pelos desenvolvedores que estão reforçando a segurança da rede.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
