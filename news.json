@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:09:49.678983Z",
+ "updated_at": "2027-01-01T19:01:08.337542Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4857f4791d61",
+   "url": "https://portaldobitcoin.uol.com.br/cazaquistao-passa-a-reter-parte-do-bitcoin-minerado-no-pais-para-reserva-estatal/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2027-01-01T18:17:00Z",
+   "title_orig": "Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal",
+   "summary_orig": "Sob o novo programa de “mineração estratégica” do Cazaquistão, data centers repassam 10% do Bitcoin minerado ao Estado",
+   "lead_orig": "O Cazaquistão, um dos principais polos de mineração de Bitcoin do mundo, começou a direcionar parte das moedas que minera diretamente para uma reserva estatal de criptomoedas .",
+   "title_pt": "Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal",
+   "summary_pt": "Sob o novo programa de “mineração estratégica” do Cazaquistão, data centers repassam 10% do Bitcoin minerado ao Estado",
+   "lead_pt": "O Cazaquistão, um dos principais polos de mineração de Bitcoin do mundo, começou a direcionar parte das moedas que minera diretamente para uma reserva estatal de criptomoedas .",
+   "roundup": false,
+   "explain_pt": "O Cazaquistão, que tem muitos centros de mineração de Bitcoin, criou um programa chamado “mineração estratégica”. Nesse programa, os operadores de data centers devem entregar 10% do Bitcoin que produzem ao Estado, formando uma reserva de criptomoedas.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "b663f9008b9a",
    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
@@ -24,9 +43,9 @@
    "title_pt": "Carteiras da Era Satoshi continuam despertando. Quem moveu seus bitcoins em 2026",
    "summary_pt": "De um lote recorde de recompensas de mineração de 2009 a um minerador que chamou Craig Wright de fraude, os bitcoins mais antigos se moveram em ritmo incomum em 2026. Veja quem moveu e por que isso pode estar acontecendo agora.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Carteiras que guardam os primeiros bitcoins, minerados em 2009, começaram a movimentar moedas em 2026. Entre os que enviaram fundos estavam um lote recorde das recompensas da mineração de 2009 e um minerador que antes acusou Craig Wright de fraude. O movimento foi mais rápido que o normal, mas o texto não explica o motivo.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +62,8 @@
    "title_pt": "Bitcoin e Ethereum convencem: XRP ainda precisa provar valor?",
    "summary_pt": "Bitcoin, Ethereum, Solana e XRP foram analisados no Charles‑Schwab‑Check. O estrategista Jim Ferraioli explicou quais redes o convenceram e onde permanece cético.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "ethereum",
    "coin": "BTC"
   },
@@ -1111,23 +1130,6 @@
    "lead_pt": "Os pontos principais deste artigo são: Cinco agências dos EUA, incluindo a Agência de Segurança Nacional (NSA) e o Instituto Nacional de Padrões e Tecnologia (NIST), solicitaram medidas imediatas para três tipos de criptografia, incluindo assinaturas obsoletas. O P-256, que também é usado por bancos, teve seu prazo antecipado em oito anos para o final de 2027, tornando-se alvo de uma transição antecipada. No dia 31, horário do Japão, as cinco agências do governo dos EUA emitiram uma declaração conjunta especificando as tecnologias de criptografia que devem ser rapidamente substituídas pela \"criptografia pós-quântica (PQC)\", que é difícil de ser decifrada mesmo por computadores quânticos...",
    "roundup": false,
    "category": "regulamentacao",
-   "coin": "BTC"
-  },
-  {
-   "id": "80cf013daec1",
-   "url": "https://coinpost.jp/?p=750517",
-   "source": "CoinPost",
-   "country": "jp",
-   "lang": "ja",
-   "published": "2026-12-31T00:00:12Z",
-   "title_orig": "ブラックロック、2027年はAI活用企業に注目 ビットコインと金の分散効果に疑問符",
-   "summary_orig": "ブラックロックが2027年グローバル見通しを公表した。AIはインフラ構築から導入・活用の段階へ移り、米国株の投資判断をオーバーウェイトに引き上げた。3つの主要テーマと債券・分散投資の方針をまとめる。",
-   "lead_orig": "この記事のポイントブラックロックが2027年見通しで米国株への配分を引き上げAI活用企業の収益化が2027年の主要テーマとなるAIのインフラ構築から導入・活用へ米資産運用大手ブラックロックは1日、「2027年グローバル見通し（2027GlobalOutlook）」を公表した。",
-   "title_pt": "BlackRock: em 2027, o foco estará nas empresas que usam IA. Dúvidas sobre o efeito de diversificação do Bitcoin e do ouro.",
-   "summary_pt": "A BlackRock divulgou suas perspectivas globais para 2027. A IA passou da fase de construção de infraestrutura para a fase de implementação e utilização, o que elevou a recomendação de investimento em ações dos EUA para \"overweight\". Resumimos os três temas principais e as políticas para títulos e investimentos diversificados.",
-   "lead_pt": "Pontos-chave deste artigo A BlackRock aumenta a alocação em ações dos EUA em sua perspectiva para 2027 A monetização de empresas que utilizam IA será o principal tema de 2027 Da construção de infraestrutura de IA à implementação e utilização A BlackRock, uma das maiores gestoras de ativos dos EUA, publicou em 1º de outubro sua \"Perspectiva Global para 2027 (2027 Global Outlook)\".",
-   "roundup": false,
-   "category": "bitcoin",
    "coin": "BTC"
   }
  ]
