@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:12:57.209065Z",
+ "updated_at": "2027-01-01T00:01:40.125714Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "bbd74b1deb7e",
+   "url": "https://coinpost.jp/?p=752771",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-01T00:00:16Z",
+   "title_orig": "a16zが展望する2027年、AIエージェント経済と暗号技術の進化",
+   "summary_orig": "a16z Frontierが12月16日、2027年の技術トレンドをまとめたレポートを公開した。AIエージェント同士の協働や企業間取引、数学的証明の自動化、暗号技術の進化など、25の展望を挙げた。",
+   "lead_orig": "この記事のポイントa16zが2027年の技術展望を25項目で公開した。AIエージェント市場の誕生と暗号の継続更新を予測した。AIエージェントの役割が拡大米大手ベンチャーキャピタルのアンドリーセン・ホロウィッツ（a16z）の研究・投資部門「a16zFrontier」（旧a16zcrypto）は12月16日、2027年に注目する技術トレンドをまとめたレポート「Afewofthethingswe’reexciteda…",
+   "title_pt": "A visão da a16z para 2027: a economia dos agentes de IA e a evolução da tecnologia cripto",
+   "summary_pt": "Em 16 de dezembro, a a16z Frontier publicou um relatório resumindo as tendências tecnológicas para 2027. O relatório apresentou 25 perspectivas, incluindo a colaboração entre agentes de IA, transações entre empresas, automação de provas matemáticas e evolução da tecnologia de criptografia.",
+   "lead_pt": "Destaques deste artigo: A a16z publicou 25 previsões tecnológicas para 2027. O relatório previu o surgimento do mercado de agentes de IA e a atualização contínua das criptomoedas. O papel dos agentes de IA está se expandindo. Em 16 de dezembro, a \"a16zFrontier\" (anteriormente a16zcrypto), divisão de pesquisa e investimento da grande empresa de capital de risco dos EUA, Andreessen Horowitz (a16z), publicou um relatório intitulado \"Afewofthethingswe’reexciteda...\", que resume as tendências tecnológicas a serem observadas em 2027.",
+   "roundup": false,
+   "explain_pt": "A a16z Frontier, divisão de pesquisa da Andreessen Horowitz, lançou um relatório com 25 previsões para 2027. O documento fala que vão surgir mercados de agentes de IA (programas que agem sozinhos) e que a tecnologia de criptografia continuará evoluindo. Também menciona colaboração entre esses agentes, transações entre empresas e automação de provas matemáticas.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "5e5e60ae2d1d",
    "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -1106,25 +1125,6 @@
    "summary_pt": null,
    "lead_pt": null,
    "explain_pt": "O título indica que foram feitas dez previsões sobre o futuro das criptomoedas até 2027 e que também foi elaborado um relatório avaliando o desempenho das moedas em 2026.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "169bc282198b",
-   "url": "https://portaldobitcoin.uol.com.br/fbi-investiga-roubo-de-codigo-da-inteligencia-artificial-mais-poderosa-do-google/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-30T14:31:00Z",
-   "title_orig": "FBI investiga roubo de código da inteligência artificial mais poderosa do Google",
-   "summary_orig": "Google confirmou que um hacker roubou código de dois modelos Gemini durante o Natal",
-   "lead_orig": "O FBI está investigando uma invasão ocorrida no Natal no Google que permitiu que um hacker levasse o código proprietário de dois de seus modelos mais avançados de inteligência artificial , incluindo o Gemini 4 Carbon, o sistema de IA mais poderoso da empresa , segundo o Financial Times .",
-   "title_pt": "FBI investiga roubo de código da inteligência artificial mais poderosa do Google",
-   "summary_pt": "Google confirmou que um hacker roubou código de dois modelos Gemini durante o Natal",
-   "lead_pt": "O FBI está investigando uma invasão ocorrida no Natal no Google que permitiu que um hacker levasse o código proprietário de dois de seus modelos mais avançados de inteligência artificial , incluindo o Gemini 4 Carbon, o sistema de IA mais poderoso da empresa , segundo o Financial Times .",
-   "explain_pt": "O FBI está investigando uma invasão que aconteceu no Natal no Google, onde um hacker conseguiu copiar o código de dois modelos de inteligência artificial da empresa, incluindo o Gemini 4 Carbon, a IA mais avançada do Google.",
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
