@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T12:01:18.648902Z",
+ "updated_at": "2027-01-01T13:01:13.560793Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "503b87f9cb93",
+   "url": "https://portaldobitcoin.uol.com.br/voce-deixaria-uma-ia-investir-seu-dinheiro-sem-pedir-permissao-1-em-cada-8-pessoas-diz-que-sim/",
+   "source": "Portal do Bitcoin",
+   "country": "br",
+   "lang": "pt",
+   "published": "2027-01-01T12:45:00Z",
+   "title_orig": "Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim",
+   "summary_orig": "Uma pesquisa da Financial Conduct Authority mostra que alguns investidores estão prontos para transferir decisões de investimento para agentes de IA",
+   "lead_orig": "Um em cada oito adultos do Reino Unido deixaria um agente pessoal de inteligência artificial investir por eles sem aprovar cada operação, de acordo com uma pesquisa publicada na terça-feira pela Financial Conduct Authority (FCA), a autoridade reguladora financeira britânica. O índice de 12% vem de um cenário no qual os entrevistados imaginaram ter £ 100 (cerca de R$ 723) para investir.",
+   "title_pt": "Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim",
+   "summary_pt": "Uma pesquisa da Financial Conduct Authority mostra que alguns investidores estão prontos para transferir decisões de investimento para agentes de IA",
+   "lead_pt": "Um em cada oito adultos do Reino Unido deixaria um agente pessoal de inteligência artificial investir por eles sem aprovar cada operação, de acordo com uma pesquisa publicada na terça-feira pela Financial Conduct Authority (FCA), a autoridade reguladora financeira britânica. O índice de 12% vem de um cenário no qual os entrevistados imaginaram ter £ 100 (cerca de R$ 723) para investir.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "b54799fe25a8",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-01T12:20:41Z",
+   "title_orig": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "summary_orig": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+   "lead_orig": "",
+   "title_pt": "O Bitcoin começa 2024 abaixo de US$ 50 mil, enquanto economista alerta para riscos conhecidos",
+   "summary_pt": "O Bitcoin caiu para menos de US$ 50 mil apenas algumas horas antes do final de 2026, fechando o ano com uma queda de 43,6% após perder 17,2% somente em dezembro.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O preço do Bitcoin caiu para menos de US$50 mil poucas horas antes do fim de 2026, encerrando o ano com queda de 43,6% e perdendo 17,2% só em dezembro, segundo a notícia.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "f1400530ecb0",
    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +61,9 @@
    "title_pt": "A Relay interrompe os serviços no início de 2027 devido a uma suspeita de exploit de US$ 11 milhões",
    "summary_pt": "A Relay afirmou que nenhum fundo de usuário estava em risco e que estava trabalhando em uma solução após identificar a origem do incidente.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A Relay vai parar de operar no começo de 2027 porque suspeita que alguém tentou roubar US$ 11 milhões. A empresa garantiu que nenhum dinheiro dos usuários está em risco e que já está trabalhando para corrigir o problema.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -962,25 +999,6 @@
    "coin": null
   },
   {
-   "id": "653658c6ce1b",
-   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T21:46:13Z",
-   "title_orig": "Fed officials float larger rate hikes as inflation progress stalls",
-   "summary_orig": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-   "lead_orig": "",
-   "title_pt": "Autoridades do Fed sugerem aumentos maiores das taxas à medida que o progresso da inflação estagna",
-   "summary_pt": "Quase todos os formuladores de políticas do Fed anteciparam um novo aperto monetário, enquanto o Bitcoin se manteve próximo a US$ 48.500 após a divulgação das atas da reunião de dezembro.",
-   "lead_pt": null,
-   "explain_pt": "Funcionários do Federal Reserve (banco central dos EUA) disseram que podem subir as taxas de juros mais agressivamente porque a inflação não está avançando. Eles ainda não decidiram, mas indicaram que o próximo aperto pode ser maior. O Bitcoin ficou em torno de US$ 48.500 depois que foram divulgadas as atas da reunião de dezembro.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
    "id": "043d45574019",
    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
    "source": "CoinDesk",
@@ -1112,25 +1130,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "75c996e904a5",
-   "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T17:01:02Z",
-   "title_orig": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-   "summary_orig": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-   "lead_orig": "",
-   "title_pt": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-   "summary_pt": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-   "lead_pt": null,
-   "explain_pt": "A 21Shares, empresa suíça, decidiu fechar os fundos de investimento em Dogecoin, Ethereum (com staking) e Solana, vendendo tudo até fevereiro porque a procura foi baixa.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "DOGE"
   }
  ]
 }
