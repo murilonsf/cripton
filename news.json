@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T03:01:16.804639Z",
+ "updated_at": "2027-01-01T04:01:09.976995Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "4f81747ce393",
+   "url": "https://coinpost.jp/?p=753899",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-01T03:15:30Z",
+   "title_orig": "ビットコイン、史上初の2年連続下落 2027年の正月相場はショートカバーに期待｜仮想NISHI",
+   "summary_orig": "仮想通貨ビットコインは12月31日午前、約4週間ぶりの高値となる5万1,600ドル台まで上昇した。しかし、米長期金利の急上昇や原油高を背景に米国株が下落するなか、年明けの1日未明には一時4万8,900ドル付近まで反落。",
+   "lead_orig": "*本レポートは、クリプトアナリストである仮想NISHI（@Nishi8maru）氏が、CoinPostに寄稿した記事です。クリプト市場マーケットレポート（1/1AM12時執筆） 寄稿者：仮想NISHI仮想NISHIクリプトアナリスト。BTCStatusAlert制作協力者、DECOCHARTの企画・監修者。著書に『暗号資産の裏・投資戦略』。日本の業界に必要な投資関連情報の配信に携わっている。",
+   "title_pt": "Bitcoin cai pelo segundo ano consecutivo pela primeira vez na história. Espera-se que o mercado no Ano Novo de 2024 seja de cobertura de posições vendidas | Virtual NISHI",
+   "summary_pt": "Na manhã do dia 31 de dezembro, a criptomoeda Bitcoin subiu para cerca de US$ 51.600, seu nível mais alto em aproximadamente quatro semanas. No entanto, com a queda das ações dos EUA em meio ao aumento acentuado das taxas de juros de longo prazo dos EUA e ao aumento dos preços do petróleo, a moeda caiu temporariamente para cerca de US$ 48.900 nas primeiras horas do dia 1º de janeiro.",
+   "lead_pt": "*Este relatório é um artigo enviado ao CoinPost pelo analista de criptomoedas Virtual NISHI (@Nishi8maru). Relatório do mercado de criptomoedas (redigido em 1º/1, às 00h) Colaborador: NISHI Virtual NISHI Virtual Analista de criptomoedas. Colaborador da produção do BTCStatusAlert, planejador e supervisor do DECOCHART. Autor do livro \"Estratégias de Investimento e os Bastidores das Criptomoedas\". Envolvido na divulgação de informações relacionadas a investimentos necessárias para o setor japonês.",
+   "roundup": false,
+   "explain_pt": "No dia 31 de dezembro, o Bitcoin subiu para cerca de US$ 51.600, mas na madrugada de 1º de janeiro caiu para aproximadamente US$ 48.900 devido à queda das ações americanas e ao aumento das taxas de juros e do preço do petróleo.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "d80b570b1bf1",
    "url": "https://www.btc-echo.de/news/bitcoin-haltefrist-vor-der-abschaffung-das-muessen-anleger-fuer-2027-wissen-243135/",
@@ -24,9 +43,9 @@
    "title_pt": "Período de detenção de Bitcoins antes da eliminação: o que os investidores precisam saber para 2027",
    "summary_pt": "A eliminação do período de carência para o Bitcoin foi adiada por enquanto. Ainda assim, um único dia pode determinar como os ganhos com criptomoedas serão tributados no futuro.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A eliminação do período de carência para o Bitcoin foi adiada. Ainda assim, um dia pode mudar como os ganhos com criptomoedas serão tributados no futuro.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -43,8 +62,8 @@
    "title_pt": "Com a aceleração das medidas de segurança quântica em 2026, como foi a variação na classificação das 20 principais criptomoedas por valor de mercado nos últimos 9 anos?",
    "summary_pt": "Em 2026, as criptomoedas enfrentaram vários fatores negativos, como o aumento das ameaças relacionadas à IA e à computação quântica, a rejeição da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA e o vazamento não autorizado de fundos da Binance. Ao encerrarmos o ano, vamos relembrar as mudanças na classificação do valor de mercado dos últimos 9 anos.",
    "lead_pt": "Nos últimos 9 anos, o mercado de criptomoedas (ativos digitais) enfrentou vários fatores negativos em 2023, como o aumento das ameaças relacionadas à IA (inteligência artificial) e à computação quântica, a rejeição da votação para a apreciação do Projeto de Lei Clarity no Senado dos EUA, a derrota do Partido Republicano dos EUA, que apoia as criptomoedas, nas eleições de meio de mandato e o vazamento de fundos da Binance. No momento em que este artigo foi escrito (24 de dezembro), o preço do Bitcoin havia caído mais de 46% em relação ao ano anterior.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "regulamentacao",
    "coin": null
   },
@@ -1109,25 +1128,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "62884bc1eb16",
-   "url": "https://www.btc-echo.de/news/xrp-treasury-evernorth-sbi-stockt-weiter-auf-243243/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-30T15:43:15Z",
-   "title_orig": "XRP-Treasury Evernorth: SBI stockt weiter auf",
-   "summary_orig": "Der japanische Finanzkonzern SBI kauft weitere Aktien der XRP-Treasury Evernorth. Wie groß ist die Beteiligung inzwischen?",
-   "lead_orig": "",
-   "title_pt": "XRP‑Treasury Evernorth: SBI continua comprando ações",
-   "summary_pt": "O conglomerado financeiro japonês SBI está adquirindo mais ações da XRP‑Treasury Evernorth. Qual é o tamanho atual da participação?",
-   "lead_pt": null,
-   "explain_pt": "O conglomerado financeiro japonês SBI comprou mais ações da XRP‑Treasury Evernorth. A compra aumenta a participação da SBI na empresa.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "XRP"
   }
  ]
 }
