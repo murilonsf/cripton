@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:01:09.245721Z",
+ "updated_at": "2027-01-01T18:09:49.678983Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,43 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b663f9008b9a",
+   "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "source": "Decrypt",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-01T18:01:03Z",
+   "title_orig": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "summary_orig": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+   "lead_orig": "",
+   "title_pt": "Carteiras da Era Satoshi continuam despertando. Quem moveu seus bitcoins em 2026",
+   "summary_pt": "De um lote recorde de recompensas de mineração de 2009 a um minerador que chamou Craig Wright de fraude, os bitcoins mais antigos se moveram em ritmo incomum em 2026. Veja quem moveu e por que isso pode estar acontecendo agora.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Carteiras que guardam os primeiros bitcoins, minerados em 2009, começaram a movimentar moedas em 2026. Entre os que enviaram fundos estavam um lote recorde das recompensas da mineração de 2009 e um minerador que antes acusou Craig Wright de fraude. O movimento foi mais rápido que o normal, mas o texto não explica o motivo.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
+  {
+   "id": "e1bba70477d1",
+   "url": "https://www.btc-echo.de/news/bitcoin-und-ethereum-ueberzeugen-muss-sich-xrp-noch-beweisen-243219/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T18:00:00Z",
+   "title_orig": "Bitcoin und Ethereum überzeugen: Muss sich XRP noch beweisen?",
+   "summary_orig": "Bitcoin, Ethereum, Solana und XRP im Charles-Schwab-Check. Welche Netzwerke den Strategen Jim Ferraioli überzeugen und wo er skeptisch bleibt.",
+   "lead_orig": "",
+   "title_pt": "Bitcoin e Ethereum convencem: XRP ainda precisa provar valor?",
+   "summary_pt": "Bitcoin, Ethereum, Solana e XRP foram analisados no Charles‑Schwab‑Check. O estrategista Jim Ferraioli explicou quais redes o convenceram e onde permanece cético.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "ethereum",
+   "coin": "BTC"
+  },
   {
    "id": "1f49729bc620",
    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +61,9 @@
    "title_pt": "Onde as maiores previsões sobre criptomoedas deram errado em 2026",
    "summary_pt": "O aumento das taxas de juros, os contratempos políticos e as novas ameaças à segurança prejudicaram algumas das previsões mais otimistas do setor.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A alta dos juros, problemas políticos e novas ameaças de segurança fizeram com que as previsões mais otimistas sobre criptomoedas para 2026 não se cumprissem. O texto não explica por que isso importa, então só descreve o que aconteceu.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -81,7 +118,7 @@
    "title_pt": "Seu Bitcoin está exposto a computadores quânticos? Veja como verificar",
    "summary_pt": "O susto quântico do Bitcoin custou caro aos detentores em dezembro. Saiba o que está em risco, o que não está e como verificar sua própria carteira gratuitamente.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -931,25 +968,6 @@
    "coin": "BTC"
   },
   {
-   "id": "4fcef90169c5",
-   "url": "https://www.btc-echo.de/news/94-prozent-zustimmung-starknet-will-kuenftig-auf-bitcoin-miner-setzen-243256/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-31T09:00:00Z",
-   "title_orig": "94 Prozent Zustimmung: Starknet will künftig auf Bitcoin-Miner setzen",
-   "summary_orig": "Hinter dem Umbau bei Starknet steckt die Sorge vor Quantencomputern. Das neue Mainnet soll bereits im ersten Quartal 2027 starten.",
-   "lead_orig": "",
-   "title_pt": "94% de aprovação: a Starknet quer contar com os mineradores de Bitcoin no futuro",
-   "summary_pt": "A preocupação com os computadores quânticos está por trás da reformulação da Starknet. A nova Mainnet deve ser lançada já no primeiro trimestre de 2027.",
-   "lead_pt": null,
-   "explain_pt": "A Starknet anunciou que vai adaptar sua rede para usar o poder de mineração do Bitcoin. A mudança foi motivada pelo medo de que computadores quânticos quebrem a segurança atual. A nova versão oficial da rede (mainnet) deve ser lançada no primeiro trimestre de 2027.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
    "id": "dac931006d32",
    "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
@@ -1108,25 +1126,6 @@
    "title_pt": "BlackRock: em 2027, o foco estará nas empresas que usam IA. Dúvidas sobre o efeito de diversificação do Bitcoin e do ouro.",
    "summary_pt": "A BlackRock divulgou suas perspectivas globais para 2027. A IA passou da fase de construção de infraestrutura para a fase de implementação e utilização, o que elevou a recomendação de investimento em ações dos EUA para \"overweight\". Resumimos os três temas principais e as políticas para títulos e investimentos diversificados.",
    "lead_pt": "Pontos-chave deste artigo A BlackRock aumenta a alocação em ações dos EUA em sua perspectiva para 2027 A monetização de empresas que utilizam IA será o principal tema de 2027 Da construção de infraestrutura de IA à implementação e utilização A BlackRock, uma das maiores gestoras de ativos dos EUA, publicou em 1º de outubro sua \"Perspectiva Global para 2027 (2027 Global Outlook)\".",
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
-  },
-  {
-   "id": "043d45574019",
-   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T21:43:03Z",
-   "title_orig": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "'Rough consensus' à vista enquanto desenvolvedores de Bitcoin atualizam proposta inicial de upgrade quântico Waystone",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_pt": "\"Rough consensus\" significa um acordo informal entre os desenvolvedores. Eles estão atualizando a proposta Waystone, que visa tornar o Bitcoin resistente a computadores quânticos.",
-   "explain_v": 4,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
