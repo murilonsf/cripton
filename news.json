@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T10:01:22.076713Z",
+ "updated_at": "2027-01-01T11:01:08.544095Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "d2e33213b9f0",
+   "url": "https://www.btc-echo.de/news/nur-noch-neun-statt-urspruenglich-73-tage-ethereum-verkuerzt-geplante-staking-sperrfrist-243271/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T11:00:00Z",
+   "title_orig": "Nur noch neun statt ursprünglich 73 Tage: Ethereum verkürzt geplante Staking-Sperrfrist",
+   "summary_orig": "Rund 317.000 ETH liegen noch bei Validatoren mit veralteten Auszahlungsadressen. Ohne rechtzeitige Umstellung droht Ethereum-Stakern ein dauerhafter Verlust.",
+   "lead_orig": "",
+   "title_pt": "Apenas mais nove dias, em vez dos 73 dias originais: o Ethereum reduz o período de bloqueio de staking planejado",
+   "summary_pt": "Cerca de 317 mil ETH ainda estão com validadores que têm endereços de saque desatualizados. Sem uma atualização em tempo hábil, os stakers de Ethereum correm o risco de sofrer uma perda permanente.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A rede Ethereum decidiu encurtar o tempo que os fundos ficam travados ao fazer staking, passando de 73 para apenas nove dias. Isso afeta quem ainda tem ETH depositado em validadores com endereços de saque antigos. Se esses usuários não atualizarem seus endereços a tempo, podem perder o dinheiro de forma permanente.",
+   "explain_v": 4,
+   "category": "defi",
+   "coin": "ETH"
+  },
   {
    "id": "0bb4f521aaf4",
    "url": "https://www.btc-echo.de/news/bitcoin-in-2027-kaufen-das-raet-ein-experte-243130/",
@@ -24,8 +43,8 @@
    "title_pt": "Bitcoin comprar em 2027? Um especialista em trading dá conselhos sobre construção de patrimônio",
    "summary_pt": "Novo ano, novo plano? Após a queda, muitos investidores querem fazer as coisas de forma diferente em 2027 com Bitcoin. O especialista em trading Florian Sondershausen revela as regras que usa para construir patrimônio e quais erros mais custam dinheiro…",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1055,24 +1074,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "a152b8eb3009",
-   "url": "https://www.btc-echo.de/news/bitcoin-prognose-kann-der-kurs-seine-erholung-fortsetzen-243226/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-30T18:00:00Z",
-   "title_orig": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
-   "summary_orig": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln. Die nun wichtigen Kursmarken verrät die neuste charttechnische Kursanalyse.",
-   "lead_orig": "",
-   "title_pt": "Previsão de Bitcoin: o preço pode continuar a recuperação?",
-   "summary_pt": "O Bitcoin tenta superar a fraqueza do início do mês. Os níveis de preço críticos são mostrados na mais recente análise técnica de gráficos.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   },
   {
    "id": "89850f3e96b2",
