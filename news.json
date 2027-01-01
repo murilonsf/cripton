@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:01:25.494649Z",
+ "updated_at": "2027-01-01T09:41:19.655958Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "83195ae2daf8",
+   "url": "https://www.btc-echo.de/news/120-000-us-dollar-strafe-pro-tag-243270/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-01T09:00:00Z",
+   "title_orig": "120.000 US-Dollar Strafe pro Tag: Kalshi missachtet Gerichtsverfügung",
+   "summary_orig": "Über 14 Broker konnten Einwohner Washingtons weiter auf Kalshi wetten. Das Unternehmen sieht darin keinen Verstoß und will Berufung einlegen.",
+   "lead_orig": "",
+   "title_pt": "Multa de US$ 120 mil por dia: Kalshi desobedece a liminar",
+   "summary_pt": "Os moradores de Washington puderam continuar apostando na Kalshi por meio de mais de 14 corretoras. A empresa não vê nisso nenhuma violação e pretende entrar com um recurso.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um tribunal deu à Kalshi uma multa de US$ 120 mil por dia porque a empresa continuou permitindo que moradores de Washington apostassem na plataforma através de mais de 14 corretoras, desobedecendo a ordem judicial. A Kalshi afirma que não está violando nada e vai recorrer da decisão.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
+  {
+   "id": "6c4b043d398a",
+   "url": "https://journalducoin.com/actualites/bittensor-piratage-portefeuilles-19-incidents-arisk/",
+   "source": "Journal du Coin",
+   "country": "fr",
+   "lang": "fr",
+   "published": "2027-01-01T08:50:00Z",
+   "title_orig": "Piratage de Bittensor : la piste des fonds mène à 19 incidents crypto depuis septembre",
+   "summary_orig": "Arisk relie les portefeuilles du pirate de Bittensor à 19 incidents depuis septembre. Chainalysis a repéré une erreur de 1,78 million de dollars.",
+   "lead_orig": "Les fonds volés à Bittensor mercredi sont passés par un réseau de portefeuilles liés à 19 incidents depuis septembre. C’est la conclusion de la société d’analyse Arisk, rapportée jeudi par Cointelegraph , qui chiffre le vol à 39 millions de dollars. Sur ces 19 incidents, 17 étaient déjà connus du public. Arisk y ajoute un retrait jamais signalé sur Sui et une attaque présumée qu’elle n’a pas pu confirmer.",
+   "title_pt": "Hackeamento da Bittensor: o rastro dos fundos leva a 19 incidentes com criptomoedas desde setembro",
+   "summary_pt": "A Arisk relaciona as carteiras do hacker da Bittensor a 19 incidentes desde setembro. A Chainalysis identificou um erro de US$ 1,78 milhão.",
+   "lead_pt": "Os fundos roubados da Bittensor na quarta-feira passaram por uma rede de carteiras vinculadas a 19 incidentes desde setembro. Essa é a conclusão da empresa de análise Arisk, divulgada na quinta-feira pelo Cointelegraph, que estima o valor do roubo em US$ 39 milhões. Desses 19 incidentes, 17 já eram de conhecimento público. A Arisk acrescenta um saque nunca antes relatado na Sui e um suposto ataque que não conseguiu confirmar.",
+   "roundup": false,
+   "explain_pt": "A empresa de análise Arisk descobriu que as carteiras usadas pelo hacker da Bittensor apareceram em 19 incidentes envolvendo criptomoedas desde setembro. A Chainalysis apontou um erro de US$ 1,78 milhão nos registros dessas transações.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "b1831e71d6fe",
    "url": "https://www.btc-echo.de/news/bitcoin-startet-ins-neue-jahr-steigende-oelpreise-trueben-die-aussichten-243269/",
@@ -24,9 +62,9 @@
    "title_pt": "Bitcoin inicia o novo ano: alta nos preços do petróleo escurece as perspectivas",
    "summary_pt": "Relatos de novos ataques dos EUA ao Irã aumentam as preocupações com a inflação. Uma nova alta nos juros se torna mais provável.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O preço do petróleo subiu e isso deixa o cenário para o Bitcoin menos otimista. Notícias de novos ataques dos EUA ao Irã aumentam o medo de inflação, o que pode levar o banco central a subir os juros novamente. Isso pode fazer o Bitcoin ficar mais caro de comprar porque o dinheiro fica mais caro.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -1092,43 +1130,6 @@
    "roundup": false,
    "category": "ethereum",
    "coin": "DOGE"
-  },
-  {
-   "id": "d9b56945a7a0",
-   "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-   "source": "CoinDesk",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T16:47:55Z",
-   "title_orig": "New York says new stablecoin regime meets GENIUS Act standards",
-   "summary_orig": "",
-   "lead_orig": "",
-   "title_pt": "Nova York diz que novo regime de stablecoin atende aos padrões da Lei GENIUS",
-   "summary_pt": null,
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "bb8430923593",
-   "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-   "source": "Decrypt",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-30T16:36:58Z",
-   "title_orig": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-   "summary_orig": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
-   "lead_orig": "",
-   "title_pt": "A Coinbase confirma que o hack do dia de Natal lhe custou US$ 87,5 milhões e atribui a culpa a um bug de depósito da Solana em seu software",
-   "summary_pt": "Um invasor explorou um bug no software de depósito da Solana da empresa para sacar os fundos, afirma a Coinbase.",
-   "lead_pt": null,
-   "explain_pt": "A Coinbase disse que um hacker aproveitou um erro no programa que recebe depósitos da blockchain Solana e conseguiu retirar US$ 87,5 milhões. O problema foi um bug – uma falha no código – que permitiu a extração dos fundos. A empresa atribuiu a responsabilidade ao defeito no software de depósito da Solana.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "SOL"
   }
  ]
 }
