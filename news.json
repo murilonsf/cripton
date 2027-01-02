@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:05:19.493168Z",
+ "updated_at": "2027-01-02T08:01:14.524500Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,44 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b56771119c13",
+   "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-02T07:31:00Z",
+   "title_orig": "China proposes AI law requiring companies to keep systems under control",
+   "summary_orig": "The proposed framework combines safety duties with support for AI development.",
+   "lead_orig": "",
+   "title_pt": "A China propõe uma lei de IA que exige que as empresas mantenham os sistemas sob controle",
+   "summary_pt": "A estrutura proposta combina deveres de segurança com apoio ao desenvolvimento de IA.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A China apresentou um projeto de lei que obriga as empresas que criam inteligência artificial a garantir que os sistemas estejam sob controle, com regras de segurança e apoio ao desenvolvimento.",
+   "explain_v": 4,
+   "category": "regulamentacao",
+   "coin": null
+  },
+  {
+   "id": "2ebd2c0c2cfe",
+   "url": "https://www.btc-echo.de/news/usa-und-israel-greifen-iran-an-bitcoin-verliert-seine-neujahrsgewinne-243278/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-02T07:09:13Z",
+   "title_orig": "USA und Israel greifen Iran an: Bitcoin verliert seine Neujahrsgewinne",
+   "summary_orig": "Über Nacht wurden gehebelte Bitcoin-Wetten im Wert von Hunderten Millionen US-Dollar liquidiert. Der Ölmarkt verheißt nichts Gutes.",
+   "lead_orig": "",
+   "title_pt": "EUA e Israel atacam o Irã: o Bitcoin perde seus ganhos de Ano-Novo",
+   "summary_pt": "Durante a noite, apostas alavancadas em Bitcoin no valor de centenas de milhões de dólares foram liquidadas. O mercado de petróleo não é um bom presságio.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Os EUA e Israel lançaram ataques ao Irã, o que fez com que apostas alavancadas em Bitcoin, no valor de centenas de milhões de dólares, fossem liquidadas durante a noite.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
+  },
   {
    "id": "b745294acfb0",
    "url": "https://coinpost.jp/?p=753223",
@@ -24,8 +62,8 @@
    "title_pt": "【Perspectivas para 2027】Como o JPMorgan, o UBS e a Citadel Securities veem a IA?",
    "summary_pt": "Este artigo resume e explica os principais pontos das perspectivas para 2027 do JPMorgan, do UBS e da Citadel Securities em relação à demanda por IA, aos riscos de investimento e às previsões de aumento das taxas de juros. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
    "lead_pt": "Pontos-chave deste artigo O J.P. Morgan, o UBS e a Citadel Securities publicaram suas perspectivas para 2027 Análise do aumento da demanda por IA, do paradoxo dos investimentos e das previsões de crescimento Citadel Securities: otimismo em relação aos investimentos em IA A gigante financeira americana J.P. Morgan, a gigante financeira suíça UBS e a formadora de mercado Citadel Securities publicaram sucessivamente seus relatórios de perspectivas para 2027 em dezembro. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "mercado",
    "coin": null
   },
@@ -1057,24 +1095,6 @@
    "coin": null
   },
   {
-   "id": "0d615b7effe4",
-   "url": "https://www.btc-echo.de/news/xrp-kurs-vor-der-wende-dieser-wal-zieht-millionen-von-binance-ab-243263/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-31T13:00:00Z",
-   "title_orig": "XRP-Kurs vor der Wende? Dieser Wal zieht Millionen von Binance ab",
-   "summary_orig": "Ein Wal zieht 1,5 Millionen XRP von Binance ab, doch sein größter Einsatz ist ein anderer. Was das für den XRP-Kurs heißt.",
-   "lead_orig": "",
-   "title_pt": "O preço do XRP está prestes a mudar? Esta baleia está retirando milhões da Binance",
-   "summary_pt": "Uma baleia retira 1,5 milhão de XRP da Binance, mas seu maior investimento é outro. O que isso significa para o preço do XRP.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "altcoins",
-   "coin": "XRP"
-  },
-  {
    "id": "d3b4f1309461",
    "url": "https://livecoins.com.br/regras-do-banco-central-do-brasil-mudam-a-rotina-de-quem-tem-ativos-virtuais-em-corretora-a-partir-de-1-de-janeiro/",
    "source": "Livecoins",
@@ -1107,25 +1127,6 @@
    "summary_pt": "Arisk rastreou fundos até carteiras associadas a 19 incidentes desde setembro, com os lucros de explorações anteriores ajudando a financiar ataques subsequentes.",
    "lead_pt": null,
    "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "e2c101f9be68",
-   "url": "https://portaldobitcoin.uol.com.br/hacker-da-coinbase-se-preparou-por-19-meses-e-roubou-r-495-milhoes/",
-   "source": "Portal do Bitcoin",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-31T12:35:00Z",
-   "title_orig": "Hacker da Coinbase se preparou por 19 meses e roubou R$ 495 milhões",
-   "summary_orig": "A empresa BitOK rastreou 340 operações de teste e pelo menos 57 contas da Coinbase por trás do ataque no dia de Natal",
-   "lead_orig": "A empresa de análise em blockchain BitOK estima que o invasor que atacou a Coinbase no dia de Natal levou US$ 87,56 milhões (R$ 495 milhões), e afirma que os preparativos começaram em maio de 2025. Sua investigação, publicada na segunda-feira, rastreia 340 operações preliminares em 164 endereços de carteiras e vincula pelo menos 57 contas da Coinbase ao invasor.",
-   "title_pt": "Hacker da Coinbase se preparou por 19 meses e roubou R$ 495 milhões",
-   "summary_pt": "A empresa BitOK rastreou 340 operações de teste e pelo menos 57 contas da Coinbase por trás do ataque no dia de Natal",
-   "lead_pt": "A empresa de análise em blockchain BitOK estima que o invasor que atacou a Coinbase no dia de Natal levou US$ 87,56 milhões (R$ 495 milhões), e afirma que os preparativos começaram em maio de 2025. Sua investigação, publicada na segunda-feira, rastreia 340 operações preliminares em 164 endereços de carteiras e vincula pelo menos 57 contas da Coinbase ao invasor.",
-   "explain_pt": "Uma pessoa que trabalhou na Coinbase se preparou por 19 meses, começando em maio de 2025, e no Natal conseguiu roubar cerca de US$ 87,56 milhões (R$ 495 milhões). A investigação da BitOK encontrou 340 testes em 164 endereços e ligou ao menos 57 contas da Coinbase ao invasor.",
-   "explain_v": 4,
    "roundup": false,
    "category": "mercado",
    "coin": null
