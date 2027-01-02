@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T10:01:09.903215Z",
+ "updated_at": "2027-01-02T11:01:18.881245Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "e3da9ed803d3",
+   "url": "https://www.btc-echo.de/news/xrp-prognose-2027-das-sagt-ein-experte-243140/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-02T10:00:00Z",
+   "title_orig": "XRP-Prognose 2027: Analyst verrät worauf sich Anleger einstellen müssen",
+   "summary_orig": "Die Hoffnungen auf eine XRP-Rallye im kommenden Jahr sind groß. Wie viel Optimismus ist tatsächlich angebracht?",
+   "lead_orig": "",
+   "title_pt": "Previsão para XRP em 2027: analista revela o que os investidores devem esperar",
+   "summary_pt": "As expectativas de uma alta da XRP no próximo ano são grandes. Quanto desse otimismo é realmente adequado?",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "altcoins",
+   "coin": "XRP"
+  },
   {
    "id": "a4cf99516b17",
    "url": "https://www.btc-echo.de/news/machtkampf-bei-zcash-entwickler-erhebt-vorwuerfe-gegen-grossinvestor-243280/",
@@ -24,9 +42,9 @@
    "title_pt": "Luta pelo poder na Zcash: desenvolvedor faz acusações contra grande investidor",
    "summary_pt": "Um grande investidor teria ameaçado a ZODL com a retirada dos usuários da carteira. Pouco depois, uma proposta milionária do desenvolvedor do Zcash foi rejeitada.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Um desenvolvedor do Zcash acusou um grande investidor de ameaçar retirar os usuários da carteira ZODL. Logo depois, a proposta de financiamento de vários milhões feita pelo próprio desenvolvedor foi rejeitada. O texto não explica por que isso importa, então a explicação para a importância não foi incluída.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1018,25 +1036,6 @@
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
-  },
-  {
-   "id": "a98d05161cca",
-   "url": "https://www.btc-echo.de/news/bittensor-hack-sicherheitsluecke-war-bereits-seit-zwei-wochen-bekannt-243262/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-31T16:00:00Z",
-   "title_orig": "Bittensor-Hack: Sicherheitslücke war bereits seit zwei Wochen bekannt",
-   "summary_orig": "Bittensor hatte das verfügbare Update nicht eingespielt. Den Geschädigten stellt Mitgründer Steeves nun eine Entschädigung in Aussicht.",
-   "lead_orig": "",
-   "title_pt": "Hack do Bittensor: a vulnerabilidade já era conhecida há duas semanas",
-   "summary_pt": "A Bittensor não havia instalado a atualização disponível. O cofundador Steeves agora promete uma indenização às vítimas.",
-   "lead_pt": null,
-   "explain_pt": "A rede Bittensor sofreu um ataque porque não instalou uma atualização de segurança que já estava disponível há duas semanas. O cofundador Steeves disse que vai oferecer indenização às pessoas que foram prejudicadas pelo hack.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "mercado",
-   "coin": null
   },
   {
    "id": "2dfafcf2f12a",
