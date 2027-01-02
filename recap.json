@@ -1,6 +1,56 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "intro": "O Bitcoin iniciou o ano em queda abaixo de US$ 50 mil e a dificuldade de mineração registrou seu primeiro declínio anual, enquanto o Ethereum reduziu o período de bloqueio de staking para nove dias.",
+   "items": [
+    {
+     "text": "O Bitcoin começou 2024 abaixo de US$ 50 mil, com queda de 43,6% no ano, segundo a notícia.",
+     "id": "b54799fe25a8",
+     "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "O Bitcoin começa 2024 abaixo de US$ 50 mil, enquanto economista alerta para riscos conhecidos",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "A dificuldade de mineração de Bitcoin caiu pela primeira vez em um ano, aliviando custos dos mineradores ativos.",
+     "id": "1b87d3ce80bd",
+     "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "A dificuldade de mineração de Bitcoin registra o primeiro declínio anual à medida que a IA remodela o setor",
+     "source": "Cointelegraph"
+    },
+    {
+     "text": "Ethereum encurtou o período de bloqueio de staking de 73 para nove dias, afetando quem tem ETH depositado.",
+     "id": "d2e33213b9f0",
+     "url": "https://www.btc-echo.de/news/nur-noch-neun-statt-urspruenglich-73-tage-ethereum-verkuerzt-geplante-staking-sperrfrist-243271/",
+     "title": "Apenas mais nove dias, em vez dos 73 dias originais: o Ethereum reduz o período de bloqueio de staking planejado",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "ETFs de Bitcoin nos EUA registraram saída líquida anual, com investidores retirando cerca de US$ 7,3 bilhões.",
+     "id": "e5c3381f9107",
+     "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+     "title": "Se o Comitê Bancário do Senado voltar a controlar as criptomoedas, eis quem o setor enfrentará",
+     "source": "CoinDesk"
+    },
+    {
+     "text": "Aave cobriu um déficit de US$ 84 milhões decorrente do ataque à Kelp DAO há oito meses.",
+     "id": "57f12879314e",
+     "url": "https://www.btc-echo.de/news/acht-monate-nach-kelp-dao-hack-aave-schliesst-finanzluecke-von-84-millionen-us-dollar-243272/",
+     "title": "Oito meses após o hack da Kelp DAO: a Aave fecha um déficit financeiro de US$ 84 milhões",
+     "source": "BTC-ECHO"
+    },
+    {
+     "text": "XRP Ledger ativou nova atualização no início do ano após descobrir erro que dava vantagem a traders sem pagamento.",
+     "id": "bbdf860699f2",
+     "url": "https://www.btc-echo.de/news/94-prozent-zustimmung-xrp-ledger-aktiviert-neues-update-zum-jahreswechsel-243273/",
+     "title": "94% de aprovação: XRP Ledger ativa nova atualização no início do ano",
+     "source": "BTC-ECHO"
+    }
+   ],
+   "count": 28,
+   "generated_at": "2027-01-02T03:01:21+00:00"
+  },
+  {
    "date": "2026-12-31",
    "intro": "O dia foi marcado por preocupações com a computação quântica e por quedas no preço do Bitcoin, enquanto reguladores brasileiros anunciaram novas regras para corretoras de cripto.",
    "items": [
@@ -271,56 +321,6 @@
    ],
    "count": 18,
    "generated_at": "2026-12-27T03:01:16+00:00"
-  },
-  {
-   "date": "2026-12-25",
-   "intro": "O Bitcoin chegou a US$ 50 mil durante as negociações de Natal, enquanto ETFs de Bitcoin registraram forte entrada de recursos. Nos EUA, a SEC avançou na integração entre Wall Street e cripto. No Japão, a Agência de Serviços Financeiros ampliou o orçamento para cibersegurança e estendeu isenção fiscal a derivativos de cripto. A StarkWare anunciou planos para uma camada‑1 resistente a ataques quânticos.",
-   "items": [
-    {
-     "text": "Bitcoin ultrapassou US$ 50 mil nas negociações de Natal, refletindo menor aversão ao risco.",
-     "id": "d6105dce4bdd",
-     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-     "title": "Bitcoin ultrapassa US$ 50.000 nas negociações de Natal à medida que a aversão ao risco diminui",
-     "source": "CoinDesk"
-    },
-    {
-     "text": "ETFs de Bitcoin atraíram US$ 282 milhões na véspera de Natal, revertendo saídas da semana anterior.",
-     "id": "ee9808a2de32",
-     "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "title": "ETFs de Bitcoin atraem US$ 282 milhões na véspera de Natal, revertendo saídas semanais",
-     "source": "Cointelegraph"
-    },
-    {
-     "text": "A SEC está facilitando a conexão entre Wall Street e o mercado de criptomoedas.",
-     "id": "1ae0f10615a2",
-     "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-     "title": "A SEC está derrubando as barreiras entre Wall Street e as criptomoedas",
-     "source": "CoinDesk"
-    },
-    {
-     "text": "A Agência de Serviços Financeiros do Japão estendeu a isenção de impostos sobre juros de margem para derivativos de criptomoedas.",
-     "id": "8b126ca10ad5",
-     "url": "https://coinpost.jp/?p=753790",
-     "title": "Agência de Serviços Financeiros explica que a isenção especial de impostos sobre juros de margem também se aplica a derivativos de criptomoedas",
-     "source": "CoinPost"
-    },
-    {
-     "text": "A Agência de Serviços Financeiros do Japão destinou 2,19 bilhões de ienes para melhorar a cibersegurança das instituições financeiras.",
-     "id": "2d66c601d8b6",
-     "url": "https://coinpost.jp/?p=753782",
-     "title": "Agência de Serviços Financeiros aloca 2,19 bilhões de ienes para medidas de cibersegurança no projeto de orçamento suplementar, representando 60% do total",
-     "source": "CoinPost"
-    },
-    {
-     "text": "CEO da StarkWare divulgou que a Starknet pretende lançar, em 2027, uma camada‑1 usando criptografia baseada em hash, resistente a ataques quânticos.",
-     "id": "1ebd396ccf88",
-     "url": "https://coinpost.jp/?p=753725",
-     "title": "CEO da StarkWare divulga previsão da Starknet para 2027, com lançamento previsto de L1 resistente a ataques quânticos",
-     "source": "CoinPost"
-    }
-   ],
-   "count": 45,
-   "generated_at": "2026-12-26T03:01:20+00:00"
   }
  ]
 }
