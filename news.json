@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T09:01:09.948206Z",
+ "updated_at": "2027-01-02T10:01:09.903215Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "a4cf99516b17",
+   "url": "https://www.btc-echo.de/news/machtkampf-bei-zcash-entwickler-erhebt-vorwuerfe-gegen-grossinvestor-243280/",
+   "source": "BTC-ECHO",
+   "country": "de",
+   "lang": "de",
+   "published": "2027-01-02T09:00:00Z",
+   "title_orig": "Machtkampf bei Zcash: Entwickler erhebt Vorwürfe gegen Großinvestor",
+   "summary_orig": "Ein Großanleger soll ZODL mit dem Abzug der Wallet-Nutzer gedroht haben. Kurz darauf scheiterte ein Millionenantrag des Zcash-Entwicklers.",
+   "lead_orig": "",
+   "title_pt": "Luta pelo poder na Zcash: desenvolvedor faz acusações contra grande investidor",
+   "summary_pt": "Um grande investidor teria ameaçado a ZODL com a retirada dos usuários da carteira. Pouco depois, uma proposta milionária do desenvolvedor do Zcash foi rejeitada.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "Um desenvolvedor do Zcash acusou um grande investidor de ameaçar retirar os usuários da carteira ZODL. Logo depois, a proposta de financiamento de vários milhões feita pelo próprio desenvolvedor foi rejeitada. O texto não explica por que isso importa, então a explicação para a importância não foi incluída.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "cbaa246a2219",
    "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "As perdas com ataques a criptomoedas em dezembro caíram 25%, para US$ 206 milhões, segundo a PeckShield",
    "summary_pt": "Uma empresa de segurança afirmou que o hack da Coinbase no dia de Natal foi o maior caso de dezembro, com cerca de US$ 80 milhões, embora a empresa tenha estimado um prejuízo ainda maior.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A empresa de segurança PeckShield informou que as perdas totais com ataques a criptomoedas em dezembro caíram 25%, totalizando US$ 206 milhões. Ela destacou que o maior incidente do mês foi o hack da Coinbase no Natal, que teria causado cerca de US$ 80 milhões de prejuízo, embora a própria Coinbase estime um valor ainda maior.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1075,25 +1094,6 @@
    "roundup": false,
    "category": "mercado",
    "coin": null
-  },
-  {
-   "id": "74533d1c2dfa",
-   "url": "https://www.btc-echo.de/news/ethereum-schlaegt-solana-nach-25-monaten-was-wirklich-hinter-dem-wechsel-steckt-243260/",
-   "source": "BTC-ECHO",
-   "country": "de",
-   "lang": "de",
-   "published": "2026-12-31T14:10:00Z",
-   "title_orig": "Ethereum schlägt Solana nach 25 Monaten: Was wirklich hinter dem Wechsel steckt",
-   "summary_orig": "Ethereum zieht beim DEX-Handel erstmals seit über zwei Jahren an Solana vorbei. Warum das weniger an Ethereum liegt, als es scheint.",
-   "lead_orig": "",
-   "title_pt": "O Ethereum supera a Solana após 25 meses: o que realmente está por trás da mudança",
-   "summary_pt": "Pela primeira vez em mais de dois anos, o Ethereum ultrapassa a Solana no trading em DEXs. Por que isso tem menos a ver com o Ethereum do que parece.",
-   "lead_pt": null,
-   "explain_pt": "Pela primeira vez em mais de dois anos, o Ethereum passou a ter mais negociações que a Solana em exchanges descentralizadas (DEXs).",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "ethereum",
-   "coin": "ETH"
   },
   {
    "id": "63938ed624c7",
