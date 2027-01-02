@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T04:01:09.601893Z",
+ "updated_at": "2027-01-02T05:01:08.395339Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,7 +24,7 @@
    "title_pt": "Bitcoin em 2027: a maior guerra de crenças desde as Guerras do Tamanho do Bloco está se aproximando?",
    "summary_pt": "As Guerras do Tamanho do Bloco terminaram em várias divisões do Bitcoin. Dez anos depois, a comunidade se vê novamente diante de uma decisão histórica.",
    "lead_pt": null,
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
@@ -61,9 +61,9 @@
    "title_pt": "Bitcoin cai para US$ 47 mil com os novos ataques dos EUA ao Irã",
    "summary_pt": null,
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "O título fala que o preço do Bitcoin caiu para US$ 47 mil por causa de novos ataques dos Estados Unidos ao Irã; \"Bitcoin\" é a moeda digital e \"EUA\" e \"Irã\" são os países envolvidos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
