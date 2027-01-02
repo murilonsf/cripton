@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:02:20.015908Z",
+ "updated_at": "2027-01-02T02:00:48.314867Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,9 +24,9 @@
    "title_pt": "Adam Back propõe uma nova assinatura de duas etapas para o armazenamento de longo prazo de Bitcoins, após a recomendação do governo dos EUA de uma transição urgente para criptomoedas.",
    "summary_pt": "O CEO da Blockstream, Adam Back, apresentou medidas para o armazenamento de longo prazo do Bitcoin em resposta à declaração de transição da tecnologia de criptografia de agências governamentais dos EUA (como a NSA e o NIST). Ele recomendou a mudança para um método de assinatura mais robusto e a preparação de assinaturas resistentes a computadores quânticos como medida de precaução.",
    "lead_pt": "Os pontos principais deste artigo são: O Sr. Back sugere que se preparem assinaturas resistentes a computação quântica. A data de implementação das novas assinaturas do Bitcoin ainda não foi decidida e opiniões estão sendo solicitadas. A sugestão do Sr. Back: O CEO da Blockstream, empresa de tecnologia relacionada ao Bitcoin, Adam Back, propôs em 1º de janeiro o reforço das assinaturas usadas para transações em duas etapas para o armazenamento de longo prazo da criptomoeda Bitcoin (BTC).",
-   "roundup": false,
    "explain_pt": "Adam Back, CEO da Blockstream, sugeriu usar uma assinatura em duas etapas para quem guarda Bitcoin por muito tempo. Ele recomenda preparar assinaturas que resistam a computadores quânticos, que podem quebrar as proteções atuais. Ainda não há data definida para aplicar a mudança.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": "BTC"
   },
@@ -43,9 +43,9 @@
    "title_pt": "Pesquisador da Ethereum Foundation estima que algumas criptografias de curva elíptica podem ser decifradas de forma mais eficiente do que antes com o uso de IA",
    "summary_pt": "O pesquisador da Fundação Ethereum, Sanso, estimou que, em parte da criptografia de curva elíptica, o método de decodificação que usa IA para determinar a chave privada a partir da chave pública exigiria menos cálculos do que o melhor método convencional. Ele não mencionou as curvas usadas pelas carteiras de Bitcoin e Ethereum.",
    "lead_pt": "Pontos-chave deste artigo Mesmo com uma curva de 256 bits, existe a possibilidade de superar os métodos convencionais O procedimento de cálculo do método de decifração não foi divulgado, e terceiros ainda não o verificaram Novo método de decifração de criptografia Também é usado em carteiras de criptomoedas Em dois dos tipos de \"criptografia de curva elíptica\", o método de decifração que utiliza IA para determinar a chave privada a partir da chave pública superou o método de ataque considerado o mais eficiente até agora.",
-   "roundup": false,
    "explain_pt": "Um pesquisador da Ethereum Foundation, Sanso, calculou que, usando IA, é possível descobrir a chave privada a partir da chave pública em algumas curvas elípticas com menos cálculos que o método tradicional. Ele não falou das curvas usadas nas carteiras de Bitcoin ou Ethereum.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -62,9 +62,9 @@
    "title_pt": "Ethereum inicia testes de estresse para medidas de proteção contra computação quântica, com o objetivo de implementá-las no primeiro semestre de 2027",
    "summary_pt": "A testnet \"orb-devnet-2\", que verifica as medidas de proteção do Ethereum contra computadores quânticos, entrou em operação. A capacidade de processamento da rede está sendo analisada por meio do aumento gradual dos votos para aprovação de blocos em quatro vezes e do atraso de algumas propostas de blocos em 2 segundos.",
    "lead_pt": "Destaques deste artigo: A testnet de 200 nós alcançou a confirmação de blocos. Algumas propostas de blocos foram intencionalmente atrasadas em 2 segundos para validação. Teste de carga com volume de votos 4 vezes maior. A nova testnet \"orb-devnet-2\", que valida as medidas de proteção contra computadores quânticos da criptomoeda Ethereum (ETH), está em operação e alcançou a confirmação de blocos. O desenvolvedor principal, Terence, revelou a informação no X no dia 2.",
-   "roundup": false,
    "explain_pt": "A equipe do Ethereum lançou a testnet \"orb-devnet-2\" para testar proteções contra computadores quânticos. Eles aumentaram quatro vezes o número de votos por bloco e atrasaram algumas propostas em 2 segundos para medir a capacidade da rede. O objetivo é ter a solução pronta no primeiro semestre de 2027.",
    "explain_v": 4,
+   "roundup": false,
    "category": "ethereum",
    "coin": "ETH"
   },
@@ -81,9 +81,9 @@
    "title_pt": "A Binance alerta sobre ataques a iPhones que podem resultar em logins não autorizados simplesmente por abrir um site falsificado.",
    "summary_pt": "No dia 2, a Binance divulgou a existência de uma ferramenta de ataque que explora uma vulnerabilidade do iOS e pediu a atualização imediata de iPhones e iPads. Basta abrir um site manipulado para que os dados de login sejam roubados e haja o risco de invasão da conta de criptomoedas.",
    "lead_pt": "Pontos-chave deste artigo Estima-se que até 350 milhões de iPhones podem ser alvo de ataques. A Binance recomenda o uso de recursos limitados para saques e aconselha a atualização dos iPhones. No dia 2, após a divulgação de ferramentas de ataque que exploram vulnerabilidades no iOS, a Binance pediu aos usuários de criptomoedas que atualizassem imediatamente seus iPhones e iPads.",
-   "roundup": false,
    "explain_pt": "A Binance avisou que hackers podem roubar login de contas de cripto só ao abrir um site falsificado em iPhones ou iPads vulneráveis. A vulnerabilidade do iOS permite que os dados de acesso sejam capturados. A exchange recomenda atualizar imediatamente os dispositivos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -100,9 +100,9 @@
    "title_pt": "O pico do Bitcoin em 2027 pode chegar a US$ 99 mil, dependendo da política monetária dos EUA e das medidas contra a computação quântica — CryptoQuant",
    "summary_pt": "A CryptoQuant, empresa de análise de criptomoedas, previu que o pico do Bitcoin em 2027 ficará entre US$ 74 mil e US$ 99 mil. A empresa acredita que, se as expectativas de aumento das taxas de juros nos Estados Unidos diminuírem e for possível chegar a um acordo sobre as medidas relacionadas aos computadores quânticos, o Bitcoin poderá atingir a faixa dos US$ 90 mil.",
    "lead_pt": "A empresa de análise de dados Point, neste artigo, prevê que o BTC atingirá seu ponto mais baixo em 2026. Se as medidas de proteção quântica do BTC forem adiadas, o preço máximo será inferior a US$ 74 mil. A previsão do preço máximo para 2027 da criptomoeda Bitcoin (BTC) é de até US$ 99 mil.",
-   "roundup": false,
    "explain_pt": "A empresa de análise CryptoQuant estimou que o preço máximo do Bitcoin em 2027 pode ficar entre US$ 74 mil e US$ 99 mil. Ela diz que, se a expectativa de alta de juros nos EUA diminuir e houver acordo sobre medidas contra computadores quânticos, o Bitcoin poderia chegar perto de US$ 90 mil. Essa previsão depende da política monetária americana e da proteção contra ataques quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -119,9 +119,9 @@
    "title_pt": "Os saldos de Bitcoin da Strategy aumentarão em 182.500 BTC em 2026, ultrapassando 4% do limite máximo de emissão",
    "summary_pt": "Em 2026, os Bitcoins detidos pela Strategy, dos EUA, aumentarão em 182.500 BTC, totalizando 855.000 BTC. O aumento superou a quantidade minerada anualmente, mas, devido ao aumento no número de ações, a quantidade detida por ação diminuiu 9,6%.",
    "lead_pt": "O aumento líquido de pontos neste artigo é de aproximadamente 12% acima do volume de mineração de BTC em 2026. O preço do BTC está aproximadamente 35% abaixo do preço médio de aquisição. A Strategy, uma empresa listada nos Estados Unidos que detém uma grande quantidade de Bitcoins superior ao volume anual de mineração, aumentou suas reservas em 182.500 Bitcoins (BTC) em 2026, totalizando 855.000 BTC no início de 2027.",
-   "roundup": false,
    "explain_pt": "A Strategy, empresa norte‑americana listada em bolsa, vai aumentar suas reservas de Bitcoin em 182.500 moedas em 2026, totalizando 855.000 BTC no início de 2027. O volume adicional supera a quantidade de bitcoins minerados no mesmo ano, mas, como a empresa também emitiu mais ações, a quantidade de Bitcoin por ação caiu 9,6 %.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -655,7 +655,7 @@
    "lead_orig": "この記事のポイントa16zが2027年の技術展望を25項目で公開した。AIエージェント市場の誕生と暗号の継続更新を予測した。AIエージェントの役割が拡大米大手ベンチャーキャピタルのアンドリーセン・ホロウィッツ（a16z）の研究・投資部門「a16zFrontier」（旧a16zcrypto）は12月16日、2027年に注目する技術トレンドをまとめたレポート「Afewofthethingswe’reexciteda…",
    "title_pt": "A visão da a16z para 2027: a economia dos agentes de IA e a evolução da tecnologia cripto",
    "summary_pt": "Em 16 de dezembro, a a16z Frontier publicou um relatório resumindo as tendências tecnológicas para 2027. O relatório apresentou 25 perspectivas, incluindo a colaboração entre agentes de IA, transações entre empresas, automação de provas matemáticas e evolução da criptografia.",
-   "lead_pt": null,
+   "lead_pt": "Destaques deste artigo: A a16z publicou 25 previsões tecnológicas para 2027. O relatório previu o surgimento do mercado de agentes de IA e a atualização contínua das criptomoedas. O papel dos agentes de IA está se expandindo. Em 16 de dezembro, a \"a16zFrontier\" (anteriormente a16zcrypto), divisão de pesquisa e investimento da grande empresa de capital de risco norte-americana Andreessen Horowitz (a16z), publicou um relatório intitulado \"A few of the things we’re excited about in 2027\", que resume as tendências tecnológicas a serem observadas em 2027.",
    "roundup": false,
    "category": "mercado",
    "coin": null
