@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T05:01:08.395339Z",
+ "updated_at": "2027-01-02T06:01:08.986778Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "05a890be3eab",
+   "url": "https://coinpost.jp/?p=754098",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-02T05:00:07Z",
+   "title_orig": "「2027年にAIがサトシの正体を特定」、米資産運用大手F・テンプルトンが予測",
+   "summary_orig": "米資産運用大手フランクリン・テンプルトンは、2027年にAIがビットコイン創設者サトシ・ナカモトの正体を特定すると予測。判明後のビットコイン価格は一時下落した後、不確実性の解消で回復するとみている。",
+   "lead_orig": "この記事のポイントサトシ判明ならビットコインは下落後に回復と予測100万BTC超が量子対策アドレスに移ると予測AIがサトシを特定か米資産運用大手フランクリン・テンプルトンは、2027年にAI（人工知能）がビットコイン（BTC）の創設者サトシ・ナカモトの正体を特定することができると予測した。",
+   "title_pt": "\"A IA identificará a identidade de Satoshi em 2027\", prevê a gigante americana de gestão de ativos F. Templeton",
+   "summary_pt": "A grande gestora de ativos norte-americana Franklin Templeton prevê que, em 2027, a IA identificará a identidade do fundador do Bitcoin, Satoshi Nakamoto. A expectativa é de que, após a revelação, o preço do Bitcoin caia temporariamente e depois se recupere com a dissipação da incerteza.",
+   "lead_pt": "Os pontos principais deste artigo são: Se Satoshi for identificado, o Bitcoin se recuperará após uma queda. Prevê-se que mais de 1 milhão de BTC serão transferidos para endereços com medidas de proteção contra computação quântica. A IA pode identificar Satoshi? A Franklin Templeton, uma das maiores gestoras de ativos dos EUA, previu que, em 2027, a IA (inteligência artificial) poderá identificar a identidade de Satoshi Nakamoto, o criador do Bitcoin (BTC).",
+   "roundup": false,
+   "explain_pt": "A gestora americana Franklin Templeton disse que, em 2027, uma inteligência artificial poderá descobrir quem é Satoshi Nakamoto, o criador do Bitcoin. Ela acha que, depois da revelação, o preço do Bitcoin vai cair um pouco e depois subir de novo quando a dúvida acabar. Também espera que mais de um milhão de bitcoins sejam enviados para endereços protegidos contra computadores quânticos.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": null
+  },
   {
    "id": "1bc833f81605",
    "url": "https://www.btc-echo.de/news/bitcoin-2027-droht-der-groesste-glaubenskrieg-seit-den-blocksize-wars-243207/",
@@ -1107,25 +1126,6 @@
    "summary_pt": "Três vetos presidenciais deixaram a Polônia incapaz de emitir licenças MiCA, mas empresas licenciadas em outros países da UE ainda podem atender clientes poloneses.",
    "lead_pt": null,
    "explain_pt": "Na Polônia, três vetos presidenciais impediram a emissão de licenças MiCA, o regime europeu para cripto. Por isso, empresas polonesas que já têm licença em outro país da UE podem continuar atendendo clientes na Polônia.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "2a4cab645ed0",
-   "url": "https://livecoins.com.br/brasil-quer-ampliar-cerco-no-mercosul-para-rastrear-custodiar-e-confiscar-criptomoedas-do-crime/",
-   "source": "Livecoins",
-   "country": "br",
-   "lang": "pt",
-   "published": "2026-12-31T11:34:52Z",
-   "title_orig": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
-   "summary_orig": "Prioridade do governo para o próximo biênio busca identificar, custodiar e viabilizar o perdimento de criptomoedas em ações transnacionais",
-   "lead_orig": "O Brasil definiu a identificação, o rastreamento, a custódia e o confisco de criptomoedas como prioridades na cooperação jurídica do Mercosul para o próximo biênio. A diretriz consta no Relatório de Gestão Parcial de 2026 que o Ministério da Justiça e Segurança Pública (MJSP), por meio da Secretaria Nacional de Justiça (Senajus), divulgou na segunda-feira (28).",
-   "title_pt": "Brasil quer ampliar cerco no Mercosul para rastrear, custodiar e confiscar criptomoedas do crime",
-   "summary_pt": "Prioridade do governo para o próximo biênio busca identificar, custodiar e viabilizar o perdimento de criptomoedas em ações transnacionais",
-   "lead_pt": "O Brasil definiu a identificação, o rastreamento, a custódia e o confisco de criptomoedas como prioridades na cooperação jurídica do Mercosul para o próximo biênio. A diretriz consta no Relatório de Gestão Parcial de 2026 que o Ministério da Justiça e Segurança Pública (MJSP), por meio da Secretaria Nacional de Justiça (Senajus), divulgou na segunda-feira (28).",
-   "explain_pt": "O Ministério da Justiça e Segurança Pública, através da Senajus, incluiu no relatório de 2026 a identificação, o rastreamento, a custódia e o confisco de criptomoedas como metas da cooperação jurídica do Mercosul para os próximos dois anos.",
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
