@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T03:01:21.744837Z",
+ "updated_at": "2027-01-02T04:01:09.601893Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -24,8 +24,8 @@
    "title_pt": "Bitcoin em 2027: a maior guerra de crenças desde as Guerras do Tamanho do Bloco está se aproximando?",
    "summary_pt": "As Guerras do Tamanho do Bloco terminaram em várias divisões do Bitcoin. Dez anos depois, a comunidade se vê novamente diante de uma decisão histórica.",
    "lead_pt": null,
+   "explain_fail": 2,
    "roundup": false,
-   "explain_fail": 1,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -42,11 +42,30 @@
    "title_pt": "A cadeia exclusiva da criptomoeda Starknet visa proteger os ativos contra as ameaças do quantum e da IA por 100 anos",
    "summary_pt": "O CEO da empresa desenvolvedora StarkWare apresentou os quatro princípios do design de segurança para a \"Starknet L1\", a cadeia exclusiva da Starknet. Preparação para as ameaças dos computadores quânticos e da IA. O STRK subiu cerca de 33% nos últimos 7 dias.",
    "lead_pt": "Neste artigo, vamos abordar os seguintes pontos: O usuário pode definir o tempo de espera para a transferência de fundos, o que ajuda a prevenir roubos. A criptomoeda STRK, projetada com esse recurso, subiu 33% nos últimos 7 dias. A \"Starknet\", uma rede de expansão (camada 2) projetada para a era da computação quântica e da IA, que auxilia no processamento do Ethereum, está em desenvolvimento. A \"StarknetL1\", uma blockchain proprietária, foi projetada para proteger ativos por 100 anos contra ameaças da computação quântica, da IA e até mesmo de ameaças ainda desconhecidas...",
-   "roundup": false,
    "explain_pt": "O CEO da StarkWare explicou quatro princípios de segurança da Starknet L1, uma blockchain própria que pretende proteger ativos por 100 anos contra ataques de computadores quânticos e de inteligência artificial.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
+  },
+  {
+   "id": "702a25342c0d",
+   "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+   "source": "CoinDesk",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-02T02:25:08Z",
+   "title_orig": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "summary_orig": "",
+   "lead_orig": "",
+   "title_pt": "Bitcoin cai para US$ 47 mil com os novos ataques dos EUA ao Irã",
+   "summary_pt": null,
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "O título fala que o preço do Bitcoin caiu para US$ 47 mil por causa de novos ataques dos Estados Unidos ao Irã; \"Bitcoin\" é a moeda digital e \"EUA\" e \"Irã\" são os países envolvidos.",
+   "explain_v": 4,
+   "category": "bitcoin",
+   "coin": "BTC"
   },
   {
    "id": "50b7450a0098",
@@ -61,9 +80,9 @@
    "title_pt": "Previsões da Delphi Digital para 2027: \"Aversão ao risco\" no primeiro semestre e foco na diluição do valor monetário a longo prazo",
    "summary_pt": "A empresa de pesquisa de blockchain Delphi Digital divulgou suas previsões de mercado para 2027. O modelo macro aponta para uma mudança para a aversão ao risco em novembro de 2026 e recomenda uma alocação defensiva de 25% em ações e zero em criptomoedas no primeiro semestre de 2027. No longo prazo, a empresa demonstrou otimismo em relação à diluição do valor da moeda e à expansão do mercado de previsões.",
    "lead_pt": "Pontos-chave deste artigo No primeiro semestre de 2027, recomenda-se uma estratégia defensiva com 25% em ações e zero em criptomoedas. A longo prazo, a desvalorização monetária será um fator favorável para o Bitcoin. No primeiro semestre de 2027, recomenda-se uma estratégia defensiva. Zero em criptomoedas. A Delphi Digital, empresa de pesquisa em blockchain, publicou em 7 de dezembro seu relatório anual de perspectivas de mercado para 2027, intitulado \"Markets Year Ahead 2027: Priced Out, All In\".",
-   "roundup": false,
    "explain_pt": "A Delphi Digital publicou sua previsão para 2027, sugerindo que no primeiro semestre os investidores adotem uma postura defensiva, com 25 % em ações e nenhum investimento em criptomoedas.",
    "explain_v": 4,
+   "roundup": false,
    "category": "mercado",
    "coin": null
   },
@@ -1111,25 +1130,6 @@
    "roundup": false,
    "category": "regulamentacao",
    "coin": null
-  },
-  {
-   "id": "de35e739f08c",
-   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-31T10:25:50Z",
-   "title_orig": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-   "summary_orig": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-   "lead_orig": "",
-   "title_pt": "Os endereços ativos de Bitcoin caem 11% em uma semana, atingindo o nível mais baixo desde 2019",
-   "summary_pt": "As taxas de transação de Bitcoin caíram para o nível mais baixo desde janeiro de 2020, mesmo com o aumento de 37% no número de transações diárias durante a semana de Natal.",
-   "lead_pt": null,
-   "explain_pt": "O número de endereços ativos de Bitcoin caiu 11% em uma semana, chegando ao menor nível desde 2019. Mesmo assim, as taxas pagas para confirmar transações ficaram no menor patamar desde janeiro de 2020, enquanto as transações diárias subiram 37% na semana de Natal.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "bitcoin",
-   "coin": "BTC"
   }
  ]
 }
