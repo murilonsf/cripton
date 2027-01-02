@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T08:01:14.524500Z",
+ "updated_at": "2027-01-02T09:01:09.948206Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,25 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "cbaa246a2219",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "country": "us",
+   "lang": "en",
+   "published": "2027-01-02T08:51:00Z",
+   "title_orig": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "summary_orig": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+   "lead_orig": "",
+   "title_pt": "As perdas com ataques a criptomoedas em dezembro caíram 25%, para US$ 206 milhões, segundo a PeckShield",
+   "summary_pt": "Uma empresa de segurança afirmou que o hack da Coinbase no dia de Natal foi o maior caso de dezembro, com cerca de US$ 80 milhões, embora a empresa tenha estimado um prejuízo ainda maior.",
+   "lead_pt": null,
+   "roundup": false,
+   "explain_pt": "A empresa de segurança PeckShield informou que as perdas totais com ataques a criptomoedas em dezembro caíram 25%, totalizando US$ 206 milhões. Ela destacou que o maior incidente do mês foi o hack da Coinbase no Natal, que teria causado cerca de US$ 80 milhões de prejuízo, embora a própria Coinbase estime um valor ainda maior.",
+   "explain_v": 4,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "b56771119c13",
    "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -24,9 +43,9 @@
    "title_pt": "A China propõe uma lei de IA que exige que as empresas mantenham os sistemas sob controle",
    "summary_pt": "A estrutura proposta combina deveres de segurança com apoio ao desenvolvimento de IA.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "A China apresentou um projeto de lei que obriga as empresas que criam inteligência artificial a garantir que os sistemas estejam sob controle, com regras de segurança e apoio ao desenvolvimento.",
    "explain_v": 4,
+   "roundup": false,
    "category": "regulamentacao",
    "coin": null
   },
@@ -43,9 +62,9 @@
    "title_pt": "EUA e Israel atacam o Irã: o Bitcoin perde seus ganhos de Ano-Novo",
    "summary_pt": "Durante a noite, apostas alavancadas em Bitcoin no valor de centenas de milhões de dólares foram liquidadas. O mercado de petróleo não é um bom presságio.",
    "lead_pt": null,
-   "roundup": false,
    "explain_pt": "Os EUA e Israel lançaram ataques ao Irã, o que fez com que apostas alavancadas em Bitcoin, no valor de centenas de milhões de dólares, fossem liquidadas durante a noite.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": "BTC"
   },
@@ -62,7 +81,7 @@
    "title_pt": "【Perspectivas para 2027】Como o JPMorgan, o UBS e a Citadel Securities veem a IA?",
    "summary_pt": "Este artigo resume e explica os principais pontos das perspectivas para 2027 do JPMorgan, do UBS e da Citadel Securities em relação à demanda por IA, aos riscos de investimento e às previsões de aumento das taxas de juros. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
    "lead_pt": "Pontos-chave deste artigo O J.P. Morgan, o UBS e a Citadel Securities publicaram suas perspectivas para 2027 Análise do aumento da demanda por IA, do paradoxo dos investimentos e das previsões de crescimento Citadel Securities: otimismo em relação aos investimentos em IA A gigante financeira americana J.P. Morgan, a gigante financeira suíça UBS e a formadora de mercado Citadel Securities publicaram sucessivamente seus relatórios de perspectivas para 2027 em dezembro. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
-   "explain_fail": 2,
+   "explain_fail": 3,
    "roundup": false,
    "category": "mercado",
    "coin": null
@@ -1111,24 +1130,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "regulamentacao",
-   "coin": null
-  },
-  {
-   "id": "f743ea1c0d3a",
-   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-31T12:40:29Z",
-   "title_orig": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "summary_orig": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
-   "lead_orig": "",
-   "title_pt": "Um hacker em série? Carteiras do atacante Bittensor ligadas a 19 incidentes",
-   "summary_pt": "Arisk rastreou fundos até carteiras associadas a 19 incidentes desde setembro, com os lucros de explorações anteriores ajudando a financiar ataques subsequentes.",
-   "lead_pt": null,
-   "explain_fail": 3,
-   "roundup": false,
-   "category": "mercado",
    "coin": null
   }
  ]
