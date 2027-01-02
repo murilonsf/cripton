@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:01:08.986778Z",
+ "updated_at": "2027-01-02T07:05:19.493168Z",
  "sources": [
   "BTC-ECHO",
   "CoinDesk",
@@ -11,6 +11,24 @@
   "Portal do Bitcoin"
  ],
  "items": [
+  {
+   "id": "b745294acfb0",
+   "url": "https://coinpost.jp/?p=753223",
+   "source": "CoinPost",
+   "country": "jp",
+   "lang": "ja",
+   "published": "2027-01-02T07:00:27Z",
+   "title_orig": "【2027年展望】JPモルガン・UBS・シタデル証券はAIをどう見る？",
+   "summary_orig": "JPモルガン・UBS・シタデル証券の2027年展望について、AI需要、投資リスク、利上げ予測の要点をまとめて解説する。着目点は異なるが、いずれもAIがもたらす変化を分析している。",
+   "lead_orig": "この記事のポイントJPモルガン、UBS、シタデル証券が2027年展望を公表AI需要の拡大や投資の逆説、成長見通しを分析シタデル証券:AI投資に強気米金融大手JPモルガン、スイスの金融大手UBS、マーケットメイカーのシタデル証券が、12月に2027年の展望レポートを相次いで公表した。着目点は異なるが、いずれもAIがもたらす変化を分析している。",
+   "title_pt": "【Perspectivas para 2027】Como o JPMorgan, o UBS e a Citadel Securities veem a IA?",
+   "summary_pt": "Este artigo resume e explica os principais pontos das perspectivas para 2027 do JPMorgan, do UBS e da Citadel Securities em relação à demanda por IA, aos riscos de investimento e às previsões de aumento das taxas de juros. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
+   "lead_pt": "Pontos-chave deste artigo O J.P. Morgan, o UBS e a Citadel Securities publicaram suas perspectivas para 2027 Análise do aumento da demanda por IA, do paradoxo dos investimentos e das previsões de crescimento Citadel Securities: otimismo em relação aos investimentos em IA A gigante financeira americana J.P. Morgan, a gigante financeira suíça UBS e a formadora de mercado Citadel Securities publicaram sucessivamente seus relatórios de perspectivas para 2027 em dezembro. Embora os focos sejam diferentes, todos analisam as mudanças provocadas pela IA.",
+   "roundup": false,
+   "explain_fail": 1,
+   "category": "mercado",
+   "coin": null
+  },
   {
    "id": "05a890be3eab",
    "url": "https://coinpost.jp/?p=754098",
@@ -24,9 +42,9 @@
    "title_pt": "\"A IA identificará a identidade de Satoshi em 2027\", prevê a gigante americana de gestão de ativos F. Templeton",
    "summary_pt": "A grande gestora de ativos norte-americana Franklin Templeton prevê que, em 2027, a IA identificará a identidade do fundador do Bitcoin, Satoshi Nakamoto. A expectativa é de que, após a revelação, o preço do Bitcoin caia temporariamente e depois se recupere com a dissipação da incerteza.",
    "lead_pt": "Os pontos principais deste artigo são: Se Satoshi for identificado, o Bitcoin se recuperará após uma queda. Prevê-se que mais de 1 milhão de BTC serão transferidos para endereços com medidas de proteção contra computação quântica. A IA pode identificar Satoshi? A Franklin Templeton, uma das maiores gestoras de ativos dos EUA, previu que, em 2027, a IA (inteligência artificial) poderá identificar a identidade de Satoshi Nakamoto, o criador do Bitcoin (BTC).",
-   "roundup": false,
    "explain_pt": "A gestora americana Franklin Templeton disse que, em 2027, uma inteligência artificial poderá descobrir quem é Satoshi Nakamoto, o criador do Bitcoin. Ela acha que, depois da revelação, o preço do Bitcoin vai cair um pouco e depois subir de novo quando a dúvida acabar. Também espera que mais de um milhão de bitcoins sejam enviados para endereços protegidos contra computadores quânticos.",
    "explain_v": 4,
+   "roundup": false,
    "category": "bitcoin",
    "coin": null
   },
@@ -1110,25 +1128,6 @@
    "explain_v": 4,
    "roundup": false,
    "category": "mercado",
-   "coin": null
-  },
-  {
-   "id": "8ace0faf03f0",
-   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "country": "us",
-   "lang": "en",
-   "published": "2026-12-31T12:30:00Z",
-   "title_orig": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "summary_orig": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-   "lead_orig": "",
-   "title_pt": "Letônia atrai empresas polonesas que buscam licenças cripto em meio ao impasse da MiCA",
-   "summary_pt": "Três vetos presidenciais deixaram a Polônia incapaz de emitir licenças MiCA, mas empresas licenciadas em outros países da UE ainda podem atender clientes poloneses.",
-   "lead_pt": null,
-   "explain_pt": "Na Polônia, três vetos presidenciais impediram a emissão de licenças MiCA, o regime europeu para cripto. Por isso, empresas polonesas que já têm licença em outro país da UE podem continuar atendendo clientes na Polônia.",
-   "explain_v": 4,
-   "roundup": false,
-   "category": "regulamentacao",
    "coin": null
   }
  ]
